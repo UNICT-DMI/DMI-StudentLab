@@ -34,14 +34,16 @@
   <link rel="manifest" href="manifest.json">
 </head>
 <body>
-  <!-- StudentLab · schermata di caricamento (sl-splash v5), solo web.
+  <!-- StudentLab · schermata di caricamento (sl-splash v7), solo web.
        Una scena disegnata in SVG (niente immagini, pochi KB), nello stile di amatores.com:
        cielo, colline e l'università sulla collina.
        - Dalle 19 alle 6: notte, la luna grande sorge dietro le colline, si accendono stelle e finestre.
        - Di giorno: il sole sorge dietro le colline.
        I colori vengono dal tema scelto (li salva l'app in localStorage «studentlab.splash»;
        alla prima visita: tema Oro). La scena avanza con il caricamento, resta almeno 1,8 secondi
-       e sfuma quando l'app è pronta (evento «studentlab-ready»). -->
+       e sfuma quando l'app è pronta (evento «studentlab-ready»).
+       - L'Etna: se la luna (o il sole) è arrivata e l'app non è ancora pronta, il vulcano erutta
+         (bagliore, lapilli, colate e fumo) finché la pagina non carica. Se l'app è pronta prima, niente eruzione. -->
   <style>
   #sl-splash{position:fixed;inset:0;z-index:9999;overflow:hidden;background:#0B1124;transition:opacity .5s ease}
   #sl-splash svg{position:absolute;inset:0;width:100%;height:100%}
@@ -53,6 +55,7 @@
         <linearGradient id="slsky" x1="0" y1="0" x2="0" y2="1">
           <stop id="sls0" offset="0"/><stop id="sls1" offset=".62"/><stop id="sls2" offset="1"/>
         </linearGradient>
+        <radialGradient id="sllavag"><stop offset="0" stop-color="#FFE29A"/><stop offset=".45" stop-color="#FF7A1F"/><stop offset="1" stop-color="#FF3D00" stop-opacity="0"/></radialGradient>
         <radialGradient id="slhalo"><stop id="slh0" offset="0" stop-opacity=".35"/><stop id="slh1" offset="1" stop-opacity="0"/></radialGradient>
       </defs>
       <rect width="1600" height="900" fill="url(#slsky)"/>
@@ -69,6 +72,23 @@
         <g id="slcraters" opacity=".28">
           <circle cx="-26" cy="-22" r="12"/><circle cx="22" cy="-34" r="7"/><circle cx="20" cy="22" r="16"/><circle cx="-30" cy="30" r="7"/>
         </g>
+      </g>
+      <!-- Etna: largo e basso, con la neve in cima e il cratere visto un po' dall'alto, con la lava dentro -->
+      <g id="slvolc">
+        <circle id="slvsky" cx="346" cy="512" r="170" fill="url(#sllavag)" opacity="0"/>
+        <g id="slsmoke"></g>
+        <path id="slcone" d="M-300 730 C-80 664 150 584 266 540 C292 530 308 524 318 521 L374 521 C384 524 400 530 426 540 C542 584 772 664 992 730 Z"/>
+        <path id="slsnow" d="M318 521 L374 521 C384 524 400 530 426 540 C452 550 478 562 500 574 C488 578 478 572 470 580 C462 574 454 586 446 578 C440 594 430 580 424 592 C418 576 410 590 404 576 C396 590 388 572 380 584 C372 568 362 586 354 570 C346 588 336 568 328 584 C320 570 310 588 302 574 C294 590 286 574 278 588 C272 576 262 590 256 580 C246 588 236 576 224 582 C214 576 202 580 192 574 C214 562 240 550 266 540 C292 530 308 524 318 521 Z"/>
+        <ellipse id="slpit" cx="346" cy="522" rx="34" ry="8"/>
+        <ellipse id="sllake" cx="346" cy="523.5" rx="25" ry="5" fill="url(#sllavag)"/>
+        <path id="slrim" d="M312 522 A34 8 0 0 0 380 522 L381 525 A35 9.5 0 0 1 311 525 Z"/>
+        <g id="sllava" fill="none" stroke-linecap="round" opacity="0">
+          <path pathLength="100" d="M324 526 C306 540 290 556 272 574 C254 592 236 612 212 642"/>
+          <path pathLength="100" d="M369 526 C388 542 404 560 424 580 C444 600 466 622 494 648"/>
+          <path pathLength="100" d="M347 530 C344 548 352 566 346 586 C342 600 346 614 344 628"/>
+        </g>
+        <ellipse id="slcrater" cx="346" cy="521" rx="30" ry="8" fill="url(#sllavag)" opacity="0"/>
+        <g id="slbombs"></g>
       </g>
       <path id="slfar" d="M0 700 C200 640 380 630 560 660 C760 694 900 650 1080 620 C1260 592 1440 630 1600 660 L1600 900 L0 900Z"/>
       <!-- università sulla collina: ali, colonnato con frontone, cupola con lanterna -->
@@ -95,7 +115,7 @@
   <script>(function(){
     var t0=Date.now(),MIN=1800,MAXWAIT=10000,still=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
     // Colori del tema scelto (alla prima visita: Oro).
-    var d={bg:"#FBF6EC",lab:["#F2D28F","#D9AE62","#C49A4E","#B5863A"],glow:["#F2D28F","#D9AE62"]};
+    var d={bg:"#F3F0EB",lab:["#F2D28F","#D9AE62","#C49A4E","#B5863A"],glow:["#F2D28F","#D9AE62"]};
     var H=/^#[0-9a-fA-F]{6}$/;
     try{var s=JSON.parse(localStorage.getItem("studentlab.splash")||"null");
       if(s&&H.test(s.bg))d.bg=s.bg;
@@ -113,13 +133,63 @@
       set("slfar","fill","#121A33");set("slnear","fill","#0D1428");set("slfront","fill","#080D1C");
       set("sluni","fill","#070B17");set("slwin","fill",g[0]);$("slstars").setAttribute("fill","#FFF6E0");
       el.style.background="#080D1C";
+      set("slcone","fill","#161C36");set("slpit","fill","#0A0E1E");set("slrim","fill","#232A48");set("sllake","opacity",".55");set("slsnow","fill","#B9C0DA");set("slsnow","opacity",".42");
+      var SMOKE="#2C2740",SMOKEOP=.55;
     }else{       // giorno: cielo chiaro nei toni del tema, sole caldo, colline nei colori di «Lab»
       set("sls0","stop-color",mix(d.bg,"#FFFFFF",.4));set("sls1","stop-color",mix(d.bg,g[0],.18));set("sls2","stop-color",mix(d.bg,g[0],.45));
       set("slh0","stop-color",g[0]);set("slh1","stop-color",g[0]);
       set("slorb","fill",g[0]);$("slcraters").style.display="none";$("slstars").style.display="none";
       set("slfar","fill",mix(d.lab[0],d.bg,.45));set("slnear","fill",mix(d.lab[2],d.bg,.3));set("slfront","fill",mix(d.lab[3],NAVY,.25));
-      set("sluni","fill",mix(NAVY,d.bg,.15));$("slwin").style.display="none";
+      set("sluni","fill",mix(NAVY,d.bg,.15));set("slwin","fill","#9CCBEA");   // di giorno le finestre riflettono il cielo: azzurre
       el.style.background=mix(d.lab[3],NAVY,.25);
+      var CONE=mix(mix(d.lab[1],NAVY,.2),d.bg,.55);set("slcone","fill",CONE);set("slpit","fill",mix(CONE,NAVY,.55));set("slrim","fill",mix(CONE,"#FFFFFF",.35));set("sllake","opacity",".7");set("slsnow","fill","#FFFFFF");set("slsnow","opacity",".92");
+      var SMOKE=mix("#9A928A",d.bg,.25),SMOKEOP=.6;
+    }
+    // L'Etna: si mette nella parte visibile dello schermo (sul telefono resta dietro l'università).
+    var NS="http://www.w3.org/2000/svg";
+    function placeVolcano(){
+      var w=innerWidth||1600,h=innerHeight||900,k=Math.max(w/1600,h/900),vis=w/k,x0=800-vis/2;
+      var cx=vis>=1000?x0+vis*.24:x0+vis*.5;set("slvolc","transform","translate("+(cx-346)+" -18)");
+    }
+    placeVolcano();addEventListener("resize",placeVolcano);
+    var bombs=[],puffs=[],lava=$("sllava").querySelectorAll("path"),te=0,erupting=false,last=0;
+    for(var i=0;i<lava.length;i++){lava[i].setAttribute("stroke-dasharray","100 100");lava[i].setAttribute("stroke-dashoffset","100");}
+    function mk(tag,parent,attrs){var n=document.createElementNS(NS,tag);for(var a in attrs)n.setAttribute(a,attrs[a]);$(parent).appendChild(n);return n;}
+    function startEruption(){
+      erupting=true;te=Date.now();
+      for(var i=0;i<16;i++)bombs.push({n:mk("circle","slbombs",{r:(2.5+Math.random()*2.5).toFixed(1),fill:i%3?"#FF8A2A":"#FFD36B"}),t:-i*0.18});
+      for(var j=0;j<6;j++)puffs.push({n:mk("circle","slsmoke",{fill:SMOKE}),t:-j*0.75});
+      // la lava ha due spessori: un alone largo e il filo più chiaro
+      var halo=$("sllava").cloneNode(true);halo.id="sllavah";halo.setAttribute("stroke","#FF5A1F");halo.setAttribute("stroke-width","11");halo.setAttribute("opacity","0");
+      $("sllava").parentNode.insertBefore(halo,$("sllava"));
+      $("sllava").setAttribute("stroke","#FFB13B");$("sllava").setAttribute("stroke-width","4");
+    }
+    function eruption(now){
+      var s=(now-te)/1000,dt=Math.min(.05,(now-(last||now))/1000);last=now;
+      var glow=Math.min(1,s/.8),beat=.75+.25*Math.sin(s*7)*Math.sin(s*2.3);
+      set("slcrater","opacity",String(glow*beat));set("sllake","opacity",String(Math.max(night?.55:.7,glow*beat)));
+      set("slvsky","opacity",String((night?.45:.22)*glow*beat));
+      // colate: scendono in 3 secondi, poi restano accese e pulsano
+      var flow=Math.max(0,Math.min(1,(s-.5)/3));
+      for(var i=0;i<lava.length;i++){var f=Math.max(0,Math.min(1,flow*(1.15-i*.12)));
+        lava[i].setAttribute("stroke-dashoffset",String(100-100*f));
+        var h=$("sllavah").children[i];h.setAttribute("stroke-dasharray","100 100");h.setAttribute("stroke-dashoffset",String(100-100*f));}
+      $("sllava").setAttribute("opacity",String(glow));$("sllavah").setAttribute("opacity",String(.35*glow*beat));
+      // lapilli: partono dal cratere, salgono e ricadono sui fianchi
+      bombs.forEach(function(b){
+        b.t+=dt;if(b.t<0){b.n.setAttribute("opacity","0");return;}
+        if(b.vy===undefined||b.y>620){b.x=346+(Math.random()-.5)*30;b.y=520;b.vx=(Math.random()-.5)*140;b.vy=-(200+Math.random()*190);b.t=0;}
+        b.vy+=330*dt;b.x+=b.vx*dt;b.y+=b.vy*dt;
+        b.n.setAttribute("cx",b.x.toFixed(1));b.n.setAttribute("cy",b.y.toFixed(1));
+        b.n.setAttribute("opacity",String(Math.max(0,Math.min(1,(620-b.y)/70))*glow));
+      });
+      // fumo: sbuffi che salgono, si allargano e svaniscono, spinti un po' a sinistra
+      puffs.forEach(function(q){
+        q.t+=dt;if(q.t<0){q.n.setAttribute("opacity","0");return;}
+        var u=(q.t%4.5)/4.5;
+        q.n.setAttribute("cx",(346-70*u+8*Math.sin(u*6)).toFixed(1));q.n.setAttribute("cy",(512-210*u).toFixed(1));
+        q.n.setAttribute("r",(12+52*u).toFixed(1));q.n.setAttribute("opacity",(SMOKEOP*Math.sin(Math.PI*u)*glow).toFixed(2));
+      });
     }
     // Avanzamento: la luna (o il sole) sorge dietro le colline mentre la pagina carica.
     var p=0,ready=false,ended=false;
@@ -134,9 +204,12 @@
     }
     function tick(){
       var t=Date.now()-t0;
-      var target=ready?1:0.88*(1-Math.exp(-t/1500));   // l'app non dice quanto manca: si avvicina piano, poi chiude quando è pronta
-      p+=(target-p)*(ready?0.1:0.07);if(still)p=target;
+      var target=ready?1:Math.min(1,t/2200);   // la luna (o il sole) sale fino in cima in circa 2 secondi
+      p+=(target-p)*(ready?0.1:0.08);if(still)p=target;
       draw();
+      // La luna (o il sole) è arrivata ma l'app non è pronta: erutta l'Etna.
+      if(!ready&&!erupting&&!still&&p>0.985)startEruption();   // solo quando è arrivata a destinazione
+      if(erupting)eruption(Date.now());
       if(ready&&p>0.995){end();return;}
       requestAnimationFrame(tick);
     }
