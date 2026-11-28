@@ -690,7 +690,6 @@ class _AdminMaterialUploadPageState extends State<AdminMaterialUploadPage> {
   }
 
   Widget _doneView() {
-    final p = context.palette;
     final done = _done!;
     final bool drivePending = done['drive_pending'] == true;
     final bool draft = done['draft'] == true;

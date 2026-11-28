@@ -143,6 +143,10 @@ def get_current_user(
         user,
     )
 
+    # Continuità di accesso: al massimo una scrittura al giorno per utente.
+    from services.user_engagement import record_daily_access
+    record_daily_access(user.id)
+
     return user
 
 

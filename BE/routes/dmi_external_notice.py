@@ -11,12 +11,14 @@ from sqlalchemy.orm import Session
 from core.database import get_db
 from models.dmi_external_notice import DmiExternalNotice, utc_now
 from schemas.dmi_external_notice import DmiNoticeResponse, DmiNoticeSyncRequest
+from services.notice_sources import load_source_map, public_list
 from services.news_filter_scope import COURSES, code as academic_code, teacher_name_key, unambiguous_course_mention
 
 
 router = APIRouter(prefix="/institutional-notices", tags=["Institutional notices"])
 
-SOURCES = {
+# Fonti di partenza: si usano se la tabella notice_sources manca o è vuota.
+DEFAULT_SOURCES = {
     ("www.unict.it", "/it/news/"): ("ateneo", None, None),
     ("web.dmi.unict.it", "/corsi/l-31/avvisi/"): ("corso", "DMI", "L-31"),
     ("web.dmi.unict.it", "/corsi/l-31/avvisi-docente/"): ("docente", "DMI", "L-31"),
@@ -29,6 +31,14 @@ SOURCES = {
     ("www.dsbga.unict.it", "/corsi/l-13/avvisi/"): ("corso", "DSBGA", "L-13"),
     ("www.dsbga.unict.it", "/corsi/l-13/avvisi-docente/"): ("docente", "DSBGA", "L-13"),
 }
+SOURCES = DEFAULT_SOURCES
+
+
+def _refresh_sources(db: Session) -> None:
+    """Fonti dal database (Admin → Istituzione → Fonti degli avvisi)."""
+    global SOURCES
+    SOURCES = load_source_map(db, DEFAULT_SOURCES)
+
 
 
 def _scope(value: str, dimension: str = "course") -> str:
@@ -127,6 +137,7 @@ def list_notices(limit: int = Query(default=200, ge=1, le=500),
                  university: str | None = None, department: str | None = None,
                  course: str | None = None, teacher: str | None = None,
                  db: Session = Depends(get_db)):
+    _refresh_sources(db)
     if university and _scope(university, "university") != "unict":
         return []
     if teacher and not course:
@@ -141,7 +152,10 @@ def list_notices(limit: int = Query(default=200, ge=1, le=500),
 
 
 @router.get("/sources")
-def notice_sources():
+def notice_sources(db: Session = Depends(get_db)):
+    rows = public_list(db)
+    if rows is not None:
+        return rows
     return [{"university": "Università di Catania", "department": department, "course": course}
             for _, department, course in dict.fromkeys(SOURCES.values())]
 
@@ -153,6 +167,7 @@ def sync_notices(request: DmiNoticeSyncRequest,
     expected = os.getenv("STUDENTLAB_NOTICE_SYNC_TOKEN", "")
     if not expected or not token or not hmac.compare_digest(token, expected):
         raise HTTPException(403, "Sincronizzazione non autorizzata.")
+    _refresh_sources(db)
 
     prepared = {}
     for item in request.notices:

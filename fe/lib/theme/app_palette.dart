@@ -4,7 +4,7 @@ import 'package:flutter/material.dart';
 /// Palette di StudentLab come [ThemeExtension].
 ///
 /// Ogni tema usa gli STESSI nomi di [AppColors]; cambiano solo i valori.
-/// Il tema iniziale è [AppPalette.kiwi]. Per un nuovo tema basta creare
+/// Il tema iniziale è [AppPalette.oro]. Per un nuovo tema basta creare
 /// un'altra istanza, ad esempio `AppPalette.night.copyWith(...)`.
 ///
 /// Nei widget nuovi leggi i colori con `context.palette.eleganceMidnight`
@@ -140,7 +140,7 @@ class AppPalette extends ThemeExtension<AppPalette> {
 
   /// Palette in uso. La imposta StudentLabThemeController; `AppColors.x`
   /// legge da qui, quindi cambiando tema cambiano i colori di tutta l'app.
-  static AppPalette current = kiwi;
+  static AppPalette current = oro;
 
   /// True quando il tema attivo è chiaro (testo scuro su fondo chiaro).
   static bool currentIsLight = true;
@@ -600,6 +600,72 @@ class AppPalette extends ThemeExtension<AppPalette> {
   );
 
   /// Kiwi (chiaro): Polpa verde, cuore crema, semi scuri.
+  /// Oro (chiaro): i colori del logo. Fondo crema, testo blu notte, accenti oro
+  /// come il bordo dell'icona. È il tema iniziale delle nuove installazioni.
+  static const AppPalette oro = AppPalette(
+    brandNightBlue: Color(0xFFEDE4CF),
+    secondaryNightBlue: Color(0xFFF3ECDB),
+    deepOcean: Color(0xFFD9C9A3),
+    darkElegance: Color(0xFFFBF6EC),
+    eleganceSoftNight: Color(0xFFFDF9F0),
+    eleganceMidnight: Color(0xFFFFFDF8),
+    eleganceDeepNavy: Color(0xFFFFFFFF),
+    eleganceShadow: Color(0xFFE6D8B8),
+    eleganceObsidian: Color(0xFFFAF5EA),
+    slateMidnight: Color(0xFFE2D5B5),
+    royalIndigo: Color(0xFFDCCDA8),
+    electricBlue: Color(0xFFD4C39B),
+    vividSapphire: Color(0xFFCBB78C),
+    lavenderBlue: Color(0xFF5A6A9A),
+    materialBlue: Color(0xFFE0D2B0),
+    materialNavy: Color(0xFFE8DDC2),
+    materialSteel: Color(0xFFD2C298),
+    materialSky: Color(0xFF9C7330),
+    socialBlue: Color(0xFFDDCFAB),
+    socialIndigo: Color(0xFFC9C6CE),
+    socialCobalt: Color(0xFFCDBB90),
+    socialSky: Color(0xFFB5863A),
+    studentBlue: Color(0xFFC9A866),
+    studentSteel: Color(0xFFB8955A),
+    teacherIndigo: Color(0xFFA9A6C2),
+    teacherNavy: Color(0xFFC6C7C5),
+    availableBlue: Color(0xFF9C7330),
+    availableGreen: Color(0xFF7EAC7F),
+    pendingAmber: Color(0xFFBD9A5D),
+    charcoalGrey: Color(0xFFF5EEDC),
+    slateGrey: Color(0xFFDDD0B2),
+    graphite: Color(0xFF212121),
+    darkSlate: Color(0xFF424242),
+    mediumSlate: Color(0xFF757575),
+    lightSlate: Color(0xFFBDBDBD),
+    skyBlue: Color(0xFF8A5E1A),
+    diamondDust: Color(0xFF6E4A12),
+    iceBlue: Color(0xFF1A2547),
+    steelBlue: Color(0xFF4A5068),
+    pureWhite: Color(0xFF16203A),
+    pearlWhite: Color(0xFF1E2944),
+    mistWhite: Color(0xFF263250),
+    opaqueWhite: Color(0xE616203A),
+    translucentWhite: Color(0x2616203A),
+    correct: Color(0xFF286A31),
+    wrong: Color(0xFFAC3427),
+    adminCyan: Color(0xFF1D7A80),
+    adminBlue: Color(0xFF2F5FB3),
+    adminIndigo: Color(0xFF5A4BAE),
+    adminGreen: Color(0xFF2F7D3A),
+    adminAmber: Color(0xFFA06B12),
+    adminMagenta: Color(0xFFA33F7C),
+    adminCoral: Color(0xFFBF3A2B),
+    surface: Color(0xFFFFFFFF),
+    surfaceStrong: Color(0xFFFFFDF8),
+    surfaceSoft: Color(0xFFFDF9F0),
+    textPrimary: Color(0xFF16203A),
+    textSecondary: Color(0xB316203A),
+    textMuted: Color(0x7316203A),
+    divider: Color(0x1416203A),
+    surfaceBorder: Color(0x1F16203A),
+  );
+
   static const AppPalette kiwi = AppPalette(
     brandNightBlue: Color(0xFFE4EACB),
     secondaryNightBlue: Color(0xFFECF0DB),
@@ -1253,9 +1319,9 @@ class AppPalette extends ThemeExtension<AppPalette> {
 }
 
 extension AppPaletteContext on BuildContext {
-  /// Palette del tema corrente; se il tema non la registra usa [AppPalette.kiwi].
+  /// Palette del tema corrente; se il tema non la registra usa [AppPalette.oro].
   AppPalette get palette =>
-      Theme.of(this).extension<AppPalette>() ?? AppPalette.kiwi;
+      Theme.of(this).extension<AppPalette>() ?? AppPalette.oro;
 }
 
 /// Temi disponibili. L'`id` viene salvato sul dispositivo: non rinominarlo.
@@ -1269,6 +1335,7 @@ enum StudentLabTheme {
   torbiera('torbiera', 'Torbiera', 'Torba, muschio, laghi ed erica d’Irlanda', false),
   focus('focus', 'Focus', 'Grafite e blu acciaio: niente distrazioni', false),
   argilla('argilla', 'Argilla', 'Carbone caldo e argilla, sobrio e morbido', false),
+  oro('oro', 'Oro', 'Crema, blu notte e oro: i colori del logo', true),
   kiwi('kiwi', 'Kiwi', 'Polpa verde, cuore crema, semi scuri', true),
   pesca('pesca', 'Pesca', 'Buccia rosata e polpa dorata', true),
   antartide('antartide', 'Antartide', 'Ghiaccio, neve e mare profondo', true),
@@ -1292,6 +1359,7 @@ enum StudentLabTheme {
         StudentLabTheme.torbiera => AppPalette.torbiera,
         StudentLabTheme.focus => AppPalette.focus,
         StudentLabTheme.argilla => AppPalette.argilla,
+        StudentLabTheme.oro => AppPalette.oro,
         StudentLabTheme.kiwi => AppPalette.kiwi,
         StudentLabTheme.pesca => AppPalette.pesca,
         StudentLabTheme.antartide => AppPalette.antartide,
@@ -1300,5 +1368,5 @@ enum StudentLabTheme {
       };
 
   static StudentLabTheme fromId(String? id) =>
-      StudentLabTheme.values.firstWhere((t) => t.id == id, orElse: () => StudentLabTheme.kiwi);
+      StudentLabTheme.values.firstWhere((t) => t.id == id, orElse: () => StudentLabTheme.oro);
 }

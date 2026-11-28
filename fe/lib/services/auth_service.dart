@@ -2,6 +2,8 @@ import '../local_storage/local_storage.dart';
 
 import '../social/social_models.dart';
 
+import 'account_store.dart';
+
 import 'api_service.dart';
 
 import 'auth_session.dart';
@@ -9,6 +11,8 @@ import 'auth_session.dart';
 import 'device_key_service.dart';
 
 import 'pending_registration_store.dart';
+
+import 'user_facing_error.dart';
 
 class AuthRegistrationResult {
 
@@ -604,6 +608,11 @@ class AuthService {
 
     );
 
+    final int? previousUserId = _session.currentUserId;
+    if (previousUserId != null && previousUserId != user.id) {
+      await _leaveAccount(previousUserId);
+    }
+
     await _session.setSession(
 
       accessToken:
@@ -635,6 +644,9 @@ class AuthService {
   Future<SocialUser?>
 
       restoreSession() async {
+
+    await AccountStore.instance.load();
+
 
     final String? token =
 
@@ -696,12 +708,22 @@ class AuthService {
 
       return user;
 
-    } catch (_) {
-
+    } on ApiUnauthorizedException {
+      // Token rifiutato dal server: sessione scaduta, l'account resta in elenco.
+      final SavedAccount? saved = AccountStore.instance.byToken(token);
+      if (saved != null) {
+        await AccountStore.instance.markExpired(saved.id);
+      }
       await _session.clear();
-
       return null;
-
+    } catch (_) {
+      // Rete assente o server non raggiungibile: il token resta salvato e la
+      // sessione riparte al prossimo avvio.
+      if (_session.isAuthenticated) {
+        return _session.currentUser;
+      }
+      _session.markOffline();
+      return null;
     }
 
   }
@@ -732,12 +754,16 @@ class AuthService {
 
       return user;
 
-    } catch (_) {
-
+    } on ApiUnauthorizedException {
+      final int? id = _session.currentUserId;
+      if (id != null) {
+        await AccountStore.instance.markExpired(id);
+      }
       await _session.clear();
-
       return null;
-
+    } catch (_) {
+      // Errore di rete: si resta collegati.
+      return _session.currentUser;
     }
 
   }
@@ -1105,6 +1131,71 @@ class AuthService {
     );
   }
 
+  // ---------------------------------------------------------- Più account (v45)
+
+  /// Lascia l'account in uso senza toglierlo dal dispositivo: piano di studio
+  /// aggiornato, caricamenti interrotti rimessi in coda.
+  Future<void> _leaveAccount(int userId) async {
+    try {
+      await _studyPlanSync.refreshRemote(userId);
+    } catch (_) {
+      // Il piano locale resta anche offline.
+    }
+    try {
+      await _localStorage.onLogout(userId);
+    } catch (_) {
+      // Non blocca il cambio account.
+    }
+  }
+
+  /// Passa a un account salvato senza password. Il token viene prima
+  /// verificato con /me: solo se è valido si lascia l'account in uso.
+  Future<SocialUser> switchAccount(int accountId) async {
+    final AccountStore store = AccountStore.instance;
+    await store.load();
+    final SavedAccount? account = store.byId(accountId);
+    if (account == null) {
+      throw const UserFacingError('Questo account non è più salvato sul dispositivo. Accedi di nuovo.');
+    }
+    if (account.expired) {
+      throw const UserFacingError('La sessione di questo account è scaduta. Accedi di nuovo con la password.');
+    }
+    final SocialUser user;
+    try {
+      user = await _apiService.getCurrentUser(token: account.token);
+    } on ApiUnauthorizedException {
+      await store.markExpired(accountId);
+      throw const UserFacingError('La sessione di questo account è scaduta. Accedi di nuovo con la password.');
+    } catch (_) {
+      throw const UserFacingError('Per cambiare account serve la connessione. Controlla la rete e riprova.');
+    }
+    final int? previousUserId = _session.currentUserId;
+    if (previousUserId != null && previousUserId != user.id) {
+      await _leaveAccount(previousUserId);
+    }
+    await _session.setSession(accessToken: account.token, user: user);
+    await _localStorage.prepareUserSession(user.id);
+    await _syncStudyPlanAfterAuthentication(user.id);
+    _publishDeviceKey();
+    return user;
+  }
+
+  /// ✕ nell'elenco: su un altro account lo toglie dal dispositivo, su quello
+  /// in uso equivale a «Esci».
+  Future<void> removeSavedAccount(int accountId) async {
+    if (accountId == _session.currentUserId) {
+      await logout();
+      return;
+    }
+    await AccountStore.instance.forget(accountId);
+  }
+
+  /// «Esci da tutti gli account» (dispositivi condivisi).
+  Future<void> logoutAll() async {
+    await logout();
+    await AccountStore.instance.forgetAll();
+  }
+
   Future<void> logout() async {
 
     final int? userId =
@@ -1127,6 +1218,10 @@ class AuthService {
 
       );
 
+    }
+
+    if (userId != null) {
+      await AccountStore.instance.forget(userId);
     }
 
     await _session.clear();

@@ -1013,10 +1013,15 @@ class TeacherAssignmentEditorPage
     extends StatefulWidget {
   final TeacherAssignment? assignment;
 
+  /// Solo scelta (es. «Diventa docente»): non salva, restituisce
+  /// {'subject': SocialSubject, 'offering': SubjectOffering?}.
+  final bool selectOnly;
+
 
   const TeacherAssignmentEditorPage({
     super.key,
     this.assignment,
+    this.selectOnly = false,
   });
 
 
@@ -1582,6 +1587,14 @@ class _TeacherAssignmentEditorPageState
         'Seleziona una materia.',
       );
 
+      return;
+    }
+
+    if (widget.selectOnly) {
+      Navigator.pop(context, <String, Object?>{
+        'subject': subject,
+        'offering': _selectedOffering,
+      });
       return;
     }
 

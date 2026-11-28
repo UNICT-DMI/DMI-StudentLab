@@ -11,7 +11,7 @@ import 'package:fe/social/social_page.dart';
 import 'package:fe/faq/faq_home_page.dart';
 import 'package:fe/dictionary/dictionary_home_page.dart';
 import 'package:fe/calendar/calendar_home_page.dart';
-import 'package:fe/services/auth_session.dart';
+import 'package:fe/exam_simulation/exam_sim_entry.dart';
 
 import 'package:fe/theme/nightTheme.dart';
 
@@ -557,6 +557,10 @@ class HomeLayer extends StatelessWidget {
         return;
 
       case HomeFeatureType.examSimulation:
+
+        await openExamSimulation(context);
+
+        return;
 
       case HomeFeatureType.marketplace:
 

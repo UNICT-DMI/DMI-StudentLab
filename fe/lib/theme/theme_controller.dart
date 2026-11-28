@@ -20,17 +20,17 @@ class StudentLabThemeController extends ChangeNotifier {
   static const String _storageKey = 'studentlab.theme';
 
   final FlutterSecureStorage _storage;
-  StudentLabTheme _theme = StudentLabTheme.kiwi;
+  StudentLabTheme _theme = StudentLabTheme.oro;
 
   StudentLabTheme get theme => _theme;
   AppPalette get palette => _theme.palette;
 
-  /// Legge il tema salvato; Kiwi è il valore iniziale per le nuove installazioni.
+  /// Legge il tema salvato; Oro è il valore iniziale per le nuove installazioni.
   Future<void> load() async {
     try {
       _theme = StudentLabTheme.fromId(await _storage.read(key: _storageKey));
     } catch (_) {
-      _theme = StudentLabTheme.kiwi;
+      _theme = StudentLabTheme.oro;
     }
     _apply(_theme);
     notifyListeners();

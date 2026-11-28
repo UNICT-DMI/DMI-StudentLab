@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import 'app_palette.dart';
+import 'look_controller.dart';
 import 'theme_controller.dart';
 
 /// Immagini e colori del marchio legati al tema: mascotte (vestiti, cappello,
@@ -16,9 +17,10 @@ class StudentLabBrand {
   static StudentLabTheme get _theme => StudentLabThemeController.instance.theme;
 
   static String _asset(String name, String original) {
-    final theme = _theme;
-    if (theme == StudentLabTheme.notte) return original;
-    return 'assets/mascot/themes/${theme.id}_$name.webp';
+    // v42: mascotte e logo possono essere scelti a parte (StudentLabLook).
+    final StudentLabLook look = StudentLabLook.instance;
+    final String id = name == 'favicon' ? look.logoId : look.mascotId;
+    return StudentLabLook.assetFor(id, name, original);
   }
 
   static String get wolf => _asset('studentlab_wolf', 'assets/mascot/studentlab_wolf.png');
@@ -75,6 +77,12 @@ class StudentLabBrand {
       lab: [Color(0xFFEBCA6A), Color(0xFFEBE675), Color(0xFFCEEB91), Color(0xFFA5EB88)],
       student: [Color(0xFFFFFFFF), Color(0xFFF3F9FF), Color(0xFFDCEEFF), Color(0xFFC7DEEC)],
       glow: [Color(0xFFEBCD6A), Color(0xFFCEEB91)],
+    ),
+    // Oro: «Lab» e bagliore oro come il bordo del logo.
+    'oro': _BrandColors(
+      lab: [Color(0xFFF2D28F), Color(0xFFD9AE62), Color(0xFFC49A4E), Color(0xFFB5863A)],
+      student: [Color(0xFFFFFFFF), Color(0xFFFBF6EC), Color(0xFFF2E6CC), Color(0xFFE6D3A8)],
+      glow: [Color(0xFFF2D28F), Color(0xFFD9AE62)],
     ),
     'kiwi': _BrandColors(
       lab: [Color(0xFFC6C600), Color(0xFFA4D000), Color(0xFF64EA00), Color(0xFF09E200)],

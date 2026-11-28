@@ -62,6 +62,21 @@ def _validate(db, *, material, subject_id, path, state, audience, audience_id):
     return subject, path
 
 
+def _conflict_view(db, m):
+    """Dati per confrontare un file già nel catalogo con quello nuovo (solo admin)."""
+    subject = db.query(Subject).filter(Subject.id == m.subject_id).first()
+    uploader = getattr(m, 'uploader', None)
+    return {'id': m.id, 'name': m.original_name, 'title': m.title,
+        'path_segments': json.loads(m.catalog_path_json or '[]'), 'size': m.size,
+        'subject_id': m.subject_id, 'subject_name': subject.name if subject else None,
+        'course': subject.course if subject else None, 'status': m.status,
+        'visibility_state': m.visibility_state, 'mime_type': m.mime_type,
+        'created_at': m.created_at.isoformat() if m.created_at else None,
+        'uploader_name': ' '.join(filter(None, [getattr(uploader, 'first_name', None),
+                                                getattr(uploader, 'last_name', None)])) or None,
+        'drive_file_id': m.drive_file_id}
+
+
 def _serialize(draft):
     return {'material_id': draft.material_id, 'base_version': draft.base_version,
         'subject_id': draft.subject_id, 'path_segments': json.loads(draft.path_json),
@@ -145,20 +160,24 @@ async def stage_drive_import(db, *, admin_id, file_id, subject_id, path,
     size = int(entry.get('size') or 0)
     if not name or mime == FOLDER_MIME or mime.startswith('application/vnd.google-apps.'):
         raise ValueError('Seleziona un file scaricabile da Drive.')
-    if not 0 < size <= 20 * 1024 * 1024:
-        raise ValueError('Importazione diretta disponibile per file fino a 20 MB.')
-    if db.query(PublicMaterial.id).filter(PublicMaterial.drive_file_id == file_id).first():
-        raise RuntimeError('Questo file Drive è già presente nello storico del catalogo.')
+    if size <= 0:
+        raise ValueError('Il file su Drive è vuoto.')
+    # v27: lo stesso file Drive è già nel catalogo (anche se tolto): lo si dice, con dove si trova.
+    known = db.query(PublicMaterial).filter(PublicMaterial.drive_file_id == file_id).first()
+    if known is not None:
+        return {'already_in_catalog': _conflict_view(db, known),
+                'restorable': known.status == 'removed'}
+    # Possibili doppioni: stesso nome e dimensione nella materia (o stesso nome in tutto il catalogo).
     matches = db.query(PublicMaterial).filter(
-        PublicMaterial.subject_id == subject_id,
         PublicMaterial.original_name == name,
         PublicMaterial.size == size,
-        PublicMaterial.status != 'removed').limit(5).all()
+        PublicMaterial.status != 'removed').limit(10).all()
     if matches and not allow_duplicate:
-        return {'conflicts': [{'id': m.id, 'name': m.original_name,
-            'path_segments': json.loads(m.catalog_path_json or '[]'),
-            'size': m.size} for m in matches],
-            'incoming': {'name': name, 'path_segments': path, 'size': size}}
+        return {'conflicts': [_conflict_view(db, m) for m in matches],
+            'incoming': {'name': name, 'path_segments': path, 'size': size,
+                         'subject_id': subject_id, 'subject_name': subject.name,
+                         'drive_file_id': file_id,
+                         'modified_at': entry.get('modifiedTime')}}
     draft = db.query(MaterialCatalogImportDraft).filter(
         MaterialCatalogImportDraft.admin_id == admin_id,
         MaterialCatalogImportDraft.drive_file_id == file_id).first()
@@ -225,6 +244,7 @@ async def publish(db, actor):
         return {'published': 0}
     prepared = []
     prepared_hashes = set()
+    prepared_names = {}
     if imports:
         async with await _session() as client:
             headers = {'Authorization': f'Bearer {await _access_token(client)}'}
@@ -237,38 +257,54 @@ async def publish(db, actor):
                 if db.query(PublicMaterial.id).filter(
                     PublicMaterial.drive_file_id == entry.drive_file_id).first():
                     raise RuntimeError('Un file Drive della bozza è già presente nello storico.')
-                digest = hashlib.sha256()
-                count = 0
+                # Impronta calcolata da Drive: nessun download, nessun limite di dimensione.
                 try:
-                    async with client.stream('GET',
-                            f'https://www.googleapis.com/drive/v3/files/{entry.drive_file_id}',
-                            headers=headers, params={'alt': 'media',
-                                'supportsAllDrives': 'true'}) as response:
-                        response.raise_for_status()
-                        async for chunk in response.aiter_bytes():
-                            count += len(chunk)
-                            if count > 20 * 1024 * 1024:
-                                raise RuntimeError('Il file Drive supera il limite di 20 MB.')
-                            digest.update(chunk)
-                except httpx.HTTPError as exc:
-                    raise RuntimeError('Impossibile verificare il file su Drive.') from exc
+                    meta = await client.get(
+                        f'https://www.googleapis.com/drive/v3/files/{entry.drive_file_id}',
+                        headers=headers, params={'fields': 'sha256Checksum,size',
+                                                 'supportsAllDrives': 'true'})
+                    meta.raise_for_status()
+                    drive_sha = (meta.json().get('sha256Checksum') or '').lower()
+                except (httpx.HTTPError, ValueError):
+                    drive_sha = ''
+                digest = hashlib.sha256()
+                count = entry.size
+                if not drive_sha:
+                    # Drive non ha l'impronta (raro): la si calcola leggendo il file a flusso, senza limiti.
+                    count = 0
+                    try:
+                        async with client.stream('GET',
+                                f'https://www.googleapis.com/drive/v3/files/{entry.drive_file_id}',
+                                headers=headers, params={'alt': 'media',
+                                    'supportsAllDrives': 'true'}) as response:
+                            response.raise_for_status()
+                            async for chunk in response.aiter_bytes():
+                                count += len(chunk)
+                                digest.update(chunk)
+                    except httpx.HTTPError as exc:
+                        raise RuntimeError('Impossibile verificare il file su Drive.') from exc
                 if count != entry.size:
                     raise RuntimeError('La dimensione del file Drive è cambiata.')
+                file_sha = drive_sha or digest.hexdigest()
                 duplicate = db.query(PublicMaterial.id).filter(
                     PublicMaterial.subject_id == entry.subject_id,
-                    PublicMaterial.file_hash == digest.hexdigest(),
+                    PublicMaterial.file_hash == file_sha,
                     PublicMaterial.status != 'removed').first()
                 if duplicate and not entry.allow_duplicate:
-                    raise RuntimeError('File identico già pubblicato: controlla i duplicati prima di pubblicare.')
-                fingerprint = (entry.subject_id, digest.hexdigest())
+                    raise RuntimeError(f'«{entry.original_name}» è identico a un file già pubblicato. '
+                                       'Premi di nuovo «Pubblica struttura» per scegliere quale tenere.')
+                fingerprint = (entry.subject_id, file_sha)
                 if fingerprint in prepared_hashes and not entry.allow_duplicate:
-                    raise RuntimeError('La bozza contiene due file identici per la stessa materia.')
+                    other = prepared_names.get(fingerprint, 'un altro file')
+                    raise RuntimeError(f'«{entry.original_name}» e «{other}» sono identici. '
+                                       'Premi di nuovo «Pubblica struttura» per scegliere quale tenere.')
                 prepared_hashes.add(fingerprint)
+                prepared_names.setdefault(fingerprint, entry.original_name)
                 subject = db.query(Subject).filter(Subject.id == entry.subject_id,
                     Subject.is_active.is_(True)).first()
                 if subject is None:
                     raise RuntimeError('Una materia della bozza non è più disponibile.')
-                prepared.append((entry, subject, digest.hexdigest()))
+                prepared.append((entry, subject, file_sha))
     materials = {}
     subjects = {}
     for draft in drafts:

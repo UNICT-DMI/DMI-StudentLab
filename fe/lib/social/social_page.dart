@@ -1,8 +1,6 @@
 import 'package:flutter/material.dart';
-import '../theme/studentlab_brand.dart';
 import '../calendar/calendar_home_page.dart';
 
-import 'package:fe/widgets/studentlab_coming_soon_badge.dart';
 
 import '../theme/nightTheme.dart';
 
@@ -13,14 +11,15 @@ import '../services/auth_service.dart';
 import 'message/message_page.dart';
 import 'notifications/notifications_page.dart';
 import '../widgets/studentlab_ui/studentlab_nav.dart';
+import '../widgets/studentlab_ui/account_menu.dart';
 
 import 'social_models.dart';
 
 import 'auth/login_page.dart';
-import 'auth/account_security_page.dart';
+import 'auth/registration_intro_page.dart';
 
 import 'admin/admin_panel_page.dart';
-import 'teacher/teachear_area_page.dart';
+import 'teacher/teacher_area_page.dart';
 
 import 'news/private_news_page.dart';
 import 'news/institutional_news_page.dart';
@@ -59,7 +58,6 @@ class _SocialPageState extends State<SocialPage> {
   final ApiService _apiService = ApiService();
 
   int _currentIndex = 0;
-  int _unreadNotificationCount = 0;
   bool _loadingNotifications = false;
 
   @override
@@ -104,7 +102,6 @@ class _SocialPageState extends State<SocialPage> {
 
     setState(() {
       if (_session.isGuest) {
-        _unreadNotificationCount = 0;
         StudentLabNavCounters.instance.notifications = 0;
 
         if (_currentIndex > 2) {
@@ -135,7 +132,6 @@ class _SocialPageState extends State<SocialPage> {
       }
 
       setState(() {
-        _unreadNotificationCount = count;
         StudentLabNavCounters.instance.notifications = count;
       });
     } catch (_) {
@@ -144,7 +140,6 @@ class _SocialPageState extends State<SocialPage> {
       }
 
       setState(() {
-        _unreadNotificationCount = 0;
         StudentLabNavCounters.instance.notifications = 0;
       });
     } finally {
@@ -166,18 +161,6 @@ class _SocialPageState extends State<SocialPage> {
     });
 
     await _loadUnreadNotifications();
-  }
-
-  void _onProfileCreated(SocialUser user) {
-    if (!mounted) {
-      return;
-    }
-
-    _session.updateUser(user);
-
-    setState(() {
-      _currentIndex = 0;
-    });
   }
 
   Future<void> _openMessages() async {
@@ -280,30 +263,6 @@ class _SocialPageState extends State<SocialPage> {
     ).push(MaterialPageRoute(builder: (_) => const _SocialUsersPage()));
   }
 
-  Future<void> _openTutorDirectory() async {
-    if (_session.isGuest) {
-      await _openLogin();
-      return;
-    }
-
-    await Navigator.of(context).push(
-      MaterialPageRoute(
-        builder: (_) => const _SocialUsersPage(tutorOnly: true),
-      ),
-    );
-  }
-
-  Future<void> _openAccountSecurity() async {
-    if (_session.isGuest) {
-      await _openLogin();
-      return;
-    }
-
-    await Navigator.of(
-      context,
-    ).push(MaterialPageRoute(builder: (_) => const AccountSecurityPage()));
-  }
-
   Future<void> _openTeacherArea() async {
     if (_session.isGuest) {
       await _openLogin();
@@ -380,255 +339,48 @@ class _SocialPageState extends State<SocialPage> {
   }
 
   void _showGuestMenu() {
-    showModalBottomSheet<void>(
-      context: context,
-      backgroundColor: AppColors.eleganceDeepNavy,
-      shape: const RoundedRectangleBorder(
-        borderRadius: BorderRadius.vertical(top: Radius.circular(20)),
-      ),
-      builder: (BuildContext sheetContext) {
-        return SafeArea(
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              const SizedBox(height: 8),
-              Padding(
-                padding: const EdgeInsets.fromLTRB(18, 12, 18, 14),
-                child: Row(
-                  children: [
-                    ClipRRect(
-                      borderRadius: BorderRadius.circular(24),
-                      child: Image.asset(
-                        StudentLabBrand.guestAvatar,
-                        width: 48,
-                        height: 48,
-                        fit: BoxFit.cover,
-                        errorBuilder:
-                            (
-                              BuildContext context,
-                              Object error,
-                              StackTrace? stackTrace,
-                            ) {
-                              return CircleAvatar(
-                                radius: 24,
-                                backgroundColor: AppColors.studentBlue,
-                                child: Icon(
-                                  Icons.person_outline_rounded,
-                                  color: AppColors.pureWhite,
-                                  size: 24,
-                                ),
-                              );
-                            },
-                      ),
-                    ),
-                    const SizedBox(width: 12),
-                    Expanded(
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          Text(
-                            'Guest',
-                            style: TextStyle(
-                              color: AppColors.pureWhite,
-                              fontSize: 16,
-                              fontWeight: FontWeight.w600,
-                            ),
-                          ),
-                          const SizedBox(height: 3),
-                          Text(
-                            'Profilo temporaneo StudentLab',
-                            style: TextStyle(
-                              color: AppColors.pureWhite.withValues(
-                                alpha: 0.45,
-                              ),
-                              fontSize: 11,
-                            ),
-                          ),
-                        ],
-                      ),
-                    ),
-                  ],
-                ),
-              ),
-              Divider(
-                height: 1,
-                color: AppColors.pureWhite.withValues(alpha: 0.08),
-              ),
-              _SocialUserMenuTile(
-                icon: Icons.login_rounded,
-                label: 'Accedi',
-                subtitle: 'Accedi al tuo account StudentLab',
-                onTap: () {
-                  Navigator.pop(sheetContext);
-                  _openLogin();
-                },
-              ),
-              const SizedBox(height: 6),
-            ],
-          ),
-        );
-      },
+    showStudentLabAccountMenu(context, user: null, actions: _accountMenuActions);
+  }
+
+  /// v40: azioni del menu account condiviso (stesse voci della Home).
+  StudentLabAccountMenuActions get _accountMenuActions => StudentLabAccountMenuActions(
+        onLogin: _openLogin,
+        onRegister: _openRegistration,
+        onProfile: _openMyProfile,
+        onColleagues: _openColleaguesDirectory,
+        onGroups: _openGroupsDirectory,
+        onTeacherArea: _openTeacherArea,
+        onAdminPanel: _openAdminPanel,
+        onLogout: _logout,
+      );
+
+  Future<void> _openRegistration() async {
+    final SocialUser? user = await Navigator.of(context).push<SocialUser>(
+      MaterialPageRoute<SocialUser>(builder: (_) => const RegistrationIntroPage()),
     );
+    if (!mounted || user == null) {
+      return;
+    }
+    _session.updateUser(user);
+    setState(() {
+      _currentIndex = 0;
+    });
+    await _loadUnreadNotifications();
   }
 
   void _showUserMenu() {
     final SocialUser? user = _session.currentUser;
-
     if (user == null) {
       _showGuestMenu();
       return;
     }
-
     final String role = user.role.trim().toLowerCase();
-
-    final bool showTeacherArea = user.type == SocialUserType.teacher;
-
-    final bool showAdminPanel =
-        role == 'admin' || role == 'creator' || role == 'devsyst';
-
-    showModalBottomSheet<void>(
-      context: context,
-      backgroundColor: AppColors.eleganceDeepNavy,
-      shape: const RoundedRectangleBorder(
-        borderRadius: BorderRadius.vertical(top: Radius.circular(20)),
-      ),
-      builder: (BuildContext sheetContext) {
-        return SafeArea(
-          child: SingleChildScrollView(
-            child: Column(
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                const SizedBox(height: 8),
-
-                Padding(
-                  padding: const EdgeInsets.fromLTRB(18, 12, 18, 14),
-                  child: Row(
-                    children: [
-                      StudentLabUserAvatar(type: user.type, radius: 24),
-
-                      const SizedBox(width: 12),
-
-                      Expanded(
-                        child: Column(
-                          crossAxisAlignment: CrossAxisAlignment.start,
-                          children: [
-                            Text(
-                              user.name,
-                              maxLines: 1,
-                              overflow: TextOverflow.ellipsis,
-                              style: TextStyle(
-                                color: AppColors.pureWhite,
-                                fontSize: 16,
-                                fontWeight: FontWeight.w600,
-                              ),
-                            ),
-
-                            const SizedBox(height: 3),
-
-                            Text(
-                              user.email,
-                              maxLines: 1,
-                              overflow: TextOverflow.ellipsis,
-                              style: TextStyle(
-                                color: AppColors.pureWhite.withValues(
-                                  alpha: 0.45,
-                                ),
-                                fontSize: 11,
-                              ),
-                            ),
-                          ],
-                        ),
-                      ),
-                    ],
-                  ),
-                ),
-
-                Divider(
-                  height: 1,
-                  color: AppColors.pureWhite.withValues(alpha: 0.08),
-                ),
-
-                _SocialUserMenuTile(
-                  icon: Icons.person_outline_rounded,
-                  label: 'Profilo',
-                  subtitle: 'Visualizza il tuo profilo StudentLab',
-                  onTap: () {
-                    Navigator.pop(sheetContext);
-
-                    _openMyProfile();
-                  },
-                ),
-
-                _SocialUserMenuTile(
-                  icon: Icons.people_outline_rounded,
-                  label: 'Colleghi',
-                  subtitle: 'Studenti e insegnanti StudentLab',
-                  onTap: () {
-                    Navigator.pop(sheetContext);
-
-                    _openColleaguesDirectory();
-                  },
-                ),
-
-                if (_session.currentUser?.isCreator == true) _SocialUserMenuTile(
-                  icon: Icons.groups_2_outlined,
-                  label: 'Gruppi',
-                  subtitle: 'I tuoi gruppi e quelli pubblici',
-                  onTap: () {
-                    Navigator.pop(sheetContext);
-
-                    _openGroupsDirectory();
-                  },
-                ),
-
-                if (showTeacherArea)
-                  _SocialUserMenuTile(
-                    icon: Icons.cast_for_education_outlined,
-                    label: 'Area docente',
-                    subtitle: 'Materiali e strumenti docente',
-                    onTap: () {
-                      Navigator.pop(sheetContext);
-
-                      _openTeacherArea();
-                    },
-                  ),
-
-                if (showAdminPanel)
-                  _SocialUserMenuTile(
-                    icon: Icons.admin_panel_settings_outlined,
-                    iconColor: AppColors.greenAccent,
-                    label: 'Admin Panel',
-                    subtitle: 'Gestione e strumenti amministrativi',
-                    onTap: () {
-                      Navigator.pop(sheetContext);
-
-                      _openAdminPanel();
-                    },
-                  ),
-
-                Divider(
-                  height: 1,
-                  color: AppColors.pureWhite.withValues(alpha: 0.08),
-                ),
-
-                _SocialUserMenuTile(
-                  icon: Icons.logout_rounded,
-                  label: 'Esci',
-                  danger: true,
-                  showArrow: false,
-                  onTap: () async {
-                    Navigator.pop(sheetContext);
-
-                    await _logout();
-                  },
-                ),
-
-                const SizedBox(height: 6),
-              ],
-            ),
-          ),
-        );
-      },
+    showStudentLabAccountMenu(
+      context,
+      user: user,
+      actions: _accountMenuActions,
+      showTeacherArea: user.type == SocialUserType.teacher,
+      showAdminPanel: role == 'admin' || role == 'creator' || role == 'devsyst',
     );
   }
 
@@ -671,68 +423,10 @@ class _SocialPageState extends State<SocialPage> {
 
           Padding(
             padding: const EdgeInsets.only(right: 10, left: 2),
-
-            child: InkWell(
-              onTap: _showUserMenu,
-
-              borderRadius: BorderRadius.circular(20),
-
-              child: Padding(
-                padding: const EdgeInsets.all(4),
-
-                child: _session.isGuest
-                    ? ClipRRect(
-                        borderRadius: BorderRadius.circular(16),
-
-                        child: Image.asset(
-                          StudentLabBrand.guestAvatar,
-
-                          width: 32,
-
-                          height: 32,
-
-                          fit: BoxFit.cover,
-
-                          errorBuilder:
-                              (
-                                BuildContext context,
-
-                                Object error,
-
-                                StackTrace? stackTrace,
-                              ) {
-                                return CircleAvatar(
-                                  radius: 16,
-
-                                  backgroundColor: AppColors.studentBlue,
-
-                                  child: Icon(
-                                    Icons.person_outline_rounded,
-
-                                    color: AppColors.pureWhite,
-
-                                    size: 18,
-                                  ),
-                                );
-                              },
-                        ),
-                      )
-                    : currentUser == null
-                    ? CircleAvatar(
-                        radius: 16,
-
-                        backgroundColor: AppColors.studentBlue,
-
-                        child: Icon(
-                          Icons.person_outline_rounded,
-
-                          color: AppColors.pureWhite,
-
-                          size: 18,
-                        ),
-                      )
-                    : StudentLabUserAvatar(type: currentUser.type, radius: 16),
-              ),
+            child: StudentLabNavAccount(
+              user: _session.isGuest ? null : currentUser,
+              onAccount: _showUserMenu,
+              onGuest: _showGuestMenu,
             ),
           ),
         ],
@@ -904,13 +598,6 @@ class _TutorHubSectionState extends State<_TutorHubSection> {
     _searchController.dispose();
 
     super.dispose();
-  }
-
-  bool _canHelp(SocialUser user) {
-    return user.availableForHelp ||
-        user.subjects.any(
-          (SocialSubject subject) => subject.isActive && subject.canHelp,
-        );
   }
 
   bool _offersPrivateLessons(SocialUser user) {
@@ -1150,201 +837,6 @@ class _TutorHubSectionState extends State<_TutorHubSection> {
             ),
         ],
       ),
-    );
-  }
-}
-
-class _GuestProfileIntroPage extends StatelessWidget {
-  final Future<void> Function() onLogin;
-  final ValueChanged<SocialUser> onProfileCreated;
-
-  const _GuestProfileIntroPage({
-    required this.onLogin,
-    required this.onProfileCreated,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    return Center(
-      child: ConstrainedBox(
-        constraints: const BoxConstraints(maxWidth: 850),
-        child: ListView(
-          padding: const EdgeInsets.all(20),
-          children: [
-            SocialIntro(onProfileCreated: onProfileCreated),
-
-            const SizedBox(height: 16),
-
-            SocialLoginIntro(onLogin: onLogin),
-          ],
-        ),
-      ),
-    );
-  }
-}
-
-class _GuestNetworkSection extends StatelessWidget {
-  final Future<void> Function() onLogin;
-  final ValueChanged<SocialUser> onProfileCreated;
-
-  const _GuestNetworkSection({
-    required this.onLogin,
-    required this.onProfileCreated,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    return Center(
-      child: ConstrainedBox(
-        constraints: const BoxConstraints(maxWidth: 850),
-        child: ListView(
-          physics: const AlwaysScrollableScrollPhysics(),
-          padding: const EdgeInsets.fromLTRB(20, 20, 20, 28),
-          children: [
-            SocialIntro(onProfileCreated: onProfileCreated),
-            const SizedBox(height: 16),
-            SocialLoginIntro(onLogin: onLogin),
-          ],
-        ),
-      ),
-    );
-  }
-}
-
-class _ComingSoonSection extends StatelessWidget {
-  final IconData icon;
-  final String title;
-  final String description;
-
-  const _ComingSoonSection({
-    required this.icon,
-    required this.title,
-    required this.description,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    return LayoutBuilder(
-      builder: (BuildContext context, BoxConstraints constraints) {
-        final double horizontalPadding = constraints.maxWidth < 600 ? 20 : 28;
-
-        return Center(
-          child: SingleChildScrollView(
-            padding: EdgeInsets.symmetric(
-              horizontal: horizontalPadding,
-              vertical: 24,
-            ),
-            child: ConstrainedBox(
-              constraints: const BoxConstraints(maxWidth: 720),
-              child: Container(
-                width: double.infinity,
-                padding: const EdgeInsets.all(22),
-                decoration: BoxDecoration(
-                  color: AppColors.eleganceMidnight,
-                  borderRadius: BorderRadius.circular(20),
-                  border: Border.all(
-                    color: AppColors.skyBlue.withValues(alpha: 0.12),
-                  ),
-                ),
-                child: Column(
-                  mainAxisSize: MainAxisSize.min,
-                  children: [
-                    Container(
-                      width: 54,
-                      height: 54,
-                      decoration: BoxDecoration(
-                        color: AppColors.brandNightBlue,
-                        borderRadius: BorderRadius.circular(15),
-                      ),
-                      child: Icon(icon, color: AppColors.skyBlue, size: 28),
-                    ),
-
-                    const SizedBox(height: 14),
-
-                    Text(
-                      title,
-                      style: TextStyle(
-                        color: AppColors.pureWhite,
-                        fontSize: 20,
-                        fontWeight: FontWeight.w600,
-                      ),
-                    ),
-
-                    const SizedBox(height: 6),
-
-                    Text(
-                      description,
-                      textAlign: TextAlign.center,
-                      style: TextStyle(
-                        color: AppColors.pureWhite.withValues(alpha: 0.50),
-                        fontSize: 11,
-                        height: 1.4,
-                      ),
-                    ),
-
-                    const SizedBox(height: 12),
-
-                    const StudentLabComingSoonBadge(),
-                  ],
-                ),
-              ),
-            ),
-          ),
-        );
-      },
-    );
-  }
-}
-
-class _SocialUserMenuTile extends StatelessWidget {
-  final IconData icon;
-  final String label;
-  final String? subtitle;
-  final VoidCallback onTap;
-  final bool danger;
-  final bool showArrow;
-  final Color? iconColor;
-
-  const _SocialUserMenuTile({
-    required this.icon,
-    required this.label,
-    required this.onTap,
-    this.subtitle,
-    this.danger = false,
-    this.showArrow = true,
-    this.iconColor,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    final Color color = danger ? AppColors.redAccent : AppColors.pureWhite;
-
-    return ListTile(
-      leading: Icon(
-        icon,
-        color: danger ? AppColors.redAccent : iconColor ?? AppColors.skyBlue,
-      ),
-      title: Text(
-        label,
-        style: TextStyle(color: color, fontWeight: FontWeight.w500),
-      ),
-      subtitle: subtitle == null
-          ? null
-          : Text(
-              subtitle!,
-              style: TextStyle(
-                color: AppColors.pureWhite.withValues(alpha: 0.42),
-                fontSize: 10,
-              ),
-            ),
-      trailing: showArrow
-          ? Icon(
-              Icons.arrow_forward_ios_rounded,
-              color: AppColors.white30,
-              size: 14,
-            )
-          : null,
-      onTap: onTap,
     );
   }
 }
@@ -1970,12 +1462,6 @@ class _SocialProfilePageState extends State<_SocialProfilePage> {
         _loading = false;
       });
     }
-  }
-
-  void _openPrivateNews() {
-    Navigator.of(
-      context,
-    ).push(MaterialPageRoute(builder: (_) => const PrivateNewsPage()));
   }
 
   Future<void> _openFullProfile() async {
@@ -3488,80 +2974,6 @@ class _AvailabilityBadge extends StatelessWidget {
   }
 }
 
-class _ProfileInfoRow extends StatelessWidget {
-  final IconData icon;
-
-  final String title;
-
-  final String value;
-
-  const _ProfileInfoRow({
-    required this.icon,
-    required this.title,
-    required this.value,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    return Row(
-      crossAxisAlignment: CrossAxisAlignment.start,
-
-      children: [
-        Icon(icon, color: AppColors.materialSky, size: 20),
-
-        const SizedBox(width: 10),
-
-        Expanded(
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-
-            children: [
-              Text(
-                title,
-
-                style: TextStyle(color: AppColors.white38, fontSize: 10),
-              ),
-
-              const SizedBox(height: 2),
-
-              Text(
-                value,
-
-                style: TextStyle(color: AppColors.white70, fontSize: 12),
-              ),
-            ],
-          ),
-        ),
-      ],
-    );
-  }
-}
-
-class _SubjectChip extends StatelessWidget {
-  final String label;
-
-  const _SubjectChip({required this.label});
-
-  @override
-  Widget build(BuildContext context) {
-    return Container(
-      padding: const EdgeInsets.symmetric(horizontal: 11, vertical: 7),
-
-      decoration: BoxDecoration(
-        color: AppColors.brandNightBlue,
-
-        borderRadius: BorderRadius.circular(10),
-      ),
-
-      child: Text(
-        label,
-
-        style: TextStyle(color: AppColors.white70, fontSize: 11),
-      ),
-    );
-  }
-}
-
 class _ProfileCapabilityChip extends StatelessWidget {
   final IconData icon;
 
@@ -4393,59 +3805,6 @@ class _ProfileReviewSummary extends StatelessWidget {
               ),
             ),
           ],
-        ],
-      ),
-    );
-  }
-}
-
-class _StatisticCard extends StatelessWidget {
-  final IconData icon;
-
-  final String value;
-
-  final String label;
-
-  const _StatisticCard({
-    required this.icon,
-    required this.value,
-    required this.label,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    return Container(
-      padding: const EdgeInsets.symmetric(vertical: 14),
-
-      decoration: BoxDecoration(
-        color: AppColors.eleganceMidnight,
-
-        borderRadius: BorderRadius.circular(14),
-      ),
-
-      child: Column(
-        children: [
-          Icon(icon, color: AppColors.skyBlue, size: 20),
-
-          const SizedBox(height: 6),
-
-          Text(
-            value,
-
-            style: TextStyle(
-              color: AppColors.pureWhite,
-
-              fontSize: 17,
-
-              fontWeight: FontWeight.bold,
-            ),
-          ),
-
-          Text(
-            label,
-
-            style: TextStyle(color: AppColors.white38, fontSize: 9),
-          ),
         ],
       ),
     );

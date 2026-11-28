@@ -104,9 +104,7 @@ super.dispose();
 
     try {
 
-      final String message =
-
-          await _service.resetPassword(
+      await _service.resetPassword(
 
         requestId:
 

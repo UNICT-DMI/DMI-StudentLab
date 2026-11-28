@@ -38,7 +38,6 @@ class _CreateGroupPageState
       _participantSearchController =
       TextEditingController();
 
-  SocialUser? _currentUser;
 
   String _department =
       '';
@@ -167,8 +166,6 @@ class _CreateGroupPageState
       }
 
       setState(() {
-        _currentUser =
-            currentUser;
 
         _department =
             currentUser.department;

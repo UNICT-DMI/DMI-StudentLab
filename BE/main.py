@@ -4963,3 +4963,43 @@ _ensure_router_registered(
     question_content_router,
     "/question-attachments/content",
 )
+
+# MEGA: sorgenti e copie persistenti verso Drive.
+from routes.mega_storage import router as mega_storage_router
+app.include_router(mega_storage_router)
+
+from routes.temporary_transfers import router as temporary_transfers_router
+app.include_router(temporary_transfers_router)
+
+# v26: struttura del catalogo (togli/ripristina/elimina da Drive), verifica Drive,
+# registro diagnostico e caricamenti degli studenti verso MEGA.
+from routes.admin_catalog_structure import router as admin_catalog_structure_router  # noqa: E402
+from routes.admin_catalog_structure import diagnostics_router as admin_diagnostics_router  # noqa: E402
+from routes.student_temporary_transfers import router as student_temporary_transfers_router  # noqa: E402
+app.include_router(admin_catalog_structure_router)
+app.include_router(admin_diagnostics_router)
+app.include_router(student_temporary_transfers_router)
+
+# v30: impostazioni pubbliche del catalogo (partenza delle Dispense per gli ospiti).
+from routes.admin_catalog_structure import public_catalog_router  # noqa: E402
+app.include_router(public_catalog_router)
+
+# Promozione a docente: richiesta dello studente dal profilo, decisione dell'admin.
+from routes.teacher_promotion import router as teacher_promotion_router  # noqa: E402
+app.include_router(teacher_promotion_router)
+
+# Fonti degli avvisi gestite dall'admin (Admin Panel → Istituzione).
+from routes.notice_sources import router as notice_sources_router  # noqa: E402
+app.include_router(notice_sources_router)
+
+# Continuità di accesso e punti (Admin Panel → Account).
+from routes.user_engagement import router as user_engagement_router  # noqa: E402
+app.include_router(user_engagement_router)
+
+# Aggiornamenti dell'app (Admin Panel → Aggiornamenti dell'app).
+from routes.admin_app_config import router as admin_app_config_router  # noqa: E402
+app.include_router(admin_app_config_router)
+
+# Moduli «Contattaci» e «Segnala un contenuto» del sito: arrivano per email a StudentLab.
+from routes.site_contact import router as site_contact_router  # noqa: E402
+app.include_router(site_contact_router)

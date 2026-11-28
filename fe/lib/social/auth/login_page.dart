@@ -14,7 +14,10 @@ import 'registration_intro_page.dart';
 
 class LoginPage extends StatefulWidget {
 
-  const LoginPage({super.key});
+  /// Email già scritta (es. sessione scaduta in «Cambia account»).
+  final String? initialEmail;
+
+  const LoginPage({super.key, this.initialEmail});
 
   @override
 
@@ -28,7 +31,8 @@ class _LoginPageState extends State<LoginPage> {
 
   final AuthService _authService = AuthService();
 
-  final TextEditingController _emailController = TextEditingController();
+  late final TextEditingController _emailController =
+      TextEditingController(text: widget.initialEmail ?? '');
 
   final TextEditingController _passwordController = TextEditingController();
 

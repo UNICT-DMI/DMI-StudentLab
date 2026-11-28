@@ -2,6 +2,7 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 
 import '../social/social_models.dart';
+import 'account_store.dart';
 
 
 class AuthSession extends ChangeNotifier {
@@ -160,6 +161,8 @@ class AuthSession extends ChangeNotifier {
           accessToken,
     );
 
+    await AccountStore.instance.remember(user, accessToken);
+
     _initialized =
         true;
 
@@ -176,6 +179,8 @@ class AuthSession extends ChangeNotifier {
 
     _currentUser =
         user;
+
+    AccountStore.instance.remember(user, accessToken);
 
     _initialized =
         true;
@@ -195,6 +200,21 @@ class AuthSession extends ChangeNotifier {
 
 
   void markInitialized() {
+    _initialized =
+        true;
+
+    notifyListeners();
+  }
+
+  /// Rete assente all'avvio: per ora si resta ospiti, ma il token resta
+  /// salvato e la sessione riparte al prossimo avvio (v45).
+  void markOffline() {
+    _accessToken =
+        null;
+
+    _currentUser =
+        null;
+
     _initialized =
         true;
 

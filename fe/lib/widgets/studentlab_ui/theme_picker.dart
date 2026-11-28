@@ -6,6 +6,7 @@ import 'package:fe/theme/studentlab_brand.dart';
 import 'package:fe/theme/theme_controller.dart';
 
 import 'app_icon_section.dart';
+import 'look_section.dart';
 import 'studentlab_ui.dart';
 
 /// Temi divisi in scuri e chiari, con anteprima dei colori e del logo nel
@@ -75,7 +76,7 @@ class _StudentLabThemePickerState extends State<StudentLabThemePicker> {
               Text(
                 _saveFailed
                     ? 'Tema applicato, ma non è stato possibile salvarlo: alla prossima apertura tornerà quello precedente.'
-                    : 'Si applica subito, anche a mascotte e logo, ed è salvato su questo dispositivo. Non serve premere Salva.',
+                    : 'Si applica subito ed è salvato su questo dispositivo. Non serve premere Salva.',
                 style: SlText.muted(p).copyWith(color: _saveFailed ? p.adminAmber : null),
               ),
             ],
@@ -135,7 +136,7 @@ class _ThemeCard extends StatelessWidget {
                     ClipRRect(
                       borderRadius: BorderRadius.circular(8),
                       child: Image.asset(_logoFor(theme), width: 30, height: 30, fit: BoxFit.cover,
-                          errorBuilder: (_, __, ___) => Container(width: 30, height: 30, color: preview.skyBlue)),
+                          errorBuilder: (_, _, _) => Container(width: 30, height: 30, color: preview.skyBlue)),
                     ),
                     const SizedBox(width: 6),
                     Expanded(
@@ -206,7 +207,7 @@ class StudentLabThemeSection extends StatelessWidget {
                 ClipRRect(
                   borderRadius: BorderRadius.circular(10),
                   child: Image.asset(StudentLabBrand.logo, width: 36, height: 36, fit: BoxFit.cover,
-                      errorBuilder: (_, __, ___) => const SlIconTile(icon: Icons.palette_outlined, size: 36)),
+                      errorBuilder: (_, _, _) => const SlIconTile(icon: Icons.palette_outlined, size: 36)),
                 ),
                 const SizedBox(width: 12),
                 Expanded(
@@ -218,7 +219,10 @@ class StudentLabThemeSection extends StatelessWidget {
                 ),
               ]),
               const SizedBox(height: 14),
+              const StudentLabLookModeBar(),
               const StudentLabThemePicker(),
+              const SizedBox(height: 16),
+              const StudentLabLookRows(),
               if (StudentLabAppIcon.instance.isSupported) ...[
                 const SizedBox(height: 14),
                 const StudentLabAppIconSection(),
@@ -261,7 +265,10 @@ Future<void> showStudentLabThemeSheet(BuildContext context) {
                 const SizedBox(height: 14),
                 Text('Tema dell’app', style: TextStyle(color: p.pureWhite, fontSize: 18, fontWeight: FontWeight.w700)),
                 const SizedBox(height: 12),
+                const StudentLabLookModeBar(),
                 const StudentLabThemePicker(),
+                const SizedBox(height: 16),
+                const StudentLabLookRows(),
                 if (StudentLabAppIcon.instance.isSupported) ...[
                   const SizedBox(height: 16),
                   const StudentLabAppIconSection(),
