@@ -7,7 +7,25 @@ from pathlib import Path
 import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from services.dmi_notice_scraper import URLS, remove_duplicates, scrape_source  # noqa: E402
+from services.dmi_notice_scraper import URLS, register_sources, remove_duplicates, scrape_source  # noqa: E402
+
+
+def load_sources(endpoint: str) -> dict[str, str]:
+    """Fonti attive da /institutional-notices/sources; se non risponde, quelle predefinite."""
+    url = endpoint[: -len("/sync")] + "/sources"
+    try:
+        response = requests.get(url, timeout=30)
+        response.raise_for_status()
+        data = response.json()
+        if isinstance(data, list):
+            urls = register_sources([item for item in data if isinstance(item, dict) and item.get("listing_url")])
+            if urls:
+                print(f"Fonti dal database: {len(urls)}.")
+                return urls
+    except (requests.RequestException, ValueError) as exc:
+        print(f"Elenco delle fonti non disponibile ({type(exc).__name__}).", file=sys.stderr)
+    print("Uso le fonti predefinite.", file=sys.stderr)
+    return URLS
 
 
 def main() -> int:
@@ -20,7 +38,7 @@ def main() -> int:
     totals = {"received": 0, "inserted": 0, "updated": 0}
     failed = []
     empty = []
-    for source, url in URLS.items():
+    for source, url in load_sources(endpoint).items():
         try:
             notices = [item for item in remove_duplicates(scrape_source(source, url))
                        if item.get("titolo", "").strip() and item.get("testo", "").strip()]

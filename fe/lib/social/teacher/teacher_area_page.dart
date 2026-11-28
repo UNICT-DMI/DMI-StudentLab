@@ -2,13 +2,25 @@ import 'package:flutter/material.dart';
 
 import 'teacher_materials_page.dart';
 import 'teacher_material_requests_page.dart';
-import '../../material/teacher/teacher_materials_section.dart';
+import '../widgets/teacher_assignment_page.dart';
 import '../../dictionary/dictionary_moderation_page.dart';
 import '../../services/api_service.dart';
 import '../../theme/nightTheme.dart';
 import '../news/public_news_editor_page.dart';
 import '../../quiz/teacher/teacher_subject_tools_page.dart';
 
+/// Area docente: le stesse sezioni dell'Admin Panel, ristrette alle materie
+/// verificate del docente.
+///
+/// - **Da fare**: richieste di materiale ricevute dagli studenti;
+/// - **Le mie materie**: ogni materia apre i suoi strumenti (banca domande,
+///   revisioni, esercizi, quiz e ripassi da assegnare, materiali, risultati e
+///   statistiche); da qui si aggiunge o si richiede un'altra materia;
+/// - **Materiale e comunicazioni**: materiali e dispense (vanno direttamente
+///   agli studenti delle materie confermate), news, dizionario;
+/// - **In arrivo**: Gruppi e Colleghi, per ora disattivati.
+///
+/// Ogni apertura ricontrolla sul server che l'account sia un docente verificato.
 class TeacherAreaPage extends StatefulWidget {
   const TeacherAreaPage({super.key});
 
@@ -54,8 +66,8 @@ class _TeacherAreaPageState extends State<TeacherAreaPage> {
         return;
       }
 
-      final List<Map<String, dynamic>> subjects = await _apiService
-          .getTeacherSubjects();
+      final List<Map<String, dynamic>> subjects =
+          await _apiService.getTeacherSubjects();
 
       if (!mounted) {
         return;
@@ -97,7 +109,9 @@ class _TeacherAreaPageState extends State<TeacherAreaPage> {
 
       return true;
     } catch (_) {
-      _showMessage('Impossibile verificare i permessi docente.');
+      _showMessage(
+        'Impossibile verificare i permessi docente.',
+      );
       return false;
     }
   }
@@ -124,7 +138,9 @@ class _TeacherAreaPageState extends State<TeacherAreaPage> {
       subject['courseCode'],
       course,
     ]);
-    final String university = _firstNonEmpty([subject['university']]);
+    final String university = _firstNonEmpty([
+      subject['university'],
+    ]);
     final String universityCode = _firstNonEmpty([
       subject['university_code'],
       subject['universityCode'],
@@ -134,7 +150,9 @@ class _TeacherAreaPageState extends State<TeacherAreaPage> {
         subjectName.isEmpty ||
         department.isEmpty ||
         course.isEmpty) {
-      _showMessage('I dati della materia non sono completi.');
+      _showMessage(
+        'I dati della materia non sono completi.',
+      );
       return;
     }
 
@@ -167,7 +185,25 @@ class _TeacherAreaPageState extends State<TeacherAreaPage> {
     }
 
     await Navigator.of(context).push(
-      MaterialPageRoute<void>(builder: (_) => const TeacherMaterialsPage()),
+      MaterialPageRoute<void>(
+        builder: (_) => const TeacherMaterialsPage(),
+      ),
+    );
+
+    if (mounted) {
+      await _initialize();
+    }
+  }
+
+  Future<void> _openPage(Widget page) async {
+    final bool authorized = await _verifyBeforeAction();
+
+    if (!authorized || !mounted) {
+      return;
+    }
+
+    await Navigator.of(context).push(
+      MaterialPageRoute<void>(builder: (_) => page),
     );
 
     if (mounted) {
@@ -182,9 +218,12 @@ class _TeacherAreaPageState extends State<TeacherAreaPage> {
       return;
     }
 
-    final bool? created = await Navigator.of(context).push<bool>(
+    final bool? created =
+        await Navigator.of(context).push<bool>(
       MaterialPageRoute<bool>(
-        builder: (_) => PublicNewsEditorPage.teacher(subjects: _subjects),
+        builder: (_) => PublicNewsEditorPage.teacher(
+          subjects: _subjects,
+        ),
       ),
     );
 
@@ -201,13 +240,18 @@ class _TeacherAreaPageState extends State<TeacherAreaPage> {
       return Scaffold(
         backgroundColor: AppColors.darkElegance,
         body: Center(
-          child: CircularProgressIndicator(color: AppColors.teacherIndigo),
+          child: CircularProgressIndicator(
+            color: AppColors.teacherIndigo,
+          ),
         ),
       );
     }
 
     if (!_authorized) {
-      return _TeacherAccessDeniedPage(error: _error, onRetry: _initialize);
+      return _TeacherAccessDeniedPage(
+        error: _error,
+        onRetry: _initialize,
+      );
     }
 
     return Scaffold(
@@ -216,7 +260,7 @@ class _TeacherAreaPageState extends State<TeacherAreaPage> {
         backgroundColor: AppColors.brandNightBlue,
         foregroundColor: AppColors.pureWhite,
         elevation: 0,
-        title: const Text('Area Docenti'),
+        title: const Text('Area docente'),
         actions: [
           IconButton(
             tooltip: 'Aggiorna',
@@ -238,25 +282,85 @@ class _TeacherAreaPageState extends State<TeacherAreaPage> {
                   _buildHeader(),
                   const SizedBox(height: 26),
                   const _TeacherSectionTitle(
-                    title: 'Pubblicazione',
-                    subtitle:
-                        'Gestisci news e materiali associati alle tue materie verificate.',
+                    title: 'Da fare',
+                    subtitle: 'Richieste degli studenti che aspettano una tua risposta.',
                   ),
                   const SizedBox(height: 14),
-                  _buildPublishingGrid(),
+                  _grid([
+                    _TeacherActionCard(
+                      icon: Icons.mark_email_unread_outlined,
+                      title: 'Richieste di materiale',
+                      description: 'Materiale chiesto dagli studenti per le tue materie: rispondi o invia il file.',
+                      onTap: () => _openPage(const TeacherMaterialRequestsPage()),
+                    ),
+                  ]),
                   const SizedBox(height: 28),
                   const _TeacherSectionTitle(
-                    title: 'Le tue materie',
-                    subtitle:
-                        'Apri una materia verificata per quiz, banca domande, simulazioni, materiali e risultati.',
+                    title: 'Le mie materie',
+                    subtitle: 'Apri una materia per domande, esercizi, quiz e ripassi da assegnare, materiali e risultati.',
                   ),
                   const SizedBox(height: 14),
                   if (_subjects.isEmpty)
                     const _EmptySubjectsCard()
                   else
                     _buildSubjectsGrid(),
-                  const SizedBox(height: 30),
-                  TeacherMaterialsSection(subjects: _subjects),
+                  const SizedBox(height: 12),
+                  _grid([
+                    _TeacherActionCard(
+                      icon: Icons.playlist_add_rounded,
+                      title: 'Aggiungi o richiedi una materia',
+                      description: 'Indica un’altra materia che insegni: diventa tua quando un amministratore la conferma.',
+                      onTap: () => _openPage(const TeacherAssignmentsPage()),
+                    ),
+                  ]),
+                  const SizedBox(height: 28),
+                  const _TeacherSectionTitle(
+                    title: 'Materiale e comunicazioni',
+                    subtitle: 'Il materiale va direttamente nelle dispense degli studenti delle materie confermate.',
+                  ),
+                  const SizedBox(height: 14),
+                  _grid([
+                    _TeacherActionCard(
+                      icon: Icons.folder_copy_outlined,
+                      title: 'Materiali e dispense',
+                      description: 'Carica, modifica ed elimina il materiale delle tue materie; scegli a chi è visibile.',
+                      onTap: _openMaterials,
+                    ),
+                    _TeacherActionCard(
+                      icon: Icons.campaign_outlined,
+                      title: 'Pubblica news',
+                      description: 'Una comunicazione per gli studenti delle tue materie.',
+                      onTap: _openNewsEditor,
+                    ),
+                    _TeacherActionCard(
+                      icon: Icons.menu_book_outlined,
+                      title: 'Dizionario delle mie materie',
+                      description: 'Correggi i termini trovati nelle fonti e aggiungi esempi, esercizi e domande d’esame.',
+                      onTap: () => _openPage(const DictionaryModerationPage(teacherMode: true)),
+                    ),
+                  ]),
+                  const SizedBox(height: 28),
+                  const _TeacherSectionTitle(
+                    title: 'In arrivo',
+                    subtitle: 'Funzioni previste, non ancora attive.',
+                  ),
+                  const SizedBox(height: 14),
+                  _grid([
+                    _TeacherActionCard(
+                      icon: Icons.groups_2_outlined,
+                      title: 'Gruppi',
+                      description: 'Materiale e quiz per i gruppi delle tue materie.',
+                      onTap: () {},
+                      pending: true,
+                    ),
+                    _TeacherActionCard(
+                      icon: Icons.people_outline_rounded,
+                      title: 'Colleghi',
+                      description: 'Altri docenti delle tue materie e del tuo dipartimento.',
+                      onTap: () {},
+                      pending: true,
+                    ),
+                  ]),
                   const SizedBox(height: 30),
                 ],
               ),
@@ -264,6 +368,25 @@ class _TeacherAreaPageState extends State<TeacherAreaPage> {
           ),
         ),
       ),
+    );
+  }
+
+  Widget _grid(List<Widget> children) {
+    return LayoutBuilder(
+      builder: (BuildContext context, BoxConstraints constraints) {
+        final int columns = constraints.maxWidth >= 1000 ? 3 : (constraints.maxWidth >= 640 ? 2 : 1);
+        return GridView(
+          shrinkWrap: true,
+          physics: const NeverScrollableScrollPhysics(),
+          gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
+            crossAxisCount: columns,
+            crossAxisSpacing: 12,
+            mainAxisSpacing: 12,
+            mainAxisExtent: 170,
+          ),
+          children: children,
+        );
+      },
     );
   }
 
@@ -299,7 +422,7 @@ class _TeacherAreaPageState extends State<TeacherAreaPage> {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
-                  'Area Docenti StudentLab',
+                  'Area docente StudentLab',
                   style: TextStyle(
                     color: AppColors.pureWhite,
                     fontSize: 19,
@@ -333,68 +456,12 @@ class _TeacherAreaPageState extends State<TeacherAreaPage> {
     );
   }
 
-  Widget _buildPublishingGrid() {
-    return LayoutBuilder(
-      builder: (BuildContext context, BoxConstraints constraints) {
-        final int columns = constraints.maxWidth >= 720 ? 2 : 1;
-
-        return GridView.count(
-          crossAxisCount: columns,
-          shrinkWrap: true,
-          physics: const NeverScrollableScrollPhysics(),
-          crossAxisSpacing: 12,
-          mainAxisSpacing: 12,
-          mainAxisExtent: 180,
-          children: [
-            _TeacherActionCard(
-              icon: Icons.campaign_outlined,
-              title: 'Pubblica news',
-              description:
-                  'Prepara una news pubblica nel contesto delle tue materie verificate.',
-              onTap: _openNewsEditor,
-            ),
-            _TeacherActionCard(
-              icon: Icons.folder_copy_outlined,
-              title: 'Materiali e dispense',
-              description:
-                  'Carica, modifica, elimina e assegna materiali a studenti e gruppi.',
-              onTap: _openMaterials,
-            ),
-            _TeacherActionCard(
-              icon: Icons.mark_email_unread_outlined,
-              title: 'Richieste studenti',
-              description:
-                  'Visualizza le richieste di materiale ricevute per le tue materie verificate.',
-              onTap: () async {
-                await Navigator.of(context).push(
-                  MaterialPageRoute<void>(
-                    builder: (_) => const TeacherMaterialRequestsPage(),
-                  ),
-                );
-              },
-            ),
-            _TeacherActionCard(
-              icon: Icons.menu_book_outlined,
-              title: 'Dizionario delle mie materie',
-              description:
-                  'Modera i termini trovati nelle fonti, correggili e aggiungi esercizi e domande d’esame.',
-              onTap: () async {
-                await Navigator.of(context).push(
-                  MaterialPageRoute<void>(
-                    builder: (_) => const DictionaryModerationPage(teacherMode: true),
-                  ),
-                );
-              },
-            ),
-          ],
-        );
-      },
-    );
-  }
-
   Widget _buildSubjectsGrid() {
     return LayoutBuilder(
-      builder: (BuildContext context, BoxConstraints constraints) {
+      builder: (
+        BuildContext context,
+        BoxConstraints constraints,
+      ) {
         final int columns = constraints.maxWidth >= 760 ? 2 : 1;
 
         return GridView.builder(
@@ -407,7 +474,10 @@ class _TeacherAreaPageState extends State<TeacherAreaPage> {
             mainAxisSpacing: 12,
             mainAxisExtent: 180,
           ),
-          itemBuilder: (BuildContext context, int index) {
+          itemBuilder: (
+            BuildContext context,
+            int index,
+          ) {
             final Map<String, dynamic> subject = _subjects[index];
 
             return _TeacherSubjectCard(
@@ -475,9 +545,9 @@ class _TeacherAreaPageState extends State<TeacherAreaPage> {
       return;
     }
 
-    ScaffoldMessenger.of(
-      context,
-    ).showSnackBar(SnackBar(content: Text(message)));
+    ScaffoldMessenger.of(context).showSnackBar(
+      SnackBar(content: Text(message)),
+    );
   }
 }
 
@@ -498,10 +568,12 @@ class _TeacherActionCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Material(
+    return Opacity(
+      opacity: pending ? 0.55 : 1,
+      child: Material(
       color: Colors.transparent,
       child: InkWell(
-        onTap: onTap,
+        onTap: pending ? null : onTap,
         borderRadius: BorderRadius.circular(17),
         child: Container(
           padding: const EdgeInsets.all(17),
@@ -524,16 +596,21 @@ class _TeacherActionCard extends StatelessWidget {
                       color: AppColors.teacherIndigo.withValues(alpha: 0.13),
                       borderRadius: BorderRadius.circular(13),
                     ),
-                    child: Icon(icon, color: AppColors.teacherIndigo, size: 23),
+                    child: Icon(
+                      icon,
+                      color: AppColors.teacherIndigo,
+                      size: 23,
+                    ),
                   ),
                   const Spacer(),
                   if (pending)
                     Text(
-                      'BACKEND DA COLLEGARE',
+                      'IN ARRIVO',
                       style: TextStyle(
-                        color: AppColors.amber,
-                        fontSize: 7,
+                        color: AppColors.white54,
+                        fontSize: 9,
                         fontWeight: FontWeight.bold,
+                        letterSpacing: 0.8,
                       ),
                     )
                   else
@@ -568,6 +645,7 @@ class _TeacherActionCard extends StatelessWidget {
           ),
         ),
       ),
+    ),
     );
   }
 }
@@ -576,13 +654,17 @@ class _TeacherSubjectCard extends StatelessWidget {
   final Map<String, dynamic> subject;
   final VoidCallback onTap;
 
-  const _TeacherSubjectCard({required this.subject, required this.onTap});
+  const _TeacherSubjectCard({
+    required this.subject,
+    required this.onTap,
+  });
 
   @override
   Widget build(BuildContext context) {
     final String code = subject['code']?.toString().trim() ?? '';
     final String name = subject['name']?.toString().trim() ?? 'Materia';
-    final String department = subject['department']?.toString().trim() ?? '';
+    final String department =
+        subject['department']?.toString().trim() ?? '';
     final String course = subject['course']?.toString().trim() ?? '';
 
     return Material(
@@ -630,13 +712,15 @@ class _TeacherSubjectCard extends StatelessWidget {
               ),
               const Spacer(),
               Text(
-                [
-                  department,
-                  course,
-                ].where((String value) => value.isNotEmpty).join(' • '),
+                [department, course]
+                    .where((String value) => value.isNotEmpty)
+                    .join(' • '),
                 maxLines: 2,
                 overflow: TextOverflow.ellipsis,
-                style: TextStyle(color: AppColors.white54, fontSize: 9),
+                style: TextStyle(
+                  color: AppColors.white54,
+                  fontSize: 9,
+                ),
               ),
             ],
           ),
@@ -650,7 +734,10 @@ class _TeacherSectionTitle extends StatelessWidget {
   final String title;
   final String subtitle;
 
-  const _TeacherSectionTitle({required this.title, required this.subtitle});
+  const _TeacherSectionTitle({
+    required this.title,
+    required this.subtitle,
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -694,7 +781,10 @@ class _EmptySubjectsCard extends StatelessWidget {
       child: Text(
         'Nessuna materia verificata disponibile.',
         textAlign: TextAlign.center,
-        style: TextStyle(color: AppColors.white54, fontSize: 11),
+        style: TextStyle(
+          color: AppColors.white54,
+          fontSize: 11,
+        ),
       ),
     );
   }
@@ -704,7 +794,10 @@ class _TeacherAccessDeniedPage extends StatelessWidget {
   final String? error;
   final Future<void> Function() onRetry;
 
-  const _TeacherAccessDeniedPage({required this.error, required this.onRetry});
+  const _TeacherAccessDeniedPage({
+    required this.error,
+    required this.onRetry,
+  });
 
   @override
   Widget build(BuildContext context) {

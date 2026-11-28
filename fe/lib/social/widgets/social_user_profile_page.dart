@@ -152,28 +152,14 @@ class _SocialUserProfilePageState extends State<SocialUserProfilePage> {
 
         actions: [
           if (_isOwnProfile)
-            PopupMenuButton<String>(
-              tooltip: 'Menu account',
-              color: AppColors.eleganceDeepNavy,
-              icon: const Icon(Icons.more_vert_rounded),
-              onSelected: _handleOwnProfileMenu,
-              itemBuilder: (BuildContext context) => const [
-                PopupMenuItem<String>(
-                  value: 'theme',
-                  child: _ProfileMenuItem(
-                    icon: Icons.palette_outlined,
-                    label: 'Tema dell’app',
-                  ),
-                ),
-                PopupMenuItem<String>(
-                  value: 'logout',
-                  child: _ProfileMenuItem(
-                    icon: Icons.logout_rounded,
-                    label: 'Esci',
-                    danger: true,
-                  ),
-                ),
-              ],
+            Padding(
+              padding: const EdgeInsets.only(right: 8),
+              child: TextButton.icon(
+                onPressed: _confirmLogout,
+                style: TextButton.styleFrom(foregroundColor: AppColors.redAccent),
+                icon: const Icon(Icons.logout_rounded, size: 18),
+                label: const Text('Esci', style: TextStyle(fontWeight: FontWeight.w600)),
+              ),
             ),
         ],
       ),
@@ -2095,46 +2081,6 @@ class _SocialUserProfilePageState extends State<SocialUserProfilePage> {
     ).push(MaterialPageRoute(builder: (_) => ContactUserPage(user: _user)));
   }
 
-  Future<void> _requestConnection() async {
-    if (!_isAuthenticated) {
-      _showAuthenticationRequired();
-
-      return;
-    }
-
-    _showMessage(
-      'Il sistema di collegamenti verrà attivato con il modulo connessioni.',
-    );
-  }
-
-  void _handleOwnProfileMenu(String value) {
-    switch (value) {
-      case 'theme':
-        showStudentLabThemeSheet(context);
-
-        return;
-
-      case 'account_security':
-        _openAccountSecurity();
-
-        return;
-
-      case 'report_error':
-        _reportError();
-
-        return;
-
-      case 'delete_account':
-        _confirmDeleteAccount();
-
-        return;
-
-      case 'logout':
-        _confirmLogout();
-
-        return;
-    }
-  }
 
   Future<void> _openAccountSecurity() async {
     if (!_isOwnProfile || !_isAuthenticated) {
@@ -3486,34 +3432,5 @@ class _GradeBadge extends StatelessWidget {
           icon: Icons.workspace_premium_outlined,
         );
     }
-  }
-}
-
-class _ProfileMenuItem extends StatelessWidget {
-  final IconData icon;
-
-  final String label;
-
-  final bool danger;
-
-  const _ProfileMenuItem({
-    required this.icon,
-    required this.label,
-    this.danger = false,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    final Color color = danger ? AppColors.redAccent : AppColors.pureWhite;
-
-    return Row(
-      children: [
-        Icon(icon, color: color, size: 18),
-
-        const SizedBox(width: 9),
-
-        Text(label, style: TextStyle(color: color)),
-      ],
-    );
   }
 }

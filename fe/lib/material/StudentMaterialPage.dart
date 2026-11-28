@@ -1,10 +1,13 @@
+import 'dart:convert';
 import 'dart:typed_data';
+import 'package:http/http.dart' as http;
 import 'package:file_picker/file_picker.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:fe/material/material_requests_page.dart';
+import 'package:fe/material/student_mega_upload_page.dart';
+import 'package:fe/material/share_intake.dart';
 import 'package:fe/social/auth/login_page.dart';
-import 'package:fe/developer/theme/developer_ui_style.dart';
 import 'package:fe/theme/app_palette.dart';
 import 'package:fe/theme/nightTheme.dart';
 import 'package:fe/widgets/studentlab_ui/studentlab_ui.dart';
@@ -30,7 +33,9 @@ import 'package:fe/local_storage/services/material_preference_service.dart';
 
 class StudentMaterialPage extends StatefulWidget {
   final String? initialAction;
-  const StudentMaterialPage({super.key, this.initialAction});
+  /// File arrivati da «Condividi → StudentLab» (v44).
+  final List<SharedIncomingFile> sharedFiles;
+  const StudentMaterialPage({super.key, this.initialAction, this.sharedFiles = const <SharedIncomingFile>[]});
 
   @override
   State<StudentMaterialPage> createState() => _StudentMaterialPageState();
@@ -61,6 +66,9 @@ class _StudentMaterialPageState extends State<StudentMaterialPage> {
   SocialAcademicPath? _currentPath;
   String? _rootUniversityFilter;
   String? _rootDepartmentFilter;
+
+  /// v30: partenza delle Dispense per gli ospiti (scelta dall'admin), applicata una volta.
+  bool _guestEntryApplied = false;
 
   String? _selectedUniversity;
 
@@ -106,6 +114,7 @@ class _StudentMaterialPageState extends State<StudentMaterialPage> {
 
     _loadMaterials().then((_) {
       if (mounted && widget.initialAction == 'publish') _openPublication();
+      if (mounted && widget.sharedFiles.isNotEmpty) _importSharedFiles();
     });
   }
 
@@ -223,6 +232,7 @@ class _StudentMaterialPageState extends State<StudentMaterialPage> {
       });
 
       _validateSelection();
+      if (!_authSession.isAuthenticated && !_guestEntryApplied) _applyGuestEntry();
     } catch (error) {
       if (!mounted) {
         return;
@@ -232,6 +242,48 @@ class _StudentMaterialPageState extends State<StudentMaterialPage> {
         _loading = false;
         _error = _friendlyError(error);
       });
+    }
+  }
+
+  /// v30: l'admin sceglie da dove partono le Dispense per gli ospiti (ateneo, dipartimento,
+  /// corso o materie). Si applica una volta all'apertura: l'ospite può sempre cambiare i filtri.
+  Future<void> _applyGuestEntry() async {
+    _guestEntryApplied = true;
+    Map<String, dynamic> entry;
+    try {
+      final response = await http
+          .get(Uri.parse('${_apiService.baseUrl.replaceAll(RegExp(r'/+$'), '')}/catalog/guest-entry'))
+          .timeout(const Duration(seconds: 10));
+      if (response.statusCode != 200) return;
+      final decoded = jsonDecode(utf8.decode(response.bodyBytes));
+      if (decoded is! Map) return;
+      entry = Map<String, dynamic>.from(decoded);
+    } catch (_) {
+      return; // senza impostazione si parte dall'intero percorso, come prima
+    }
+    if (!mounted || _authSession.isAuthenticated) return;
+    final level = '${entry['level'] ?? 'university'}';
+    if (level == 'university') return;
+    bool same(String a, Object? b) => b != null && a.trim().toLowerCase() == '$b'.trim().toLowerCase();
+    final remote = _materials.where((m) => m.source != MaterialSourceLocal.local).toList();
+    String? pick(String Function(MaterialLocal) read, Object? wanted) {
+      for (final m in remote) {
+        if (same(read(m), wanted)) return read(m);
+      }
+      return null;
+    }
+    final university = pick((m) => m.displayUniversity, entry['university']);
+    final department = level == 'department' ? null : pick((m) => m.displayDepartment, entry['department']);
+    setState(() {
+      if (university != null) _rootUniversityFilter = university;
+      if (department != null) _rootDepartmentFilter = department;
+    });
+    if (level == 'subject' && _selectedCourse == null) {
+      final items = remote.where((m) =>
+          same(m.displayCourse, entry['course']) &&
+          (university == null || m.displayUniversity == university) &&
+          (department == null || m.displayDepartment == department)).toList();
+      if (items.isNotEmpty) _openCourseFromRoot(items);
     }
   }
 
@@ -504,12 +556,6 @@ class _StudentMaterialPageState extends State<StudentMaterialPage> {
         _preferredByHash[hash] == material.id;
   }
 
-  int _countUniversity(String university) {
-    return _materials
-        .where((material) => _sameText(material.displayUniversity, university))
-        .length;
-  }
-
   int _countDepartment(String department) {
     final String? university = _selectedUniversity;
 
@@ -691,6 +737,15 @@ class _StudentMaterialPageState extends State<StudentMaterialPage> {
             tooltip: 'Le mie richieste',
             onPressed: _openRequests,
             icon: const Icon(Icons.mail_outline_rounded),
+          ),
+        // v26: invio di materiale allo staff (arriva nel raccoglitore temporaneo).
+        if (signedIn && !_hasSelection)
+          IconButton(
+            tooltip: 'Invia materiale a StudentLab',
+            onPressed: () => Navigator.of(context).push(
+              MaterialPageRoute<void>(builder: (_) => const StudentMegaUploadPage()),
+            ),
+            icon: const Icon(Icons.cloud_upload_outlined),
           ),
         const SizedBox(width: 4),
       ],
@@ -2670,154 +2725,6 @@ class _StudentMaterialPageState extends State<StudentMaterialPage> {
     });
   }
 
-  final Map<int, Map<String, dynamic>> _materialRequestOptions = {};
-
-  Future<_LocalSubject?> _selectSubjectForMaterialRequest() async {
-    List<Map<String, dynamic>> options;
-    try {
-      options = await _apiService.getMaterialRequestSubjects();
-    } catch (e) {
-      _showMessage(_friendlyError(e));
-      return null;
-    }
-    if (!mounted) return null;
-    _materialRequestOptions
-      ..clear()
-      ..addEntries(options.map((option) => MapEntry(
-        int.parse(option['subject_id'].toString()), option)));
-    final subjects = options.map((option) => _LocalSubject(
-      id: 'id:${option['subject_id']}',
-      subjectId: int.parse(option['subject_id'].toString()),
-      name: option['subject_name']?.toString() ?? 'Materia',
-      university: option['university']?.toString() ?? '',
-      department: option['department']?.toString() ?? '',
-      course: option['course']?.toString() ?? '',
-      materialCount: 0,
-    )).toList();
-
-    if (subjects.isEmpty) {
-      _showMessage(
-        'Non ci sono ancora materie disponibili per inviare una richiesta.',
-      );
-      return null;
-    }
-
-    return showModalBottomSheet<_LocalSubject>(
-      context: context,
-      backgroundColor: AppColors.eleganceDeepNavy,
-      isScrollControlled: true,
-      builder: (BuildContext sheetContext) {
-        return SafeArea(
-          child: ConstrainedBox(
-            constraints: BoxConstraints(
-              maxHeight: MediaQuery.of(sheetContext).size.height * 0.72,
-            ),
-            child: Column(
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                Padding(
-                  padding: const EdgeInsets.fromLTRB(20, 18, 12, 10),
-                  child: Row(
-                    children: [
-                      Expanded(
-                        child: Text(
-                          'Seleziona la materia',
-                          style: TextStyle(
-                            color: AppColors.pureWhite,
-                            fontSize: 20,
-                            fontWeight: FontWeight.bold,
-                          ),
-                        ),
-                      ),
-                      IconButton(
-                        onPressed: () => Navigator.pop(sheetContext),
-                        icon: Icon(
-                          Icons.close_rounded,
-                          color: AppColors.pureWhite,
-                        ),
-                      ),
-                    ],
-                  ),
-                ),
-                Padding(
-                  padding: const EdgeInsets.fromLTRB(20, 0, 20, 12),
-                  child: Align(
-                    alignment: Alignment.centerLeft,
-                    child: Text(
-                      'Scegli la materia per la quale vuoi richiedere un materiale.',
-                      style: TextStyle(
-                        color: AppColors.pureWhite.withValues(alpha: 0.62),
-                        fontSize: 12,
-                      ),
-                    ),
-                  ),
-                ),
-                const Divider(height: 1),
-                Flexible(
-                  child: ListView.separated(
-                    shrinkWrap: true,
-                    itemCount: subjects.length,
-                    separatorBuilder: (_, __) => Divider(
-                      height: 1,
-                      color: AppColors.pureWhite.withValues(alpha: 0.08),
-                    ),
-                    itemBuilder: (BuildContext context, int index) {
-                      final _LocalSubject subject = subjects[index];
-                      final details = _materialRequestOptions[subject.subjectId] ?? {};
-                      final year = details['study_year'];
-                      final teacherNames = ((details['teachers'] as List?) ?? [])
-                        .map((teacher) => (teacher as Map)['name']?.toString() ?? '')
-                        .where((name) => name.isNotEmpty).join(', ');
-                      final recipient = details['recipient_kind'] == 'studentlab'
-                        ? 'StudentLab' : teacherNames;
-                      return ListTile(
-                        leading: Icon(
-                          Icons.menu_book_outlined,
-                          color: AppColors.materialSky,
-                        ),
-                        title: Text(
-                          subject.name,
-                          style: TextStyle(
-                            color: AppColors.pureWhite,
-                            fontWeight: FontWeight.w600,
-                          ),
-                        ),
-                        subtitle: Text(
-                          '${subject.course} · ${subject.department} · '
-                          '${year == null ? 'Anno non specificato' : '$year° anno'} · $recipient',
-                          maxLines: 2,
-                          overflow: TextOverflow.ellipsis,
-                          style: TextStyle(
-                            color: AppColors.pureWhite.withValues(alpha: 0.54),
-                            fontSize: 11,
-                          ),
-                        ),
-                        trailing: Icon(
-                          Icons.chevron_right_rounded,
-                          color: AppColors.pureWhite,
-                        ),
-                        onTap: () => Navigator.pop(sheetContext, subject),
-                      );
-                    },
-                  ),
-                ),
-              ],
-            ),
-          ),
-        );
-      },
-    );
-  }
-
-  Future<void> _requestTeacherMaterialFromLibrary() async {
-    final _LocalSubject? subject = await _selectSubjectForMaterialRequest();
-    if (subject == null || !mounted) {
-      return;
-    }
-    await _requestTeacherMaterial(subject);
-  }
-
-  void _openRequestsFromLibrary() => _openRequests();
 
   void _openRequests() {
     Navigator.of(context).push(MaterialPageRoute<void>(
@@ -2829,124 +2736,6 @@ class _StudentMaterialPageState extends State<StudentMaterialPage> {
             material.source == MaterialSourceLocal.teacher && material.isAvailableRemote),
       ),
     ));
-  }
-
-  Widget _buildMaterialActions() {
-    return Container(
-      padding: const EdgeInsets.all(18),
-      decoration: DeveloperUiStyle.panelDecoration(),
-      child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-        Text('La tua biblioteca', style: TextStyle(
-          color: AppColors.pureWhite, fontSize: 22, fontWeight: FontWeight.bold)),
-        const SizedBox(height: 5),
-        Text(
-          'Aggiungi e organizza i tuoi materiali sul dispositivo e consulta quelli disponibili nel catalogo StudentLab.',
-          style: TextStyle(
-            color: AppColors.pureWhite.withValues(alpha: 0.60),
-            fontSize: 12,
-          ),
-        ),
-        const SizedBox(height: 16),
-        Wrap(spacing: 10, runSpacing: 10, children: [
-          FilledButton.icon(
-            onPressed: _openingOfflineForm ? null : _openOfflineMaterial,
-            icon: const Icon(Icons.add_rounded),
-            label: const Text('Aggiungi materiale'),
-          ),
-          if (_authSession.isAuthenticated) ...[
-            OutlinedButton.icon(onPressed: () {
-              setState(() => _exploreAllPublicCourses = !_exploreAllPublicCourses);
-              _loadMaterials();
-            }, icon: Icon(_exploreAllPublicCourses ? Icons.school_outlined : Icons.explore_outlined),
-              label: Text(_exploreAllPublicCourses ? 'Solo i miei corsi' : 'Esplora corsi pubblici')),
-            OutlinedButton.icon(
-              onPressed: _openingPublicationForm ? null : _openPublication,
-              icon: const Icon(Icons.publish_outlined),
-              label: const Text('Pubblica materiale'),
-            ),
-            OutlinedButton.icon(
-              onPressed: _openRequestsFromLibrary,
-              icon: const Icon(Icons.people_outline_rounded),
-              label: const Text('Richieste e condivisioni'),
-            ),
-          ],
-        ]),
-        if (!_authSession.isAuthenticated) ...[
-          const SizedBox(height: 14),
-          Text(
-            'Accedendo a StudentLab potrai proporre e pubblicare materiali, condividerli con altri studenti, inviare richieste di materiale e utilizzare le funzioni disponibili per il tuo percorso di studi. Puoi continuare ad aggiungere e consultare i tuoi file locali anche senza effettuare l’accesso.',
-            style: TextStyle(
-              color: AppColors.pureWhite.withValues(alpha: 0.72),
-              fontSize: 12,
-            ),
-          ),
-        ],
-      ]),
-    );
-  }
-
-  Widget _buildActionCard({
-    required IconData icon,
-    required String title,
-    required String description,
-    required bool loading,
-    required VoidCallback? onTap,
-  }) {
-    return InkWell(
-      borderRadius: BorderRadius.circular(18),
-      onTap: onTap,
-      child: Container(
-        width: double.infinity,
-        padding: const EdgeInsets.all(20),
-        decoration: DeveloperUiStyle.panelDecoration(),
-        child: Row(
-          children: [
-            Container(
-              width: 52,
-              height: 52,
-              decoration: BoxDecoration(
-                color: AppColors.brandNightBlue,
-                borderRadius: BorderRadius.circular(14),
-              ),
-              child: loading
-                  ? Padding(
-                      padding: EdgeInsets.all(15),
-                      child: CircularProgressIndicator(
-                        strokeWidth: 2,
-                        color: AppColors.skyBlue,
-                      ),
-                    )
-                  : Icon(icon, color: AppColors.skyBlue, size: 28),
-            ),
-            const SizedBox(width: 16),
-            Expanded(
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(
-                    title,
-                    style: TextStyle(
-                      color: AppColors.pureWhite,
-                      fontSize: 16,
-                      fontWeight: FontWeight.bold,
-                    ),
-                  ),
-                  const SizedBox(height: 5),
-                  Text(
-                    description,
-                    style: TextStyle(
-                      color: AppColors.pureWhite.withValues(alpha: 0.50),
-                      fontSize: 11,
-                    ),
-                  ),
-                ],
-              ),
-            ),
-            Icon(Icons.chevron_right_rounded, color: AppColors.white38),
-          ],
-        ),
-      ),
-    );
   }
 
   Future<void> _openOfflineMaterial() async {
@@ -2991,6 +2780,81 @@ class _StudentMaterialPageState extends State<StudentMaterialPage> {
         });
       }
     }
+  }
+
+  // Condividi → StudentLab (v44): una pagina «Aggiungi materiale» per file,
+  // con il file già scelto. Alla fine le copie temporanee vengono cancellate.
+  Future<void> _importSharedFiles() async {
+    final List<SharedIncomingFile> files = widget.sharedFiles;
+    int saved = 0;
+    try {
+      for (int i = 0; i < files.length; i++) {
+        if (!mounted) {
+          return;
+        }
+        final bool? imported = await Navigator.of(context).push<bool>(
+          MaterialPageRoute(
+            builder: (_) => _LocalMaterialImportPage(
+              importService: _localImportService,
+              apiService: _apiService,
+              existingMaterials: _offlineMaterials,
+              initialUniversity: _selectedUniversity,
+              initialDepartment: _selectedDepartment,
+              initialCourse: _selectedCourse,
+              initialSubject: _selectedSubject?.name,
+              initialFilePath: files[i].path,
+              initialFileName: files[i].name,
+              title: files.length > 1 ? 'File condiviso ${i + 1} di ${files.length}' : 'File condiviso',
+            ),
+          ),
+        );
+        if (!mounted) {
+          return;
+        }
+        if (imported == true) {
+          saved++;
+          await _loadMaterials();
+          continue;
+        }
+        if (i < files.length - 1 && !await _askContinueShared(files.length - i - 1)) {
+          break;
+        }
+      }
+      if (mounted && saved > 0) {
+        _showMessage(saved == 1
+            ? 'File aggiunto alle dispense offline.'
+            : '$saved file aggiunti alle dispense offline.');
+      }
+    } finally {
+      ShareIntake.discard(files);
+    }
+  }
+
+  Future<bool> _askContinueShared(int remaining) async {
+    final bool? go = await showDialog<bool>(
+      context: context,
+      builder: (BuildContext dialogContext) => AlertDialog(
+        backgroundColor: AppColors.eleganceDeepNavy,
+        title: Text('File non salvato', style: TextStyle(color: AppColors.pureWhite)),
+        content: Text(
+          remaining == 1
+              ? 'Resta un altro file condiviso. Vuoi continuare?'
+              : 'Restano $remaining file condivisi. Vuoi continuare?',
+          style: TextStyle(color: AppColors.pureWhite.withValues(alpha: 0.65)),
+        ),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.pop(dialogContext, false),
+            child: const Text('Basta così'),
+          ),
+          TextButton(
+            onPressed: () => Navigator.pop(dialogContext, true),
+            child: Text('Continua', style: TextStyle(color: AppColors.skyBlue)),
+          ),
+        ],
+      ),
+    );
+    return go == true;
   }
 
   Future<void> _openPublication() async {
@@ -3352,65 +3216,6 @@ class _StudentMaterialPageState extends State<StudentMaterialPage> {
       ),
     );
   }
-  Widget _buildEmptyLibrary() {
-    return Container(
-      width: double.infinity,
-
-      padding: const EdgeInsets.all(30),
-
-      decoration: BoxDecoration(
-        color: AppColors.eleganceMidnight,
-
-        borderRadius: BorderRadius.circular(18),
-
-        border: Border.all(color: AppColors.skyBlue.withValues(alpha: 0.10)),
-      ),
-
-      child: Column(
-        children: [
-          Icon(
-            Icons.offline_pin_outlined,
-
-            color: AppColors.pureWhite.withValues(alpha: 0.28),
-
-            size: 46,
-          ),
-
-          const SizedBox(height: 14),
-
-          Text(
-            'Nessun materiale offline',
-
-            textAlign: TextAlign.center,
-
-            style: TextStyle(
-              color: AppColors.pureWhite,
-
-              fontSize: 15,
-
-              fontWeight: FontWeight.w600,
-            ),
-          ),
-
-          const SizedBox(height: 7),
-
-          Text(
-            'I materiali personali e quelli disponibili da StudentLab, docenti e gruppi verranno organizzati qui per ateneo, dipartimento, corso e materia.',
-
-            textAlign: TextAlign.center,
-
-            style: TextStyle(
-              color: AppColors.pureWhite.withValues(alpha: 0.46),
-
-              fontSize: 11,
-
-              height: 1.4,
-            ),
-          ),
-        ],
-      ),
-    );
-  }
 
   Widget _buildEmptyHierarchy(String message) {
     return Container(
@@ -3761,96 +3566,6 @@ class _StudentMaterialPageState extends State<StudentMaterialPage> {
     }
   }
 
-  Future<void> _requestTeacherMaterial(_LocalSubject subject) async {
-    final existing = _materials.where((material) =>
-      material.subjectId == subject.subjectId &&
-      material.source == MaterialSourceLocal.teacher &&
-      material.isAvailableRemote).toList();
-    if (existing.isNotEmpty && mounted) {
-      final continueRequest = await showDialog<bool>(context: context,
-        builder: (dialogContext) => AlertDialog(
-          backgroundColor: AppColors.eleganceDeepNavy,
-          title: Text('Materiale docente già disponibile',
-            style: TextStyle(color: AppColors.pureWhite)),
-          content: Text('Per questa materia ci sono già ${existing.length} materiali dei docenti. Controlla la cartella della materia prima di inviare una nuova richiesta.',
-            style: TextStyle(color: AppColors.white70)),
-          actions: [
-            TextButton(onPressed: () => Navigator.pop(dialogContext, false),
-              child: const Text('Vedi materiali')),
-            FilledButton(onPressed: () => Navigator.pop(dialogContext, true),
-              child: const Text('Richiedi comunque')),
-          ],
-        ));
-      if (continueRequest != true || !mounted) return;
-    }
-    final TextEditingController topic = TextEditingController();
-    final TextEditingController message = TextEditingController();
-    final bool? send = await showDialog<bool>(
-      context: context,
-      builder: (BuildContext dialogContext) => AlertDialog(
-        backgroundColor: AppColors.eleganceDeepNavy,
-        title: Text(
-          'Richiedi materiale',
-          style: TextStyle(color: AppColors.pureWhite),
-        ),
-        content: Column(
-          mainAxisSize: MainAxisSize.min,
-          children: [
-            TextField(
-              controller: topic,
-              style: TextStyle(color: AppColors.pureWhite),
-              decoration: const InputDecoration(
-                labelText: 'Argomento facoltativo',
-              ),
-            ),
-            const SizedBox(height: 10),
-            TextField(
-              controller: message,
-              minLines: 3,
-              maxLines: 6,
-              style: TextStyle(color: AppColors.pureWhite),
-              decoration: const InputDecoration(
-                labelText: 'Di quale materiale hai bisogno?',
-              ),
-            ),
-          ],
-        ),
-        actions: [
-          TextButton(
-            onPressed: () => Navigator.pop(dialogContext, false),
-            child: const Text('Annulla'),
-          ),
-          FilledButton(
-            onPressed: () => Navigator.pop(dialogContext, true),
-            child: const Text('Invia'),
-          ),
-        ],
-      ),
-    );
-    if (send != true ||
-        message.text.trim().isEmpty ||
-        subject.subjectId == null) {
-      topic.dispose();
-      message.dispose();
-      return;
-    }
-    try {
-      final response = await _apiService.createTeacherMaterialRequest(
-        subjectId: subject.subjectId!,
-        topic: topic.text.trim(),
-        message: message.text.trim(),
-      );
-      _showMessage(response['recipient_kind'] == 'studentlab'
-        ? 'Nessun docente registrato per la materia: richiesta inviata a StudentLab.'
-        : 'Richiesta inviata ai docenti registrati per questa materia.');
-    } catch (e) {
-      _showMessage(_friendlyError(e));
-    } finally {
-      topic.dispose();
-      message.dispose();
-    }
-  }
-
   Future<void> _reconcileLocalPath(MaterialLocal material) async {
     if (material.id == null || material.subjectId != null || !mounted) return;
     _setMaterialProcessing(material, true);
@@ -3937,6 +3652,9 @@ class _LocalMaterialImportPage extends StatefulWidget {
   final String? initialDepartment;
   final String? initialCourse;
   final String? initialSubject;
+  final String? initialFilePath;
+  final String? initialFileName;
+  final String? title;
 
   const _LocalMaterialImportPage({
     required this.importService,
@@ -3946,6 +3664,9 @@ class _LocalMaterialImportPage extends StatefulWidget {
     this.initialDepartment,
     this.initialCourse,
     this.initialSubject,
+    this.initialFilePath,
+    this.initialFileName,
+    this.title,
   });
 
   @override
@@ -4012,6 +3733,9 @@ class _LocalMaterialImportPageState extends State<_LocalMaterialImportPage> {
     _subjectController = TextEditingController(
       text: widget.initialSubject ?? '',
     );
+
+    _filePath = widget.initialFilePath;
+    _fileName = widget.initialFileName;
 
     _loadCatalogUniversities();
   }
@@ -4249,7 +3973,7 @@ class _LocalMaterialImportPageState extends State<_LocalMaterialImportPage> {
       appBar: AppBar(
         backgroundColor: AppColors.brandNightBlue,
         foregroundColor: AppColors.pureWhite,
-        title: const Text('Aggiungi materiale'),
+        title: Text(widget.title ?? 'Aggiungi materiale'),
       ),
       body: SafeArea(
         child: Center(
@@ -5039,11 +4763,6 @@ class _LocalMaterialImportPageState extends State<_LocalMaterialImportPage> {
         border: OutlineInputBorder(borderRadius: BorderRadius.circular(13)),
       ),
     );
-  }
-
-  String? _optionalText(String value) {
-    final String normalized = value.trim().replaceAll(RegExp(r'\s+'), ' ');
-    return normalized.isEmpty ? null : normalized;
   }
 
   String _friendlyLocalError(Object error) {
@@ -6313,28 +6032,6 @@ class _MaterialPublicationPageState extends State<_MaterialPublicationPage> {
     }
 
     return 'Non è stato possibile inviare il materiale alla revisione. Riprova.';
-  }
-}
-
-extension _MaterialLocalUi on MaterialLocal {
-  String get displayUniversity {
-    final String value = university?.trim() ?? '';
-    return value.isEmpty ? 'Ateneo non specificato' : value;
-  }
-
-  String get displayDepartment {
-    final String value = department?.trim() ?? '';
-    return value.isEmpty ? 'Dipartimento non specificato' : value;
-  }
-
-  String get displayCourse {
-    final String value = course?.trim() ?? '';
-    return value.isEmpty ? 'Corso non specificato' : value;
-  }
-
-  String get displaySubjectName {
-    final String value = subjectName?.trim() ?? '';
-    return value.isEmpty ? 'Materia non specificata' : value;
   }
 }
 

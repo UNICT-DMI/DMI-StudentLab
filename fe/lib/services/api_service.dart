@@ -2171,6 +2171,11 @@ class ApiService {
       },
     );
 
+    // v45: token rifiutato → sessione scaduta (diverso da rete assente).
+    if (response.statusCode == 401 || response.statusCode == 403) {
+      throw const ApiUnauthorizedException();
+    }
+
     final Map<String, dynamic> data = _decodeMapResponse(
       response,
       'Errore caricamento utente corrente',
@@ -3006,50 +3011,6 @@ class ApiService {
       response,
       'Errore caricamento richiesta eliminazione account',
     );
-  }
-
-  String _fileNameFromPath(String filePath) {
-    final String normalized = filePath.replaceAll('\\', '/');
-
-    final List<String> parts = normalized.split('/');
-
-    if (parts.isEmpty) {
-      return 'file';
-    }
-
-    final String name = parts.last;
-
-    if (name.isEmpty) {
-      return 'file';
-    }
-
-    return name;
-  }
-
-  String _materialMimeType(String fileName) {
-    final String lower = fileName.toLowerCase();
-
-    if (lower.endsWith('.pdf')) {
-      return 'application/pdf';
-    }
-
-    if (lower.endsWith('.txt')) {
-      return 'text/plain';
-    }
-
-    if (lower.endsWith('.zip')) {
-      return 'application/zip';
-    }
-
-    if (lower.endsWith('.docx')) {
-      return 'application/vnd.openxmlformats-officedocument.wordprocessingml.document';
-    }
-
-    if (lower.endsWith('.pptx')) {
-      return 'application/vnd.openxmlformats-officedocument.presentationml.presentation';
-    }
-
-    throw Exception('Tipo di file non supportato.');
   }
 
   int _requireCurrentUserId() {
@@ -4621,4 +4582,13 @@ class ApiService {
     );
     return _decodeMapResponse(response, 'Errore gestione richiesta materiale');
   }
+}
+
+/// Il server ha rifiutato il token (401/403): la sessione è scaduta.
+/// Serve per distinguerla da un errore di rete, che non deve disconnettere.
+class ApiUnauthorizedException implements Exception {
+  const ApiUnauthorizedException();
+
+  @override
+  String toString() => 'La sessione è scaduta. Accedi di nuovo.';
 }

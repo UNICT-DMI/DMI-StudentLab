@@ -106,6 +106,10 @@ class CalendarApiService {
   Future<void> unfollow(int id) async =>
       _decode(await http.delete(uri('/calendar/events/$id/follow'), headers: _auth), 'Operazione non riuscita.');
 
+  /// Appelli delle materie del mio percorso ancora da sostenere.
+  Future<List<Map<String, dynamic>>> myExams() async =>
+      _list(_decode(await http.get(uri('/calendar/my-exams'), headers: _auth), 'Appelli non disponibili.'));
+
   Future<List<Map<String, dynamic>>> followed() async =>
       _list(_decode(await http.get(uri('/calendar/followed'), headers: _auth), 'Eventi seguiti non disponibili.'));
 

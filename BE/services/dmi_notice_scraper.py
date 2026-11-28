@@ -24,6 +24,42 @@ URLS = {
     "l13_docente": "https://www.dsbga.unict.it/corsi/l-13/avvisi-docente",
 }
 
+
+# Fonti lette dall'API (Admin → Istituzione → Fonti degli avvisi).
+# Chiave: «ateneo» oppure «<corso senza trattino>_<corso|docente>», es. «l31_corso».
+SOURCE_META: dict[str, dict] = {}
+
+
+def source_key(kind: str, course: str | None) -> str:
+    if kind == "ateneo":
+        return "ateneo"
+    return f"{(course or '').lower().replace('-', '')}_{kind}"
+
+
+def register_sources(items: list[dict]) -> dict[str, str]:
+    """Registra le fonti ricevute da /institutional-notices/sources. Restituisce {chiave: url}."""
+    urls: dict[str, str] = {}
+    for item in items:
+        kind = str(item.get("kind") or "")
+        url = str(item.get("listing_url") or "").strip()
+        course = (item.get("course") or None)
+        parts = urlparse(url)
+        if parts.scheme != "https" or not parts.hostname or kind not in {"ateneo", "corso", "docente"}:
+            continue
+        if kind == "ateneo" and parts.hostname != "www.unict.it":
+            continue  # per ora solo le news di UniCT
+        if kind != "ateneo" and not course:
+            continue
+        key = source_key(kind, course)
+        SOURCE_META[key] = {
+            "host": parts.hostname.lower(),
+            "kind": kind,
+            "department": item.get("department") or None,
+            "course": course,
+        }
+        urls[key] = url
+    return urls
+
 OUTPUT_FILE = Path("avvisi_dmi.json")
 
 HEADERS = {
@@ -143,6 +179,16 @@ def is_notice_url(url: str, source: str) -> bool:
     parts = urlparse(url)
     path = parts.path.lower()
     host = parts.hostname
+    meta = SOURCE_META.get(source)
+    if meta is not None and source != "ateneo":
+        if host != meta["host"]:
+            return False
+        path = path.removeprefix("/it")
+        course_code = str(meta["course"]).lower()
+        if meta["kind"] == "docente" and re.fullmatch(r'/avvisi-docente/[^/]+/?', path):
+            values = parse_qs(parts.query).get('cdl', [])
+            return len(values) == 1 and values[0].strip().lower() == course_code
+        return bool(re.match(r'^/corsi/[a-z]{1,4}-\d{1,3}/avvisi(?:-docente)?/[^/]+', path))
     if source == "ateneo":
         return host == "www.unict.it" and bool(re.match(r"^/it/[^/]+/news/[^/]+", path))
     course, kind = source.split("_", 1)
@@ -467,8 +513,10 @@ def scrape_source(
                 "istituzione": (
                     "Università degli Studi di Catania"
                 ),
-                "dipartimento": ("DSBGA" if course == "l13" else "DMI") if source != "ateneo" else None,
-                "corso": (f"LM-{course[2:]}" if course.startswith("lm")
+                "dipartimento": (SOURCE_META[source]["department"] if source in SOURCE_META
+                                 else ("DSBGA" if course == "l13" else "DMI")) if source != "ateneo" else None,
+                "corso": SOURCE_META[source]["course"] if source in SOURCE_META and source != "ateneo" else
+                         (f"LM-{course[2:]}" if course.startswith("lm")
                           else course.upper().replace("L", "L-", 1))
                          if source != "ateneo" else None,
                 "data": item["data"] or detail.get("data"),

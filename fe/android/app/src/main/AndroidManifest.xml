@@ -1,4 +1,15 @@
-<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <!-- Serve per parlare con il server di StudentLab (in debug lo aggiunge Flutter, in release no). -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Foto, video e archivio non servono: i file si scelgono con il selettore di sistema. -->
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" tools:node="remove" />
+    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" tools:node="remove" />
+    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" tools:node="remove" />
+    <uses-permission android:name="android.permission.READ_MEDIA_VISUAL_USER_SELECTED" tools:node="remove" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" tools:node="remove" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" tools:node="remove" />
+
     <application
         android:label="StudentLab"
         android:name="${applicationName}"
@@ -6,7 +17,7 @@
         <activity
             android:name=".MainActivity"
             android:exported="true"
-            android:launchMode="singleTop"
+            android:launchMode="singleTask"
             android:taskAffinity=""
             android:theme="@style/LaunchTheme"
             android:configChanges="orientation|keyboardHidden|keyboard|screenSize|smallestScreenSize|locale|layoutDirection|fontScale|screenLayout|density|uiMode"
@@ -22,6 +33,27 @@
               />
             <!-- L'ingresso nel launcher è negli activity-alias qui sotto
                  (uno per tema): così l'icona può seguire il tema scelto. -->
+            <!-- Condividi → StudentLab (v44): file da altre app.
+                 MainActivity copia ogni file nella cache privata e lo passa a Flutter. -->
+            <intent-filter>
+                <action android:name="android.intent.action.SEND"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="*/*"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND_MULTIPLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="*/*"/>
+            </intent-filter>
+            <!-- Il sito apre l'app con studentlab://apri (se è installata). Solo apertura: nessun dato passa nel link. -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="studentlab" android:host="apri"/>
+            </intent-filter>
+            <!-- Flutter non deve leggere il link come una pagina: l'app si apre e basta. -->
+            <meta-data android:name="flutter_deeplinking_enabled" android:value="false"/>
         </activity>
         <!-- Icona nella home del telefono: un alias per tema, attivo uno alla volta.
              Li gestisce MainActivity (canale "studentlab/app_icon"). Notte è quello predefinito. -->
@@ -42,7 +74,7 @@
             android:targetActivity=".MainActivity"
             android:exported="true"
             android:enabled="false"
-            android:icon="@mipmap/launcher_icon_ardesia"
+            android:icon="@mipmap/launcher_icon"
             android:label="StudentLab">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>
@@ -54,7 +86,7 @@
             android:targetActivity=".MainActivity"
             android:exported="true"
             android:enabled="false"
-            android:icon="@mipmap/launcher_icon_terra"
+            android:icon="@mipmap/launcher_icon"
             android:label="StudentLab">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>
@@ -66,7 +98,7 @@
             android:targetActivity=".MainActivity"
             android:exported="true"
             android:enabled="false"
-            android:icon="@mipmap/launcher_icon_bosco"
+            android:icon="@mipmap/launcher_icon"
             android:label="StudentLab">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>
@@ -78,7 +110,7 @@
             android:targetActivity=".MainActivity"
             android:exported="true"
             android:enabled="false"
-            android:icon="@mipmap/launcher_icon_pietra"
+            android:icon="@mipmap/launcher_icon"
             android:label="StudentLab">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>
@@ -90,7 +122,7 @@
             android:targetActivity=".MainActivity"
             android:exported="true"
             android:enabled="false"
-            android:icon="@mipmap/launcher_icon_fico"
+            android:icon="@mipmap/launcher_icon"
             android:label="StudentLab">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>
@@ -102,7 +134,7 @@
             android:targetActivity=".MainActivity"
             android:exported="true"
             android:enabled="false"
-            android:icon="@mipmap/launcher_icon_torbiera"
+            android:icon="@mipmap/launcher_icon"
             android:label="StudentLab">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>
@@ -114,7 +146,7 @@
             android:targetActivity=".MainActivity"
             android:exported="true"
             android:enabled="false"
-            android:icon="@mipmap/launcher_icon_focus"
+            android:icon="@mipmap/launcher_icon"
             android:label="StudentLab">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>
@@ -126,7 +158,7 @@
             android:targetActivity=".MainActivity"
             android:exported="true"
             android:enabled="false"
-            android:icon="@mipmap/launcher_icon_argilla"
+            android:icon="@mipmap/launcher_icon"
             android:label="StudentLab">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>
@@ -138,7 +170,7 @@
             android:targetActivity=".MainActivity"
             android:exported="true"
             android:enabled="false"
-            android:icon="@mipmap/launcher_icon_kiwi"
+            android:icon="@mipmap/launcher_icon"
             android:label="StudentLab">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>
@@ -150,7 +182,7 @@
             android:targetActivity=".MainActivity"
             android:exported="true"
             android:enabled="false"
-            android:icon="@mipmap/launcher_icon_pesca"
+            android:icon="@mipmap/launcher_icon"
             android:label="StudentLab">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>
@@ -162,7 +194,7 @@
             android:targetActivity=".MainActivity"
             android:exported="true"
             android:enabled="false"
-            android:icon="@mipmap/launcher_icon_antartide"
+            android:icon="@mipmap/launcher_icon"
             android:label="StudentLab">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>
@@ -174,7 +206,7 @@
             android:targetActivity=".MainActivity"
             android:exported="true"
             android:enabled="false"
-            android:icon="@mipmap/launcher_icon_cocco"
+            android:icon="@mipmap/launcher_icon"
             android:label="StudentLab">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>
@@ -186,7 +218,43 @@
             android:targetActivity=".MainActivity"
             android:exported="true"
             android:enabled="false"
-            android:icon="@mipmap/launcher_icon_laguna"
+            android:icon="@mipmap/launcher_icon"
+            android:label="StudentLab">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".LauncherSet_rosso"
+            android:targetActivity=".MainActivity"
+            android:exported="true"
+            android:enabled="false"
+            android:icon="@mipmap/launcher_icon_set_rosso"
+            android:label="StudentLab">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".LauncherSet_blu"
+            android:targetActivity=".MainActivity"
+            android:exported="true"
+            android:enabled="false"
+            android:icon="@mipmap/launcher_icon_set_blu"
+            android:label="StudentLab">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".LauncherSet_verde"
+            android:targetActivity=".MainActivity"
+            android:exported="true"
+            android:enabled="false"
+            android:icon="@mipmap/launcher_icon_set_verde"
             android:label="StudentLab">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>

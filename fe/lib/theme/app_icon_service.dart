@@ -4,7 +4,7 @@ import 'package:flutter/widgets.dart';
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 
 import 'app_icon_web_stub.dart' if (dart.library.js_interop) 'app_icon_web.dart';
-import 'app_palette.dart';
+import 'look_controller.dart';
 import 'theme_controller.dart';
 
 /// Stato dell'icona sul telefono (sezione "Icona sul telefono").
@@ -39,7 +39,12 @@ class StudentLabAppIcon extends ChangeNotifier with WidgetsBindingObserver {
   String get applied => _applied;
 
   /// Icona che si vuole (tema attivo se l'opzione è accesa, altrimenti Notte).
-  String get wanted => _enabled ? StudentLabThemeController.instance.theme.id : 'notte';
+  String get wanted {
+    if (!_enabled) return 'notte';
+    final String id = StudentLabLook.instance.iconId;
+    // Il tema Oro usa il logo oro su blu notte: è lo stesso disegno del Set Blu.
+    return id == 'oro' ? 'set_blu' : id;
+  }
 
   AppIconState get state {
     if (!_enabled && _applied == 'notte') return AppIconState.off;
@@ -66,6 +71,7 @@ class StudentLabAppIcon extends ChangeNotifier with WidgetsBindingObserver {
       _applyWeb();
     }
     StudentLabThemeController.instance.addListener(_onThemeChanged);
+    StudentLabLook.instance.addListener(_onThemeChanged);
     WidgetsBinding.instance.addObserver(this);
     notifyListeners();
   }
@@ -92,9 +98,7 @@ class StudentLabAppIcon extends ChangeNotifier with WidgetsBindingObserver {
   void _applyWeb() {
     if (!kIsWeb) return;
     final String id = wanted;
-    final String url = id == 'notte'
-        ? 'favicon.png'
-        : 'assets/assets/mascot/themes/${id}_favicon.webp';
+    final String url = id == 'notte' ? 'favicon.png' : 'assets/${StudentLabLook.logoPreview(id)}';
     try {
       setBrowserFavicon(url);
       _applied = id;
@@ -136,9 +140,7 @@ class StudentLabAppIcon extends ChangeNotifier with WidgetsBindingObserver {
   }
 
   /// Anteprima dell'icona di un tema (le stesse immagini del logo nell'app).
-  static String previewAsset(String themeId) => themeId == 'notte'
-      ? 'assets/icons/favicon.png'
-      : 'assets/mascot/themes/${themeId}_favicon.webp';
+  static String previewAsset(String themeId) => StudentLabLook.logoPreview(themeId);
 
-  static String labelOf(String themeId) => StudentLabTheme.fromId(themeId).label;
+  static String labelOf(String themeId) => StudentLabLook.labelOf(themeId);
 }

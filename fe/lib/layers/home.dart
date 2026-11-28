@@ -1,12 +1,13 @@
 import 'dart\:async';
 
 import 'package:flutter/material.dart';
-import '../theme/studentlab_brand.dart';
-import '../widgets/studentlab_ui/theme_picker.dart';
 
 import 'package:flutter/rendering.dart';
 
 import 'package:fe/layers/homeLayer.dart';
+
+import 'package:fe/material/StudentMaterialPage.dart';
+import 'package:fe/material/share_intake.dart';
 
 import 'package:fe/theme/nightTheme.dart';
 
@@ -28,7 +29,6 @@ import 'package:fe/social/auth/login_page.dart';
 
 import 'package:fe/social/auth/registration_intro_page.dart';
 
-import 'package:fe/social/widgets/studentlab_guest_account_button.dart';
 
 import 'package:fe/social/message/message_page.dart';
 
@@ -36,11 +36,11 @@ import 'package:fe/social/notifications/notifications_page.dart';
 
 import 'package:fe/social/admin/admin_panel_page.dart';
 
-import 'package:fe/social/teacher/teachear_area_page.dart';
+import 'package:fe/social/teacher/teacher_area_page.dart';
 
-import 'package:fe/social/widgets/studentlab_user_avatar.dart';
 
 import 'package:fe/widgets/studentlab_ui/studentlab_nav.dart';
+import 'package:fe/widgets/studentlab_ui/account_menu.dart';
 
 import 'package:fe/social/widgets/social_user_profile_page.dart';
 
@@ -86,6 +86,9 @@ class _HomePageState extends State<HomePage> with WidgetsBindingObserver {
 
   bool _navbarVisible = true;
 
+  // v45: utente dell'ultimo aggiornamento, per accorgersi del cambio account.
+  int? _lastAuthUserId;
+
   @override
 
   void initState() {
@@ -95,6 +98,9 @@ super.initState();
     WidgetsBinding.instance.addObserver(this);
 
     _authSession.addListener(_onAuthChanged);
+
+    ShareIntake.instance.addListener(_onShareIntake);
+    unawaited(ShareIntake.instance.start());
 
     _restoreSession();
 
@@ -109,6 +115,7 @@ super.initState();
     _verifiedBannerTimer?.cancel();
 
     _authSession.removeListener(_onAuthChanged);
+    ShareIntake.instance.removeListener(_onShareIntake);
 
 super.dispose();
 
@@ -124,6 +131,45 @@ super.dispose();
 
     }
 
+  }
+
+
+  // Condividi → StudentLab (v44): file arrivati da altre app.
+  bool _openingShared = false;
+
+  Future<void> _onShareIntake() async {
+    if (!mounted || _openingShared || !ShareIntake.instance.hasPending) {
+      return;
+    }
+    _openingShared = true;
+    try {
+      // Si aspetta la sessione (al massimo 6 secondi), così il file va
+      // nelle dispense dell'account giusto.
+      final DateTime deadline = DateTime.now().add(const Duration(seconds: 6));
+      while (mounted && _restoringSession && DateTime.now().isBefore(deadline)) {
+        await Future<void>.delayed(const Duration(milliseconds: 300));
+      }
+      if (!mounted) {
+        return;
+      }
+      if (ShareIntake.instance.takeTextRejected()) {
+        ScaffoldMessenger.maybeOf(context)?.showSnackBar(
+          const SnackBar(content: Text('StudentLab accetta file condivisi, non testi o link.')),
+        );
+      }
+      final List<SharedIncomingFile> files = ShareIntake.instance.takeFiles();
+      if (files.isEmpty) {
+        return;
+      }
+      await Navigator.of(context).push<void>(
+        MaterialPageRoute<void>(builder: (_) => StudentMaterialPage(sharedFiles: files)),
+      );
+    } finally {
+      _openingShared = false;
+      if (mounted && ShareIntake.instance.hasPending) {
+        unawaited(_onShareIntake());
+      }
+    }
   }
 
   void _onAuthChanged() {
@@ -151,6 +197,18 @@ super.dispose();
 
       return;
 
+    }
+
+    // Cambio account: via subito permessi e notifiche dell'account di prima.
+    final int? authUserId = _authSession.currentUserId;
+    if (authUserId != _lastAuthUserId) {
+      _lastAuthUserId = authUserId;
+      setState(() {
+        _adminAccess = false;
+        _teacherAccess = false;
+        _unreadNotificationCount = 0;
+        StudentLabNavCounters.instance.notifications = 0;
+      });
     }
 
     _pendingToResume = null;
@@ -955,7 +1013,7 @@ super.dispose();
                   ),
                 ],
               ] else ...[
-                StudentLabGuestAccountButton(onPressed: _showGuestMenu, compact: compactAccount),
+                SlGuestAccountButton(onPressed: _showGuestMenu, compact: compactAccount),
               ],
             ],
           ),
@@ -1036,294 +1094,20 @@ super.dispose();
   }
 
   void _showGuestMenu() {
-
-    showModalBottomSheet<void>(
-
-      context: context,
-
-      backgroundColor: AppColors.eleganceDeepNavy,
-
-      shape: const RoundedRectangleBorder(
-
-        borderRadius: BorderRadius.vertical(top: Radius.circular(20)),
-
-      ),
-
-      builder: (BuildContext sheetContext) {
-
-        return SafeArea(
-
-          child: Column(
-
-            mainAxisSize: MainAxisSize.min,
-
-            children: [
-
-              const SizedBox(height: 8),
-
-              Padding(
-
-                padding: const EdgeInsets.fromLTRB(18, 12, 18, 14),
-
-                child: Row(
-
-                  children: [
-
-                    ClipRRect(
-
-                      borderRadius: BorderRadius.circular(24),
-
-                      child: Image.asset(
-
-                        StudentLabBrand.guestAvatar,
-
-                        width: 48,
-
-                        height: 48,
-
-                        fit: BoxFit.cover,
-
-                        errorBuilder:
-
-                            (
-
-                              BuildContext context,
-
-                              Object error,
-
-                              StackTrace? stackTrace,
-
-                            ) {
-
-                              return CircleAvatar(
-
-                                radius: 24,
-
-                                backgroundColor: AppColors.studentBlue,
-
-                                child: Icon(
-
-                                  Icons.person_outline_rounded,
-
-                                  color: AppColors.pureWhite,
-
-                                  size: 24,
-
-                                ),
-
-                              );
-
-                            },
-
-                      ),
-
-                    ),
-
-                    const SizedBox(width: 12),
-
-                    Expanded(
-
-                      child: Column(
-
-                        crossAxisAlignment: CrossAxisAlignment.start,
-
-                        children: [
-
-                          Text(
-
-                            'Guest',
-
-                            style: TextStyle(
-
-                              color: AppColors.pureWhite,
-
-                              fontSize: 16,
-
-                              fontWeight: FontWeight.w600,
-
-                            ),
-
-                          ),
-
-                          const SizedBox(height: 3),
-
-                          Text(
-
-                            'Profilo temporaneo StudentLab',
-
-                            style: TextStyle(
-
-                              color: AppColors.pureWhite.withValues(
-
-                                alpha: 0.45,
-
-                              ),
-
-                              fontSize: 11,
-
-                            ),
-
-                          ),
-
-                        ],
-
-                      ),
-
-                    ),
-
-                  ],
-
-                ),
-
-              ),
-
-              Divider(
-
-                height: 1,
-
-                color: AppColors.pureWhite.withValues(alpha: 0.08),
-
-              ),
-
-              ListTile(
-
-                leading: Icon(
-
-                  Icons.login_rounded,
-
-                  color: AppColors.skyBlue,
-
-                ),
-
-                title: Text(
-
-                  'Accedi',
-
-                  style: TextStyle(
-
-                    color: AppColors.pureWhite,
-
-                    fontWeight: FontWeight.w500,
-
-                  ),
-
-                ),
-
-                subtitle: Text(
-
-                  'Accedi al tuo account StudentLab',
-
-                  style: TextStyle(
-
-                    color: AppColors.pureWhite.withValues(alpha: 0.42),
-
-                    fontSize: 10,
-
-                  ),
-
-                ),
-
-                trailing: Icon(
-
-                  Icons.arrow_forward_ios_rounded,
-
-                  color: AppColors.white30,
-
-                  size: 14,
-
-                ),
-
-                onTap: () async {
-
-                  Navigator.pop(sheetContext);
-
-                  await _openGuestLogin();
-
-                },
-
-              ),
-
-              ListTile(
-
-                leading: Icon(
-
-                  Icons.person_add_alt_1_rounded,
-
-                  color: AppColors.materialSky,
-
-                ),
-
-                title: Text(
-
-                  'Registrati',
-
-                  style: TextStyle(
-
-                    color: AppColors.pureWhite,
-
-                    fontWeight: FontWeight.w500,
-
-                  ),
-
-                ),
-
-                subtitle: Text(
-
-                  'Crea il tuo profilo StudentLab',
-
-                  style: TextStyle(
-
-                    color: AppColors.pureWhite.withValues(alpha: 0.42),
-
-                    fontSize: 10,
-
-                  ),
-
-                ),
-
-                trailing: Icon(
-
-                  Icons.arrow_forward_ios_rounded,
-
-                  color: AppColors.white30,
-
-                  size: 14,
-
-                ),
-
-                onTap: () async {
-
-                  Navigator.pop(sheetContext);
-
-                  await _openGuestRegistration();
-
-                },
-
-              ),
-
-              _HomeUserMenuTile(
-                icon: Icons.palette_outlined,
-                label: 'Tema dell’app',
-                subtitle: 'Colori, mascotte e logo',
-                onTap: () {
-                  Navigator.pop(sheetContext);
-                  if (!mounted) return;
-                  showStudentLabThemeSheet(context);
-                },
-              ),
-              const SizedBox(height: 6),
-
-            ],
-
-          ),
-
-        );
-
-      },
-
-    );
-
+    showStudentLabAccountMenu(context, user: null, actions: _accountMenuActions);
   }
+
+  /// v40: azioni del menu account condiviso (stesse voci in tutte le pagine).
+  StudentLabAccountMenuActions get _accountMenuActions => StudentLabAccountMenuActions(
+        onLogin: _openGuestLogin,
+        onRegister: _openGuestRegistration,
+        onProfile: _openProfile,
+        onColleagues: _openUsersDirectory,
+        onGroups: _openGroupsDirectory,
+        onTeacherArea: _openTeacherArea,
+        onAdminPanel: _openAdminPanel,
+        onLogout: _logout,
+      );
 
   Future<void> _openMessages() async {
 
@@ -1612,498 +1396,21 @@ super.dispose();
 
   }
 
-  Future<void> _confirmLogout() async {
-
-    final bool? confirmed = await showDialog<bool>(
-
-      context: context,
-
-      builder: (BuildContext dialogContext) {
-
-        return AlertDialog(
-
-          backgroundColor: AppColors.eleganceDeepNavy,
-
-          title: Text(
-
-            'Disconnetti account',
-
-            style: TextStyle(color: AppColors.pureWhite),
-
-          ),
-
-          content: Text(
-
-            'Vuoi davvero uscire dal tuo account StudentLab? '
-
-            'I file scaricati offline non verranno eliminati.',
-
-            style: TextStyle(
-
-              color: AppColors.pureWhite.withOpacity(0.65),
-
-              height: 1.4,
-
-            ),
-
-          ),
-
-          actions: [
-
-            TextButton(
-
-              onPressed: () {
-
-                Navigator.pop(dialogContext, false);
-
-              },
-
-              child: const Text('Annulla'),
-
-            ),
-
-            TextButton(
-
-              onPressed: () {
-
-                Navigator.pop(dialogContext, true);
-
-              },
-
-              child: Text(
-
-                'Esci',
-
-                style: TextStyle(color: AppColors.redAccent),
-
-              ),
-
-            ),
-
-          ],
-
-        );
-
-      },
-
-    );
-
-    if (confirmed != true) {
-
-      return;
-
-    }
-
-    await _logout();
-
-  }
-
   void _showUserMenu() {
-
     final SocialUser? user = _currentUser;
-
     if (user == null) {
-
       _showGuestMenu();
-
       return;
-
     }
-
     final String role = user.role.trim().toLowerCase();
-
-    final bool showTeacherArea =
-
-        _teacherAccess || user.type == SocialUserType.teacher;
-
-    final bool showAdminPanel =
-
-        _adminAccess ||
-
-        role == 'admin' ||
-
-        role == 'creator' ||
-
-        role == 'devsyst';
-
-    showModalBottomSheet<void>(
-
-      context: context,
-
-      isScrollControlled: true,
-
-      backgroundColor: AppColors.eleganceDeepNavy,
-
-      shape: const RoundedRectangleBorder(
-
-        borderRadius: BorderRadius.vertical(top: Radius.circular(20)),
-
-      ),
-
-      builder: (BuildContext sheetContext) {
-
-        final double maxHeight = MediaQuery.sizeOf(sheetContext).height * 0.86;
-
-        return SafeArea(
-
-          child: ConstrainedBox(
-
-            constraints: BoxConstraints(maxHeight: maxHeight),
-
-            child: SingleChildScrollView(
-
-              physics: const ClampingScrollPhysics(),
-
-              child: Column(
-
-                mainAxisSize: MainAxisSize.min,
-
-                children: [
-
-                  const SizedBox(height: 8),
-
-                  Padding(
-
-                    padding: const EdgeInsets.fromLTRB(18, 12, 18, 14),
-
-                    child: Row(
-
-                      children: [
-
-                        StudentLabUserAvatar(type: user.type, radius: 24),
-
-                        const SizedBox(width: 12),
-
-                        Expanded(
-
-                          child: Column(
-
-                            crossAxisAlignment: CrossAxisAlignment.start,
-
-                            children: [
-
-                              Text(
-
-                                user.name,
-
-                                maxLines: 1,
-
-                                overflow: TextOverflow.ellipsis,
-
-                                style: TextStyle(
-
-                                  color: AppColors.pureWhite,
-
-                                  fontSize: 16,
-
-                                  fontWeight: FontWeight.w600,
-
-                                ),
-
-                              ),
-
-                              const SizedBox(height: 3),
-
-                              Text(
-
-                                user.email,
-
-                                maxLines: 1,
-
-                                overflow: TextOverflow.ellipsis,
-
-                                style: TextStyle(
-
-                                  color: AppColors.pureWhite.withValues(
-
-                                    alpha: 0.45,
-
-                                  ),
-
-                                  fontSize: 11,
-
-                                ),
-
-                              ),
-
-                            ],
-
-                          ),
-
-                        ),
-
-                      ],
-
-                    ),
-
-                  ),
-
-                  Divider(
-
-                    height: 1,
-
-                    color: AppColors.pureWhite.withValues(alpha: 0.08),
-
-                  ),
-
-                  _HomeUserMenuTile(
-
-                    icon: Icons.person_outline_rounded,
-
-                    label: 'Profilo',
-
-                    subtitle: 'Visualizza il tuo profilo StudentLab',
-
-                    onTap: () {
-
-                      Navigator.pop(sheetContext);
-
-                      _openProfile();
-
-                    },
-
-                  ),
-
-                  _HomeUserMenuTile(
-
-                    icon: Icons.palette_outlined,
-
-                    label: 'Tema dell’app',
-
-                    subtitle: 'Colori, mascotte e logo',
-
-                    onTap: () {
-
-                      Navigator.pop(sheetContext);
-
-                      showStudentLabThemeSheet(context);
-
-                    },
-
-                  ),
-
-                  _HomeUserMenuTile(
-
-                    icon: Icons.people_outline_rounded,
-
-                    label: 'Colleghi',
-
-                    subtitle: 'Studenti e insegnanti StudentLab',
-
-                    onTap: () {
-
-                      Navigator.pop(sheetContext);
-
-                      _openUsersDirectory();
-
-                    },
-
-                  ),
-
-                  if (role == 'creator') _HomeUserMenuTile(
-
-                    icon: Icons.groups_2_outlined,
-
-                    label: 'Gruppi',
-
-                    subtitle: 'I tuoi gruppi e quelli pubblici',
-
-                    onTap: () {
-
-                      Navigator.pop(sheetContext);
-
-                      _openGroupsDirectory();
-
-                    },
-
-                  ),
-
-                  if (showTeacherArea)
-
-                    _HomeUserMenuTile(
-
-                      icon: Icons.cast_for_education_outlined,
-
-                      iconColor: AppColors.greenAccent,
-
-                      label: 'Area docente',
-
-                      subtitle: 'Materiali e strumenti docente',
-
-                      onTap: () {
-
-                        Navigator.pop(sheetContext);
-
-                        _openTeacherArea();
-
-                      },
-
-                    ),
-
-                  if (showAdminPanel)
-
-                    _HomeUserMenuTile(
-
-                      icon: Icons.admin_panel_settings_outlined,
-
-                      iconColor: AppColors.greenAccent,
-
-                      label: 'Admin Panel',
-
-                      subtitle: 'Gestione e strumenti amministrativi',
-
-                      onTap: () {
-
-                        Navigator.pop(sheetContext);
-
-                        _openAdminPanel();
-
-                      },
-
-                    ),
-
-                  Divider(
-
-                    height: 1,
-
-                    color: AppColors.pureWhite.withValues(alpha: 0.08),
-
-                  ),
-
-                  _HomeUserMenuTile(
-
-                    icon: Icons.logout_rounded,
-
-                    label: 'Esci',
-
-                    danger: true,
-
-                    showArrow: false,
-
-                    onTap: () async {
-
-                      Navigator.pop(sheetContext);
-
-                      await _confirmLogout();
-
-                    },
-
-                  ),
-
-                  const SizedBox(height: 6),
-
-                ],
-
-              ),
-
-            ),
-
-          ),
-
-        );
-
-      },
-
+    showStudentLabAccountMenu(
+      context,
+      user: user,
+      actions: _accountMenuActions,
+      showTeacherArea: _teacherAccess || user.type == SocialUserType.teacher,
+      showAdminPanel: _adminAccess || role == 'admin' || role == 'creator' || role == 'devsyst',
     );
-
   }
 
 }
 
-class _HomeUserMenuTile extends StatelessWidget {
-
-  final IconData icon;
-
-  final String label;
-
-  final String? subtitle;
-
-  final VoidCallback onTap;
-
-  final bool danger;
-
-  final bool showArrow;
-
-  final Color? iconColor;
-
-  const _HomeUserMenuTile({
-
-    required this.icon,
-
-    required this.label,
-
-    required this.onTap,
-
-this.subtitle,
-
-this.danger = false,
-
-this.showArrow = true,
-
-this.iconColor,
-
-  });
-
-  @override
-
-  Widget build(BuildContext context) {
-
-    final Color textColor = danger ? AppColors.redAccent : AppColors.pureWhite;
-
-    return ListTile(
-
-      leading: Icon(
-
-        icon,
-
-        color: danger ? AppColors.redAccent : iconColor ?? AppColors.skyBlue,
-
-      ),
-
-      title: Text(
-
-        label,
-
-        style: TextStyle(color: textColor, fontWeight: FontWeight.w500),
-
-      ),
-
-      subtitle: subtitle == null
-
-          ? null
-
-          : Text(
-
-              subtitle!,
-
-              style: TextStyle(
-
-                color: AppColors.pureWhite.withValues(alpha: 0.42),
-
-                fontSize: 10,
-
-              ),
-
-            ),
-
-      trailing: showArrow
-
-          ? Icon(
-
-              Icons.arrow_forward_ios_rounded,
-
-              color: AppColors.white30,
-
-              size: 14,
-
-            )
-
-          : null,
-
-      onTap: onTap,
-
-    );
-
-  }
-
-}

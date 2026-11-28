@@ -604,3 +604,42 @@ def send_reminders(request: Request):
     finally:
         db.close()
     return {'sent': sent}
+
+
+# ---------------------------------------------------------------- appelli per carriera
+@router.get('/my-exams')
+def my_exams(days: int = Query(default=365, ge=1, le=500),
+             viewer: User = Depends(get_current_user), db: Session = Depends(get_db)):
+    """Appelli delle materie che lo studente studia e non ha ancora superato.
+
+    «Superata» = voto inserito e non rifiutato dalla verifica. Le materie
+    vengono da «Le mie materie» del profilo (user_subjects).
+    """
+    from models.subject import UserSubject
+
+    rows = db.query(UserSubject.subject_id, UserSubject.grade, UserSubject.grade_status) \
+        .filter(UserSubject.user_id == viewer.id).all()
+    todo = {row.subject_id for row in rows
+            if row.grade is None or (row.grade_status or '').strip().lower() == 'rejected'}
+    if not todo:
+        return []
+    start = datetime.combine(date.today(), datetime.min.time())
+    end = datetime.combine(date.today() + timedelta(days=days), datetime.max.time())
+    events = (db.query(CalendarEvent)
+              .filter(CalendarEvent.subject_id.in_(todo),
+                      CalendarEvent.kind.in_(('exam', 'extraordinary')),
+                      CalendarEvent.status != 'cancelled',
+                      CalendarEvent.starts_at >= start,
+                      CalendarEvent.starts_at <= end)
+              .order_by(CalendarEvent.starts_at).limit(300).all())
+    if not events:
+        return []
+    follows = {f.event_id: f for f in db.query(CalendarFollow).filter(
+        CalendarFollow.user_id == viewer.id, CalendarFollow.event_id.in_([e.id for e in events])).all()}
+    subjects = {s.id: s for s in db.query(Subject).filter(Subject.id.in_({e.subject_id for e in events})).all()}
+    result = []
+    for event in events:
+        item = _serialize(db, event, viewer, follows.get(event.id), subjects)
+        item['for_me'] = True
+        result.append(item)
+    return result

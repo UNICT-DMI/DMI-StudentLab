@@ -8,6 +8,7 @@ import '../../services/auth_session.dart';
 import '../social_models.dart';
 
 import 'manage_profile_subjects_page.dart';
+import '../teacher/teacher_promotion_page.dart';
 
 import '../../widgets/studentlab_ui/theme_picker.dart';
 
@@ -1280,6 +1281,24 @@ class _EditSocialProfilePageState extends State<EditSocialProfilePage> {
                         if (mounted) setState(() => _error = _cleanErrorMessage(error));
                       }
                     }, child: const Text('Richiedi')),
+            ),
+            Divider(color: AppColors.pureWhite.withOpacity(0.06)),
+            ListTile(
+              contentPadding: EdgeInsets.zero,
+              leading: Icon(Icons.cast_for_education_outlined, color: AppColors.teacherIndigo),
+              title: Text('Diventa docente', style: TextStyle(color: AppColors.pureWhite)),
+              subtitle: Text(
+                _user.teacherVerificationStatus == TeacherVerificationStatus.pending
+                    ? 'Richiesta in verifica: attendi la decisione.'
+                    : 'Insegni una materia? Chiedi di diventare docente e avere l’Area docente.',
+                style: TextStyle(color: AppColors.white70),
+              ),
+              trailing: Icon(Icons.chevron_right_rounded, color: AppColors.white54),
+              onTap: _saving
+                  ? null
+                  : () => Navigator.of(context).push(
+                        MaterialPageRoute<void>(builder: (_) => const TeacherPromotionPage()),
+                      ),
             ),
           ],
         ],

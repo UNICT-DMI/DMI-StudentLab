@@ -288,7 +288,7 @@ class SlBrandMark extends StatelessWidget {
                   child: Image.asset(
                     StudentLabBrand.logo,
                     fit: BoxFit.cover,
-                    errorBuilder: (_, __, ___) => Icon(Icons.school_rounded, color: p.skyBlue, size: 22),
+                    errorBuilder: (_, _, _) => Icon(Icons.school_rounded, color: p.skyBlue, size: 22),
                   ),
                 ),
               ),

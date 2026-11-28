@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 
 import 'package:fe/theme/app_icon_service.dart';
 import 'package:fe/theme/app_palette.dart';
+import 'package:fe/theme/look_controller.dart';
 import 'package:fe/theme/theme_controller.dart';
 
 import 'studentlab_ui.dart';
@@ -20,12 +21,12 @@ class StudentLabAppIconSection extends StatelessWidget {
     final icon = StudentLabAppIcon.instance;
     if (!icon.isSupported) return const SizedBox.shrink();
     return ListenableBuilder(
-      listenable: Listenable.merge([icon, StudentLabThemeController.instance]),
+      listenable: Listenable.merge([icon, StudentLabThemeController.instance, StudentLabLook.instance]),
       builder: (context, _) {
         final p = context.palette;
         final AppIconState state = icon.state;
-        final String themeId = StudentLabThemeController.instance.theme.id;
-        final String themeLabel = StudentLabThemeController.instance.theme.label;
+        final String themeId = StudentLabLook.instance.iconId;
+        final String themeLabel = StudentLabLook.labelOf(themeId);
         return Material(
           color: p.eleganceMidnight,
           shape: RoundedRectangleBorder(
@@ -42,7 +43,7 @@ class StudentLabAppIconSection extends StatelessWidget {
                   child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                     Text(kIsWeb ? 'Icona della scheda' : 'Icona sul telefono',
                         style: TextStyle(color: p.pureWhite, fontSize: 16, fontWeight: FontWeight.w700)),
-                    Text(kIsWeb ? 'Usa l’icona del tema nella scheda del browser' : 'Usa l’icona del tema nella schermata home',
+                    Text(kIsWeb ? 'Usa l’icona scelta nella scheda del browser' : 'Usa l’icona scelta nella schermata home',
                         style: SlText.muted(p)),
                   ]),
                 ),
@@ -251,7 +252,7 @@ class StudentLabAppIconSection extends StatelessWidget {
                 style: TextStyle(color: p.pureWhite, fontSize: 18, fontWeight: FontWeight.w700)),
             const SizedBox(height: 8),
             Text(
-              'L’icona diventa quella di $themeLabel quando esci da StudentLab. Su alcuni telefoni sparisce dalla home per qualche secondo o va rimessa dall’elenco delle app. Se poi cambi tema, l’icona lo segue.',
+              'L’icona diventa quella di $themeLabel quando esci da StudentLab. Su alcuni telefoni sparisce dalla home per qualche secondo o va rimessa dall’elenco delle app. Se poi cambi la scelta, l’icona la segue.',
               textAlign: TextAlign.center,
               style: SlText.body(p).copyWith(height: 1.5),
             ),

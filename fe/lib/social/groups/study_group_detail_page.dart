@@ -1716,7 +1716,6 @@ class _GroupMaterialSection extends StatelessWidget {
   final void Function(_GroupMaterial material) onDeleteMaterial;
 
   const _GroupMaterialSection({
-    super.key,
     required this.group,
     required this.materials,
     required this.downloadedMaterialIds,

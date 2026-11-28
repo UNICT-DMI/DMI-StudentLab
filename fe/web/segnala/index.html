@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Segnala un contenuto · StudentLab</title>
+<meta name="description" content="Segnala a StudentLab un contenuto che viola le regole.">
+<meta name="theme-color" content="#121A33">
+<link rel="canonical" href="https://studentlab.net/segnala/">
+<meta property="og:title" content="Segnala un contenuto · StudentLab">
+<meta property="og:description" content="Segnala a StudentLab un contenuto che viola le regole.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://studentlab.net/sito/copertina.jpg">
+<link rel="icon" href="/sito/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/sito/apple-touch-icon.png">
+<link rel="stylesheet" href="/sito/site.css">
+</head>
+<body id="top">
+<section class="formpage"><div class="wrap">
+<a class="brand" href="/root/"><img src="/sito/logo-256.webp" width="44" height="44" alt=""><strong>Student<span>Lab</span></strong></a>
+<h1>Segnala un contenuto</h1>
+<p class="sub">Hai visto materiale, una domanda, un profilo o un messaggio che non rispetta le <a href="/community/">regole della community</a>? Segnalalo qui: lo controlliamo e, se serve, lo togliamo. Nell’app puoi anche usare il comando «Segnala».</p>
+<form class="form" data-contact="segnalazione" novalidate>
+<label>Nome<input type="text" name="name" required maxlength="80" autocomplete="name"></label>
+<label>Email<small>Ti rispondiamo qui.</small><input type="email" name="email" required maxlength="254" autocomplete="email"></label>
+<label>Motivo<select name="reason" required>
+<option value="copyright">Viola il diritto d’autore</option><option value="personal_data">Contiene dati personali di altre persone</option>
+<option value="offensive">Offensivo, molesto o d’odio</option><option value="spam">Spam o pubblicità</option>
+<option value="fake">Profilo falso o che finge di essere un altro</option><option value="other">Altro</option></select></label>
+<label>Dove si trova<small>Il link del contenuto, oppure descrivi dove l’hai visto nel messaggio.</small><input type="url" name="link" maxlength="500" placeholder="https://"></label>
+<label>Cosa succede<textarea name="message" required minlength="10" maxlength="4000" placeholder="Spiega cosa non va"></textarea></label>
+<span class="count">0 / 4000</span>
+<label class="check"><input type="checkbox" name="consent" required><span>Ho letto l’<a href="/privacy/">informativa privacy</a>: nome, email e messaggio servono solo per rispondermi.</span></label>
+<div class="trap" aria-hidden="true"><label>Lascia vuoto<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+<button type="submit" class="btn gold">Invia</button>
+<p class="status" role="status" aria-live="polite"></p>
+</form>
+</div></section>
+<div class="consent" id="consent" hidden role="dialog" aria-modal="false" aria-labelledby="consent-t">
+<button type="button" class="x" data-consent="reject" aria-label="Chiudi: solo strumenti necessari">×</button>
+<h3 id="consent-t">Rispettiamo la tua privacy</h3>
+<p>Usiamo strumenti tecnici necessari per far funzionare il sito e ricordare le tue scelte. Altri strumenti (statistiche, contenuti di terze parti) partirebbero <b>solo con il tuo consenso</b>: oggi StudentLab non ne usa. Puoi cambiare idea quando vuoi da «Preferenze cookie» in fondo alla pagina. <a href="/cookie/">Cookie policy</a> · <a href="/privacy/">Privacy</a></p>
+<div class="row">
+<button type="button" class="btn ghost2" data-consent="custom">Personalizza</button>
+<span class="sp"></span>
+<button type="button" class="btn ghost2" data-consent="reject">Rifiuta</button>
+<button type="button" class="btn gold" data-consent="accept">Accetta tutti</button>
+</div>
+</div>
+<div class="prefs" id="prefs" hidden role="dialog" aria-modal="true" aria-labelledby="prefs-t">
+<div class="box">
+<h3 id="prefs-t">Preferenze cookie</h3>
+<p class="muted">Scegli cosa può usare StudentLab in questo browser. Gli strumenti necessari non si possono disattivare.</p>
+<label class="opt"><span><b>Necessari</b><small>Ricordano le tue scelte e fanno funzionare il sito. Sempre attivi.</small></span><input type="checkbox" checked disabled><i></i></label>
+<label class="opt"><span><b>Statistiche</b><small>Conteggi anonimi delle visite per migliorare il sito. Oggi non attivi: partiranno solo se li consenti.</small></span><input type="checkbox" id="c-stats"><i></i></label>
+<label class="opt"><span><b>Contenuti esterni</b><small>Video o mappe di altri siti (per esempio YouTube). Oggi non usati: si caricheranno solo se li consenti.</small></span><input type="checkbox" id="c-ext"><i></i></label>
+<div class="row"><button type="button" class="btn ghost2" data-consent="reject">Rifiuta tutti</button><span class="sp"></span><button type="button" class="btn ghost2" data-consent="save">Salva le scelte</button><button type="button" class="btn gold" data-consent="accept">Accetta tutti</button></div>
+</div>
+</div><footer class="foot">
+<div class="wrap cols">
+<div class="about"><a class="brand" href="/root/"><img src="/sito/logo-256.webp" width="44" height="44" alt=""><strong>Student<span>Lab</span></strong></a>
+<p>L’app per studiare all’università: dispense, esercitazioni, calendario e appelli del tuo corso.</p></div>
+<nav aria-label="StudentLab"><h4>StudentLab</h4><a href="/root/">Presentazione</a><a href="/root/#dispositivi">L’app</a><a href="/root/#funzioni">Funzioni</a><a href="/root/#come">Come funziona</a></nav>
+<nav aria-label="Aiuto"><h4>Aiuto</h4><a href="/contatti/">Contattaci</a><a href="/elimina-account/">Eliminare l’account</a><a href="/segnala/">Segnalare un contenuto</a></nav>
+</div>
+<div class="wrap base">
+<div class="baseline"><span>© 2026 StudentLab. Tutti i diritti riservati.</span><a href="#top" class="up">Torna su ↑</a></div>
+<nav class="legal" aria-label="Note legali"><a href="/privacy/">Privacy</a><a href="/cookie/">Cookie</a><a href="/termini/">Termini d’uso</a><a href="/community/">Regole della community</a><a href="/legal/">Note legali</a><a href="/root/#preferenze-cookie" data-open-consent>Preferenze cookie</a></nav>
+</div>
+</footer>
+<script src="/sito/config.js"></script>
+<script src="/sito/site.js" defer></script>
+</body>
+</html>

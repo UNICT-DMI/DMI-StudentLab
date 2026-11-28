@@ -252,8 +252,6 @@ class _StudentSocialFormState
   bool _manualCourse =
       false;
 
-  bool _manualTitle =
-      false;
 
   bool _showAcademicPathEditor =
       false;
@@ -278,9 +276,6 @@ class _StudentSocialFormState
 
   final List<_StudentSubjectData>
       _subjects = [];
-
-  bool get _hasSelectedSubjects =>
-      _subjects.any((item) => item.selectedSubject != null);
 
   @override
   void initState() {
@@ -5001,63 +4996,6 @@ class _StudentSocialFormState
     return null;
   }
 
-  String? _validateGraduationYear(
-    String? value,
-  ) {
-    if (
-      _academicStatus !=
-          AcademicPathStatus.graduated
-    ) {
-      return null;
-    }
-
-    if (
-      value == null ||
-      value.trim().isEmpty
-    ) {
-      return 'Inserisci l\'anno di conseguimento';
-    }
-
-    final int? year =
-        int.tryParse(
-      value.trim(),
-    );
-
-    if (year == null) {
-      return 'Inserisci un anno valido';
-    }
-
-    final int currentYear =
-        DateTime.now().year;
-
-    if (
-      year < 1900 ||
-      year > currentYear
-    ) {
-      return 'Anno di conseguimento non valido';
-    }
-
-    final String startYearText =
-        _startYearController.text
-            .trim();
-
-    if (startYearText.isNotEmpty) {
-      final int? startYear =
-          int.tryParse(
-        startYearText,
-      );
-
-      if (
-        startYear != null &&
-        year < startYear
-      ) {
-        return 'L\'anno di conseguimento non può precedere l\'anno di inizio';
-      }
-    }
-
-    return null;
-  }
-
   Widget _buildRequiredField({
     required TextEditingController controller,
     required String label,
@@ -5505,7 +5443,6 @@ class _InlineAcademicPathEditorState
 
   AcademicDepartment? _selectedDepartment;
 
-  AcademicCourse? _selectedCourse;
 
   AcademicPathStatus _status =
       AcademicPathStatus.enrolled;
@@ -5738,8 +5675,7 @@ class _InlineAcademicPathEditorState
         _courses =
             values;
 
-        _selectedCourse =
-            _findCourse(
+        _findCourse(
           _courseController.text,
         );
       });
@@ -5790,8 +5726,6 @@ class _InlineAcademicPathEditorState
       _selectedDepartment =
           null;
 
-      _selectedCourse =
-          null;
 
       _departments =
           [];
@@ -5835,8 +5769,6 @@ class _InlineAcademicPathEditorState
 
       _courseController.clear();
 
-      _selectedCourse =
-          null;
 
       _courses =
           [];
@@ -5866,8 +5798,7 @@ class _InlineAcademicPathEditorState
     );
 
     setState(() {
-      _selectedCourse =
-          _findCourse(
+      _findCourse(
         value,
       );
     });
@@ -5886,8 +5817,6 @@ class _InlineAcademicPathEditorState
         _selectedDepartment =
             null;
 
-        _selectedCourse =
-            null;
 
         _departments =
             [];
@@ -5908,8 +5837,6 @@ class _InlineAcademicPathEditorState
       );
 
       if (_selectedDepartment == null) {
-        _selectedCourse =
-            null;
 
         _courses =
             [];
@@ -5921,8 +5848,7 @@ class _InlineAcademicPathEditorState
     String value,
   ) {
     setState(() {
-      _selectedCourse =
-          _findCourse(
+      _findCourse(
         value,
       );
     });
@@ -6019,19 +5945,6 @@ class _InlineAcademicPathEditorState
             _isPrimary,
       ),
     );
-  }
-
-  String? _required(
-    String? value,
-  ) {
-    if (
-      value == null ||
-      value.trim().isEmpty
-    ) {
-      return 'Campo obbligatorio';
-    }
-
-    return null;
   }
 
   String? _validateStartYear(
@@ -6748,7 +6661,6 @@ class _InlineAcademicTitleEditorState
 
   AcademicDepartment? _selectedDepartment;
 
-  AcademicCourse? _selectedCourse;
 
   bool _loadingUniversities =
       true;
@@ -6965,8 +6877,7 @@ class _InlineAcademicTitleEditorState
         _courses =
             values;
 
-        _selectedCourse =
-            _findCourse(
+        _findCourse(
           _courseController.text,
         );
       });
@@ -7017,8 +6928,6 @@ class _InlineAcademicTitleEditorState
       _selectedDepartment =
           null;
 
-      _selectedCourse =
-          null;
 
       _departments =
           [];
@@ -7062,8 +6971,6 @@ class _InlineAcademicTitleEditorState
 
       _courseController.clear();
 
-      _selectedCourse =
-          null;
 
       _courses =
           [];
@@ -7098,8 +7005,6 @@ class _InlineAcademicTitleEditorState
     );
 
     setState(() {
-      _selectedCourse =
-          course;
 
       if (
         course != null &&
@@ -7202,19 +7107,6 @@ class _InlineAcademicTitleEditorState
             false,
       ),
     );
-  }
-
-  String? _required(
-    String? value,
-  ) {
-    if (
-      value == null ||
-      value.trim().isEmpty
-    ) {
-      return 'Campo obbligatorio';
-    }
-
-    return null;
   }
 
   String? _validateGraduationYear(
@@ -7645,8 +7537,7 @@ class _InlineAcademicTitleEditorState
                 String value,
               ) {
                 setState(() {
-                  _selectedCourse =
-                      _findCourse(
+                  _findCourse(
                     value,
                   );
                 });

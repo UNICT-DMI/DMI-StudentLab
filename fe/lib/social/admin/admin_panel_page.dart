@@ -15,7 +15,13 @@ import '../../services/api_service.dart';
 
 import '../../theme/nightTheme.dart';
 
-import '../news/institutional_news_page.dart';
+import 'admin_hub_page.dart';
+import 'admin_app_updates_page.dart';
+import 'admin_engagement_page.dart';
+import '../../services/teacher_promotion_api_service.dart';
+
+import 'admin_news_manage_page.dart';
+import 'admin_notice_sources_page.dart';
 
 import '../news/public_news_editor_page.dart';
 
@@ -30,16 +36,15 @@ import 'admin_news_reports_page.dart';
 
 import 'admin_public_news_reports_page.dart';
 
-import 'admin_profile_error_reports_page.dart';
 import 'admin_community_reports_page.dart';
 
 import 'admin_reviews_page.dart';
 
 import 'admin_security_page.dart';
 
-import 'admin_support_sessions_page.dart';
 
 import 'admin_teachers_page.dart';
+import 'admin_teacher_promotions_page.dart';
 import 'admin_institutional_tutors_page.dart';
 import 'admin_student_verifications_page.dart';
 
@@ -174,30 +179,7 @@ class _AdminPanelPageState extends State<AdminPanelPage> {
     }
   }
 
-  Future<void> _openNewsEditor() async {
-    final bool authorized =
-        _isDeveloperSystem || await _apiService.canAccessAdminPanel();
 
-    if (!mounted) return;
-
-    if (!authorized) {
-      setState(() {
-        _authorized = false;
-      });
-
-      return;
-    }
-
-    final bool? created = await Navigator.of(context).push<bool>(
-      MaterialPageRoute<bool>(
-        builder: (_) => const PublicNewsEditorPage.admin(),
-      ),
-    );
-
-    if (!mounted || created != true) return;
-  }
-
-  void _showPending(String feature) {}
 
   @override
   Widget build(BuildContext context) {
@@ -261,55 +243,18 @@ class _AdminPanelPageState extends State<AdminPanelPage> {
                   const SizedBox(height: 28),
 
                   const _AdminSectionTitle(
-                    title: 'Pubblicazione e contenuti',
-
-                    subtitle:
-                        'Gestisci news pubbliche, materiali, storage e pubblicazioni rivolte agli studenti.',
+                    title: 'Da fare',
+                    subtitle: 'Tutto ciò che aspetta una decisione: verifiche, domande, recensioni e segnalazioni.',
                   ),
-
                   const SizedBox(height: 14),
-
-                  _buildPublishingGrid(),
-
+                  _buildTodoGrid(),
                   const SizedBox(height: 30),
-
                   const _AdminSectionTitle(
-                    title: 'Moderazione',
-
-                    subtitle:
-                        'Controlla contenuti, verifiche e segnalazioni della community.',
+                    title: 'Per argomento',
+                    subtitle: 'Ogni argomento raccoglie in un punto tutte le sue azioni.',
                   ),
-
                   const SizedBox(height: 14),
-
-                  _buildModerationGrid(),
-
-                  const SizedBox(height: 30),
-
-                  const _AdminSectionTitle(
-                    title: 'Supporto e diagnostica',
-
-                    subtitle:
-                        'Gestisci richieste di assistenza, sessioni temporanee e diagnostica remota autorizzata.',
-                  ),
-
-                  const SizedBox(height: 14),
-
-                  _buildSupportGrid(),
-
-                  const SizedBox(height: 30),
-
-                  const _AdminSectionTitle(
-                    title: 'Gestione',
-
-                    subtitle:
-                        'Gestisci account, autorizzazioni, sicurezza e strumenti tecnici della piattaforma.',
-                  ),
-
-                  const SizedBox(height: 14),
-
-                  _buildManagementGrid(),
-
+                  _buildTopicsGrid(),
                   const SizedBox(height: 30),
                 ],
               ),
@@ -446,414 +391,350 @@ class _AdminPanelPageState extends State<AdminPanelPage> {
     );
   }
 
-  Widget _buildPublishingGrid() {
+  Future<void> _openHub({
+    required String title,
+    required String subtitle,
+    required IconData icon,
+    required List<AdminHubGroup> groups,
+  }) async {
+    await Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        builder: (_) => AdminHubPage(
+          title: title,
+          subtitle: subtitle,
+          icon: icon,
+          groups: groups,
+          onOpen: _openProtectedPage,
+        ),
+      ),
+    );
+  }
+
+  Future<int?> Function() _countOf(Future<List<dynamic>> Function() load) => () async => (await load()).length;
+
+  // ---------------------------------------------------------------- voci condivise
+  // Le stesse voci compaiono in «Da fare» (con il contatore) e nella sezione
+  // del loro argomento: la pagina aperta è sempre la stessa.
+
+  AdminHubEntry get _promotionsEntry => AdminHubEntry(
+        icon: Icons.upgrade_rounded,
+        title: 'Promozioni a docente',
+        description: 'Studenti che chiedono di diventare docenti.',
+        builder: (_) => const AdminTeacherPromotionsPage(),
+        count: _countOf(() => TeacherPromotionApiService().adminList()),
+      );
+
+  AdminHubEntry get _teachersEntry => AdminHubEntry(
+        icon: Icons.cast_for_education_outlined,
+        title: 'Docenti',
+        description: 'Account docente da verificare.',
+        builder: (_) => const AdminTeachersPage(),
+        count: _countOf(_apiService.getPendingTeachers),
+      );
+
+  AdminHubEntry get _assignmentsEntry => AdminHubEntry(
+        icon: Icons.assignment_turned_in_outlined,
+        title: 'Insegnamenti dei docenti',
+        description: 'Materie dichiarate dai docenti da confermare.',
+        builder: (_) => const AdminTeacherAssignmentsPage(),
+        count: _countOf(_apiService.getPendingTeacherAssignments),
+      );
+
+  AdminHubEntry get _studentsEntry => AdminHubEntry(
+        icon: Icons.badge_outlined,
+        title: 'Studenti',
+        description: 'Richieste di verifica dei profili studente.',
+        builder: (_) => const AdminStudentVerificationsPage(),
+        count: _countOf(_apiService.getPendingStudentVerifications),
+      );
+
+  AdminHubEntry get _tutorsEntry => AdminHubEntry(
+        icon: Icons.verified_outlined,
+        title: 'Tutor UNICT',
+        description: 'Studenti che chiedono il badge di tutor verificato.',
+        builder: (_) => const AdminInstitutionalTutorsPage(),
+        count: _countOf(_apiService.getPendingInstitutionalTutors),
+      );
+
+  AdminHubEntry get _gradesEntry => AdminHubEntry(
+        icon: Icons.workspace_premium_outlined,
+        title: 'Voti',
+        description: 'Voti dichiarati dagli studenti.',
+        builder: (_) => const AdminGradesPage(),
+        count: _countOf(_apiService.getPendingGrades),
+      );
+
+  AdminHubEntry get _pathsEntry => AdminHubEntry(
+        icon: Icons.account_balance_outlined,
+        title: 'Percorsi accademici',
+        description: 'Lauree e percorsi (triennale, magistrale) da verificare.',
+        builder: (_) => const AdminAcademicPathsPage(),
+        count: _countOf(_apiService.getPendingAcademicPaths),
+      );
+
+  AdminHubEntry get _coursesEntry => AdminHubEntry(
+        icon: Icons.add_link_rounded,
+        title: 'Corsi da associare',
+        description: 'Corsi indicati dagli studenti che non sono ancora nel catalogo.',
+        builder: (_) => const AdminAcademicCatalogPage(),
+      );
+
+  AdminHubEntry get _questionsEntry => AdminHubEntry(
+        icon: Icons.quiz_outlined,
+        title: 'Domande proposte e segnalate',
+        description: 'Proposte degli studenti e domande segnalate: correggi, approva o rifiuta.',
+        builder: (_) => const QuestionModerationPage.admin(),
+      );
+
+  AdminHubEntry get _faqEntry => AdminHubEntry(
+        icon: Icons.live_help_outlined,
+        title: 'Domande della community',
+        description: 'Domande, risposte e racconti d’esame da controllare prima della pubblicazione.',
+        builder: (_) => const AdminFaqModerationPage(),
+      );
+
+  AdminHubEntry get _reviewsEntry => AdminHubEntry(
+        icon: Icons.rate_review_outlined,
+        title: 'Recensioni',
+        description: 'Approva, rifiuta e nascondi le recensioni.',
+        builder: (_) => const AdminReviewsPage(),
+        count: _countOf(_apiService.getPendingReviews),
+      );
+
+  AdminHubEntry get _newsReportsEntry => AdminHubEntry(
+        icon: Icons.flag_outlined,
+        title: 'News segnalate',
+        description: 'Segnalazioni degli utenti sulle news pubbliche.',
+        builder: (_) => const AdminPublicNewsReportsPage(),
+      );
+
+  List<AdminHubEntry> get _reportEntries => <AdminHubEntry>[
+        AdminHubEntry(
+          icon: Icons.person_off_outlined,
+          title: 'Utenti segnalati',
+          description: 'Profili segnalati, motivazioni e stato della moderazione.',
+          builder: (_) => const AdminUserReportsPage(),
+          count: _countOf(_apiService.getPendingUserReports),
+        ),
+        AdminHubEntry(
+          icon: Icons.groups_2_outlined,
+          title: 'Gruppi segnalati',
+          description: 'Gruppi segnalati e stato della moderazione.',
+          builder: (_) => const AdminGroupReportsPage(),
+          count: _countOf(_apiService.getPendingGroupReports),
+        ),
+        AdminHubEntry(
+          icon: Icons.report_problem_outlined,
+          title: 'Contenuti dei gruppi',
+          description: 'Messaggi e file dei gruppi segnalati.',
+          builder: (_) => const AdminGroupContentReportsPage(),
+          count: _countOf(_apiService.getPendingGroupContentReports),
+        ),
+        AdminHubEntry(
+          icon: Icons.forum_outlined,
+          title: 'Bacheche e messaggi',
+          description: 'Avvisi, news di gruppo e messaggi privati segnalati, aperti col consenso del segnalante.',
+          builder: (_) => const AdminNewsReportsPage(),
+        ),
+        _newsReportsEntry,
+      ];
+
+  // ---------------------------------------------------------------- Da fare
+  Widget _buildTodoGrid() {
     return _AdminGrid(
       children: [
         _AdminModuleCard(
-          icon: Icons.campaign_outlined,
-
-          title: 'Pubblica news',
-
-          description: 'Crea una comunicazione pubblica con target accademico.',
-
-          onTap: _openNewsEditor,
-        ),
-
-        _AdminModuleCard(
-          icon: Icons.newspaper_outlined,
-
-          title: 'Gestisci news',
-
-          description: 'Modera, elimina e controlla le news pubbliche.',
-
-          onTap: () {
-            _openProtectedPage(const InstitutionalNewsPage());
-          },
-        ),
-
-        _AdminModuleCard(
-          icon: Icons.cloud_outlined,
-
-          title: 'Materiali e Storage',
-
-          description:
-              'Gestisci proposte, materiali StudentLab, docenti, gruppi, Blob, ritiro, eliminazione e spazio recuperabile.',
-
-          onTap: () {
-            _openProtectedPage(const AdminMaterialStoragePage());
-          },
-        ),
-
-        _AdminModuleCard(
-          icon: Icons.assignment_ind_outlined,
-
-          title: 'Assegnazioni materiali',
-
-          description:
-              'Controlla la distribuzione dei materiali a singoli studenti e gruppi.',
-
-          onTap: () => _showPending(
-            'La gestione amministrativa centralizzata delle assegnazioni',
+          icon: Icons.inbox_outlined,
+          title: 'Da fare',
+          description: 'Coda unica: verifiche, promozioni, domande, recensioni e segnalazioni, con il numero in attesa.',
+          onTap: () => _openHub(
+            title: 'Da fare',
+            subtitle: 'Tutto ciò che aspetta una decisione. Il numero indica quante richieste sono in attesa.',
+            icon: Icons.inbox_outlined,
+            groups: [
+              AdminHubGroup(title: 'Verifiche e ruoli', entries: [
+                _promotionsEntry,
+                _teachersEntry,
+                _assignmentsEntry,
+                _studentsEntry,
+                _tutorsEntry,
+                _gradesEntry,
+                _pathsEntry,
+                _coursesEntry,
+              ]),
+              AdminHubGroup(title: 'Contenuti da approvare', entries: [
+                _questionsEntry,
+                _faqEntry,
+                _reviewsEntry,
+              ]),
+              AdminHubGroup(title: 'Segnalazioni', entries: _reportEntries),
+            ],
           ),
-
-          pending: true,
-        ),
-
-        _AdminModuleCard(
-          icon: Icons.swap_horiz_outlined,
-
-          title: 'Migrazione storage',
-
-          description:
-              'Sposta materiali selezionati verso un altro provider mantenendo riferimenti, hash e integrità.',
-
-          onTap: () => _showPending('La migrazione controllata dello storage'),
-
-          pending: true,
-        ),
-
-        _AdminModuleCard(
-          icon: Icons.history_outlined,
-
-          title: 'Audit materiali',
-
-          description:
-              'Consulta chi ha approvato, ritirato, rinominato, eliminato o migrato un materiale.',
-
-          onTap: () =>
-              _showPending('La pagina audit delle operazioni sui materiali'),
-
-          pending: true,
         ),
       ],
     );
   }
 
-  Widget _buildModerationGrid() {
+  // ---------------------------------------------------------------- per argomento
+  Widget _buildTopicsGrid() {
     return _AdminGrid(
       children: [
-        _AdminModuleCard(
-          icon: Icons.edit_calendar_outlined,
-
-          title: 'Calendario accademico',
-
-          description: 'Lezioni, sessioni, appelli e chiusure: inserimento, import da PDF, CSV, iCal e web.',
-
-          onTap: () {
-            _openProtectedPage(const CalendarHomePage());
-          },
-        ),
-
-        _AdminModuleCard(
-          icon: Icons.menu_book_outlined,
-
-          title: 'Dizionario',
-
-          description: 'Termini da moderare, fonti (JSON, PDF, web), revisione tra anni e affidamento ai docenti.',
-
-          onTap: () {
-            _openProtectedPage(const DictionaryModerationPage());
-          },
-        ),
-
         _AdminModuleCard(
           icon: Icons.extension_outlined,
-
-          title: 'Esercizi e assegnazioni',
-
-          description: 'Banca esercizi di ogni materia, assegnazioni di quiz ed esercizi a studenti e gruppi.',
-
-          onTap: () {
-            _openProtectedPage(const ExerciseSubjectsPage(adminMode: true));
-          },
+          title: 'Esercizi',
+          description: 'Banca domande, proposte e segnalate, assegnazioni di quiz e ripassi, dizionario.',
+          onTap: () => _openHub(
+            title: 'Esercizi',
+            subtitle: 'Tutto ciò che riguarda quiz, ripassi ed esercizi, in un punto solo.',
+            icon: Icons.extension_outlined,
+            groups: [
+              AdminHubGroup(entries: [
+                AdminHubEntry(
+                  icon: Icons.library_books_outlined,
+                  title: 'Banca domande e assegnazioni',
+                  description: 'Domande di ogni materia; assegna quiz e piani di ripasso a studenti e gruppi.',
+                  builder: (_) => const ExerciseSubjectsPage(adminMode: true),
+                ),
+                _questionsEntry,
+                AdminHubEntry(
+                  icon: Icons.menu_book_outlined,
+                  title: 'Dizionario',
+                  description: 'Termini da moderare, fonti, revisione tra anni e affidamento ai docenti.',
+                  builder: (_) => const DictionaryModerationPage(),
+                ),
+                const AdminHubEntry.comingSoon(
+                  icon: Icons.insights_outlined,
+                  title: 'Risultati e analisi',
+                  description: 'Andamento di quiz e ripassi per materia, corso e anno.',
+                ),
+                const AdminHubEntry.comingSoon(
+                  icon: Icons.timer_outlined,
+                  title: 'Simulazione esami',
+                  description: 'Tracce, soluzioni e tempi d’esame per materia (oggi dal riquadro in Home).',
+                ),
+              ]),
+            ],
+          ),
         ),
-
         _AdminModuleCard(
-          icon: Icons.forum_outlined,
-
-          title: 'Domande',
-
-          description: 'Domande, risposte e racconti d’esame da controllare prima della pubblicazione.',
-
-          onTap: () {
-            _openProtectedPage(const AdminFaqModerationPage());
-          },
+          icon: Icons.cloud_outlined,
+          title: 'Materiale',
+          description: 'Struttura (ateneo → dipartimento → corso → anno → materia), carica, proposte, richieste e spazio.',
+          onTap: () => _openProtectedPage(const AdminMaterialStoragePage()),
         ),
-
-        _AdminModuleCard(
-          icon: Icons.rate_review_outlined,
-
-          title: 'Recensioni',
-
-          description: 'Approva, rifiuta e nascondi le recensioni.',
-
-          onTap: () {
-            _openProtectedPage(const AdminReviewsPage());
-          },
-        ),
-
-        _AdminModuleCard(
-          icon: Icons.cast_for_education_outlined,
-
-          title: 'Docenti',
-
-          description: 'Verifica gli account dei docenti.',
-
-          onTap: () {
-            _openProtectedPage(const AdminTeachersPage());
-          },
-        ),
-        _AdminModuleCard(icon: Icons.verified_outlined,
-          title: 'Tutor UNICT', description: 'Verifica i tutoraggi universitari richiesti dagli studenti.',
-          onTap: () => _openProtectedPage(const AdminInstitutionalTutorsPage())),
-        _AdminModuleCard(icon: Icons.verified_user_outlined,
-          title: 'Studenti verificati', description: 'Approva le richieste di verifica dei profili studenti.',
-          onTap: () => _openProtectedPage(const AdminStudentVerificationsPage())),
-
-        _AdminModuleCard(
-          icon: Icons.workspace_premium_outlined,
-
-          title: 'Voti',
-
-          description: 'Verifica i voti dichiarati dagli studenti.',
-
-          onTap: () {
-            _openProtectedPage(const AdminGradesPage());
-          },
-        ),
-
         _AdminModuleCard(
           icon: Icons.account_balance_outlined,
-
-          title: 'Percorsi',
-
-          description: 'Verifica lauree e percorsi accademici.',
-
-          onTap: () {
-            _openProtectedPage(const AdminAcademicPathsPage());
-          },
+          title: 'Istituzione',
+          description: 'News, calendario, domande della community, atenei, dipartimenti e corsi.',
+          onTap: () => _openHub(
+            title: 'Istituzione',
+            subtitle: 'Ciò che riguarda l’ateneo e i dipartimenti: comunicazioni, calendario e catalogo dei corsi.',
+            icon: Icons.account_balance_outlined,
+            groups: [
+              AdminHubGroup(title: 'News', entries: [
+                AdminHubEntry(
+                  icon: Icons.edit_note_rounded,
+                  title: 'Pubblica news',
+                  description: 'Crea una comunicazione con destinatari accademici.',
+                  builder: (_) => const PublicNewsEditorPage.admin(),
+                ),
+                AdminHubEntry(
+                  icon: Icons.fact_check_outlined,
+                  title: 'Gestisci news',
+                  description: 'Elenco di lavoro (non il feed degli studenti): apri, rimuovi, elimina, blocca autore.',
+                  builder: (_) => const AdminNewsManagePage(),
+                ),
+                _newsReportsEntry,
+                AdminHubEntry(
+                  icon: Icons.rss_feed_rounded,
+                  title: 'Fonti degli avvisi',
+                  description: 'Pagine elenco dei siti di ateneo, dipartimenti e corsi da cui arrivano gli avvisi.',
+                  builder: (_) => const AdminNoticeSourcesPage(),
+                ),
+              ]),
+              AdminHubGroup(title: 'Calendario e domande', entries: [
+                AdminHubEntry(
+                  icon: Icons.edit_calendar_outlined,
+                  title: 'Calendario accademico',
+                  description: 'Lezioni, sessioni, appelli, festività e chiusure; import da PDF, CSV, iCal e web.',
+                  builder: (_) => const CalendarHomePage(),
+                ),
+                _faqEntry,
+              ]),
+              AdminHubGroup(title: 'Catalogo', entries: [
+                _coursesEntry,
+                const AdminHubEntry.comingSoon(
+                  icon: Icons.domain_add_outlined,
+                  title: 'Atenei, dipartimenti e corsi',
+                  description: 'Aggiungi un dipartimento o un corso: vale per le materie e per le news.',
+                ),
+              ]),
+            ],
+          ),
         ),
-        _AdminModuleCard(
-          icon: Icons.school_outlined,
-          title: 'Corsi da associare',
-          description: 'Riconosci i corsi mancanti e assegna il percorso agli studenti.',
-          onTap: () => _openProtectedPage(const AdminAcademicCatalogPage()),
-        ),
-
-        _AdminModuleCard(
-          icon: Icons.school_outlined,
-
-          title: 'Insegnamenti',
-
-          description: 'Verifica gli insegnamenti dichiarati dai docenti.',
-
-          onTap: () {
-            _openProtectedPage(const AdminTeacherAssignmentsPage());
-          },
-        ),
-        _AdminModuleCard(
-          icon: Icons.quiz_outlined,
-
-          title: 'Domande quiz',
-
-          description:
-              'Revisiona proposte degli studenti e domande segnalate, modificandole, approvandole o rifiutandole.',
-
-          onTap: () {
-            _openProtectedPage(const QuestionModerationPage.admin());
-          },
-        ),
-
-        _AdminModuleCard(
-          icon: Icons.flag_outlined,
-
-          title: 'Segnalazioni news',
-
-          description: 'Gestisci segnalazioni e contenuti pubblici contestati.',
-
-          onTap: () {
-            _openProtectedPage(const AdminPublicNewsReportsPage());
-          },
-        ),
-
-        _AdminModuleCard(
-          icon: Icons.forum_outlined,
-
-          title: 'Segnalazioni bacheche',
-
-          description:
-              'Gestisci avvisi, news di gruppo e messaggi privati segnalati, con apertura del contenuto consentita dal segnalante.',
-
-          onTap: () {
-            _openProtectedPage(const AdminNewsReportsPage());
-          },
-        ),
-
-        _AdminModuleCard(
-          icon: Icons.groups_2_outlined,
-
-          title: 'Segnalazioni gruppi',
-
-          description:
-              'Gestisci gruppi segnalati, motivazioni e stato della moderazione.',
-
-          onTap: () {
-            _openProtectedPage(const AdminGroupReportsPage());
-          },
-        ),
-
-        _AdminModuleCard(
-          icon: Icons.person_off_outlined,
-
-          title: 'Segnalazioni utenti',
-
-          description:
-              'Gestisci profili segnalati, motivazioni e stato della moderazione.',
-
-          onTap: () {
-            _openProtectedPage(const AdminUserReportsPage());
-          },
-        ),
-
-        _AdminModuleCard(
-          icon: Icons.report_problem_outlined,
-
-          title: 'Segnalazioni contenuti',
-
-          description:
-              'Gestisci contenuti dei gruppi segnalati e applica azioni di moderazione.',
-
-          onTap: () {
-            _openProtectedPage(const AdminGroupContentReportsPage());
-          },
-        ),
-      ],
-    );
-  }
-
-  Widget _buildSupportGrid() {
-    return _AdminGrid(
-      children: [
-        _AdminModuleCard(
-          icon: Icons.support_agent_outlined,
-
-          title: 'Assistenza remota',
-
-          description:
-              'Gestisci richieste di malfunzionamento e sessioni temporanee autorizzate con l’utente online.',
-
-          onTap: () {
-            _openProtectedPage(const AdminSupportSessionsPage());
-          },
-        ),
-
-        _AdminModuleCard(
-          icon: Icons.bug_report_outlined,
-
-          title: 'Segnalazioni errori',
-
-          description:
-              'Consulta i problemi segnalati dagli utenti e gestiscine lo stato.',
-
-          onTap: () {
-            _openProtectedPage(const AdminProfileErrorReportsPage());
-          },
-        ),
-
-        _AdminModuleCard(
-          icon: Icons.storage_outlined,
-
-          title: 'Diagnostica SQLite',
-
-          description:
-              'Visualizza snapshot diagnostici autorizzati della SQLite dell’app durante una sessione di supporto.',
-
-          onTap: () => _showPending('La diagnostica SQLite remota autorizzata'),
-
-          pending: true,
-        ),
-
-        _AdminModuleCard(
-          icon: Icons.sync_problem_outlined,
-
-          title: 'Azioni remote',
-
-          description:
-              'Forza sync, pulizia cache remota, verifica file e altre azioni controllate durante l’assistenza.',
-
-          onTap: () =>
-              _showPending('Le azioni remote controllate di assistenza'),
-
-          pending: true,
-        ),
-
-        _AdminModuleCard(
-          icon: Icons.receipt_long_outlined,
-
-          title: 'Storico assistenza',
-
-          description:
-              'Consulta sessioni concluse, consensi, operatori, azioni eseguite e risultati.',
-
-          onTap: () => _showPending('Lo storico delle sessioni di assistenza'),
-
-          pending: true,
-        ),
-      ],
-    );
-  }
-
-  Widget _buildManagementGrid() {
-    return _AdminGrid(
-      children: [
-        _AdminModuleCard(
-          icon: Icons.developer_mode_outlined,
-
-          title: 'Developer & System',
-
-          description:
-              'Architettura, repository, funzioni, flussi, sicurezza e strumenti tecnici StudentLab.',
-
-          onTap: _openDeveloperArea,
-        ),
-
         _AdminModuleCard(
           icon: Icons.manage_accounts_outlined,
-
-          title: 'Utenti',
-
-          description:
-              'Visualizza, abilita, disabilita ed elimina gli account.',
-
-          onTap: () {
-            _openProtectedPage(const AdminUsersPage());
-          },
+          title: 'Account',
+          description: 'Utenti (disattiva, elimina), continuità di accesso, verifiche, promozioni a docente, tutor e recensioni.',
+          onTap: () => _openHub(
+            title: 'Account',
+            subtitle: 'Gestione degli account e delle verifiche dei profili.',
+            icon: Icons.manage_accounts_outlined,
+            groups: [
+              AdminHubGroup(title: 'Utenti', entries: [
+                AdminHubEntry(
+                  icon: Icons.manage_accounts_outlined,
+                  title: 'Utenti',
+                  description: 'Visualizza, abilita, disabilita ed elimina gli account.',
+                  builder: (_) => const AdminUsersPage(),
+                ),
+                AdminHubEntry(
+                  icon: Icons.local_fire_department_outlined,
+                  title: 'Continuità di accesso',
+                  description: 'Giorni di fila in cui ogni utente usa l’app, record e punti.',
+                  builder: (_) => const AdminEngagementPage(),
+                ),
+                const AdminHubEntry.comingSoon(
+                  icon: Icons.person_add_alt_1_outlined,
+                  title: 'Crea account',
+                  description: 'L’utente riceve l’email per scegliere la password: l’admin non la vede mai.',
+                ),
+                const AdminHubEntry.comingSoon(
+                  icon: Icons.mail_outline_rounded,
+                  title: 'Email all’utente',
+                  description: 'Richieste e chiarimenti da studentlabdmi@gmail.com, con le risposte nella scheda.',
+                ),
+              ]),
+              AdminHubGroup(title: 'Verifiche', entries: [
+                _promotionsEntry,
+                _teachersEntry,
+                _assignmentsEntry,
+                _studentsEntry,
+                _tutorsEntry,
+                _gradesEntry,
+                _pathsEntry,
+              ]),
+              AdminHubGroup(title: 'Recensioni', entries: [_reviewsEntry]),
+            ],
+          ),
         ),
-
+        _AdminModuleCard(
+          icon: Icons.system_update_outlined,
+          title: 'Aggiornamenti dell’app',
+          description: 'Versione più recente e minima, avvisi di aggiornamento e link per Android, computer e APK.',
+          onTap: () => _openProtectedPage(const AdminAppUpdatesPage()),
+        ),
         _AdminModuleCard(
           icon: Icons.shield_outlined,
-
           title: 'Sicurezza',
-
-          description:
-              'Controlla autorizzazioni e sicurezza della piattaforma.',
-
-          onTap: () {
-            _openProtectedPage(const AdminSecurityPage());
-          },
+          description: 'Autorizzazioni e controlli di sicurezza della piattaforma.',
+          onTap: () => _openProtectedPage(const AdminSecurityPage()),
         ),
-
         _AdminModuleCard(
-          icon: Icons.policy_outlined,
-
-          title: 'Audit amministrativo',
-
-          description:
-              'Consulta le operazioni sensibili eseguite da admin, creator e sistemi automatici.',
-
-          onTap: () => _showPending('L’audit amministrativo generale'),
-
-          pending: true,
+          icon: Icons.developer_mode_outlined,
+          title: 'Developer & System',
+          description: 'Architettura, repository, flussi e strumenti tecnici StudentLab.',
+          onTap: _openDeveloperArea,
         ),
       ],
     );
@@ -967,7 +848,6 @@ class _AdminModuleCard extends StatelessWidget {
 
   final VoidCallback onTap;
 
-  final bool pending;
 
   const _AdminModuleCard({
     required this.icon,
@@ -978,7 +858,6 @@ class _AdminModuleCard extends StatelessWidget {
 
     required this.onTap,
 
-    this.pending = false,
   });
 
   @override
@@ -1026,34 +905,7 @@ class _AdminModuleCard extends StatelessWidget {
 
                   const Spacer(),
 
-                  if (pending)
-                    Container(
-                      padding: const EdgeInsets.symmetric(
-                        horizontal: 7,
-
-                        vertical: 4,
-                      ),
-
-                      decoration: BoxDecoration(
-                        color: AppColors.amber.withValues(alpha: 0.09),
-
-                        borderRadius: BorderRadius.circular(8),
-                      ),
-
-                      child: Text(
-                        'DA COLLEGARE',
-
-                        style: TextStyle(
-                          color: AppColors.amber,
-
-                          fontSize: 7,
-
-                          fontWeight: FontWeight.bold,
-                        ),
-                      ),
-                    )
-                  else
-                    Icon(
+                  Icon(
                       Icons.arrow_forward_ios_rounded,
 
                       color: AppColors.white30,

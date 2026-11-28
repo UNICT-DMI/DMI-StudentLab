@@ -16,7 +16,10 @@ class CalendarEditorPage extends StatefulWidget {
   final String? course;
   final int? subjectId;
 
-  const CalendarEditorPage({super.key, this.event, this.university, this.department, this.course, this.subjectId});
+  /// Giorno già scelto (dal foglio del giorno nel calendario).
+  final DateTime? initialDate;
+
+  const CalendarEditorPage({super.key, this.event, this.university, this.department, this.course, this.subjectId, this.initialDate});
 
   @override
   State<CalendarEditorPage> createState() => _CalendarEditorPageState();
@@ -74,7 +77,8 @@ class _CalendarEditorPageState extends State<CalendarEditorPage> {
       _department = widget.department;
       _course = widget.course;
       _subjectId = widget.subjectId;
-      _start = DateTime(_start.year, _start.month, _start.day, 9, 30);
+      final DateTime base = widget.initialDate ?? _start;
+      _start = DateTime(base.year, base.month, base.day, 9, 30);
     }
     _load();
   }
@@ -201,6 +205,121 @@ class _CalendarEditorPageState extends State<CalendarEditorPage> {
       ),
       child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: children),
     );
+  }
+
+  /// Data e ora separate: si cambia una senza toccare l'altra.
+  Widget _dateTimeRow(String label, DateTime? value, ValueChanged<DateTime> onChanged, {VoidCallback? onClear}) {
+    final p = context.palette;
+    final now = DateTime.now();
+    Future<void> pickDay() async {
+      final base = value ?? _start;
+      final day = await showDatePicker(
+        context: context,
+        initialDate: base,
+        firstDate: DateTime(now.year - 5),
+        lastDate: DateTime(now.year + 5, 12, 31),
+        helpText: label,
+        cancelText: 'Annulla',
+        confirmText: 'OK',
+      );
+      if (day != null && mounted) onChanged(DateTime(day.year, day.month, day.day, base.hour, base.minute));
+    }
+
+    Future<void> pickTime() async {
+      final base = value ?? _start;
+      final time = await showTimePicker(
+        context: context,
+        initialTime: TimeOfDay.fromDateTime(base),
+        helpText: label,
+        cancelText: 'Annulla',
+        confirmText: 'OK',
+      );
+      if (time != null && mounted) onChanged(DateTime(base.year, base.month, base.day, time.hour, time.minute));
+    }
+
+    Widget box(String text, IconData icon, VoidCallback onTap) => InkWell(
+          borderRadius: BorderRadius.circular(12),
+          onTap: onTap,
+          child: InputDecorator(
+            decoration: InputDecoration(prefixIcon: Icon(icon, size: 18)),
+            child: Text(text, style: SlText.body(p).copyWith(color: p.pureWhite)),
+          ),
+        );
+
+    return Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+      Row(children: [
+        Text(label, style: SlText.muted(p).copyWith(fontSize: 12)),
+        const Spacer(),
+        if (onClear != null && value != null)
+          TextButton(onPressed: onClear, child: const Text('Togli')),
+      ]),
+      const SizedBox(height: 4),
+      Row(children: [
+        Expanded(
+          flex: 3,
+          child: box(value == null ? 'Scegli il giorno' : calendarLong(value), Icons.event_outlined, pickDay),
+        ),
+        if (!_allDay) ...[
+          const SizedBox(width: 8),
+          Expanded(
+            flex: 2,
+            child: box(value == null ? '--:--' : calendarTime(value), Icons.schedule_outlined, pickTime),
+          ),
+        ],
+      ]),
+    ]);
+  }
+
+  /// Nuovo inizio: la fine si sposta con lui (stessa durata).
+  void _shiftStart(DateTime next) {
+    final Duration? length = _end?.difference(_start);
+    setState(() {
+      _start = next;
+      if (length != null) _end = next.add(length);
+    });
+  }
+
+  Widget _quickChips() {
+    final p = context.palette;
+    final List<(String, VoidCallback)> chips = _allDay
+        ? [
+            ('Un giorno', () => setState(() => _end = null)),
+            ('3 giorni', () => setState(() => _end = DateTime(_start.year, _start.month, _start.day + 2))),
+            ('Una settimana', () => setState(() => _end = DateTime(_start.year, _start.month, _start.day + 6))),
+          ]
+        : [
+            ('1 ora', () => setState(() => _end = _start.add(const Duration(hours: 1)))),
+            ('2 ore', () => setState(() => _end = _start.add(const Duration(hours: 2)))),
+            ('3 ore', () => setState(() => _end = _start.add(const Duration(hours: 3)))),
+            ('Mezza giornata', () => setState(() => _end = _start.add(const Duration(hours: 4)))),
+          ];
+    return Wrap(spacing: 6, runSpacing: 6, children: [
+      for (final (String label, VoidCallback onTap) in chips)
+        ActionChip(
+          label: Text(label, style: TextStyle(color: p.pureWhite, fontSize: 12)),
+          backgroundColor: p.skyBlue.withValues(alpha: 0.12),
+          side: BorderSide(color: p.skyBlue.withValues(alpha: 0.30)),
+          onPressed: onTap,
+        ),
+      ActionChip(
+        avatar: Icon(Icons.chevron_left_rounded, size: 16, color: p.pureWhite),
+        label: Text('Giorno prima', style: TextStyle(color: p.pureWhite, fontSize: 12)),
+        backgroundColor: p.eleganceMidnight,
+        onPressed: () => _shiftStart(_start.subtract(const Duration(days: 1))),
+      ),
+      ActionChip(
+        avatar: Icon(Icons.chevron_right_rounded, size: 16, color: p.pureWhite),
+        label: Text('Giorno dopo', style: TextStyle(color: p.pureWhite, fontSize: 12)),
+        backgroundColor: p.eleganceMidnight,
+        onPressed: () => _shiftStart(_start.add(const Duration(days: 1))),
+      ),
+      ActionChip(
+        avatar: Icon(Icons.keyboard_double_arrow_right_rounded, size: 16, color: p.pureWhite),
+        label: Text('Settimana dopo', style: TextStyle(color: p.pureWhite, fontSize: 12)),
+        backgroundColor: p.eleganceMidnight,
+        onPressed: () => _shiftStart(_start.add(const Duration(days: 7))),
+      ),
+    ]);
   }
 
   Widget _dateField(String label, DateTime? value, VoidCallback onTap, {bool withTime = true, VoidCallback? onClear}) {
@@ -345,15 +464,12 @@ class _CalendarEditorPageState extends State<CalendarEditorPage> {
                       onChanged: (v) => setState(() => _allDay = v),
                       title: Text('Tutto il giorno (periodi, chiusure)', style: SlText.body(p).copyWith(color: p.pureWhite)),
                     ),
-                    _dateField('Inizio', _start, () async {
-                      final v = await _pickDateTime(_start, withTime: !_allDay);
-                      if (v != null) setState(() => _start = v);
-                    }, withTime: !_allDay),
+                    _dateTimeRow('Inizio', _start, _shiftStart),
+                    const SizedBox(height: 12),
+                    _dateTimeRow('Fine (facoltativa)', _end, (v) => setState(() => _end = v),
+                        onClear: () => setState(() => _end = null)),
                     const SizedBox(height: 10),
-                    _dateField('Fine (facoltativa)', _end, () async {
-                      final v = await _pickDateTime(_end ?? _start, withTime: !_allDay);
-                      if (v != null) setState(() => _end = v);
-                    }, withTime: !_allDay, onClear: () => setState(() => _end = null)),
+                    _quickChips(),
                   ]),
                   if (exam)
                     _panel([

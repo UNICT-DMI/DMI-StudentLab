@@ -2203,15 +2203,4 @@ class _MaterialBadge extends StatelessWidget {
     );
   }
 
-  String _cloudBadgeText(Map<String, dynamic> material) {
-    if (material['distribution_mode']?.toString() != 'temporary') {
-      return 'CLOUD PERSISTENTE';
-    }
-    final DateTime? expires = DateTime.tryParse(
-      material['cloud_expires_at']?.toString() ?? '',
-    );
-    if (expires == null) return 'CLOUD · 8 GIORNI';
-    final int days = expires.toLocal().difference(DateTime.now()).inDays + 1;
-    return 'CLOUD · ${days < 0 ? 0 : days} GIORNI';
-  }
 }

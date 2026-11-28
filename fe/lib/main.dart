@@ -3,6 +3,8 @@ import 'dart:ui';
 import 'package:device_info_plus/device_info_plus.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
+import 'widgets/studentlab_ui/quiet_messenger.dart';
+import 'pages/studentlab_intro.dart';
 import 'package:flutter/services.dart';
 import 'package:url_launcher/url_launcher.dart';
 
@@ -12,8 +14,10 @@ import 'local_storage/local_storage.dart';
 import 'services/app_update_service.dart';
 import 'theme/app_icon_service.dart';
 import 'theme/theme_controller.dart';
+import 'package:fe/theme/look_controller.dart';
 import 'theme/nightTheme.dart';
 import 'widgets/studentlab_wolf_wave.dart';
+import 'web/splash_look.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -29,6 +33,11 @@ Future<void> main() async {
   // Tema scelto su questo dispositivo (Notte se non c'è): va letto prima
   // di disegnare la schermata iniziale, che usa mascotte e colori del tema.
   await StudentLabThemeController.instance.load();
+  // v42: mascotte, logo e icona scelti a parte (prima di disegnare la schermata iniziale).
+  await StudentLabLook.instance.load();
+  // Sul web: index.html ricorda tema e mascotte per la schermata di caricamento.
+  rememberSplashLook();
+  StudentLabLook.instance.addListener(rememberSplashLook);
   await StudentLabAppIcon.instance.start();
 
   runApp(const MyApp());
@@ -141,6 +150,9 @@ class _MyAppState extends State<MyApp> with WidgetsBindingObserver {
       builder: (BuildContext context, Widget? child) => MaterialApp(
         title: 'StudentLab',
         debugShowCheckedModeBanner: false,
+        // Nessun messaggio a comparsa dal basso, in tutta l'app.
+        builder: (BuildContext context, Widget? child) =>
+            StudentLabQuietMessenger(child: child ?? const SizedBox.shrink()),
         // Con Notte i valori sono quelli di prima. Vedi
         // StudentLabThemeController.buildTheme.
         theme: themes.buildTheme(),
@@ -162,20 +174,51 @@ class _AppStartupGateState extends State<AppStartupGate> {
 
   bool _loading = true;
   bool _optionalUpdateShown = false;
+
+  /// Introduzione col libro: una volta ogni 24 ore (null = non ancora deciso).
+  bool? _introDue;
+  bool _introDone = false;
+
+  /// Deciso una volta sola all'avvio: su desktop l'introduzione finisce col
+  /// logo e si apre la Home; su smartphone e tablet finisce col lupo.
+  bool? _introWithWolf;
+  AppUpdateInfo? _pendingOptionalUpdate;
   AppUpdateInfo? _updateInfo;
-  String? _error;
 
   @override
   void initState() {
     super.initState();
+    _decideIntro();
     _checkApplicationVersion();
+  }
+
+  Future<void> _decideIntro() async {
+    // Sul web niente introduzione col libro: nel browser si caricherebbe a lungo.
+    // Si va subito alla schermata col lupo (_StartupLoadingPage).
+    if (kIsWeb) {
+      _introDue = false;
+      _introDone = true;
+      return;
+    }
+    final bool due = await StudentLabIntroSchedule.isDue();
+    if (!mounted) return;
+    setState(() {
+      _introDue = due;
+      if (!due) _introDone = true;
+    });
+  }
+
+  bool _isDesktop(BuildContext context) {
+    if (kIsWeb) return MediaQuery.sizeOf(context).width >= 1000;
+    return defaultTargetPlatform == TargetPlatform.linux ||
+        defaultTargetPlatform == TargetPlatform.windows ||
+        defaultTargetPlatform == TargetPlatform.macOS;
   }
 
   Future<void> _checkApplicationVersion() async {
     if (mounted) {
       setState(() {
         _loading = true;
-        _error = null;
       });
     }
 
@@ -195,8 +238,12 @@ class _AppStartupGateState extends State<AppStartupGate> {
         _optionalUpdateShown = true;
 
         WidgetsBinding.instance.addPostFrameCallback((_) {
-          if (mounted) {
+          if (!mounted) return;
+          // Durante l'introduzione l'avviso aspetta la fine.
+          if (_introDone) {
             _showOptionalUpdate(info);
+          } else {
+            _pendingOptionalUpdate = info;
           }
         });
       }
@@ -207,15 +254,51 @@ class _AppStartupGateState extends State<AppStartupGate> {
 
       setState(() {
         _loading = false;
-        _error = _cleanError(e);
+        debugPrint('Controllo aggiornamenti: ${_cleanError(e)}');
       });
     }
   }
 
   @override
   Widget build(BuildContext context) {
+    return AnimatedSwitcher(
+      duration: const Duration(milliseconds: 450),
+      child: _buildStage(context),
+    );
+  }
+
+  Widget _buildStage(BuildContext context) {
+    // Introduzione: si vede tutta e non si salta, anche se il caricamento
+    // finisce prima. Intanto il controllo della versione va avanti.
+    if (_introDue == null) {
+      return const ColoredBox(key: ValueKey<String>('attesa'), color: Color(0xFFF8F4EC), child: SizedBox.expand());
+    }
+    if (!_introDone) {
+      final bool withWolf = _introWithWolf ??= !_isDesktop(context);
+      return StudentLabIntro(
+        key: const ValueKey<String>('intro'),
+        withWolf: withWolf,
+        onFinished: () {
+          if (mounted) {
+            setState(() {
+              _introDone = true;
+            });
+            final AppUpdateInfo? pending = _pendingOptionalUpdate;
+            if (pending != null) {
+              _pendingOptionalUpdate = null;
+              WidgetsBinding.instance.addPostFrameCallback((_) {
+                if (mounted) _showOptionalUpdate(pending);
+              });
+            }
+          }
+        },
+      );
+    }
+
+    // Sul web: l'app è pronta, la scena di caricamento di index.html può sfumare.
+    if (!_loading) signalAppReady();
     if (_loading) {
-      return const _StartupLoadingPage();
+      return const _StartupLoadingPage(key: ValueKey<String>('caricamento'));
     }
 
     final AppUpdateInfo? info = _updateInfo;
@@ -234,7 +317,7 @@ class _AppStartupGateState extends State<AppStartupGate> {
       );
     }
 
-    return const HomePage();
+    return const HomePage(key: ValueKey<String>('home'));
   }
 
   Future<void> _showOptionalUpdate(AppUpdateInfo info) async {
@@ -260,6 +343,13 @@ class _AppStartupGateState extends State<AppStartupGate> {
                 'È disponibile StudentLab ${info.latestVersion}.',
                 style: TextStyle(color: AppColors.white70),
               ),
+              if (info.sideloaded) ...[
+                const SizedBox(height: 12),
+                Text(
+                  'Hai installato StudentLab senza Google Play: tocca «Aggiorna», scarica la nuova versione dal sito e installala sopra quella attuale. I tuoi dati restano.',
+                  style: TextStyle(color: AppColors.white60, fontSize: 13),
+                ),
+              ],
               if (info.message.isNotEmpty) ...[
                 const SizedBox(height: 12),
                 Text(
@@ -344,7 +434,7 @@ class _AppStartupGateState extends State<AppStartupGate> {
 }
 
 class _StartupLoadingPage extends StatelessWidget {
-  const _StartupLoadingPage();
+  const _StartupLoadingPage({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -353,7 +443,7 @@ class _StartupLoadingPage extends StatelessWidget {
       body: Center(
         child: Column(
           mainAxisSize: MainAxisSize.min,
-          children: [StudentLabWolfSplash(size: 320), SizedBox(height: 20)],
+          children: [StudentLabWolfSplash(size: 320), SizedBox(height: 20), StudentLabLoadingBar()],
         ),
       ),
     );
@@ -426,6 +516,14 @@ class _RequiredUpdatePage extends StatelessWidget {
                         height: 1.4,
                       ),
                     ),
+                    if (info.sideloaded) ...[
+                      const SizedBox(height: 12),
+                      Text(
+                        'Hai installato StudentLab senza Google Play: scarica la nuova versione dal sito e installala sopra quella attuale. I tuoi dati restano.',
+                        textAlign: TextAlign.center,
+                        style: TextStyle(color: AppColors.white60, fontSize: 13, height: 1.4),
+                      ),
+                    ],
                     if (info.message.isNotEmpty) ...[
                       const SizedBox(height: 16),
                       Text(

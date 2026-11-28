@@ -34,6 +34,16 @@ class PublicNewsApiService {
     )).toList();
   }
 
+  /// Fonti attive degli avvisi (Admin → Istituzione → Fonti degli avvisi):
+  /// dipartimenti e corsi con i loro nomi, per i filtri delle news.
+  Future<List<Map<String, dynamic>>> getNoticeSources() async {
+    final http.Response response = await http.get(_uri('/institutional-notices/sources'), headers: _headers);
+    if (response.statusCode < 200 || response.statusCode >= 300) return const <Map<String, dynamic>>[];
+    final dynamic data = jsonDecode(response.body);
+    if (data is! List) return const <Map<String, dynamic>>[];
+    return data.whereType<Map>().map((Map item) => Map<String, dynamic>.from(item)).toList();
+  }
+
   Future<PublicNewsFeedResult> getFeed({
     String search = '',
     String city = '',

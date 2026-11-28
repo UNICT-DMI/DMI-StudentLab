@@ -112,6 +112,66 @@ def delete_user_notifications(
     )
 
 
+def delete_user_activity_data(
+    db: Session,
+    user_id: int,
+) -> None:
+    """Dati legati solo a questo utente: si cancellano del tutto.
+
+    I contenuti condivisi con altri (materiale pubblicato, domande, risposte,
+    recensioni) restano, ma senza nome, perché l'utente diventa «Utente eliminato».
+    """
+    import logging
+
+    from models.device_session import DeviceSession
+    from models.flashcard_review import FlashcardReview
+    from models.personal_material import PersonalSyncedMaterial
+    from models.quiz_attempt import QuizAttempt
+    from models.study_plan import StudyPlanProgress
+    from models.user_block import UserBlock
+    from models.user_public_key import UserPublicKey
+
+    log = logging.getLogger(__name__)
+
+    # Materiale personale: prima i file nell'archivio privato, poi le righe.
+    personal = db.query(PersonalSyncedMaterial).filter(
+        PersonalSyncedMaterial.owner_user_id == user_id,
+    ).all()
+    if personal:
+        from services.private_blob import delete_private_blob_sync
+
+        for record in personal:
+            try:
+                if record.stored_name and record.retention_status != "deleted":
+                    delete_private_blob_sync(record.stored_name)
+            except Exception:
+                log.exception("eliminazione account: file personale %s non cancellato", record.id)
+        db.query(PersonalSyncedMaterial).filter(
+            PersonalSyncedMaterial.owner_user_id == user_id,
+        ).delete(synchronize_session=False)
+
+    for model, column in (
+        (QuizAttempt, QuizAttempt.user_id),
+        (FlashcardReview, FlashcardReview.user_id),
+        (StudyPlanProgress, StudyPlanProgress.user_id),
+        (UserPublicKey, UserPublicKey.user_id),
+        (DeviceSession, DeviceSession.user_id),
+    ):
+        db.query(model).filter(column == user_id).delete(synchronize_session=False)
+
+    db.query(UserBlock).filter(
+        (UserBlock.blocker_user_id == user_id) | (UserBlock.blocked_user_id == user_id),
+    ).delete(synchronize_session=False)
+
+    # Continuità di accesso e punti (se il pacchetto è installato).
+    try:
+        from models.user_engagement import UserActivityDay, UserEngagement, UserPointEvent
+    except ImportError:
+        return
+    for model in (UserPointEvent, UserActivityDay, UserEngagement):
+        db.query(model).filter(model.user_id == user_id).delete(synchronize_session=False)
+
+
 def anonymize_user_identity(
     user: User,
 ) -> None:
@@ -148,6 +208,18 @@ def anonymize_user_identity(
 
     user.is_active = False
 
+    # Altri dati personali dell'account.
+    for field, value in (
+        ("date_of_birth", None),
+        ("email_verification_id", None),
+        ("email_verification_code_hash", None),
+        ("email_verification_expires_at", None),
+        ("institutional_tutor_status", "none"),
+        ("student_verification_status", "none"),
+    ):
+        if hasattr(user, field):
+            setattr(user, field, value)
+
 
 def anonymize_and_delete_user_personal_data(
     db: Session,
@@ -179,6 +251,11 @@ def anonymize_and_delete_user_personal_data(
     )
 
     delete_user_notifications(
+        db,
+        user.id,
+    )
+
+    delete_user_activity_data(
         db,
         user.id,
     )

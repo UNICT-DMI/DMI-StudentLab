@@ -14,4 +14,7 @@
     <color name="ic_launcher_background_laguna">#163F38</color>
     <color name="ic_launcher_background_focus">#2E383F</color>
     <color name="ic_launcher_background_argilla">#3E2321</color>
+    <color name="ic_launcher_background_set_rosso">#000000</color>
+    <color name="ic_launcher_background_set_blu">#000000</color>
+    <color name="ic_launcher_background_set_verde">#000000</color>
 </resources>

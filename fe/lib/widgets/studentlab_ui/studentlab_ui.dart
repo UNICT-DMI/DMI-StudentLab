@@ -196,7 +196,7 @@ class SlSectionHeader extends StatelessWidget {
             ],
           ),
         ),
-        if (trailing != null) trailing!,
+        ?trailing,
       ],
     );
   }
@@ -663,7 +663,9 @@ String slFileKind(String? mimeType, [String? fileName]) {
   if (mime.contains('pdf') || name.endsWith('.pdf')) return 'PDF';
   if (mime.contains('word') || name.endsWith('.doc') || name.endsWith('.docx')) return 'DOC';
   if (mime.contains('presentation') || mime.contains('powerpoint') ||
-      name.endsWith('.ppt') || name.endsWith('.pptx')) return 'PPT';
+      name.endsWith('.ppt') || name.endsWith('.pptx')) {
+    return 'PPT';
+  }
   if (mime.startsWith('text/') || name.endsWith('.txt') || name.endsWith('.md')) return 'TXT';
   if (mime.startsWith('image/')) return 'IMG';
   return 'FILE';

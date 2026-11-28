@@ -27,7 +27,6 @@ class _CreateGroupPageState extends State<CreateGroupPage> {
   final TextEditingController _participantSearchController =
       TextEditingController();
 
-  SocialUser? _currentUser;
 
   String _department = '';
 
@@ -119,7 +118,6 @@ class _CreateGroupPageState extends State<CreateGroupPage> {
       }
 
       setState(() {
-        _currentUser = currentUser;
 
         _department = currentUser.department;
 
