@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 import 'package:sqflite_common/sqlite_api.dart';
 
 import '../database/app_database.dart';
@@ -38,7 +39,25 @@ class LocalStorageService {
     }
   }
 
-  Future<void> prepareUserSession(int userId) async {
+  // Pulizia dei file sul dispositivo dopo l'accesso: caricamenti interrotti, file scaricati che non
+  // ci sono più, file orfani. Sul web si fa in sottofondo, così l'utente entra subito; le funzioni che
+  // usano i file locali (materiali scaricati, caricamenti) aspettano [ready] e intanto mostrano che
+  // stanno caricando. Su Android e Linux chi chiama prepareUserSession aspetta, come prima.
+  static Future<void> _ready = Future<void>.value();
+
+  /// Finisce quando la pulizia dei file locali è terminata.
+  static Future<void> get ready => _ready;
+
+  Future<void> prepareUserSession(int userId) {
+    final Future<void> lavoro = _ready.then((_) => _prepareUserSessionNow(userId));
+    _ready = lavoro.catchError((Object e) {
+      debugPrint('Pulizia dei file locali non riuscita: $e');
+    });
+    if (kIsWeb) return Future<void>.value();
+    return lavoro;
+  }
+
+  Future<void> _prepareUserSessionNow(int userId) async {
     await initialize(userId: userId);
 
     await cleanupMissingDownloadedFiles(userId);

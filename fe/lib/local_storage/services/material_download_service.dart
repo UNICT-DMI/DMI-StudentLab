@@ -12,6 +12,7 @@ import '../models/material_offline_entry.dart';
 import '../repositories/material_repository.dart';
 import 'local_file_service.dart';
 import 'local_storage_identity.dart';
+import 'local_storage_service.dart';
 
 class MaterialDownloadService {
   final ApiService _apiService;
@@ -48,6 +49,7 @@ class MaterialDownloadService {
     int? remoteVersion,
     String remoteStatus = 'active',
   }) async {
+    await LocalStorageService.ready; // aspetta la pulizia dei file all'avvio
     if (source == MaterialSourceLocal.local) {
       throw ArgumentError(
         'Un materiale locale non può essere scaricato dal server.',
@@ -345,6 +347,7 @@ class MaterialDownloadService {
     int? remoteVersion,
     String remoteStatus = 'active',
   }) async {
+    await LocalStorageService.ready; // aspetta la pulizia dei file all'avvio
     final MaterialLocal? existing = await getLocalMaterialV6(
       userId: userId,
       source: source,
@@ -401,6 +404,7 @@ class MaterialDownloadService {
     required int materialId,
     String? expectedHash,
   }) async {
+    await LocalStorageService.ready; // aspetta la pulizia dei file all'avvio
     return await getLocalMaterialV6(
           userId: userId,
           source: source,
@@ -416,6 +420,7 @@ class MaterialDownloadService {
     required int materialId,
     String? expectedHash,
   }) async {
+    await LocalStorageService.ready; // aspetta la pulizia dei file all'avvio
     final int resolvedUserId = LocalStorageIdentity.resolve(userId: userId);
 
     final MaterialLocal? material = await _materialRepository.getByRemoteKey(
@@ -474,6 +479,7 @@ class MaterialDownloadService {
     required int materialId,
     String? expectedHash,
   }) async {
+    await LocalStorageService.ready; // aspetta la pulizia dei file all'avvio
     final MaterialLocal? material = await getLocalMaterialV6(
       userId: userId,
       source: source,
@@ -500,6 +506,7 @@ class MaterialDownloadService {
     required int materialId,
     String? expectedHash,
   }) async {
+    await LocalStorageService.ready; // aspetta la pulizia dei file all'avvio
     final MaterialLocal? material = await getLocalMaterialV6(
       userId: userId,
       source: source,
@@ -529,6 +536,7 @@ class MaterialDownloadService {
     required MaterialSourceLocal source,
     required int materialId,
   }) async {
+    await LocalStorageService.ready; // aspetta la pulizia dei file all'avvio
     final int resolvedUserId = LocalStorageIdentity.resolve(userId: userId);
 
     final MaterialLocal? material = await _materialRepository.getByRemoteKey(
@@ -548,6 +556,7 @@ class MaterialDownloadService {
   }
 
   Future<List<MaterialLocal>> getDownloadedMaterialsV6({int? userId}) async {
+    await LocalStorageService.ready; // aspetta la pulizia dei file all'avvio
     final int resolvedUserId = LocalStorageIdentity.resolve(userId: userId);
     return _getValidDownloadedMaterials(resolvedUserId);
   }
@@ -555,6 +564,7 @@ class MaterialDownloadService {
   Future<List<MaterialOfflineEntry>> getDownloadedMaterialEntries({
     int? userId,
   }) async {
+    await LocalStorageService.ready; // aspetta la pulizia dei file all'avvio
     final List<MaterialLocal> materials = await getDownloadedMaterialsV6(
       userId: userId,
     );
@@ -594,6 +604,7 @@ class MaterialDownloadService {
   }
 
   Future<String?> getFileForMaterial(MaterialLocal material) async {
+    await LocalStorageService.ready; // aspetta la pulizia dei file all'avvio
     if (material.fileId == null) {
       return null;
     }
@@ -624,6 +635,7 @@ class MaterialDownloadService {
   }
 
   Future<void> openLocalMaterial(MaterialLocal material) async {
+    await LocalStorageService.ready; // aspetta la pulizia dei file all'avvio
     final String? path = await getFileForMaterial(material);
     if (path == null) {
       throw StateError('Il file locale non è disponibile.');
@@ -637,6 +649,7 @@ class MaterialDownloadService {
   }
 
   Future<void> removeMaterialDownloadV6(MaterialLocal material) async {
+    await LocalStorageService.ready; // aspetta la pulizia dei file all'avvio
     if (material.id == null || material.fileId == null) {
       return;
     }
@@ -652,6 +665,7 @@ class MaterialDownloadService {
     int? userId,
     required int subjectId,
   }) async {
+    await LocalStorageService.ready; // aspetta la pulizia dei file all'avvio
     final int resolvedUserId = LocalStorageIdentity.resolve(userId: userId);
 
     final List<MaterialLocal> materials = await _materialRepository

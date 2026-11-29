@@ -11,6 +11,7 @@ import '../models/material_local.dart';
 import '../repositories/material_repository.dart';
 import 'local_file_service.dart';
 import 'local_storage_identity.dart';
+import 'local_storage_service.dart';
 
 class LocalMaterialImportService {
   final MaterialRepository _materialRepository;
@@ -37,6 +38,7 @@ class LocalMaterialImportService {
     String courseScope = 'degree',
     List<String> pathSegments = const <String>[],
   }) async {
+    await LocalStorageService.ready; // aspetta la pulizia dei file all'avvio
     final int resolvedUserId = LocalStorageIdentity.resolve(userId: userId);
     final List<String> validatedPath = _validatedPath(pathSegments);
 
@@ -231,6 +233,7 @@ class LocalMaterialImportService {
     String courseScope = 'degree',
     List<String> pathSegments = const <String>[],
   }) async {
+    await LocalStorageService.ready; // aspetta la pulizia dei file all'avvio
     if (bytes.isEmpty) {
       throw ArgumentError('File vuoto.');
     }
