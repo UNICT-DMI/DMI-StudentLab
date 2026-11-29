@@ -14,6 +14,7 @@ import '../models/pending_upload_local.dart';
 import 'local_file_service.dart';
 
 import 'pending_upload_service.dart';
+import 'local_storage_service.dart';
 
 enum MaterialSyncSource { backend, local }
 
@@ -47,6 +48,7 @@ class MaterialSyncService {
 
     bool forceFull = false,
   }) async {
+    await LocalStorageService.ready; // aspetta la pulizia dei file all'avvio
     final DateTime? since = forceFull ? null : await _getLastManifestAt(userId);
 
     final Map<String, dynamic> manifest = await _apiService
@@ -103,6 +105,7 @@ class MaterialSyncService {
 
     required int groupId,
   }) async {
+    await LocalStorageService.ready; // aspetta la pulizia dei file all'avvio
     final List<PendingUploadLocal> uploadResults = <PendingUploadLocal>[];
 
     String? uploadError;
@@ -194,6 +197,7 @@ class MaterialSyncService {
   }
 
   Future<UserUploadSyncResult> syncUploads(int userId) async {
+    await LocalStorageService.ready; // aspetta la pulizia dei file all'avvio
     await _pendingUploadService.resetInterruptedUploads(userId);
 
     final List<PendingUploadLocal> results = await _pendingUploadService
@@ -229,6 +233,7 @@ class MaterialSyncService {
 
     required int groupId,
   }) async {
+    await LocalStorageService.ready; // aspetta la pulizia dei file all'avvio
     await syncMaterials(userId: userId, forceFull: true);
 
     return _getGroupMaterials(userId: userId, groupId: groupId);
@@ -239,6 +244,7 @@ class MaterialSyncService {
 
     required int groupId,
   }) async {
+    await LocalStorageService.ready; // aspetta la pulizia dei file all'avvio
     final List<MaterialLocal> materials = await _getGroupMaterials(
       userId: userId,
 
@@ -261,19 +267,23 @@ class MaterialSyncService {
     );
   }
 
-  Future<int> countWaitingUploads(int userId) {
+  Future<int> countWaitingUploads(int userId) async {
+    await LocalStorageService.ready; // aspetta la pulizia dei file all'avvio
     return _pendingUploadService.countWaiting(userId);
   }
 
-  Future<PendingUploadLocal?> retryUpload(int uploadId) {
+  Future<PendingUploadLocal?> retryUpload(int uploadId) async {
+    await LocalStorageService.ready; // aspetta la pulizia dei file all'avvio
     return _pendingUploadService.retry(uploadId);
   }
 
-  Future<void> removeUpload(int uploadId) {
+  Future<void> removeUpload(int uploadId) async {
+    await LocalStorageService.ready; // aspetta la pulizia dei file all'avvio
     return _pendingUploadService.remove(uploadId);
   }
 
-  Future<int> clearUploadedHistory(int userId) {
+  Future<int> clearUploadedHistory(int userId) async {
+    await LocalStorageService.ready; // aspetta la pulizia dei file all'avvio
     return _pendingUploadService.clearUploaded(userId);
   }
 
@@ -282,6 +292,7 @@ class MaterialSyncService {
 
     required int groupId,
   }) async {
+    await LocalStorageService.ready; // aspetta la pulizia dei file all'avvio
     final Database db = await _database.database;
 
     final List<Map<String, Object?>> rows = await db.query(
@@ -339,6 +350,7 @@ class MaterialSyncService {
   }
 
   Future<void> clearUserCache(int userId) async {
+    await LocalStorageService.ready; // aspetta la pulizia dei file all'avvio
     final Database db = await _database.database;
 
     final List<Map<String, Object?>> rows = await db.query(

@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:ui';
 
 import 'package:device_info_plus/device_info_plus.dart';
@@ -23,10 +24,20 @@ Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   _configureGlobalErrorHandling();
 
+  final Stopwatch avvio = Stopwatch()..start();
   await initializeDatabasePlatform();
 
   final LocalStorageService localStorage = LocalStorageService();
-  await localStorage.initialize();
+  if (kIsWeb) {
+    // Sul web il database (SQLite in un worker del browser) a volte ci mette molto ad aprirsi.
+    // La prima schermata non lo usa: si apre in sottofondo e lo aspetta solo chi ne ha bisogno.
+    unawaited(localStorage.initialize().then(
+      (_) => _logAvvio('database pronto', avvio),
+      onError: (Object e) => _logAvvio('database non aperto: $e', avvio),
+    ));
+  } else {
+    await localStorage.initialize();
+  }
 
   await _applyPreferredSystemUi();
 
@@ -40,7 +51,13 @@ Future<void> main() async {
   StudentLabLook.instance.addListener(rememberSplashLook);
   await StudentLabAppIcon.instance.start();
 
+  _logAvvio('prima schermata', avvio);
   runApp(const MyApp());
+}
+
+/// Sul web scrive nella console del browser quanto ci mette ogni passo dell'avvio.
+void _logAvvio(String cosa, Stopwatch avvio) {
+  if (kIsWeb) debugPrint('[avvio] $cosa dopo ${avvio.elapsedMilliseconds} ms');
 }
 
 Future<void> _applyPreferredSystemUi() async {

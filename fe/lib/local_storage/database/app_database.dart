@@ -12,6 +12,9 @@ class AppDatabase {
 
   static Database? _database;
 
+  // Apertura in corso: chi chiede il database mentre si sta aprendo aspetta questa, invece di aprirne un'altra.
+  static Future<Database>? _opening;
+
   static const int _databaseVersion = 15;
 
   final LocalDatabaseBackend _backend = createLocalDatabaseBackend();
@@ -21,7 +24,13 @@ class AppDatabase {
       return _database!;
     }
 
-    _database = await _initDatabase();
+    _opening ??= _initDatabase();
+    try {
+      _database = await _opening!;
+    } catch (_) {
+      _opening = null; // se l'apertura fallisce, la prossima richiesta riprova
+      rethrow;
+    }
 
     return _database!;
   }
@@ -401,5 +410,6 @@ class AppDatabase {
     await db.close();
 
     _database = null;
+    _opening = null;
   }
 }

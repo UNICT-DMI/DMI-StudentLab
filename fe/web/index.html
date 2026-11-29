@@ -173,7 +173,7 @@
     }catch(e){}
     function rgb(h){return[parseInt(h.substr(1,2),16),parseInt(h.substr(3,2),16),parseInt(h.substr(5,2),16)];}
     function mix(a,b,t){a=rgb(a);b=rgb(b);var o="#";for(var i=0;i<3;i++){var v=Math.round(a[i]+(b[i]-a[i])*t);o+=(v<16?"0":"")+v.toString(16);}return o;}
-    var $=function(id){return document.getElementById(id);},el=$("sl-splash"),g=d.glow,set=function(id,a,v){$(id).setAttribute(a,v);};
+    var $=function(id){return document.getElementById(id);},el=$("sl-splash"),g=d.glow,set=function(id,a,v){var n=$(id);if(n)n.setAttribute(a,v);};   // se la scena è già stata tolta non fa niente
     var hr=new Date().getHours(),night=hr>=19||hr<6;
     var NAVY="#0B1124";
     if(night){   // come amatores.com: blu notte in alto, orizzonte appena caldo, colline scure
@@ -322,6 +322,7 @@
     }
     function end(){
       if(ended)return;ended=true;
+      removeEventListener("resize",placeVolcano);removeEventListener("resize",placeExtras);   // la scena se ne va: niente più riposizionamenti
       setTimeout(function(){el.classList.add("out");setTimeout(function(){el.remove();},550);},Math.max(0,MIN-(Date.now()-t0)));
     }
     function tick(){

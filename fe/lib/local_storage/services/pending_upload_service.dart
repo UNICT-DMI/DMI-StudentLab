@@ -6,6 +6,7 @@ import '../models/pending_upload_local.dart';
 import '../repositories/pending_upload_repository.dart';
 
 import 'local_file_service.dart';
+import 'local_storage_service.dart';
 
 class PendingUploadService {
   final ApiService _apiService;
@@ -238,6 +239,7 @@ class PendingUploadService {
   Future<PendingUploadLocal> upload(
     PendingUploadLocal upload,
   ) async {
+    await LocalStorageService.ready; // aspetta la pulizia dei file all'avvio
     if (upload.id == null) {
       throw ArgumentError(
         'Upload locale senza id.',
@@ -418,6 +420,7 @@ class PendingUploadService {
   Future<PendingUploadLocal?> retry(
     int uploadId,
   ) async {
+    await LocalStorageService.ready; // aspetta la pulizia dei file all'avvio
     final PendingUploadLocal? existing =
         await _repository.getById(
       uploadId,
@@ -516,7 +519,8 @@ class PendingUploadService {
 
   Future<PendingUploadLocal?> getById(
     int uploadId,
-  ) {
+  ) async {
+    await LocalStorageService.ready; // aspetta la pulizia dei file all'avvio
     return _repository.getById(
       uploadId,
     );
@@ -565,7 +569,8 @@ class PendingUploadService {
 
   Future<int> countWaiting(
     int userId,
-  ) {
+  ) async {
+    await LocalStorageService.ready; // aspetta la pulizia dei file all'avvio
     return _repository.countWaiting(
       userId,
     );
@@ -574,6 +579,7 @@ class PendingUploadService {
   Future<void> remove(
     int uploadId,
   ) async {
+    await LocalStorageService.ready; // aspetta la pulizia dei file all'avvio
     final PendingUploadLocal? upload =
         await _repository.getById(
       uploadId,
@@ -597,6 +603,7 @@ class PendingUploadService {
   Future<int> clearUploaded(
     int userId,
   ) async {
+    await LocalStorageService.ready; // aspetta la pulizia dei file all'avvio
     final List<PendingUploadLocal>
         uploads =
         await _repository.getByUser(
@@ -633,7 +640,8 @@ class PendingUploadService {
 
   Future<bool> fileExists(
     PendingUploadLocal upload,
-  ) {
+  ) async {
+    await LocalStorageService.ready; // aspetta la pulizia dei file all'avvio
     return _fileService.exists(
       upload.localPath,
     );
@@ -642,6 +650,7 @@ class PendingUploadService {
   Future<String?> getFile(
     PendingUploadLocal upload,
   ) async {
+    await LocalStorageService.ready; // aspetta la pulizia dei file all'avvio
     return await _fileService.exists(upload.localPath)
         ? upload.localPath
         : null;
