@@ -13,6 +13,11 @@ class UserBlockCreate(
     blocked_user_id: int = Field(
         gt=0,
     )
+    # Motivo facoltativo (lo vedono solo gli admin).
+    reason: str | None = Field(
+        default=None,
+        max_length=300,
+    )
 
 
 class UserBlockUserResponse(

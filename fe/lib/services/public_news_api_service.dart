@@ -275,6 +275,18 @@ class PublicNewsApiService {
     _decodeMap(response, 'Impossibile bloccare l’utente.');
   }
 
+  /// «In evidenza» (solo amministratori): [official] = avviso preso dai siti dell'ateneo.
+  Future<void> setPinned({required int id, required bool official, required bool pinned}) async {
+    _requireAuthenticated();
+    _requirePositiveId(id);
+    final http.Response response = await http.post(
+      _uri('/news-pins/${official ? 'official' : 'public'}/$id'),
+      headers: _headers,
+      body: jsonEncode({'pinned': pinned}),
+    );
+    _decodeMap(response, 'Impossibile aggiornare «In evidenza».');
+  }
+
   Uri _uri(String path, {Map<String, dynamic>? query}) {
     final Uri base = Uri.parse(_baseUrl);
     final String normalizedPath = path.startsWith('/') ? path : '/$path';

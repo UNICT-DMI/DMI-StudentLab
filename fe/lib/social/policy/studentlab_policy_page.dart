@@ -222,8 +222,9 @@ class StudentLabPolicyDocument extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    // Fondo bianco in tutti i temi: AppColors.white nei temi chiari diventa il colore del testo.
     return Container(
-      color: AppColors.white,
+      color: Colors.white,
       child: ListView(
         controller: controller,
         padding: padding,

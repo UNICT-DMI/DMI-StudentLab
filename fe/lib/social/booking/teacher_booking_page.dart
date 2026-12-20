@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../../theme/nightTheme.dart';
 import '../social_models.dart';
+import '../widgets/studentlab_user_avatar.dart';
 
 class TeacherBookingPage extends StatefulWidget {
   final SocialUser teacher;
@@ -195,31 +196,7 @@ class _TeacherBookingPageState
                         child: Row(
                           children: [
 
-                            CircleAvatar(
-                              radius: 27,
-
-                              backgroundColor:
-                                  AppColors
-                                      .teacherIndigo,
-
-                              child: Text(
-                                widget.teacher.name
-                                        .isNotEmpty
-                                    ? widget.teacher
-                                        .name[0]
-                                        .toUpperCase()
-                                    : '?',
-
-                                style:
-                                    TextStyle(
-                                  color: AppColors
-                                      .pureWhite,
-                                  fontSize: 20,
-                                  fontWeight:
-                                      FontWeight.bold,
-                                ),
-                              ),
-                            ),
+                            StudentLabUserAvatar(type: SocialUserType.teacher, radius: 27),
 
                             const SizedBox(width: 12),
 

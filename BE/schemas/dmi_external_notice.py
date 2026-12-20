@@ -38,3 +38,4 @@ class DmiNoticeResponse(BaseModel):
     original_url: str
     source_url: str | None = None
     updated_at: datetime
+    pinned_at: datetime | None = None

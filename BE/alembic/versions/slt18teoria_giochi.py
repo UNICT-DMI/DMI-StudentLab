@@ -1,0 +1,49 @@
+"""Cultura generale: Teoria dei giochi.
+
+Aggiunge al catalogo StudentLab → Cultura generale → Scuole superiori la materia Teoria dei giochi (le domande sono
+in BE/data/cultura/superiori/question/teoria_dei_giochi.json). Le righe che ci sono già non si toccano; il downgrade toglie
+solo quelle che nessuno usa.
+
+Revision ID: slt18teoriagiochi
+Revises: slt17culturascienze
+"""
+from alembic import op
+import sqlalchemy as sa
+
+revision = 'slt18teoriagiochi'
+down_revision = 'slt17culturascienze'
+branch_labels = None
+depends_on = None
+
+BASE = {'university': 'StudentLab', 'university_code': 'STUDENTLAB', 'department': 'Cultura generale',
+        'department_code': 'CULTURA', 'course': 'Scuole superiori', 'course_code': 'SUPERIORI',
+        'degree_type': 'Cultura generale', 'study_year': 1, 'cfu': 6, 'is_active': True}
+SUBJECTS = [('CG-TDG', 'Teoria dei giochi')]
+
+
+def upgrade():
+    bind = op.get_bind()
+    for code, name in SUBJECTS:
+        found = bind.execute(sa.text(
+            "SELECT id FROM subjects WHERE upper(university_code) = 'STUDENTLAB' AND upper(course_code) = 'SUPERIORI' "
+            "AND lower(name) = lower(:name)"), {'name': name}).first()
+        if found is None:
+            bind.execute(sa.text(
+                "INSERT INTO subjects (code, name, university, university_code, department, department_code, course, "
+                "course_code, degree_type, study_year, cfu, is_active) VALUES (:code, :name, :university, "
+                ":university_code, :department, :department_code, :course, :course_code, :degree_type, :study_year, "
+                ":cfu, :is_active)"), {**BASE, 'code': code, 'name': name})
+
+
+def downgrade():
+    bind = op.get_bind()
+    for code, name in SUBJECTS:
+        row = bind.execute(sa.text(
+            "SELECT id FROM subjects WHERE upper(university_code) = 'STUDENTLAB' AND upper(course_code) = 'SUPERIORI' "
+            "AND code = :code"), {'code': code}).first()
+        if row is None:
+            continue
+        used = bind.execute(sa.text("SELECT 1 FROM user_subjects WHERE subject_id = :id LIMIT 1"),
+                            {'id': row[0]}).first()
+        if used is None:
+            bind.execute(sa.text("DELETE FROM subjects WHERE id = :id"), {'id': row[0]})

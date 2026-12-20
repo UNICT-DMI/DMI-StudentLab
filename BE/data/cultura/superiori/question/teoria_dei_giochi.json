@@ -1,0 +1,1142 @@
+[
+ {
+  "id_question": "1301",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teoria dei giochi",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Che cos'è la teoria dei giochi",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 13.1"
+  },
+  "text": "Che cosa studia la teoria dei giochi?",
+  "option": [
+   {
+    "id": "a",
+    "text": "La storia dello sport"
+   },
+   {
+    "id": "b",
+    "text": "Le decisioni in cui il risultato dipende anche dalle scelte degli altri"
+   },
+   {
+    "id": "c",
+    "text": "La probabilità di vincere alla lotteria"
+   },
+   {
+    "id": "d",
+    "text": "Solo i giochi da tavolo"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "La teoria dei giochi è la teoria matematica delle decisioni interattive: studia situazioni in cui il risultato di ogni agente razionale dipende dalle proprie scelte e da quelle degli altri.",
+  "informal_explanation": "Non basta decidere bene da soli: bisogna prevedere cosa faranno gli altri, che fanno lo stesso con te.",
+  "question_response_explanation": "La risposta corretta è «Le decisioni in cui il risultato dipende anche dalle scelte degli altri». Le decisioni strategiche, interdipendenti. «La storia dello sport» è sbagliata: la storia dello sport non è una teoria delle decisioni. «La probabilità di vincere alla lotteria» è sbagliata: la lotteria è puro caso, senza strategie degli altri: è probabilità. «Solo i giochi da tavolo» è sbagliata: i giochi da tavolo sono solo un esempio, non il campo intero."
+ },
+ {
+  "id_question": "1302",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teoria dei giochi",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Che cos'è la teoria dei giochi",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 13.1"
+  },
+  "text": "Chi scrisse nel 1944 Teoria dei giochi e comportamento economico?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Von Neumann e Morgenstern"
+   },
+   {
+    "id": "b",
+    "text": "Kahneman e Tversky"
+   },
+   {
+    "id": "c",
+    "text": "Nash e Selten"
+   },
+   {
+    "id": "d",
+    "text": "Keynes e Smith"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "Teoria dei giochi e comportamento economico (1944) di John von Neumann e Oskar Morgenstern fonda la disciplina e introduce la teoria dell'utilità attesa.",
+  "informal_explanation": "Un matematico e un economista insieme: il libro che fa nascere la teoria dei giochi.",
+  "question_response_explanation": "La risposta corretta è «Von Neumann e Morgenstern». John von Neumann e Oskar Morgenstern. «Kahneman e Tversky» è sbagliata: Kahneman e Tversky fondarono l'economia comportamentale negli anni Settanta. «Nash e Selten» è sbagliata: Nash e Selten lavorarono dopo, sugli equilibri. «Keynes e Smith» è sbagliata: Keynes e Smith sono economisti, ma non scrissero insieme e non di giochi."
+ },
+ {
+  "id_question": "1303",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teoria dei giochi",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Che cos'è la teoria dei giochi",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 13.1"
+  },
+  "text": "Come si chiama il risultato che un giocatore ottiene da una combinazione di scelte?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Strategia"
+   },
+   {
+    "id": "b",
+    "text": "Payoff"
+   },
+   {
+    "id": "c",
+    "text": "Mossa"
+   },
+   {
+    "id": "d",
+    "text": "Equilibrio"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "Il payoff è la funzione che associa a ogni profilo di strategie il guadagno (o utilità) di ciascun giocatore.",
+  "informal_explanation": "Il payoff è «quanto prendi» alla fine, per ogni combinazione di scelte.",
+  "question_response_explanation": "La risposta corretta è «Payoff». Il payoff: guadagno, punteggio o utilità. «Strategia» è sbagliata: la strategia è la scelta, non il risultato. «Mossa» è sbagliata: la mossa è un'azione singola. «Equilibrio» è sbagliata: l'equilibrio è una combinazione stabile di strategie."
+ },
+ {
+  "id_question": "1304",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teoria dei giochi",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Tipi di gioco",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 13.2"
+  },
+  "text": "Il poker è un gioco a informazione…",
+  "option": [
+   {
+    "id": "a",
+    "text": "Cooperativa"
+   },
+   {
+    "id": "b",
+    "text": "Imperfetta"
+   },
+   {
+    "id": "c",
+    "text": "Completa e perfetta"
+   },
+   {
+    "id": "d",
+    "text": "Perfetta"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "In un gioco a informazione imperfetta un giocatore, quando decide, non conosce tutte le mosse precedenti o lo stato del gioco: nel poker le carte degli altri restano coperte.",
+  "informal_explanation": "A poker non vedi le carte degli avversari: devi indovinare.",
+  "question_response_explanation": "La risposta corretta è «Imperfetta». Le carte degli altri restano nascoste. «Cooperativa» è sbagliata: il poker è un gioco non cooperativo. «Completa e perfetta» è sbagliata: il poker non è né a informazione completa né perfetta. «Perfetta» è sbagliata: informazione perfetta è quella degli scacchi: tutto è visibile."
+ },
+ {
+  "id_question": "1305",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teoria dei giochi",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Tipi di gioco",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 13.2"
+  },
+  "text": "Come si risolve un gioco sequenziale partendo dall'ultima mossa?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Con una strategia mista"
+   },
+   {
+    "id": "b",
+    "text": "Con il minimax"
+   },
+   {
+    "id": "c",
+    "text": "Con il voto a maggioranza"
+   },
+   {
+    "id": "d",
+    "text": "Con l'induzione a ritroso"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "L'induzione a ritroso (backward induction) risolve i giochi sequenziali a informazione perfetta partendo dai nodi finali e scegliendo a ogni passo la mossa migliore, risalendo fino all'inizio.",
+  "informal_explanation": "Come in un labirinto: parti dall'uscita e torni indietro fino all'ingresso.",
+  "question_response_explanation": "La risposta corretta è «Con l'induzione a ritroso». Si parte dalla fine e si torna indietro. «Con una strategia mista» è sbagliata: la strategia mista serve quando non conviene essere prevedibili. «Con il minimax» è sbagliata: il minimax serve nei giochi a somma zero. «Con il voto a maggioranza» è sbagliata: il voto non è un metodo di soluzione dei giochi."
+ },
+ {
+  "id_question": "1306",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teoria dei giochi",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Tipi di gioco",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 13.2"
+  },
+  "text": "Come si rappresenta un gioco sequenziale?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Con un diagramma di Venn"
+   },
+   {
+    "id": "b",
+    "text": "Con un albero delle mosse"
+   },
+   {
+    "id": "c",
+    "text": "Con una sola tabella"
+   },
+   {
+    "id": "d",
+    "text": "Con un istogramma"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "I giochi sequenziali si rappresentano in forma estesa, con un albero: nodi per le decisioni, rami per le mosse, payoff alle foglie.",
+  "informal_explanation": "Ogni bivio dell'albero è una scelta di un giocatore.",
+  "question_response_explanation": "La risposta corretta è «Con un albero delle mosse». La forma estesa. «Con un diagramma di Venn» è sbagliata: il diagramma di Venn rappresenta insiemi. «Con una sola tabella» è sbagliata: la tabella (forma normale) è per i giochi simultanei. «Con un istogramma» è sbagliata: l'istogramma è un grafico statistico."
+ },
+ {
+  "id_question": "1307",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teoria dei giochi",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Strategie dominanti",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 13.3"
+  },
+  "text": "Che cos'è una strategia dominante?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Quella scelta per prima"
+   },
+   {
+    "id": "b",
+    "text": "Quella scelta dal giocatore più forte"
+   },
+   {
+    "id": "c",
+    "text": "Quella che fa vincere sempre"
+   },
+   {
+    "id": "d",
+    "text": "La migliore qualunque cosa facciano gli altri"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "Una strategia è (strettamente) dominante se dà un payoff maggiore di ogni altra strategia, qualunque sia la scelta degli altri giocatori.",
+  "informal_explanation": "Conviene sempre, comunque si comportino gli altri.",
+  "question_response_explanation": "La risposta corretta è «La migliore qualunque cosa facciano gli altri». Conviene in ogni caso. «Quella scelta per prima» è sbagliata: l'ordine delle scelte non definisce la dominanza. «Quella scelta dal giocatore più forte» è sbagliata: la forza del giocatore non c'entra. «Quella che fa vincere sempre» è sbagliata: dominante non vuol dire vincente sempre: vuol dire meglio delle altre tue scelte."
+ },
+ {
+  "id_question": "1308",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teoria dei giochi",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "L'equilibrio di Nash",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 13.4"
+  },
+  "text": "Che cosa caratterizza un equilibrio di Nash?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Il risultato è il migliore per tutti"
+   },
+   {
+    "id": "b",
+    "text": "Nessuno ha interesse a cambiare da solo la propria scelta"
+   },
+   {
+    "id": "c",
+    "text": "Un giocatore vince sempre"
+   },
+   {
+    "id": "d",
+    "text": "Tutti vincono la stessa somma"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "Un profilo di strategie è un equilibrio di Nash se ogni strategia è una migliore risposta alle strategie degli altri: nessun giocatore può migliorare deviando da solo.",
+  "informal_explanation": "Nessuno ha rimpianti: dato quello che hanno fatto gli altri, ognuno ha scelto il meglio per sé.",
+  "question_response_explanation": "La risposta corretta è «Nessuno ha interesse a cambiare da solo la propria scelta». Ognuno fa il meglio dato ciò che fanno gli altri. «Il risultato è il migliore per tutti» è sbagliata: l'equilibrio può essere peggiore per tutti, come nel dilemma del prigioniero. «Un giocatore vince sempre» è sbagliata: non garantisce che vinca sempre uno. «Tutti vincono la stessa somma» è sbagliata: i payoff in equilibrio possono essere diversi."
+ },
+ {
+  "id_question": "1309",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teoria dei giochi",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "L'equilibrio di Nash",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 13.4"
+  },
+  "text": "In che anno John Nash ricevette il Nobel per l'economia?",
+  "option": [
+   {
+    "id": "a",
+    "text": "1972"
+   },
+   {
+    "id": "b",
+    "text": "1950"
+   },
+   {
+    "id": "c",
+    "text": "1994"
+   },
+   {
+    "id": "d",
+    "text": "2001"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "John Nash ricevette il premio Nobel per l'economia nel 1994 con John Harsanyi e Reinhard Selten, per l'analisi degli equilibri nei giochi non cooperativi.",
+  "informal_explanation": "La tesi di Nash è del 1950, il Nobel arrivò 44 anni dopo.",
+  "question_response_explanation": "La risposta corretta è «1994». 1994, con Harsanyi e Selten. «1972» è sbagliata: nel 1972 il Nobel andò ad Arrow e Hicks. «1950» è sbagliata: il 1950 è l'anno della sua tesi. «2001» è sbagliata: il 2001 è l'anno del film A Beautiful Mind."
+ },
+ {
+  "id_question": "1310",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teoria dei giochi",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "L'equilibrio di Nash",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 13.4"
+  },
+  "text": "Quale film racconta la vita di John Nash?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Will Hunting"
+   },
+   {
+    "id": "b",
+    "text": "La teoria del tutto"
+   },
+   {
+    "id": "c",
+    "text": "A Beautiful Mind"
+   },
+   {
+    "id": "d",
+    "text": "The Imitation Game"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "A Beautiful Mind (2001) di Ron Howard, con Russell Crowe, racconta la vita di John Nash; vinse quattro Oscar, tra cui miglior film.",
+  "informal_explanation": "La storia del genio della matematica e della sua malattia è A Beautiful Mind.",
+  "question_response_explanation": "La risposta corretta è «A Beautiful Mind». A Beautiful Mind (2001). «Will Hunting» è sbagliata: Will Hunting racconta un giovane genio immaginario. «La teoria del tutto» è sbagliata: La teoria del tutto racconta Stephen Hawking. «The Imitation Game» è sbagliata: The Imitation Game racconta Alan Turing."
+ },
+ {
+  "id_question": "1311",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teoria dei giochi",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il dilemma del prigioniero",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 13.5"
+  },
+  "text": "Nel dilemma del prigioniero, che cosa fanno due giocatori razionali?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Confessano entrambi"
+   },
+   {
+    "id": "b",
+    "text": "Uno confessa e uno tace"
+   },
+   {
+    "id": "c",
+    "text": "Scappano"
+   },
+   {
+    "id": "d",
+    "text": "Tacciono entrambi"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "Confessare è strategia strettamente dominante per entrambi; l'unico equilibrio di Nash è (Confessa, Confessa), anche se (Tace, Tace) darebbe a entrambi un risultato migliore.",
+  "informal_explanation": "Ognuno pensa «qualunque cosa faccia l'altro, mi conviene confessare»: così confessano tutti e due.",
+  "question_response_explanation": "La risposta corretta è «Confessano entrambi». Confessare è la strategia dominante. «Uno confessa e uno tace» è sbagliata: chi tace prenderebbe 10 anni: ha interesse a confessare anche lui. «Scappano» è sbagliata: scappare non è una strategia del gioco. «Tacciono entrambi» è sbagliata: tacere insieme è il meglio per la coppia, ma ognuno ha interesse a tradire l'altro."
+ },
+ {
+  "id_question": "1312",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teoria dei giochi",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il dilemma del prigioniero",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 13.5"
+  },
+  "text": "Che cosa mostra il dilemma del prigioniero?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Che tacere è sempre meglio"
+   },
+   {
+    "id": "b",
+    "text": "Che interesse individuale e interesse comune possono non coincidere"
+   },
+   {
+    "id": "c",
+    "text": "Che il caso decide tutto"
+   },
+   {
+    "id": "d",
+    "text": "Che la polizia vince sempre"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "Il dilemma del prigioniero mostra che la razionalità individuale può portare a un esito Pareto-inefficiente: l'equilibrio è peggiore per tutti della cooperazione.",
+  "informal_explanation": "Fare il proprio interesse da soli può far stare peggio tutti.",
+  "question_response_explanation": "La risposta corretta è «Che interesse individuale e interesse comune possono non coincidere». Tacendo insieme starebbero meglio, ma non conviene a nessuno da solo. «Che tacere è sempre meglio» è sbagliata: tacere non è sempre meglio: se l'altro confessa, chi tace prende 10 anni. «Che il caso decide tutto» è sbagliata: non c'è caso: ognuno sceglie razionalmente. «Che la polizia vince sempre» è sbagliata: la polizia non è un giocatore del modello."
+ },
+ {
+  "id_question": "1313",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teoria dei giochi",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il dilemma del prigioniero",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 13.5"
+  },
+  "text": "Chi diede il nome e la storia dei prigionieri al dilemma?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Albert Tucker"
+   },
+   {
+    "id": "b",
+    "text": "John Nash"
+   },
+   {
+    "id": "c",
+    "text": "Robert Axelrod"
+   },
+   {
+    "id": "d",
+    "text": "Von Neumann"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "Il gioco fu formulato da Merrill Flood e Melvin Dresher alla RAND nel 1950; Albert W. Tucker gli diede la storia dei prigionieri e il nome.",
+  "informal_explanation": "Tucker, matematico di Princeton e professore di Nash, raccontò il gioco con i due prigionieri.",
+  "question_response_explanation": "La risposta corretta è «Albert Tucker». Il matematico Albert Tucker, nel 1950. «John Nash» è sbagliata: Nash studiò gli equilibri, ma non diede il nome al dilemma. «Robert Axelrod» è sbagliata: Axelrod studiò il dilemma ripetuto trent'anni dopo. «Von Neumann» è sbagliata: von Neumann fondò la teoria, ma non inventò questa storia."
+ },
+ {
+  "id_question": "1314",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teoria dei giochi",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Somma zero e strategie miste",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 13.6"
+  },
+  "text": "Che cos'è un gioco a somma zero?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Tutti vincono"
+   },
+   {
+    "id": "b",
+    "text": "Si gioca senza soldi"
+   },
+   {
+    "id": "c",
+    "text": "Nessuno vince niente"
+   },
+   {
+    "id": "d",
+    "text": "Ciò che uno vince l'altro lo perde"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "In un gioco a somma zero la somma dei payoff è zero per ogni esito: il guadagno di uno è esattamente la perdita dell'altro.",
+  "informal_explanation": "La torta è fissa: se io ne prendo di più, tu ne prendi di meno.",
+  "question_response_explanation": "La risposta corretta è «Ciò che uno vince l'altro lo perde». Come gli scacchi o il poker a due. «Tutti vincono» è sbagliata: se tutti vincono il gioco è a somma positiva. «Si gioca senza soldi» è sbagliata: i soldi non c'entrano: conta come si dividono i guadagni. «Nessuno vince niente» è sbagliata: nessuno vince niente sarebbe un caso particolare, non la definizione."
+ },
+ {
+  "id_question": "1315",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teoria dei giochi",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Somma zero e strategie miste",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 13.6"
+  },
+  "text": "Qual è la strategia migliore a carta, forbice, sasso contro un avversario razionale?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Ripetere la mossa vincente"
+   },
+   {
+    "id": "b",
+    "text": "Giocare sempre sasso"
+   },
+   {
+    "id": "c",
+    "text": "Scegliere a caso con probabilità 1/3 ciascuna"
+   },
+   {
+    "id": "d",
+    "text": "Copiare l'avversario"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Carta, forbice, sasso non ha equilibri in strategie pure; l'unico equilibrio è la strategia mista che sceglie ogni mossa con probabilità 1/3.",
+  "informal_explanation": "Se fai sempre la stessa mossa l'altro ti batte: devi essere imprevedibile.",
+  "question_response_explanation": "La risposta corretta è «Scegliere a caso con probabilità 1/3 ciascuna». Una strategia mista. «Ripetere la mossa vincente» è sbagliata: ripetere la mossa vincente rende prevedibili. «Giocare sempre sasso» è sbagliata: chi gioca sempre sasso viene battuto da chi gioca carta. «Copiare l'avversario» è sbagliata: copiare l'avversario dà al massimo il pareggio ed è sfruttabile."
+ },
+ {
+  "id_question": "1316",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teoria dei giochi",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Somma zero e strategie miste",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 13.6"
+  },
+  "text": "Perché il calcio di rigore è un esempio di strategie miste?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Il portiere sceglie dopo il tiro"
+   },
+   {
+    "id": "b",
+    "text": "Le regole cambiano a ogni tiro"
+   },
+   {
+    "id": "c",
+    "text": "Chi diventa prevedibile viene sfruttato dall'altro"
+   },
+   {
+    "id": "d",
+    "text": "Vince sempre il tiratore"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Il rigore è un gioco a somma zero senza equilibrio in strategie pure: tiratore e portiere scelgono lato con probabilità tali da rendere l'altro indifferente; gli studi sui rigori reali lo confermano.",
+  "informal_explanation": "Se il tiratore calcia sempre a destra, il portiere lo impara: bisogna mescolare.",
+  "question_response_explanation": "La risposta corretta è «Chi diventa prevedibile viene sfruttato dall'altro». Tiratore e portiere devono essere imprevedibili. «Il portiere sceglie dopo il tiro» è sbagliata: il portiere deve scegliere prima di vedere la direzione del tiro. «Le regole cambiano a ogni tiro» è sbagliata: le regole restano uguali. «Vince sempre il tiratore» è sbagliata: il tiratore non vince sempre."
+ },
+ {
+  "id_question": "1317",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teoria dei giochi",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Coordinamento e conflitto",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 13.7"
+  },
+  "text": "Quale gioco descrive la scelta tra collaborare per un cervo o cacciare da soli una lepre?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Gioco dell'ultimatum"
+   },
+   {
+    "id": "b",
+    "text": "Caccia al cervo"
+   },
+   {
+    "id": "c",
+    "text": "Battaglia dei sessi"
+   },
+   {
+    "id": "d",
+    "text": "Gioco del pollo"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "Nella caccia al cervo (da Rousseau) la cooperazione dà il risultato migliore, ma conviene solo se ci si fida dell'altro; cacciare la lepre da soli è più sicuro ma meno redditizio. Ci sono due equilibri.",
+  "informal_explanation": "Insieme si prende il cervo, ma se l'altro ti abbandona per una lepre resti a mani vuote.",
+  "question_response_explanation": "La risposta corretta è «Caccia al cervo». Ispirato a Rousseau: la cooperazione richiede fiducia. «Gioco dell'ultimatum» è sbagliata: l'ultimatum riguarda come dividere una somma. «Battaglia dei sessi» è sbagliata: la battaglia dei sessi riguarda preferenze diverse e coordinamento. «Gioco del pollo» è sbagliata: il gioco del pollo riguarda chi cede per primo."
+ },
+ {
+  "id_question": "1318",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teoria dei giochi",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Coordinamento e conflitto",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 13.7"
+  },
+  "text": "Che cosa sono i «punti focali» di Thomas Schelling?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Soluzioni «naturali» scelte senza accordarsi"
+   },
+   {
+    "id": "b",
+    "text": "Le mosse vietate"
+   },
+   {
+    "id": "c",
+    "text": "Le regole di un gioco"
+   },
+   {
+    "id": "d",
+    "text": "I punti di un torneo"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "Un punto focale (Schelling) è un equilibrio che le persone scelgono spontaneamente senza comunicare, perché più evidente o «naturale» degli altri.",
+  "informal_explanation": "Senza parlarsi, molti sceglierebbero il Colosseo a mezzogiorno per incontrarsi a Roma.",
+  "question_response_explanation": "La risposta corretta è «Soluzioni «naturali» scelte senza accordarsi». Per esempio incontrarsi al Colosseo a mezzogiorno. «Le mosse vietate» è sbagliata: le mosse vietate non sono punti focali. «Le regole di un gioco» è sbagliata: le regole del gioco sono un'altra cosa. «I punti di un torneo» è sbagliata: i punti di un torneo sono un punteggio."
+ },
+ {
+  "id_question": "1319",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teoria dei giochi",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Coordinamento e conflitto",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 13.7"
+  },
+  "text": "Quale gioco spiega la deterrenza della Guerra fredda?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Il millepiedi"
+   },
+   {
+    "id": "b",
+    "text": "Carta, forbice, sasso"
+   },
+   {
+    "id": "c",
+    "text": "Il gioco del dittatore"
+   },
+   {
+    "id": "d",
+    "text": "Il gioco del pollo"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "Nel gioco del pollo chi sterza perde la faccia, ma se nessuno sterza è il disastro: è il modello della deterrenza nucleare e delle crisi come quella di Cuba del 1962.",
+  "informal_explanation": "Due auto che si vengono incontro: chi cede perde, ma se nessuno cede è la catastrofe.",
+  "question_response_explanation": "La risposta corretta è «Il gioco del pollo». Chi cede perde la faccia, ma se nessuno cede è il disastro. «Il millepiedi» è sbagliata: il millepiedi riguarda l'induzione a ritroso. «Carta, forbice, sasso» è sbagliata: carta, forbice, sasso è un gioco a somma zero. «Il gioco del dittatore» è sbagliata: il gioco del dittatore riguarda la divisione di una somma."
+ },
+ {
+  "id_question": "1320",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teoria dei giochi",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Giochi ripetuti e cooperazione",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 13.8"
+  },
+  "text": "Quale strategia vinse i tornei di Axelrod sul dilemma ripetuto?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Scegliere a caso"
+   },
+   {
+    "id": "b",
+    "text": "Tit for tat"
+   },
+   {
+    "id": "c",
+    "text": "Cooperare sempre"
+   },
+   {
+    "id": "d",
+    "text": "Tradire sempre"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "Nei tornei di Robert Axelrod (1980) vinse Tit for tat, proposta da Anatol Rapoport: coopera alla prima mossa, poi ripete la mossa precedente dell'avversario.",
+  "informal_explanation": "La strategia più semplice di tutte, «pan per focaccia», batté programmi complicatissimi.",
+  "question_response_explanation": "La risposta corretta è «Tit for tat». Coopera alla prima mossa, poi copia l'avversario. «Scegliere a caso» è sbagliata: scegliere a caso non costruisce fiducia. «Cooperare sempre» è sbagliata: cooperare sempre si fa sfruttare. «Tradire sempre» è sbagliata: tradire sempre fa perdere le occasioni di cooperazione."
+ },
+ {
+  "id_question": "1321",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teoria dei giochi",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Giochi ripetuti e cooperazione",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 13.8"
+  },
+  "text": "Perché nei giochi ripetuti la cooperazione diventa conveniente?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Le regole la impongono"
+   },
+   {
+    "id": "b",
+    "text": "Chi tradisce oggi viene punito domani"
+   },
+   {
+    "id": "c",
+    "text": "Il premio diminuisce"
+   },
+   {
+    "id": "d",
+    "text": "I giocatori si stancano"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "Nel dilemma ripetuto indefinitamente la minaccia di ritorsione futura rende conveniente la cooperazione («ombra del futuro»): il tradimento di oggi viene punito domani.",
+  "informal_explanation": "Se devi rivedere la stessa persona, tradirla oggi ti costa caro domani.",
+  "question_response_explanation": "La risposta corretta è «Chi tradisce oggi viene punito domani». È l'«ombra del futuro». «Le regole la impongono» è sbagliata: le regole non impongono la cooperazione. «Il premio diminuisce» è sbagliata: il premio non diminuisce. «I giocatori si stancano» è sbagliata: la stanchezza non c'entra."
+ },
+ {
+  "id_question": "1322",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teoria dei giochi",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Economia, mercati e aste",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 13.9"
+  },
+  "text": "Nell'asta di Vickrey il vincitore paga…",
+  "option": [
+   {
+    "id": "a",
+    "text": "La media delle offerte"
+   },
+   {
+    "id": "b",
+    "text": "La seconda offerta più alta"
+   },
+   {
+    "id": "c",
+    "text": "Il prezzo di partenza"
+   },
+   {
+    "id": "d",
+    "text": "La propria offerta"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "Nell'asta di Vickrey (in busta chiusa al secondo prezzo) vince l'offerta più alta ma paga la seconda: offrire il proprio vero valore è strategia dominante.",
+  "informal_explanation": "Visto che paghi l'offerta dell'altro, non ti conviene bluffare: scrivi quanto vale davvero per te.",
+  "question_response_explanation": "La risposta corretta è «La seconda offerta più alta». Così conviene offrire il proprio valore vero. «La media delle offerte» è sbagliata: la media delle offerte non è usata. «Il prezzo di partenza» è sbagliata: il prezzo di partenza non conta. «La propria offerta» è sbagliata: pagare la propria offerta è l'asta al primo prezzo."
+ },
+ {
+  "id_question": "1323",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teoria dei giochi",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Economia, mercati e aste",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 13.9"
+  },
+  "text": "Che cos'è la maledizione del vincitore?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Chi vince un'asta spesso ha pagato troppo"
+   },
+   {
+    "id": "b",
+    "text": "Il premio viene diviso"
+   },
+   {
+    "id": "c",
+    "text": "Chi vince deve rigiocare"
+   },
+   {
+    "id": "d",
+    "text": "Il vincitore perde la volta dopo"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "Nelle aste a valore comune (per esempio un giacimento) le stime dei partecipanti sono rumorose: vince chi ha la stima più alta, che tende a essere superiore al valore reale.",
+  "informal_explanation": "Se tutti stimano un barattolo di monete e vince chi offre di più, il vincitore è chi ha sbagliato più in eccesso.",
+  "question_response_explanation": "La risposta corretta è «Chi vince un'asta spesso ha pagato troppo». Vince chi ha sopravvalutato di più il bene. «Il premio viene diviso» è sbagliata: il premio non viene diviso. «Chi vince deve rigiocare» è sbagliata: chi vince non deve rigiocare. «Il vincitore perde la volta dopo» è sbagliata: non c'è una «sfortuna» successiva."
+ },
+ {
+  "id_question": "1324",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teoria dei giochi",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Economia, mercati e aste",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 13.9"
+  },
+  "text": "Perché un cartello tra imprese è instabile?",
+  "option": [
+   {
+    "id": "a",
+    "text": "I prezzi sono fissati dallo Stato"
+   },
+   {
+    "id": "b",
+    "text": "A ciascuna conviene abbassare di nascosto il prezzo"
+   },
+   {
+    "id": "c",
+    "text": "Nessuno compra"
+   },
+   {
+    "id": "d",
+    "text": "Le imprese sono troppe"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "Un cartello fissa prezzi alti a vantaggio di tutte le imprese, ma ciascuna ha incentivo a ridurre di nascosto il prezzo per prendere clienti: è un dilemma del prigioniero.",
+  "informal_explanation": "Tutti d'accordo a tenere i prezzi alti, ma ognuno è tentato di fare lo sconto di nascosto.",
+  "question_response_explanation": "La risposta corretta è «A ciascuna conviene abbassare di nascosto il prezzo». È un dilemma del prigioniero. «I prezzi sono fissati dallo Stato» è sbagliata: nel cartello i prezzi li fissano le imprese, non lo Stato. «Nessuno compra» è sbagliata: i clienti comprano: il problema è dentro il cartello. «Le imprese sono troppe» è sbagliata: il numero delle imprese non è il motivo principale."
+ },
+ {
+  "id_question": "1325",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teoria dei giochi",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Psicologia e comportamento",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 13.10"
+  },
+  "text": "Che cosa mostrano gli esperimenti sul gioco dell'ultimatum?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Si offre sempre tutto"
+   },
+   {
+    "id": "b",
+    "text": "Si accetta sempre qualsiasi offerta"
+   },
+   {
+    "id": "c",
+    "text": "Nessuno partecipa"
+   },
+   {
+    "id": "d",
+    "text": "Le offerte molto basse vengono spesso rifiutate"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "Nel gioco dell'ultimatum la teoria prevede di accettare qualsiasi offerta positiva; negli esperimenti le offerte molto basse vengono spesso rifiutate, per senso di equità.",
+  "informal_explanation": "Molti preferiscono non prendere niente piuttosto che accettare una divisione ingiusta.",
+  "question_response_explanation": "La risposta corretta è «Le offerte molto basse vengono spesso rifiutate». Conta il senso di equità, non solo il guadagno. «Si offre sempre tutto» è sbagliata: chi propone non offre tutto, ma di solito una quota consistente. «Si accetta sempre qualsiasi offerta» è sbagliata: non si accetta sempre: le offerte basse vengono rifiutate. «Nessuno partecipa» è sbagliata: le persone partecipano agli esperimenti."
+ },
+ {
+  "id_question": "1326",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teoria dei giochi",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Psicologia e comportamento",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 13.10"
+  },
+  "text": "Chi fu la prima donna a ricevere il Nobel per l'economia, per gli studi sui beni comuni?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Esther Duflo"
+   },
+   {
+    "id": "b",
+    "text": "Joan Robinson"
+   },
+   {
+    "id": "c",
+    "text": "Claudia Goldin"
+   },
+   {
+    "id": "d",
+    "text": "Elinor Ostrom"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "Elinor Ostrom fu la prima donna a ricevere il Nobel per l'economia (2009) per gli studi sulla gestione dei beni comuni da parte delle comunità.",
+  "informal_explanation": "Ostrom mostrò che le comunità sanno gestire pascoli e pesca senza distruggerli.",
+  "question_response_explanation": "La risposta corretta è «Elinor Ostrom». Elinor Ostrom, nel 2009. «Esther Duflo» è sbagliata: Esther Duflo lo ricevette nel 2019. «Joan Robinson» è sbagliata: Joan Robinson non lo ricevette mai. «Claudia Goldin» è sbagliata: Claudia Goldin lo ricevette nel 2023."
+ },
+ {
+  "id_question": "1327",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teoria dei giochi",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Psicologia e comportamento",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 13.10"
+  },
+  "text": "Come si chiama chi approfitta di un bene comune senza contribuire?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Arbitro"
+   },
+   {
+    "id": "b",
+    "text": "Tit for tat"
+   },
+   {
+    "id": "c",
+    "text": "Monopolista"
+   },
+   {
+    "id": "d",
+    "text": "Free rider"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "Il free rider (scroccone) beneficia di un bene pubblico o comune senza sostenerne il costo: se lo fanno tutti, il bene non viene prodotto o si esaurisce.",
+  "informal_explanation": "Chi non paga il biglietto dell'autobus ma lo usa lo stesso è un free rider.",
+  "question_response_explanation": "La risposta corretta è «Free rider». Lo «scroccone». «Arbitro» è sbagliata: l'arbitro è un terzo imparziale. «Tit for tat» è sbagliata: Tit for tat è una strategia dei giochi ripetuti. «Monopolista» è sbagliata: il monopolista è l'unico venditore di un mercato."
+ },
+ {
+  "id_question": "1328",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teoria dei giochi",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Paradossi e dilemmi della teoria dei giochi",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 13.11"
+  },
+  "text": "Che cosa afferma il paradosso di Braess?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Aggiungere una strada può rallentare il traffico"
+   },
+   {
+    "id": "b",
+    "text": "Il traffico non dipende dalle strade"
+   },
+   {
+    "id": "c",
+    "text": "Più strade riducono sempre il traffico"
+   },
+   {
+    "id": "d",
+    "text": "Le strade a senso unico sono più veloci"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "Nel paradosso di Braess (1968), in una rete in cui ciascuno sceglie il percorso più veloce per sé, aggiungere un collegamento può portare a un equilibrio con tempi peggiori per tutti.",
+  "informal_explanation": "Una strada nuova attira tutti sullo stesso percorso, e alla fine si va più piano.",
+  "question_response_explanation": "La risposta corretta è «Aggiungere una strada può rallentare il traffico». Ognuno sceglie per sé e l'equilibrio peggiora. «Il traffico non dipende dalle strade» è sbagliata: il traffico dipende dalla rete stradale e dalle scelte. «Più strade riducono sempre il traffico» è sbagliata: più strade non riducono sempre il traffico: è proprio il paradosso. «Le strade a senso unico sono più veloci» è sbagliata: i sensi unici non sono il tema."
+ },
+ {
+  "id_question": "1329",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teoria dei giochi",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Paradossi e dilemmi della teoria dei giochi",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 13.11"
+  },
+  "text": "Che cosa mostra il paradosso di Condorcet?",
+  "option": [
+   {
+    "id": "a",
+    "text": "La maggioranza può avere preferenze cicliche"
+   },
+   {
+    "id": "b",
+    "text": "Vince sempre il candidato migliore"
+   },
+   {
+    "id": "c",
+    "text": "Votare non serve"
+   },
+   {
+    "id": "d",
+    "text": "Il voto segreto è impossibile"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "Il paradosso di Condorcet (1785): con tre o più alternative le preferenze collettive a maggioranza possono essere cicliche (A > B, B > C, C > A) anche se quelle individuali sono coerenti.",
+  "informal_explanation": "Ogni opzione perde contro un'altra: la maggioranza gira in tondo.",
+  "question_response_explanation": "La risposta corretta è «La maggioranza può avere preferenze cicliche». A batte B, B batte C, C batte A. «Vince sempre il candidato migliore» è sbagliata: proprio il paradosso mostra che il risultato può dipendere dall'ordine dei voti. «Votare non serve» è sbagliata: il paradosso non dice che votare non serve. «Il voto segreto è impossibile» è sbagliata: il voto segreto non è il tema."
+ },
+ {
+  "id_question": "1330",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teoria dei giochi",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Paradossi e dilemmi della teoria dei giochi",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 13.11"
+  },
+  "text": "Nell'asta del dollaro di Shubik, che cosa succede di solito?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Vince chi offre meno"
+   },
+   {
+    "id": "b",
+    "text": "Il dollaro si vende a metà prezzo"
+   },
+   {
+    "id": "c",
+    "text": "Le offerte superano il valore del dollaro"
+   },
+   {
+    "id": "d",
+    "text": "Nessuno fa offerte"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Nell'asta del dollaro (Shubik, 1971) pagano sia il primo sia il secondo offerente: per non perdere quanto già offerto ciascuno rilancia, e le offerte superano il valore del dollaro (escalation).",
+  "informal_explanation": "Nessuno vuole aver speso per niente, così si continua a rilanciare oltre il buon senso.",
+  "question_response_explanation": "La risposta corretta è «Le offerte superano il valore del dollaro». La trappola dell'escalation: paga anche il secondo. «Vince chi offre meno» è sbagliata: vince sempre l'offerta più alta. «Il dollaro si vende a metà prezzo» è sbagliata: il dollaro finisce per costare molto di più. «Nessuno fa offerte» è sbagliata: le offerte partono subito: il premio sembra un affare."
+ }
+]

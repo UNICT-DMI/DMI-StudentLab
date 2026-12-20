@@ -9,7 +9,6 @@ mega_worker
 transfer_runner
 diagnostic_logs
 tests
-data
 *.log
 *.orig
 *.prima_registrazione

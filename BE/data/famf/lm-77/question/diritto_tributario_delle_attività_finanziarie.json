@@ -1,0 +1,1514 @@
+[
+  {
+    "id_question": "1",
+    "estimed_time": "45",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "Tributo e fonti",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Quale di questi prelievi è un tributo?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "Il prezzo di un biglietto del museo civico"
+      },
+      {
+        "id": "b",
+        "text": "La sanzione per una dichiarazione presentata in ritardo"
+      },
+      {
+        "id": "c",
+        "text": "La TARI, la tassa sui rifiuti"
+      },
+      {
+        "id": "d",
+        "text": "Il canone di locazione di un immobile del Comune"
+      }
+    ],
+    "id_correct": "c",
+    "formal_explanation": "Il tributo è una prestazione patrimoniale coattiva prevista dalla legge (art. 23 Cost.), collegata a un presupposto indice di capacità contributiva. Non sono tributi le sanzioni, che hanno funzione punitiva, né i corrispettivi di rapporti sinallagmatici.",
+    "informal_explanation": "Il tributo lo paghi perché la legge te lo impone, non perché hai comprato qualcosa o hai sbagliato.",
+    "question_response_explanation": {
+      "a": "«Il prezzo di un biglietto del museo civico» è sbagliata: è il corrispettivo di un servizio scelto liberamente, non una prestazione coattiva.",
+      "b": "«La sanzione per una dichiarazione presentata in ritardo» è sbagliata: la sanzione punisce una violazione: non è un tributo.",
+      "c": "La risposta corretta è «La TARI, la tassa sui rifiuti». È una prestazione patrimoniale imposta dalla legge, dovuta da chi possiede o detiene un immobile anche se produce pochi rifiuti.",
+      "d": "«Il canone di locazione di un immobile del Comune» è sbagliata: è il corrispettivo di un contratto di diritto privato."
+    },
+    "difficulty": 1,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "2",
+    "estimed_time": "50",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "Tributo e fonti",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Che cosa distingue la tassa dall'imposta?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "La tassa è sempre facoltativa"
+      },
+      {
+        "id": "b",
+        "text": "L'imposta è stabilita dai Comuni, la tassa dallo Stato"
+      },
+      {
+        "id": "c",
+        "text": "La tassa è un corrispettivo di diritto privato"
+      },
+      {
+        "id": "d",
+        "text": "La tassa è collegata alla fruizione o all'erogazione di un servizio pubblico; l'imposta no"
+      }
+    ],
+    "id_correct": "d",
+    "formal_explanation": "Nella tripartizione classica dei tributi l'imposta è un prelievo non legato a una specifica controprestazione; la tassa è collegata alla fruizione o all'erogazione di un servizio pubblico, ma non ne è il corrispettivo; il contributo è richiesto per il vantaggio tratto da un'opera pubblica o per l'appartenenza a una collettività.",
+    "informal_explanation": "La tassa «gira attorno» a un servizio pubblico; l'imposta la paghi e basta, a prescindere da cosa ricevi.",
+    "question_response_explanation": {
+      "a": "«La tassa è sempre facoltativa» è sbagliata: la tassa è coattiva come ogni tributo: è dovuta anche se il servizio non viene usato.",
+      "b": "«L'imposta è stabilita dai Comuni, la tassa dallo Stato» è sbagliata: la distinzione riguarda il collegamento con un servizio, non l'ente.",
+      "c": "«La tassa è un corrispettivo di diritto privato» è sbagliata: la tassa resta un tributo, non un corrispettivo sinallagmatico.",
+      "d": "La risposta corretta è «La tassa è collegata alla fruizione o all'erogazione di un servizio pubblico; l'imposta no». Le tasse universitarie o la TARI sono legate a un servizio, pur senza essere un corrispettivo; l'imposta prescinde da qualsiasi controprestazione."
+    },
+    "difficulty": 1,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "3",
+    "estimed_time": "50",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "Tributo e fonti",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Il prelievo richiesto a chi trae un vantaggio particolare da un'opera pubblica (per esempio una nuova strada che valorizza il suo terreno) è:",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "Un'imposta"
+      },
+      {
+        "id": "b",
+        "text": "Un contributo"
+      },
+      {
+        "id": "c",
+        "text": "Una tariffa"
+      },
+      {
+        "id": "d",
+        "text": "Una tassa"
+      }
+    ],
+    "id_correct": "b",
+    "formal_explanation": "Il contributo è il tributo dovuto da chi, appartenendo a una collettività o a un gruppo, riceve un vantaggio particolare da un'opera o un'attività pubblica (per esempio i contributi di bonifica o di miglioria).",
+    "informal_explanation": "Se l'opera pubblica fa aumentare il valore di quello che hai, ti viene chiesto un contributo.",
+    "question_response_explanation": {
+      "a": "«Un'imposta» è sbagliata: l'imposta non è collegata a nessun vantaggio specifico.",
+      "b": "La risposta corretta è «Un contributo». Il contributo è legato al vantaggio tratto da un'opera pubblica o alla partecipazione a una collettività.",
+      "c": "«Una tariffa» è sbagliata: la tariffa è un corrispettivo, non un tributo.",
+      "d": "«Una tassa» è sbagliata: la tassa è collegata a un servizio pubblico, non a un'opera che valorizza un bene."
+    },
+    "difficulty": 2,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "4",
+    "estimed_time": "60",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "Tributo e fonti",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "L'art. 23 della Costituzione pone una riserva di legge relativa. Che cosa deve stabilire la legge?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "Nulla: basta un decreto ministeriale"
+      },
+      {
+        "id": "b",
+        "text": "Solo l'aliquota"
+      },
+      {
+        "id": "c",
+        "text": "Gli elementi essenziali del tributo: presupposto, soggetti passivi, base imponibile e aliquota (o i suoi limiti)"
+      },
+      {
+        "id": "d",
+        "text": "Ogni aspetto del tributo, compresi i modelli di dichiarazione"
+      }
+    ],
+    "id_correct": "c",
+    "formal_explanation": "Per l'art. 23 Cost. nessuna prestazione personale o patrimoniale può essere imposta se non in base alla legge. La riserva è relativa: la legge (o un atto con forza di legge) fissa gli elementi essenziali del tributo, mentre regolamenti e delibere possono disciplinare i dettagli, per esempio i modelli F24 e 730 o l'aliquota IMU entro la forbice fissata dalla legge.",
+    "informal_explanation": "La legge deve dire chi paga, su cosa, quanto e con quale aliquota (almeno il minimo e il massimo). I dettagli pratici li può sistemare un regolamento.",
+    "question_response_explanation": {
+      "a": "«Nulla: basta un decreto ministeriale» è sbagliata: senza una base legislativa il prelievo viola l'art. 23.",
+      "b": "«Solo l'aliquota» è sbagliata: anche presupposto, soggetti e base imponibile devono avere fondamento legislativo.",
+      "c": "La risposta corretta è «Gli elementi essenziali del tributo: presupposto, soggetti passivi, base imponibile e aliquota (o i suoi limiti)». Il resto, cioè la disciplina di dettaglio e applicativa, può essere lasciato a fonti secondarie.",
+      "d": "«Ogni aspetto del tributo, compresi i modelli di dichiarazione» è sbagliata: questo sarebbe una riserva assoluta, come quella penale dell'art. 25."
+    },
+    "difficulty": 2,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "5",
+    "estimed_time": "50",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "Tributo e fonti",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Il Comune fissa con una delibera l'aliquota IMU tra il minimo e il massimo previsti dalla legge statale. È compatibile con l'art. 23 Cost.?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "Sì, perché i Comuni hanno potestà legislativa piena sui tributi"
+      },
+      {
+        "id": "b",
+        "text": "Sì, perché la riserva è relativa e la legge statale ha già fissato la forbice dell'aliquota"
+      },
+      {
+        "id": "c",
+        "text": "No, perché l'aliquota deve essere sempre fissata da una legge del Parlamento"
+      },
+      {
+        "id": "d",
+        "text": "No, perché l'IMU è un tributo regionale"
+      }
+    ],
+    "id_correct": "b",
+    "formal_explanation": "L'IMU è istituita con legge dello Stato, che ne determina presupposto, soggetti e base imponibile e fissa un'aliquota minima e massima. La scelta dell'aliquota entro la forbice con delibera del consiglio comunale è ammessa perché la riserva dell'art. 23 è relativa. IRPEF e IRES invece hanno aliquote puntuali stabilite dalla legge.",
+    "informal_explanation": "La legge dice «tra X e Y», il Comune sceglie il numero: va bene così.",
+    "question_response_explanation": {
+      "a": "«Sì, perché i Comuni hanno potestà legislativa piena sui tributi» è sbagliata: i Comuni non hanno potestà legislativa: la delibera è una fonte secondaria.",
+      "b": "La risposta corretta è «Sì, perché la riserva è relativa e la legge statale ha già fissato la forbice dell'aliquota». La fonte secondaria si muove entro limiti stabiliti dalla legge.",
+      "c": "«No, perché l'aliquota deve essere sempre fissata da una legge del Parlamento» è sbagliata: per la riserva relativa basta che la legge ne fissi i limiti.",
+      "d": "«No, perché l'IMU è un tributo regionale» è sbagliata: l'IMU è un tributo istituito con legge statale e destinato ai Comuni."
+    },
+    "difficulty": 2,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "6",
+    "estimed_time": "40",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "Tributo e fonti",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Entro quanto tempo un decreto-legge in materia tributaria deve essere convertito in legge dal Parlamento?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "90 giorni"
+      },
+      {
+        "id": "b",
+        "text": "Non deve essere convertito"
+      },
+      {
+        "id": "c",
+        "text": "60 giorni"
+      },
+      {
+        "id": "d",
+        "text": "30 giorni"
+      }
+    ],
+    "id_correct": "c",
+    "formal_explanation": "Il decreto-legge è un atto con forza di legge che rispetta la riserva dell'art. 23; il Governo lo adotta in casi straordinari di necessità e urgenza ed entra subito in vigore, ma deve essere convertito in legge entro 60 giorni dalla pubblicazione. In materia tributaria lo strumento più usato è però il decreto legislativo, su legge delega.",
+    "informal_explanation": "Il Governo può fare subito il decreto, ma il Parlamento ha due mesi per confermarlo, altrimenti salta.",
+    "question_response_explanation": {
+      "a": "«90 giorni» è sbagliata: il termine è di 60 giorni.",
+      "b": "«Non deve essere convertito» è sbagliata: senza conversione il decreto-legge perde efficacia fin dall'inizio.",
+      "c": "La risposta corretta è «60 giorni». Il decreto-legge, adottato dal Governo per necessità e urgenza, perde efficacia se non convertito entro 60 giorni (art. 77 Cost.).",
+      "d": "«30 giorni» è sbagliata: il termine costituzionale è più lungo."
+    },
+    "difficulty": 1,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "7",
+    "estimed_time": "60",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "Capacità contributiva e progressività",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "L'IVA ridotta al 4% sull'acquisto di un'auto da parte di una persona con disabilità certificata è un'attuazione di quale principio?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "Riserva assoluta di legge"
+      },
+      {
+        "id": "b",
+        "text": "Principio del beneficio"
+      },
+      {
+        "id": "c",
+        "text": "Progressività dell'IVA"
+      },
+      {
+        "id": "d",
+        "text": "Uguaglianza sostanziale (art. 3, comma 2, Cost.), collegata all'art. 53"
+      }
+    ],
+    "id_correct": "d",
+    "formal_explanation": "L'art. 53 si collega all'art. 3: a parità di capacità contributiva spetta la stessa tassazione (uguaglianza formale), e l'uguaglianza sostanziale giustifica agevolazioni, esenzioni e riduzioni che rimuovono ostacoli di ordine economico e sociale, come l'aliquota IVA ridotta per i veicoli delle persone con disabilità.",
+    "informal_explanation": "Lo sconto non è un regalo: serve a mettere tutti più o meno alla stessa linea di partenza.",
+    "question_response_explanation": {
+      "a": "«Riserva assoluta di legge» è sbagliata: la riserva tributaria è relativa e riguarda le fonti, non le agevolazioni.",
+      "b": "«Principio del beneficio» è sbagliata: nel sistema dell'art. 53 si contribuisce per solidarietà, non in base al beneficio ricevuto.",
+      "c": "«Progressività dell'IVA» è sbagliata: l'IVA è un'imposta proporzionale.",
+      "d": "La risposta corretta è «Uguaglianza sostanziale (art. 3, comma 2, Cost.), collegata all'art. 53». L'agevolazione rimuove un ostacolo economico e sociale e riequilibra le posizioni di partenza."
+    },
+    "difficulty": 2,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "8",
+    "estimed_time": "60",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "Capacità contributiva e progressività",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "L'art. 53, comma 2, Cost. dice che il sistema tributario è informato a criteri di progressività. Che cosa significa?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "Che tutti pagano la stessa percentuale del reddito"
+      },
+      {
+        "id": "b",
+        "text": "Che deve essere progressivo il sistema nel suo complesso, non ogni singola imposta"
+      },
+      {
+        "id": "c",
+        "text": "Che le aliquote devono aumentare ogni anno"
+      },
+      {
+        "id": "d",
+        "text": "Che ogni imposta deve avere aliquote a scaglioni"
+      }
+    ],
+    "id_correct": "b",
+    "formal_explanation": "La progressività è un criterio che informa il sistema tributario nel suo insieme: all'aumentare della ricchezza il prelievo complessivo deve crescere più che proporzionalmente. Non richiede che ogni tributo sia progressivo; nell'ordinamento italiano la principale imposta progressiva è l'IRPEF, a scaglioni.",
+    "informal_explanation": "Conta il risultato finale: chi ha di più deve pagare in proporzione di più, anche se alcune imposte prese da sole sono «piatte».",
+    "question_response_explanation": {
+      "a": "«Che tutti pagano la stessa percentuale del reddito» è sbagliata: questa è la proporzionalità, prevista dallo Statuto albertino.",
+      "b": "La risposta corretta è «Che deve essere progressivo il sistema nel suo complesso, non ogni singola imposta». Infatti IRES e IVA sono proporzionali: la progressività è garantita soprattutto dall'IRPEF.",
+      "c": "«Che le aliquote devono aumentare ogni anno» è sbagliata: la progressività riguarda il rapporto tra imposta e ricchezza, non il tempo.",
+      "d": "«Che ogni imposta deve avere aliquote a scaglioni» è sbagliata: l'IRES ha un'aliquota unica e l'IVA è proporzionale al corrispettivo."
+    },
+    "difficulty": 2,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "9",
+    "estimed_time": "90",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "Capacità contributiva e progressività",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Con le aliquote IRPEF in vigore dal 2026 (23% fino a 28.000 €, 33% da 28.000 a 50.000 €, 43% oltre), quanto vale l'imposta lorda su un reddito imponibile di 40.000 €?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "9.200 €"
+      },
+      {
+        "id": "b",
+        "text": "13.200 €"
+      },
+      {
+        "id": "c",
+        "text": "10.400 €"
+      },
+      {
+        "id": "d",
+        "text": "11.600 €"
+      }
+    ],
+    "id_correct": "c",
+    "formal_explanation": "L'IRPEF è progressiva per scaglioni: ogni aliquota si applica solo alla quota di reddito che cade nel proprio scaglione. Con le aliquote modificate dalla Legge di Bilancio 2026 (L. 199/2025): 28.000 × 23% + (40.000 − 28.000) × 33% = 6.440 + 3.960 = 10.400 €.",
+    "informal_explanation": "Il reddito si taglia a fette: la prima fetta paga il 23%, la seconda il 33%. Non si applica mai l'aliquota più alta a tutto.",
+    "question_response_explanation": {
+      "a": "«9.200 €» è sbagliata: si è applicato il 23% a tutto il reddito.",
+      "b": "«13.200 €» è sbagliata: si è applicato il 33% a tutto il reddito: ogni aliquota vale solo per la sua fascia.",
+      "c": "La risposta corretta è «10.400 €». 28.000 × 23% = 6.440; 12.000 × 33% = 3.960; totale 10.400 €.",
+      "d": "«11.600 €» è sbagliata: si è usata l'aliquota del terzo scaglione (43%) per la parte oltre 28.000 €."
+    },
+    "difficulty": 2,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "10",
+    "estimed_time": "75",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "Capacità contributiva e progressività",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "La deducibilità dei costi di un'auto aziendale è limitata per legge, anche se l'auto è davvero usata per l'impresa. Come si concilia con la capacità contributiva effettiva?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "Non si concilia: la norma è incostituzionale"
+      },
+      {
+        "id": "b",
+        "text": "Le imprese sono tassate sempre al lordo dei costi"
+      },
+      {
+        "id": "c",
+        "text": "La capacità contributiva riguarda solo le persone fisiche"
+      },
+      {
+        "id": "d",
+        "text": "Il principio è bilanciato con l'interesse fiscale: la legge presume un uso anche privato per evitare evasione e contenziosi"
+      }
+    ],
+    "id_correct": "d",
+    "formal_explanation": "La capacità contributiva deve essere effettiva e attuale, quindi di regola netta. Il legislatore può però introdurre forfettizzazioni e limiti alla deducibilità per esigenze di sicura e semplificata riscossione (interesse fiscale), purché ragionevoli: per un'auto si presume un uso promiscuo, mentre un furgone è considerato strumentale.",
+    "informal_explanation": "Il fisco non può controllare ogni chilometro: mette un tetto «a forfait». È accettato se il tetto è ragionevole.",
+    "question_response_explanation": {
+      "a": "«Non si concilia: la norma è incostituzionale» è sbagliata: la Corte ammette limiti forfettari se giustificati dall'interesse fiscale.",
+      "b": "«Le imprese sono tassate sempre al lordo dei costi» è sbagliata: il reddito d'impresa è determinato al netto dei costi.",
+      "c": "«La capacità contributiva riguarda solo le persone fisiche» è sbagliata: vale per tutti i soggetti passivi, imprese comprese.",
+      "d": "La risposta corretta è «Il principio è bilanciato con l'interesse fiscale: la legge presume un uso anche privato per evitare evasione e contenziosi». La limitazione è legittima se ragionevole e giustificata da un interesse meritevole di tutela."
+    },
+    "difficulty": 3,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "11",
+    "estimed_time": "60",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "Capacità contributiva e progressività",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Il concordato preventivo biennale fissa in anticipo il reddito tassabile di una piccola impresa per due anni. Perché non viola il requisito dell'attualità della capacità contributiva?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "Perché il reddito concordato non viene tassato"
+      },
+      {
+        "id": "b",
+        "text": "Perché è un'opzione: il contribuente sceglie liberamente di aderire alla proposta"
+      },
+      {
+        "id": "c",
+        "text": "Perché la Costituzione permette di tassare redditi futuri"
+      },
+      {
+        "id": "d",
+        "text": "Perché riguarda solo le grandi imprese"
+      }
+    ],
+    "id_correct": "b",
+    "formal_explanation": "La capacità contributiva deve essere attuale: non si possono tassare redditi futuri o passati. Il concordato preventivo biennale è compatibile perché è un regime opzionale: l'Agenzia propone un reddito per il biennio e il contribuente decide se accettarlo. Chi non aderisce resta nel sistema ordinario.",
+    "informal_explanation": "Non è il fisco a imporre un reddito futuro: sei tu che firmi l'accordo, sapendo cosa comporta.",
+    "question_response_explanation": {
+      "a": "«Perché il reddito concordato non viene tassato» è sbagliata: il reddito concordato è proprio quello su cui si pagano le imposte.",
+      "b": "La risposta corretta è «Perché è un'opzione: il contribuente sceglie liberamente di aderire alla proposta». Chi aderisce accetta le conseguenze, sia se poi guadagna di più sia se guadagna di meno.",
+      "c": "«Perché la Costituzione permette di tassare redditi futuri» è sbagliata: la capacità contributiva deve essere attuale: il concordato regge perché è volontario.",
+      "d": "«Perché riguarda solo le grandi imprese» è sbagliata: è pensato per le piccole e medie imprese."
+    },
+    "difficulty": 2,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "12",
+    "estimed_time": "60",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "IRPEF: soggetti e determinazione del reddito",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Ai fini IRPEF, che cosa si intende per domicilio di una persona fisica?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "Lo Stato di cittadinanza"
+      },
+      {
+        "id": "b",
+        "text": "Il luogo indicato sulla carta d'identità"
+      },
+      {
+        "id": "c",
+        "text": "Il luogo in cui si trova la sede del datore di lavoro"
+      },
+      {
+        "id": "d",
+        "text": "Il luogo in cui si sviluppano, in via principale, le sue relazioni personali e familiari"
+      }
+    ],
+    "id_correct": "d",
+    "formal_explanation": "Una persona fisica è residente in Italia se per la maggior parte del periodo d'imposta vi ha la residenza civilistica, il domicilio o la presenza fisica. Ai fini fiscali il domicilio è il luogo in cui si sviluppano in via principale le relazioni personali e familiari: chi sposta formalmente la residenza ma mantiene in Italia famiglia e interessi resta residente.",
+    "informal_explanation": "Conta dove hai davvero la tua vita (famiglia, affetti), non solo dove sei iscritto.",
+    "question_response_explanation": {
+      "a": "«Lo Stato di cittadinanza» è sbagliata: la cittadinanza, in generale, non è un criterio di residenza fiscale.",
+      "b": "«Il luogo indicato sulla carta d'identità» è sbagliata: conta la sostanza delle relazioni, non il documento.",
+      "c": "«Il luogo in cui si trova la sede del datore di lavoro» è sbagliata: il domicilio fiscale riguarda la vita personale e familiare.",
+      "d": "La risposta corretta è «Il luogo in cui si sviluppano, in via principale, le sue relazioni personali e familiari». È la nozione tributaria introdotta per evitare trasferimenti solo formali all'estero."
+    },
+    "difficulty": 2,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "13",
+    "estimed_time": "60",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "IRPEF: soggetti e determinazione del reddito",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Una persona è iscritta all'anagrafe di Torino per tutto l'anno, ma ha vissuto e lavorato a Parigi per undici mesi. Che cosa prevede oggi la norma?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "È residente in entrambi gli Stati e paga due volte"
+      },
+      {
+        "id": "b",
+        "text": "Non è mai residente in Italia"
+      },
+      {
+        "id": "c",
+        "text": "L'iscrizione anagrafica fa presumere la residenza in Italia, ma è ammessa la prova contraria"
+      },
+      {
+        "id": "d",
+        "text": "È residente in Italia senza possibilità di prova contraria"
+      }
+    ],
+    "id_correct": "c",
+    "formal_explanation": "Si presumono residenti, salvo prova contraria, le persone iscritte nelle anagrafi della popolazione residente per la maggior parte del periodo d'imposta. Trattandosi di presunzione relativa, il contribuente può dimostrare di avere avuto residenza, domicilio e presenza fisica all'estero.",
+    "informal_explanation": "Essere iscritto a Torino ti fa considerare residente, ma puoi provare che in realtà vivevi a Parigi.",
+    "question_response_explanation": {
+      "a": "«È residente in entrambi gli Stati e paga due volte» è sbagliata: la doppia residenza si risolve con le convenzioni contro le doppie imposizioni.",
+      "b": "«Non è mai residente in Italia» è sbagliata: l'iscrizione resta un indizio forte: tocca al contribuente provare il contrario.",
+      "c": "La risposta corretta è «L'iscrizione anagrafica fa presumere la residenza in Italia, ma è ammessa la prova contraria». La presunzione è relativa: con contratto di lavoro, casa, scuole dei figli e simili si può dimostrare la residenza all'estero.",
+      "d": "«È residente in Italia senza possibilità di prova contraria» è sbagliata: prima della riforma l'iscrizione era decisiva; oggi è una presunzione relativa."
+    },
+    "difficulty": 2,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "14",
+    "estimed_time": "50",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "IRPEF: soggetti e determinazione del reddito",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Che differenza c'è tra deduzione e detrazione?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "Sono la stessa cosa"
+      },
+      {
+        "id": "b",
+        "text": "La detrazione spetta solo alle società"
+      },
+      {
+        "id": "c",
+        "text": "La deduzione riduce il reddito imponibile; la detrazione riduce l'imposta già calcolata"
+      },
+      {
+        "id": "d",
+        "text": "La deduzione riduce l'imposta; la detrazione il reddito"
+      }
+    ],
+    "id_correct": "c",
+    "formal_explanation": "Nel procedimento IRPEF dal reddito complessivo si sottraggono gli oneri deducibili (lista chiusa dell'art. 10 TUIR), ottenendo il reddito imponibile; dopo l'applicazione degli scaglioni si sottraggono le detrazioni (per lavoro, carichi di famiglia, oneri). La deduzione vale quanto l'aliquota marginale; la detrazione serve solo se c'è imposta da ridurre.",
+    "informal_explanation": "La deduzione toglie dalla torta su cui si calcola l'imposta; la detrazione toglie direttamente dalla cifra da pagare.",
+    "question_response_explanation": {
+      "a": "«Sono la stessa cosa» è sbagliata: agiscono in punti diversi del calcolo, con effetti diversi.",
+      "b": "«La detrazione spetta solo alle società» è sbagliata: le detrazioni sono tipiche dell'IRPEF delle persone fisiche.",
+      "c": "La risposta corretta è «La deduzione riduce il reddito imponibile; la detrazione riduce l'imposta già calcolata». Le deduzioni (oneri dell'art. 10 TUIR) agiscono prima delle aliquote, le detrazioni dopo.",
+      "d": "«La deduzione riduce l'imposta; la detrazione il reddito» è sbagliata: è l'inverso."
+    },
+    "difficulty": 1,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "15",
+    "estimed_time": "60",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "IRPEF: soggetti e determinazione del reddito",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Qual è l'ordine corretto del calcolo dell'IRPEF?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "Imposta lorda → reddito complessivo → detrazioni → oneri deducibili"
+      },
+      {
+        "id": "b",
+        "text": "Ritenute → reddito complessivo → imposta dovuta"
+      },
+      {
+        "id": "c",
+        "text": "Reddito complessivo → detrazioni → oneri deducibili → imposta netta"
+      },
+      {
+        "id": "d",
+        "text": "Reddito complessivo → oneri deducibili → imposta lorda → detrazioni → imposta netta → ritenute e acconti → imposta dovuta"
+      }
+    ],
+    "id_correct": "d",
+    "formal_explanation": "Si determina il reddito complessivo sommando i redditi delle varie categorie; si sottraggono gli oneri deducibili e si ottiene il reddito imponibile; si applicano gli scaglioni (imposta lorda); si sottraggono le detrazioni (imposta netta); infine si scomputano crediti per imposte estere, ritenute d'acconto e acconti versati, arrivando al saldo da versare o al credito.",
+    "informal_explanation": "Prima il reddito, poi le spese che lo riducono, poi l'imposta, poi gli sconti sull'imposta, e infine quello che hai già pagato.",
+    "question_response_explanation": {
+      "a": "«Imposta lorda → reddito complessivo → detrazioni → oneri deducibili» è sbagliata: l'imposta si può calcolare solo dopo aver determinato l'imponibile.",
+      "b": "«Ritenute → reddito complessivo → imposta dovuta» è sbagliata: le ritenute si scomputano alla fine, dall'imposta netta.",
+      "c": "«Reddito complessivo → detrazioni → oneri deducibili → imposta netta» è sbagliata: le detrazioni si applicano all'imposta, non al reddito.",
+      "d": "La risposta corretta è «Reddito complessivo → oneri deducibili → imposta lorda → detrazioni → imposta netta → ritenute e acconti → imposta dovuta». È il procedimento previsto dal TUIR."
+    },
+    "difficulty": 2,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "16",
+    "estimed_time": "75",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "IRPEF: soggetti e determinazione del reddito",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Una fondazione privata dà una borsa di studio a uno studente che non è suo dipendente; nessuna legge specifica la esenta. Come è trattata ai fini IRPEF?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "È un reddito assimilato a quello di lavoro dipendente, quindi tassato"
+      },
+      {
+        "id": "b",
+        "text": "È esente per analogia con le borse Erasmus"
+      },
+      {
+        "id": "c",
+        "text": "Non è reddito, come un regalo della nonna"
+      },
+      {
+        "id": "d",
+        "text": "È un reddito di capitale"
+      }
+    ],
+    "id_correct": "a",
+    "formal_explanation": "L'art. 50 TUIR assimila ai redditi di lavoro dipendente le somme corrisposte da chiunque a titolo di borsa di studio, premio o sussidio per fini di studio o addestramento, se il beneficiario non è dipendente dell'erogante. Alcune borse, come quelle Erasmus, sono esenti per una legge specifica: in mancanza di questa la borsa è tassata.",
+    "informal_explanation": "Le borse di studio sono reddito «come uno stipendio». Si salvano solo quelle che una legge esenta espressamente.",
+    "question_response_explanation": {
+      "a": "La risposta corretta è «È un reddito assimilato a quello di lavoro dipendente, quindi tassato». L'art. 50 TUIR assimila le borse di studio corrisposte da chiunque; l'esenzione richiede una norma specifica.",
+      "b": "«È esente per analogia con le borse Erasmus» è sbagliata: le esenzioni non si estendono per analogia.",
+      "c": "«Non è reddito, come un regalo della nonna» è sbagliata: la borsa è una somma erogata a titolo di studio, prevista espressamente dal TUIR.",
+      "d": "«È un reddito di capitale» è sbagliata: non deriva dall'impiego di un capitale."
+    },
+    "difficulty": 3,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "17",
+    "estimed_time": "75",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "IRPEF: soggetti e determinazione del reddito",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Un negozio va a fuoco e resta chiuso un mese. L'assicurazione paga una somma per ricomprare i mobili e un'altra per i mancati incassi. Quale parte è reddito?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "Solo la somma per i mancati incassi (lucro cessante)"
+      },
+      {
+        "id": "b",
+        "text": "Nessuna delle due"
+      },
+      {
+        "id": "c",
+        "text": "Solo la somma per i mobili (danno emergente)"
+      },
+      {
+        "id": "d",
+        "text": "Entrambe"
+      }
+    ],
+    "id_correct": "a",
+    "formal_explanation": "I proventi conseguiti in sostituzione di redditi, anche per risarcimento di danni, costituiscono redditi della stessa categoria di quelli sostituiti. Il risarcimento del lucro cessante è quindi tassato; quello del danno emergente, che reintegra il patrimonio, non è reddito.",
+    "informal_explanation": "Se il risarcimento ti ridà quello che avresti guadagnato, è reddito; se ti ricompra quello che hai perso, no.",
+    "question_response_explanation": {
+      "a": "La risposta corretta è «Solo la somma per i mancati incassi (lucro cessante)». Sostituisce un reddito che non è stato prodotto, quindi ne assume la natura.",
+      "b": "«Nessuna delle due» è sbagliata: il lucro cessante sostituisce un reddito ed è tassato.",
+      "c": "«Solo la somma per i mobili (danno emergente)» è sbagliata: ripristina il patrimonio perso: non è un incremento di ricchezza.",
+      "d": "«Entrambe» è sbagliata: il danno emergente non è reddito."
+    },
+    "difficulty": 3,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "18",
+    "estimed_time": "60",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "Redditi finanziari",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Qual è il criterio che distingue i redditi di capitale dai redditi diversi di natura finanziaria?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "Il fatto che siano pagati da una banca"
+      },
+      {
+        "id": "b",
+        "text": "L'incertezza del risultato: i redditi diversi nascono da differenziali positivi o negativi legati a eventi incerti"
+      },
+      {
+        "id": "c",
+        "text": "L'importo: sopra i 50.000 € sono redditi diversi"
+      },
+      {
+        "id": "d",
+        "text": "La residenza dell'emittente del titolo"
+      }
+    ],
+    "id_correct": "b",
+    "formal_explanation": "I redditi di capitale (art. 44 TUIR) derivano dall'impiego di capitale e non presentano incertezza sul risultato: interessi e utili, tassati al lordo e per cassa. I redditi diversi di natura finanziaria (art. 67 TUIR) sono differenziali positivi o negativi, plusvalenze e minusvalenze, legati all'incertezza della realizzazione e determinati al netto dei costi di carico.",
+    "informal_explanation": "Gli interessi sono il «frutto» del capitale; la plusvalenza è una scommessa che può andare bene o male.",
+    "question_response_explanation": {
+      "a": "«Il fatto che siano pagati da una banca» è sbagliata: anche una società o un privato possono pagare redditi di capitale.",
+      "b": "La risposta corretta è «L'incertezza del risultato: i redditi diversi nascono da differenziali positivi o negativi legati a eventi incerti». Interessi e utili sono frutti dell'impiego del capitale; plusvalenze e minusvalenze dipendono da fattori esterni.",
+      "c": "«L'importo: sopra i 50.000 € sono redditi diversi» è sbagliata: la qualificazione non dipende dall'ammontare.",
+      "d": "«La residenza dell'emittente del titolo» è sbagliata: la residenza conta per altri aspetti, non per la categoria."
+    },
+    "difficulty": 2,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "19",
+    "estimed_time": "90",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "Redditi finanziari",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Un investitore incassa 1.000 € di dividendi e nello stesso anno realizza una minusvalenza di 800 € vendendo un'azione. Che cosa succede?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "Perde subito la minusvalenza"
+      },
+      {
+        "id": "b",
+        "text": "Paga il 26% sui 1.000 € (260 €); la minusvalenza si riporta, per non oltre quattro periodi, contro future plusvalenze"
+      },
+      {
+        "id": "c",
+        "text": "Non paga nulla perché la minusvalenza assorbe quasi tutto"
+      },
+      {
+        "id": "d",
+        "text": "Paga il 26% su 200 €"
+      }
+    ],
+    "id_correct": "b",
+    "formal_explanation": "Le componenti positive e negative si compensano solo nella stessa categoria di reddito. Il dividendo è reddito di capitale tassato al 26% sul lordo; la minusvalenza è un reddito diverso e può compensare solo plusvalenze della stessa natura, riportandola non oltre il quarto periodo d'imposta successivo. Fa eccezione il risparmio gestito.",
+    "informal_explanation": "Dividendi e perdite stanno in due «cassetti» diversi: la perdita aspetta una futura plusvalenza, per al massimo quattro anni.",
+    "question_response_explanation": {
+      "a": "«Perde subito la minusvalenza» è sbagliata: la minusvalenza resta utilizzabile nei quattro periodi d'imposta successivi.",
+      "b": "La risposta corretta è «Paga il 26% sui 1.000 € (260 €); la minusvalenza si riporta, per non oltre quattro periodi, contro future plusvalenze». Redditi di capitale e redditi diversi non si compensano tra loro.",
+      "c": "«Non paga nulla perché la minusvalenza assorbe quasi tutto» è sbagliata: la minusvalenza non abbatte i redditi di capitale.",
+      "d": "«Paga il 26% su 200 €» è sbagliata: dividendi (reddito di capitale) e minusvalenze (redditi diversi) non si compensano."
+    },
+    "difficulty": 3,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "20",
+    "estimed_time": "45",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "Redditi finanziari",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Con quale aliquota sono tassati gli interessi dei titoli di Stato italiani (es. BTP)?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "33%"
+      },
+      {
+        "id": "b",
+        "text": "26%"
+      },
+      {
+        "id": "c",
+        "text": "23%"
+      },
+      {
+        "id": "d",
+        "text": "12,5%"
+      }
+    ],
+    "id_correct": "d",
+    "formal_explanation": "La maggior parte dei redditi finanziari è soggetta a ritenuta o imposta sostitutiva del 26%; i titoli di Stato italiani e quelli degli Stati in white list beneficiano dell'aliquota del 12,5%, che si riflette anche sulla quota di proventi dei fondi che investono in tali titoli.",
+    "informal_explanation": "I titoli di Stato sono trattati meglio: 12,5% invece del solito 26%.",
+    "question_response_explanation": {
+      "a": "«33%» è sbagliata: è l'aliquota delle cripto-attività dal 2026.",
+      "b": "«26%» è sbagliata: è l'aliquota ordinaria degli altri redditi finanziari.",
+      "c": "«23%» è sbagliata: è la prima aliquota IRPEF, che non si applica ai redditi soggetti a imposta sostitutiva.",
+      "d": "La risposta corretta è «12,5%». I titoli di Stato e quelli equiparati delle white list hanno l'aliquota agevolata del 12,5%."
+    },
+    "difficulty": 1,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "21",
+    "estimed_time": "60",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "Redditi finanziari",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Come sono tassate dal 2026 le plusvalenze realizzate da una persona fisica che detiene direttamente cripto-attività?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "Sono redditi diversi tassati con imposta sostitutiva del 33%"
+      },
+      {
+        "id": "b",
+        "text": "Non sono tassate sotto i 50.000 €"
+      },
+      {
+        "id": "c",
+        "text": "Sono redditi di capitale tassati al 26%"
+      },
+      {
+        "id": "d",
+        "text": "Concorrono al reddito complessivo IRPEF con gli scaglioni"
+      }
+    ],
+    "id_correct": "a",
+    "formal_explanation": "Dal 2023 i redditi da cripto-attività sono una sottocategoria autonoma dei redditi diversi di natura finanziaria; prima erano assimilati alle valute estere. L'imposta sostitutiva, inizialmente del 26%, è passata al 33% dal 1° gennaio 2026. Le minusvalenze si compensano solo con plusvalenze della stessa sottocategoria.",
+    "informal_explanation": "Le cripto hanno un cassetto tutto loro tra i redditi diversi, e dal 2026 pagano il 33%.",
+    "question_response_explanation": {
+      "a": "La risposta corretta è «Sono redditi diversi tassati con imposta sostitutiva del 33%». La Legge di Bilancio 2025 ha previsto l'aumento dal 26% al 33% a partire dal 2026.",
+      "b": "«Non sono tassate sotto i 50.000 €» è sbagliata: era la disciplina delle valute estere applicata prima della norma specifica.",
+      "c": "«Sono redditi di capitale tassati al 26%» è sbagliata: le cripto-attività sono una sottocategoria dei redditi diversi.",
+      "d": "«Concorrono al reddito complessivo IRPEF con gli scaglioni» è sbagliata: è prevista un'imposta sostitutiva proporzionale."
+    },
+    "difficulty": 2,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "22",
+    "estimed_time": "60",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "Redditi finanziari",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Nel regime del risparmio amministrato, che cosa succede alle minusvalenze se il cliente cambia banca?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "Si perdono"
+      },
+      {
+        "id": "b",
+        "text": "La vecchia banca rilascia una certificazione (lo «zainetto fiscale») che il cliente porta alla nuova"
+      },
+      {
+        "id": "c",
+        "text": "Vanno indicate nel quadro RT della dichiarazione"
+      },
+      {
+        "id": "d",
+        "text": "Vanno compensate con i dividendi dell'anno"
+      }
+    ],
+    "id_correct": "b",
+    "formal_explanation": "Nel risparmio amministrato, opzionale, la banca residente agisce come sostituto d'imposta: applica e versa l'imposta su ogni plusvalenza e tiene traccia delle minusvalenze. Le operazioni non vanno indicate nel quadro RT della dichiarazione. Se il cliente cambia intermediario, la vecchia banca certifica le minusvalenze residue (zainetto fiscale), che si trasferiscono alla nuova.",
+    "informal_explanation": "La banca fa tutto al posto tuo e, se cambi banca, ti dà lo «zainetto» con le perdite da recuperare.",
+    "question_response_explanation": {
+      "a": "«Si perdono» è sbagliata: con la certificazione restano utilizzabili nei termini.",
+      "b": "La risposta corretta è «La vecchia banca rilascia una certificazione (lo «zainetto fiscale») che il cliente porta alla nuova». Così le minusvalenze residue restano utilizzabili.",
+      "c": "«Vanno indicate nel quadro RT della dichiarazione» è sbagliata: nel risparmio amministrato le operazioni non vanno in dichiarazione.",
+      "d": "«Vanno compensate con i dividendi dell'anno» è sbagliata: le minusvalenze non si compensano con i redditi di capitale."
+    },
+    "difficulty": 2,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "23",
+    "estimed_time": "75",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "Redditi finanziari",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Qual è la caratteristica principale del regime del risparmio gestito?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "È obbligatorio per chi ha un conto titoli"
+      },
+      {
+        "id": "b",
+        "text": "Tassa ogni singola vendita per cassa"
+      },
+      {
+        "id": "c",
+        "text": "Esenta le plusvalenze"
+      },
+      {
+        "id": "d",
+        "text": "Tassa il risultato maturato nell'anno (per competenza) e permette di compensare redditi di capitale e redditi diversi"
+      }
+    ],
+    "id_correct": "d",
+    "formal_explanation": "Nel risparmio gestito, opzionale, si tassa la differenza tra il valore del patrimonio gestito al 31 dicembre e al 1° gennaio, al netto di conferimenti e prelievi. È una tassazione per competenza e consente la compensazione tra redditi di capitale e redditi diversi; i risultati negativi sono riportabili non oltre il quarto periodo. Lo svantaggio è che si paga anche su valori non incassati.",
+    "informal_explanation": "Si guarda a quanto è cresciuto il portafoglio nell'anno: tutto insieme, guadagni e perdite di ogni tipo.",
+    "question_response_explanation": {
+      "a": "«È obbligatorio per chi ha un conto titoli» è sbagliata: è un regime opzionale.",
+      "b": "«Tassa ogni singola vendita per cassa» è sbagliata: questo è il risparmio amministrato.",
+      "c": "«Esenta le plusvalenze» è sbagliata: il risultato di gestione è tassato con imposta sostitutiva.",
+      "d": "La risposta corretta è «Tassa il risultato maturato nell'anno (per competenza) e permette di compensare redditi di capitale e redditi diversi». È l'unico regime in cui le due categorie si compensano tra loro."
+    },
+    "difficulty": 3,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "24",
+    "estimed_time": "90",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "IRES e società",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Una SRL con un solo socio realizza un utile di 100, paga l'IRES (24%) e distribuisce tutto il resto. Il dividendo è tassato al 26%. Qual è il prelievo complessivo, circa?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "24"
+      },
+      {
+        "id": "b",
+        "text": "43,8 (circa il 44%)"
+      },
+      {
+        "id": "c",
+        "text": "50"
+      },
+      {
+        "id": "d",
+        "text": "26"
+      }
+    ],
+    "id_correct": "b",
+    "formal_explanation": "Il reddito della società di capitali subisce una doppia imposizione economica: l'IRES in capo alla società (24 su 100) e l'imposta sostitutiva del 26% sul dividendo distribuito al socio persona fisica (26% di 76 = 19,76). Il carico complessivo è 43,76 su 100: per valutare la tassazione dei redditi finanziari va considerato anche il prelievo a monte.",
+    "informal_explanation": "Prima paga la società (24), poi paga il socio sul resto (quasi 20): in tutto quasi metà dell'utile.",
+    "question_response_explanation": {
+      "a": "«24» è sbagliata: si ignora l'imposta sul dividendo.",
+      "b": "La risposta corretta è «43,8 (circa il 44%)». 24 di IRES + 26% di 76 (19,76) = 43,76.",
+      "c": "«50» è sbagliata: si sono sommate le aliquote (24 + 26) senza applicarle al reddito residuo.",
+      "d": "«26» è sbagliata: si ignora l'IRES pagata dalla società."
+    },
+    "difficulty": 3,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "25",
+    "estimed_time": "75",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "IRES e società",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Una holding SRL riceve 100 di dividendi da una società controllata residente in Italia. Quanta IRES paga, se ricorrono le condizioni ordinarie?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "26"
+      },
+      {
+        "id": "b",
+        "text": "1,2"
+      },
+      {
+        "id": "c",
+        "text": "24"
+      },
+      {
+        "id": "d",
+        "text": "0"
+      }
+    ],
+    "id_correct": "b",
+    "formal_explanation": "Per evitare che lo stesso utile sia tassato a ogni passaggio della catena societaria, i dividendi distribuiti da una società soggetta a IRES a un'altra società soggetta a IRES sono esclusi dal reddito per il 95% (art. 89 TUIR). Concorre il 5%: 5 × 24% = 1,2. L'utile sarà tassato pienamente quando arriverà a una persona fisica.",
+    "informal_explanation": "Tra società il dividendo è quasi tutto «libero»: si paga l'IRES solo sul 5%.",
+    "question_response_explanation": {
+      "a": "«26» è sbagliata: il 26% è l'imposta dei dividendi delle persone fisiche.",
+      "b": "La risposta corretta è «1,2». Il dividendo concorre al reddito solo per il 5% (5 × 24% = 1,2).",
+      "c": "«24» è sbagliata: si tasserebbe l'intero dividendo, ma il 95% è escluso.",
+      "d": "«0» è sbagliata: il 5% del dividendo concorre comunque al reddito."
+    },
+    "difficulty": 2,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "26",
+    "estimed_time": "75",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "IRES e società",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Quale di queste NON è una condizione per l'esenzione al 95% delle plusvalenze su partecipazioni (participation exemption)?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "Partecipata non residente in un Paese a fiscalità privilegiata"
+      },
+      {
+        "id": "b",
+        "text": "Possesso ininterrotto da almeno 12 mesi"
+      },
+      {
+        "id": "c",
+        "text": "Iscrizione tra le immobilizzazioni finanziarie nel primo bilancio del periodo di possesso"
+      },
+      {
+        "id": "d",
+        "text": "Possedere almeno il 10% del capitale della partecipata"
+      }
+    ],
+    "id_correct": "d",
+    "formal_explanation": "Per la participation exemption (art. 87 TUIR) servono quattro requisiti: possesso ininterrotto da almeno 12 mesi; classificazione tra le immobilizzazioni finanziarie nel primo bilancio del periodo di possesso; residenza della partecipata in un Paese non a fiscalità privilegiata; esercizio di un'impresa commerciale da parte della partecipata. Se manca anche un solo requisito la plusvalenza è tassata e la minusvalenza è deducibile; con l'esenzione la minusvalenza non è deducibile (simmetria).",
+    "informal_explanation": "Le condizioni sono quattro (tempo, bilancio, Paese, attività vera); una quota minima non c'è.",
+    "question_response_explanation": {
+      "a": "«Partecipata non residente in un Paese a fiscalità privilegiata» è sbagliata: è richiesto: si vuole evitare la non tassazione.",
+      "b": "«Possesso ininterrotto da almeno 12 mesi» è sbagliata: è richiesto: si esentano le plusvalenze non speculative.",
+      "c": "«Iscrizione tra le immobilizzazioni finanziarie nel primo bilancio del periodo di possesso» è sbagliata: è richiesto: conta la classificazione iniziale.",
+      "d": "La risposta corretta è «Possedere almeno il 10% del capitale della partecipata». Non c'è una soglia minima di partecipazione."
+    },
+    "difficulty": 3,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "27",
+    "estimed_time": "75",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "IRES e società",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "La SNC di Andrea (60%) e Giovanni (40%) produce un reddito d'impresa di 100.000 € e decide di non distribuire nulla. Che cosa succede?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "Andrea dichiara 60.000 € e Giovanni 40.000 € ai fini IRPEF, anche senza aver incassato nulla"
+      },
+      {
+        "id": "b",
+        "text": "Non paga nessuno finché gli utili non sono distribuiti"
+      },
+      {
+        "id": "c",
+        "text": "I soci pagano il 26% sui dividendi"
+      },
+      {
+        "id": "d",
+        "text": "La società paga l'IRES al 24%"
+      }
+    ],
+    "id_correct": "a",
+    "formal_explanation": "Le società di persone non sono soggetti passivi IRPEF né IRES (sono soggetti IVA e IRAP): il loro reddito è imputato a ciascun socio per trasparenza (art. 5 TUIR), in proporzione alla quota di partecipazione, indipendentemente dalla percezione. La trasparenza vale anche per perdite, ritenute e crediti d'imposta.",
+    "informal_explanation": "La SNC è «trasparente»: il fisco guarda attraverso e tassa direttamente i soci, anche se i soldi restano in cassa.",
+    "question_response_explanation": {
+      "a": "La risposta corretta è «Andrea dichiara 60.000 € e Giovanni 40.000 € ai fini IRPEF, anche senza aver incassato nulla». Il reddito è imputato ai soci per trasparenza in proporzione alle quote.",
+      "b": "«Non paga nessuno finché gli utili non sono distribuiti» è sbagliata: nelle società di persone l'imputazione prescinde dalla distribuzione.",
+      "c": "«I soci pagano il 26% sui dividendi» è sbagliata: con la trasparenza non c'è un dividendo tassato a parte.",
+      "d": "«La società paga l'IRES al 24%» è sbagliata: le società di persone non sono soggetti IRES."
+    },
+    "difficulty": 2,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "28",
+    "estimed_time": "90",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "IRES e società",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Una SRL (non nei primi tre periodi di attività) ha una perdita fiscale di 500 nel 2025 e un reddito di 400 nel 2026. Qual è il reddito imponibile 2026?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "80, con 180 di perdita da riportare"
+      },
+      {
+        "id": "b",
+        "text": "0, con 100 di perdita da riportare"
+      },
+      {
+        "id": "c",
+        "text": "400, perché la perdita si usa dopo"
+      },
+      {
+        "id": "d",
+        "text": "0, con 120 di perdita da riportare"
+      }
+    ],
+    "id_correct": "a",
+    "formal_explanation": "Per l'art. 84 TUIR le perdite d'impresa si computano in diminuzione del reddito dei periodi successivi in misura non superiore all'80% del reddito imponibile di ciascun periodo, per l'intero importo che vi trova capienza. Qui: 80% di 400 = 320 di perdita utilizzabile; imponibile 80; perdita residua 500 − 320 = 180. Le perdite dei primi tre periodi d'imposta non hanno il limite dell'80%.",
+    "informal_explanation": "Puoi usare la perdita per «coprire» al massimo l'80% del reddito di quell'anno; il resto lo porti avanti.",
+    "question_response_explanation": {
+      "a": "La risposta corretta è «80, con 180 di perdita da riportare». La perdita compensa al massimo l'80% del reddito (320); il resto si riporta.",
+      "b": "«0, con 100 di perdita da riportare» è sbagliata: la compensazione è limitata all'80% del reddito di ogni periodo.",
+      "c": "«400, perché la perdita si usa dopo» è sbagliata: la perdita va computata in diminuzione del reddito dei periodi successivi.",
+      "d": "«0, con 120 di perdita da riportare» è sbagliata: si è applicato l'80% alla perdita invece che al reddito."
+    },
+    "difficulty": 3,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "29",
+    "estimed_time": "50",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "IRES e società",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Una SRL incassa l'affitto di un immobile che possiede. Che tipo di reddito è ai fini IRES?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "Reddito di capitale"
+      },
+      {
+        "id": "b",
+        "text": "Reddito fondiario"
+      },
+      {
+        "id": "c",
+        "text": "Reddito diverso"
+      },
+      {
+        "id": "d",
+        "text": "Reddito d'impresa"
+      }
+    ],
+    "id_correct": "d",
+    "formal_explanation": "Per le società commerciali residenti vale la forza di attrazione del reddito d'impresa: qualsiasi provento (interessi, dividendi, plusvalenze, canoni di locazione) concorre a un unico reddito d'impresa, determinato partendo dall'utile di bilancio con le variazioni in aumento e in diminuzione previste dal TUIR.",
+    "informal_explanation": "Per una società di capitali non esistono «cassetti» diversi: tutto finisce nel reddito d'impresa.",
+    "question_response_explanation": {
+      "a": "«Reddito di capitale» è sbagliata: l'affitto non è un frutto dell'impiego di capitale finanziario.",
+      "b": "«Reddito fondiario» è sbagliata: sarebbe fondiario per una persona fisica o un ente non commerciale.",
+      "c": "«Reddito diverso» è sbagliata: per le società commerciali non ci sono categorie diverse dal reddito d'impresa.",
+      "d": "La risposta corretta è «Reddito d'impresa». Per le società di capitali ogni provento confluisce nel reddito d'impresa (forza di attrazione)."
+    },
+    "difficulty": 2,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "30",
+    "estimed_time": "60",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "Obbligazione tributaria e soggetti",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "La banca trattiene il 26% sui dividendi di una persona fisica a titolo d'imposta. Che cosa comporta?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "Il contribuente deve dichiarare il dividendo e scomputare la ritenuta"
+      },
+      {
+        "id": "b",
+        "text": "L'obbligazione è definitiva: il contribuente non indica quel reddito in dichiarazione e non lo somma all'IRPEF"
+      },
+      {
+        "id": "c",
+        "text": "La ritenuta è provvisoria e si ricalcola con gli scaglioni"
+      },
+      {
+        "id": "d",
+        "text": "La banca è responsabile d'imposta in solido con il cliente"
+      }
+    ],
+    "id_correct": "b",
+    "formal_explanation": "Il sostituto d'imposta è obbligato al pagamento in luogo di altri, per fatti riferibili a questi. Con la ritenuta a titolo d'imposta il prelievo è definitivo: il sostituito percepisce il reddito al netto e non lo dichiara. Con la ritenuta a titolo d'acconto (es. datore di lavoro) il prelievo è un'anticipazione e il conto finale si fa in dichiarazione.",
+    "informal_explanation": "«A titolo d'imposta» = chiuso lì, non devi fare altro. «A titolo d'acconto» = è un anticipo, i conti si fanno a fine anno.",
+    "question_response_explanation": {
+      "a": "«Il contribuente deve dichiarare il dividendo e scomputare la ritenuta» è sbagliata: questo accade con la ritenuta a titolo d'acconto.",
+      "b": "La risposta corretta è «L'obbligazione è definitiva: il contribuente non indica quel reddito in dichiarazione e non lo somma all'IRPEF». Il sostituto ha prelevato tutto il dovuto.",
+      "c": "«La ritenuta è provvisoria e si ricalcola con gli scaglioni» è sbagliata: è la ritenuta a titolo d'acconto, come per i dipendenti.",
+      "d": "«La banca è responsabile d'imposta in solido con il cliente» è sbagliata: la banca è sostituto d'imposta, non responsabile."
+    },
+    "difficulty": 2,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "31",
+    "estimed_time": "75",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "Obbligazione tributaria e soggetti",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Il notaio paga l'imposta di registro che l'acquirente di un immobile non ha versato. Che cosa può fare?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "Chiedere il rimborso all'Agenzia delle Entrate"
+      },
+      {
+        "id": "b",
+        "text": "Rivalersi solo per metà"
+      },
+      {
+        "id": "c",
+        "text": "Niente: il debito d'imposta è suo"
+      },
+      {
+        "id": "d",
+        "text": "Rivalersi per l'intero sull'acquirente, perché è un coobbligato in via dipendente con funzione di garanzia"
+      }
+    ],
+    "id_correct": "d",
+    "formal_explanation": "Il responsabile d'imposta è obbligato insieme ad altri per fatti riferibili a questi (solidarietà dipendente): il notaio garantisce il pagamento perché è nella posizione ideale, ma il presupposto appartiene all'acquirente. Chi paga in via dipendente ha diritto di regresso per l'intero; nella solidarietà paritaria (es. coeredi nell'imposta di successione) il regresso è pro quota.",
+    "informal_explanation": "Il notaio è solo una «garanzia» per il fisco: se paga lui, si fa ridare tutto dall'acquirente.",
+    "question_response_explanation": {
+      "a": "«Chiedere il rimborso all'Agenzia delle Entrate» è sbagliata: l'imposta era dovuta: va recuperata dall'obbligato principale.",
+      "b": "«Rivalersi solo per metà» è sbagliata: il regresso pro quota è della solidarietà paritaria.",
+      "c": "«Niente: il debito d'imposta è suo» è sbagliata: il presupposto è riferibile all'acquirente, non al notaio.",
+      "d": "La risposta corretta è «Rivalersi per l'intero sull'acquirente, perché è un coobbligato in via dipendente con funzione di garanzia». Nella solidarietà dipendente il regresso è per l'intero."
+    },
+    "difficulty": 3,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "32",
+    "estimed_time": "60",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "Dichiarazione, controlli e affidamento",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Una dichiarazione dei redditi presentata più di 90 giorni dopo la scadenza come viene considerata?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "Omessa: l'Agenzia può accertare d'ufficio e il termine di accertamento si allunga di due anni"
+      },
+      {
+        "id": "b",
+        "text": "Valida senza conseguenze"
+      },
+      {
+        "id": "c",
+        "text": "Tardiva ma valida, con una piccola sanzione"
+      },
+      {
+        "id": "d",
+        "text": "Nulla, e il contribuente non deve più nulla"
+      }
+    ],
+    "id_correct": "a",
+    "formal_explanation": "La dichiarazione presentata entro 90 giorni dalla scadenza è valida, salvo le sanzioni per il ritardo; oltre i 90 giorni è considerata omessa. In caso di omissione l'Amministrazione può procedere ad accertamento d'ufficio, anche con presunzioni, e il termine di decadenza si estende al 31 dicembre del settimo anno successivo a quello in cui la dichiarazione avrebbe dovuto essere presentata.",
+    "informal_explanation": "Fino a 90 giorni sei solo in ritardo; dopo è come se non l'avessi mai presentata, e il fisco ha più tempo per controllarti.",
+    "question_response_explanation": {
+      "a": "La risposta corretta è «Omessa: l'Agenzia può accertare d'ufficio e il termine di accertamento si allunga di due anni». Il termine passa dal 31 dicembre del quinto al 31 dicembre del settimo anno successivo.",
+      "b": "«Valida senza conseguenze» è sbagliata: oltre i 90 giorni la dichiarazione si considera omessa.",
+      "c": "«Tardiva ma valida, con una piccola sanzione» è sbagliata: questo vale solo se presentata entro 90 giorni.",
+      "d": "«Nulla, e il contribuente non deve più nulla» è sbagliata: l'imposta resta dovuta e le sanzioni sono più alte."
+    },
+    "difficulty": 2,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "33",
+    "estimed_time": "60",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "Dichiarazione, controlli e affidamento",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Un contribuente presenta un'istanza di rimborso e l'Agenzia delle Entrate non risponde entro 90 giorni. Che cosa significa?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "Il contribuente deve aspettare altri 10 anni"
+      },
+      {
+        "id": "b",
+        "text": "Il rimborso è accolto"
+      },
+      {
+        "id": "c",
+        "text": "Si forma il silenzio-rifiuto, impugnabile davanti al giudice tributario"
+      },
+      {
+        "id": "d",
+        "text": "L'istanza decade e va ripresentata"
+      }
+    ],
+    "id_correct": "c",
+    "formal_explanation": "Per l'istanza di rimborso, se l'Amministrazione non risponde entro 90 giorni si forma il silenzio-rifiuto, che il contribuente può impugnare davanti al giudice tributario (fino alla prescrizione del diritto). Contro un diniego espresso il ricorso va proposto entro 60 giorni dalla notifica. È una strada prudente quando l'interpretazione è incerta, rispetto all'uso immediato del credito.",
+    "informal_explanation": "Se il fisco non risponde, è un «no»: e quel no lo puoi portare dal giudice.",
+    "question_response_explanation": {
+      "a": "«Il contribuente deve aspettare altri 10 anni» è sbagliata: può ricorrere al giudice dopo i 90 giorni.",
+      "b": "«Il rimborso è accolto» è sbagliata: per il rimborso il silenzio vale rifiuto, non assenso.",
+      "c": "La risposta corretta è «Si forma il silenzio-rifiuto, impugnabile davanti al giudice tributario». Il silenzio vale come diniego tacito.",
+      "d": "«L'istanza decade e va ripresentata» è sbagliata: il silenzio-rifiuto è già un atto impugnabile."
+    },
+    "difficulty": 2,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "34",
+    "estimed_time": "75",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "Dichiarazione, controlli e affidamento",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "L'Agenzia pubblica una circolare secondo cui un provento non è tassabile; dopo due anni cambia orientamento. Per un tributo non di derivazione europea (es. IRES), che cosa deve il contribuente che si era adeguato?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "Imposta, sanzioni e interessi"
+      },
+      {
+        "id": "b",
+        "text": "Solo le sanzioni"
+      },
+      {
+        "id": "c",
+        "text": "L'imposta, ma senza sanzioni né interessi"
+      },
+      {
+        "id": "d",
+        "text": "Niente, nemmeno l'imposta"
+      }
+    ],
+    "id_correct": "c",
+    "formal_explanation": "Le circolari non sono fonti del diritto e vincolano solo gli uffici. Il contribuente che si è conformato alle indicazioni dell'Amministrazione è però tutelato nel suo affidamento (art. 10 dello Statuto, L. 212/2000): se l'orientamento cambia non sono dovuti sanzioni e interessi. Per i tributi unionali, come l'IVA, la giurisprudenza europea può escludere anche l'imposta.",
+    "informal_explanation": "Se hai seguito le istruzioni del fisco e poi il fisco cambia idea, paghi l'imposta ma niente multe né interessi.",
+    "question_response_explanation": {
+      "a": "«Imposta, sanzioni e interessi» è sbagliata: si è conformato alle indicazioni ufficiali: sanzioni e interessi non sono dovuti.",
+      "b": "«Solo le sanzioni» è sbagliata: le sanzioni sono proprio ciò che l'affidamento esclude.",
+      "c": "La risposta corretta è «L'imposta, ma senza sanzioni né interessi». È la tutela del legittimo affidamento prevista dallo Statuto del contribuente.",
+      "d": "«Niente, nemmeno l'imposta» è sbagliata: questa tutela piena vale per i tributi unionali come l'IVA, secondo la Corte di giustizia."
+    },
+    "difficulty": 3,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "35",
+    "estimed_time": "60",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "Dichiarazione, controlli e affidamento",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Un contribuente presenta un interpello indicando la soluzione che ritiene corretta, e l'Agenzia non risponde nei termini. Che cosa succede?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "L'interpello è respinto"
+      },
+      {
+        "id": "b",
+        "text": "Il contribuente è obbligato a seguire la soluzione più sfavorevole"
+      },
+      {
+        "id": "c",
+        "text": "Si forma il silenzio-assenso sulla soluzione prospettata, e un successivo accertamento sui comportamenti conformi è annullabile"
+      },
+      {
+        "id": "d",
+        "text": "La risposta vincola anche tutti gli altri contribuenti"
+      }
+    ],
+    "id_correct": "c",
+    "formal_explanation": "L'interpello (art. 11 dello Statuto) è una richiesta concreta e personale su una norma di dubbia applicazione, con l'indicazione della soluzione proposta. Se la risposta non arriva nei termini il silenzio equivale a condivisione della soluzione: gli atti difformi emessi per il passato sono annullabili. La risposta vincola l'Amministrazione, non il contribuente, e vale per quel caso.",
+    "informal_explanation": "Proponi la tua soluzione: se il fisco tace, hai ragione tu e non può contestartelo dopo.",
+    "question_response_explanation": {
+      "a": "«L'interpello è respinto» è sbagliata: per l'interpello il silenzio vale assenso, non rifiuto.",
+      "b": "«Il contribuente è obbligato a seguire la soluzione più sfavorevole» è sbagliata: il silenzio conferma la soluzione proposta dal contribuente.",
+      "c": "La risposta corretta è «Si forma il silenzio-assenso sulla soluzione prospettata, e un successivo accertamento sui comportamenti conformi è annullabile». La tutela dell'affidamento è piena, imposta compresa.",
+      "d": "«La risposta vincola anche tutti gli altri contribuenti» è sbagliata: l'interpello riguarda solo il caso concreto di chi lo presenta."
+    },
+    "difficulty": 3,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "36",
+    "estimed_time": "50",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "Dichiarazione, controlli e affidamento",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "La Guardia di Finanza conclude una verifica con un processo verbale di constatazione (PVC). Il contribuente può impugnarlo davanti al giudice tributario?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "Sì, entro 60 giorni"
+      },
+      {
+        "id": "b",
+        "text": "No, perché il PVC è già una sentenza"
+      },
+      {
+        "id": "c",
+        "text": "No: il PVC non è un atto impugnabile; si impugna l'avviso di accertamento emesso dall'Agenzia delle Entrate"
+      },
+      {
+        "id": "d",
+        "text": "Sì, ma solo in Cassazione"
+      }
+    ],
+    "id_correct": "c",
+    "formal_explanation": "La Guardia di Finanza svolge attività istruttoria (accessi, ispezioni, verifiche) e la conclude con il processo verbale di constatazione, che non è autonomamente impugnabile. Il PVC è trasmesso all'Agenzia delle Entrate, unica competente a emettere l'avviso di accertamento, che è l'atto impugnabile.",
+    "informal_explanation": "Il verbale della GdF è come un «rapporto»: si contesta l'atto che arriva dopo dall'Agenzia delle Entrate.",
+    "question_response_explanation": {
+      "a": "«Sì, entro 60 giorni» è sbagliata: il PVC non è nell'elenco degli atti impugnabili.",
+      "b": "«No, perché il PVC è già una sentenza» è sbagliata: il PVC è un atto istruttorio, non giurisdizionale.",
+      "c": "La risposta corretta è «No: il PVC non è un atto impugnabile; si impugna l'avviso di accertamento emesso dall'Agenzia delle Entrate». La GdF ha funzione investigativa; l'atto impositivo spetta all'Agenzia.",
+      "d": "«Sì, ma solo in Cassazione» è sbagliata: non è impugnabile in nessun grado."
+    },
+    "difficulty": 2,
+    "is_hidden": false,
+    "is_active": true
+  }
+]

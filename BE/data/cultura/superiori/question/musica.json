@@ -1,0 +1,1066 @@
+[
+ {
+  "id_question": "901",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Musica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Le basi della musica",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 9.1"
+  },
+  "text": "Da quante linee è formato il pentagramma?",
+  "option": [
+   {
+    "id": "a",
+    "text": "4"
+   },
+   {
+    "id": "b",
+    "text": "6"
+   },
+   {
+    "id": "c",
+    "text": "7"
+   },
+   {
+    "id": "d",
+    "text": "5"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "Il pentagramma è il sistema di cinque linee orizzontali e quattro spazi su cui si scrivono le note; per le note più acute o più gravi si aggiungono tagli addizionali.",
+  "informal_explanation": "«Penta» vuol dire cinque: cinque linee.",
+  "question_response_explanation": "La risposta corretta è «5». Cinque linee e quattro spazi. «4» è sbagliata: 4 linee formavano il tetragramma medievale del canto gregoriano. «6» è sbagliata: 6 linee non sono usate nella notazione standard. «7» è sbagliata: 7 linee non esistono nel sistema moderno."
+ },
+ {
+  "id_question": "902",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Musica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Le basi della musica",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 9.1"
+  },
+  "text": "Quanti semitoni ci sono in un'ottava?",
+  "option": [
+   {
+    "id": "a",
+    "text": "7"
+   },
+   {
+    "id": "b",
+    "text": "12"
+   },
+   {
+    "id": "c",
+    "text": "8"
+   },
+   {
+    "id": "d",
+    "text": "10"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "Nel sistema temperato l'ottava è divisa in 12 semitoni uguali: sono i tasti bianchi e neri compresi tra un do e il do successivo.",
+  "informal_explanation": "Conta i tasti di un pianoforte da un do al do successivo, bianchi e neri: sono 12.",
+  "question_response_explanation": "La risposta corretta è «12». Dodici semitoni. «7» è sbagliata: 7 sono le note della scala (do re mi fa sol la si). «8» è sbagliata: 8 è il numero di note se si conta anche il do di arrivo: da qui il nome «ottava». «10» è sbagliata: 10 non corrisponde a nulla nel sistema musicale."
+ },
+ {
+  "id_question": "903",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Musica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Le basi della musica",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 9.1"
+  },
+  "text": "Chi diede il nome alle note nel Medioevo?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Palestrina"
+   },
+   {
+    "id": "b",
+    "text": "Monteverdi"
+   },
+   {
+    "id": "c",
+    "text": "Bach"
+   },
+   {
+    "id": "d",
+    "text": "Guido d'Arezzo"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "Guido d'Arezzo (XI secolo) chiamò le note con le sillabe iniziali dei versi dell'inno a san Giovanni Ut queant laxis: ut, re, mi, fa, sol, la; l'ut divenne poi do.",
+  "informal_explanation": "Un monaco prese le prime sillabe di un inno per dare un nome alle note.",
+  "question_response_explanation": "La risposta corretta è «Guido d'Arezzo». Usò le sillabe di un inno a san Giovanni. «Palestrina» è sbagliata: Palestrina è il maestro della polifonia del Cinquecento. «Monteverdi» è sbagliata: Monteverdi è del Seicento. «Bach» è sbagliata: Bach è del Settecento."
+ },
+ {
+  "id_question": "904",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Musica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Le basi della musica",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 9.1"
+  },
+  "text": "Quanto dura una minima in un tempo di 4/4?",
+  "option": [
+   {
+    "id": "a",
+    "text": "½ movimento"
+   },
+   {
+    "id": "b",
+    "text": "4 movimenti"
+   },
+   {
+    "id": "c",
+    "text": "1 movimento"
+   },
+   {
+    "id": "d",
+    "text": "2 movimenti"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "In un tempo di 4/4 la semibreve vale 4 movimenti, la minima 2, la semiminima 1: ogni figura vale la metà della precedente.",
+  "informal_explanation": "La minima è metà semibreve: 2 battiti.",
+  "question_response_explanation": "La risposta corretta è «2 movimenti». Metà di una semibreve. «½ movimento» è sbagliata: mezzo movimento è la croma. «4 movimenti» è sbagliata: 4 movimenti è la semibreve. «1 movimento» è sbagliata: 1 movimento è la semiminima."
+ },
+ {
+  "id_question": "905",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Musica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Gli strumenti e l'orchestra",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 9.2"
+  },
+  "text": "A quale famiglia appartiene il violoncello?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Archi"
+   },
+   {
+    "id": "b",
+    "text": "Percussioni"
+   },
+   {
+    "id": "c",
+    "text": "Ottoni"
+   },
+   {
+    "id": "d",
+    "text": "Legni"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "Il violoncello appartiene agli archi, strumenti a corde suonati con l'arco: violino, viola, violoncello e contrabbasso.",
+  "informal_explanation": "Ha corde e si suona con l'archetto: è un arco.",
+  "question_response_explanation": "La risposta corretta è «Archi». Archi, con violino, viola e contrabbasso. «Percussioni» è sbagliata: le percussioni si suonano percuotendo. «Ottoni» è sbagliata: gli ottoni sono fiati in metallo con bocchino. «Legni» è sbagliata: i legni sono strumenti a fiato come flauto e clarinetto."
+ },
+ {
+  "id_question": "906",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Musica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Gli strumenti e l'orchestra",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 9.2"
+  },
+  "text": "A quale famiglia appartiene il clarinetto?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Archi"
+   },
+   {
+    "id": "b",
+    "text": "Percussioni"
+   },
+   {
+    "id": "c",
+    "text": "Ottoni"
+   },
+   {
+    "id": "d",
+    "text": "Legni"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "Il clarinetto è un legno: produce il suono con un'ancia che vibra contro il bocchino. La famiglia è definita dal modo di produrre il suono, non dal materiale.",
+  "informal_explanation": "Si suona soffiando e facendo vibrare un'ancia: è un legno.",
+  "question_response_explanation": "La risposta corretta è «Legni». Legni, con flauto, oboe e fagotto. «Archi» è sbagliata: gli archi hanno corde. «Percussioni» è sbagliata: le percussioni non sono strumenti a fiato. «Ottoni» è sbagliata: gli ottoni usano le labbra che vibrano nel bocchino, senza ancia."
+ },
+ {
+  "id_question": "907",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Musica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Gli strumenti e l'orchestra",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 9.2"
+  },
+  "text": "Chi inventò il pianoforte?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Bartolomeo Cristofori"
+   },
+   {
+    "id": "b",
+    "text": "Giuseppe Verdi"
+   },
+   {
+    "id": "c",
+    "text": "Ludwig van Beethoven"
+   },
+   {
+    "id": "d",
+    "text": "Antonio Stradivari"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "Bartolomeo Cristofori, a Firenze, costruì intorno al 1700 il «gravicembalo col piano e forte», il primo pianoforte, con martelletti che permettono di suonare piano o forte.",
+  "informal_explanation": "Il pianoforte si chiama così perché suona sia piano sia forte: l'idea è di Cristofori.",
+  "question_response_explanation": "La risposta corretta è «Bartolomeo Cristofori». Cristofori, a Firenze, intorno al 1700. «Giuseppe Verdi» è sbagliata: Verdi era un compositore d'opera. «Ludwig van Beethoven» è sbagliata: Beethoven fu un grande pianista, ma non l'inventore. «Antonio Stradivari» è sbagliata: Stradivari costruiva violini."
+ },
+ {
+  "id_question": "908",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Musica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Gli strumenti e l'orchestra",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 9.2"
+  },
+  "text": "In quale città lavorò il liutaio Antonio Stradivari?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Firenze"
+   },
+   {
+    "id": "b",
+    "text": "Napoli"
+   },
+   {
+    "id": "c",
+    "text": "Cremona"
+   },
+   {
+    "id": "d",
+    "text": "Venezia"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Antonio Stradivari (1644 circa–1737) lavorò a Cremona, capitale della liuteria insieme agli Amati e ai Guarneri; i suoi violini sono tra gli strumenti più preziosi al mondo.",
+  "informal_explanation": "Cremona è la città dei violini: lì lavorava Stradivari.",
+  "question_response_explanation": "La risposta corretta è «Cremona». Cremona, città della liuteria. «Firenze» è sbagliata: Firenze è la città di Cristofori. «Napoli» è sbagliata: Napoli è una grande capitale musicale, ma non di Stradivari. «Venezia» è sbagliata: Venezia è la città di Vivaldi."
+ },
+ {
+  "id_question": "909",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Musica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Medioevo e Rinascimento",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 9.3"
+  },
+  "text": "Che cos'è il canto gregoriano?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Un canto monodico della liturgia"
+   },
+   {
+    "id": "b",
+    "text": "Un canto a più voci"
+   },
+   {
+    "id": "c",
+    "text": "Un canto popolare con chitarra"
+   },
+   {
+    "id": "d",
+    "text": "Un'opera lirica"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "Il canto gregoriano è il canto liturgico della Chiesa latina: monodico (una sola linea melodica), in latino, senza accompagnamento strumentale.",
+  "informal_explanation": "Tante voci che cantano la stessa melodia, insieme, in chiesa: è il gregoriano.",
+  "question_response_explanation": "La risposta corretta è «Un canto monodico della liturgia». Una sola melodia, in latino, senza strumenti. «Un canto a più voci» è sbagliata: il canto a più voci è la polifonia. «Un canto popolare con chitarra» è sbagliata: il canto popolare con chitarra non è liturgico. «Un'opera lirica» è sbagliata: l'opera lirica nasce verso il 1600."
+ },
+ {
+  "id_question": "910",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Musica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Medioevo e Rinascimento",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 9.3"
+  },
+  "text": "Chi è il grande maestro della polifonia sacra del Rinascimento?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Vivaldi"
+   },
+   {
+    "id": "b",
+    "text": "Mozart"
+   },
+   {
+    "id": "c",
+    "text": "Palestrina"
+   },
+   {
+    "id": "d",
+    "text": "Rossini"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Giovanni Pierluigi da Palestrina (XVI secolo) è il modello della polifonia sacra della Controriforma, celebre per la Missa Papae Marcelli.",
+  "informal_explanation": "La polifonia sacra perfetta, chiara nelle parole, è quella di Palestrina.",
+  "question_response_explanation": "La risposta corretta è «Palestrina». Giovanni Pierluigi da Palestrina. «Vivaldi» è sbagliata: Vivaldi è barocco. «Mozart» è sbagliata: Mozart è classico. «Rossini» è sbagliata: Rossini è dell'Ottocento."
+ },
+ {
+  "id_question": "911",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Musica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il Barocco",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 9.4"
+  },
+  "text": "Chi compose l'Orfeo (1607), una delle prime opere della storia?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Giuseppe Verdi"
+   },
+   {
+    "id": "b",
+    "text": "Antonio Vivaldi"
+   },
+   {
+    "id": "c",
+    "text": "Händel"
+   },
+   {
+    "id": "d",
+    "text": "Claudio Monteverdi"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "L'Orfeo di Claudio Monteverdi, rappresentato a Mantova nel 1607, è considerato il primo capolavoro del melodramma.",
+  "informal_explanation": "Una delle prime opere della storia, a Mantova, è di Monteverdi.",
+  "question_response_explanation": "La risposta corretta è «Claudio Monteverdi». Monteverdi. «Giuseppe Verdi» è sbagliata: Verdi è dell'Ottocento. «Antonio Vivaldi» è sbagliata: Vivaldi scrisse opere, ma un secolo dopo. «Händel» è sbagliata: Händel scrisse opere nel Settecento."
+ },
+ {
+  "id_question": "912",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Musica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il Barocco",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 9.4"
+  },
+  "text": "Chi compose Le quattro stagioni?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Bach"
+   },
+   {
+    "id": "b",
+    "text": "Vivaldi"
+   },
+   {
+    "id": "c",
+    "text": "Händel"
+   },
+   {
+    "id": "d",
+    "text": "Mozart"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "Le quattro stagioni sono quattro concerti per violino di Antonio Vivaldi, pubblicati nel 1725, che descrivono in musica le stagioni.",
+  "informal_explanation": "Il «prete rosso» veneziano scrisse le Quattro stagioni.",
+  "question_response_explanation": "La risposta corretta è «Vivaldi». Antonio Vivaldi, veneziano. «Bach» è sbagliata: Bach scrisse i Concerti brandeburghesi. «Händel» è sbagliata: Händel scrisse il Messia. «Mozart» è sbagliata: Mozart è di un'epoca successiva."
+ },
+ {
+  "id_question": "913",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Musica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il Barocco",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 9.4"
+  },
+  "text": "Chi compose i Concerti brandeburghesi?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Beethoven"
+   },
+   {
+    "id": "b",
+    "text": "Chopin"
+   },
+   {
+    "id": "c",
+    "text": "Haydn"
+   },
+   {
+    "id": "d",
+    "text": "Johann Sebastian Bach"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "I sei Concerti brandeburghesi (1721) di Johann Sebastian Bach, dedicati al margravio di Brandeburgo, sono capolavori del concerto barocco.",
+  "informal_explanation": "Brandeburgo, Germania: i concerti sono di Bach.",
+  "question_response_explanation": "La risposta corretta è «Johann Sebastian Bach». Bach; la sua morte nel 1750 chiude il Barocco. «Beethoven» è sbagliata: Beethoven è dell'epoca classico-romantica. «Chopin» è sbagliata: Chopin è romantico e scrisse soprattutto per pianoforte. «Haydn» è sbagliata: Haydn è classico."
+ },
+ {
+  "id_question": "914",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Musica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il Classicismo",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 9.5"
+  },
+  "text": "In quale città nacque Mozart?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Bonn"
+   },
+   {
+    "id": "b",
+    "text": "Salisburgo"
+   },
+   {
+    "id": "c",
+    "text": "Vienna"
+   },
+   {
+    "id": "d",
+    "text": "Praga"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "Wolfgang Amadeus Mozart nacque a Salisburgo il 27 gennaio 1756; visse poi a Vienna, dove morì nel 1791.",
+  "informal_explanation": "Salisburgo, in Austria, è la città natale di Mozart.",
+  "question_response_explanation": "La risposta corretta è «Salisburgo». Salisburgo, nel 1756. «Bonn» è sbagliata: Bonn è la città natale di Beethoven. «Vienna» è sbagliata: a Vienna Mozart visse e morì, ma non vi nacque. «Praga» è sbagliata: a Praga fu rappresentato per la prima volta il Don Giovanni."
+ },
+ {
+  "id_question": "915",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Musica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il Classicismo",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 9.5"
+  },
+  "text": "Quale brano di Beethoven è l'inno dell'Unione europea?",
+  "option": [
+   {
+    "id": "a",
+    "text": "La Quinta sinfonia"
+   },
+   {
+    "id": "b",
+    "text": "Per Elisa"
+   },
+   {
+    "id": "c",
+    "text": "Il chiaro di luna"
+   },
+   {
+    "id": "d",
+    "text": "L'Inno alla gioia della Nona sinfonia"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "L'ultimo movimento della Nona sinfonia di Beethoven (1824) mette in musica l'ode Alla gioia di Schiller; la melodia è l'inno ufficiale dell'Unione europea.",
+  "informal_explanation": "L'inno europeo è l'«Inno alla gioia» di Beethoven.",
+  "question_response_explanation": "La risposta corretta è «L'Inno alla gioia della Nona sinfonia». L'Inno alla gioia, dall'ultimo movimento della Nona. «La Quinta sinfonia» è sbagliata: la Quinta sinfonia è famosa per il suo attacco, non è l'inno europeo. «Per Elisa» è sbagliata: Per Elisa è un brano per pianoforte. «Il chiaro di luna» è sbagliata: il Chiaro di luna è una sonata per pianoforte."
+ },
+ {
+  "id_question": "916",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Musica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il Classicismo",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 9.5"
+  },
+  "text": "Chi è detto «padre della sinfonia»?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Wagner"
+   },
+   {
+    "id": "b",
+    "text": "Haydn"
+   },
+   {
+    "id": "c",
+    "text": "Mozart"
+   },
+   {
+    "id": "d",
+    "text": "Beethoven"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "Franz Joseph Haydn, con più di cento sinfonie, fissò la forma della sinfonia classica in quattro movimenti: per questo è detto «padre della sinfonia».",
+  "informal_explanation": "Haydn ne scrisse più di cento: è il papà della sinfonia.",
+  "question_response_explanation": "La risposta corretta è «Haydn». Franz Joseph Haydn. «Wagner» è sbagliata: Wagner è il compositore del dramma musicale. «Mozart» è sbagliata: Mozart scrisse molte sinfonie, ma dopo Haydn, suo modello. «Beethoven» è sbagliata: Beethoven ne scrisse nove."
+ },
+ {
+  "id_question": "917",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Musica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il Romanticismo",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 9.6"
+  },
+  "text": "Chi compose i balletti Il lago dei cigni e Lo schiaccianoci?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Chopin"
+   },
+   {
+    "id": "b",
+    "text": "Wagner"
+   },
+   {
+    "id": "c",
+    "text": "Čajkovskij"
+   },
+   {
+    "id": "d",
+    "text": "Stravinskij"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Pëtr Il'ič Čajkovskij compose i balletti Il lago dei cigni (1877), La bella addormentata e Lo schiaccianoci (1892).",
+  "informal_explanation": "I balletti classici più famosi sono di Čajkovskij.",
+  "question_response_explanation": "La risposta corretta è «Čajkovskij». Pëtr Il'ič Čajkovskij. «Chopin» è sbagliata: Chopin scrisse per pianoforte. «Wagner» è sbagliata: Wagner scrisse opere. «Stravinskij» è sbagliata: Stravinskij compose balletti del Novecento come La sagra della primavera."
+ },
+ {
+  "id_question": "918",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Musica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il Romanticismo",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 9.6"
+  },
+  "text": "Quale compositore è detto «il poeta del pianoforte»?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Brahms"
+   },
+   {
+    "id": "b",
+    "text": "Schubert"
+   },
+   {
+    "id": "c",
+    "text": "Wagner"
+   },
+   {
+    "id": "d",
+    "text": "Chopin"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "Fryderyk Chopin dedicò quasi tutta la sua opera al pianoforte (notturni, polacche, mazurche, studi): per questo è detto «il poeta del pianoforte».",
+  "informal_explanation": "Chopin scriveva quasi solo per pianoforte, con grande poesia.",
+  "question_response_explanation": "La risposta corretta è «Chopin». Fryderyk Chopin. «Brahms» è sbagliata: Brahms scrisse molto per orchestra. «Schubert» è sbagliata: Schubert è famoso per i Lieder. «Wagner» è sbagliata: Wagner è un compositore d'opera."
+ },
+ {
+  "id_question": "919",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Musica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "L'opera italiana",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 9.7"
+  },
+  "text": "Chi compose Il barbiere di Siviglia (1816)?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Gioachino Rossini"
+   },
+   {
+    "id": "b",
+    "text": "Giuseppe Verdi"
+   },
+   {
+    "id": "c",
+    "text": "Donizetti"
+   },
+   {
+    "id": "d",
+    "text": "Mozart"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "Il barbiere di Siviglia di Gioachino Rossini andò in scena a Roma nel 1816: è un capolavoro dell'opera buffa, con l'aria «Largo al factotum».",
+  "informal_explanation": "Figaro qua, Figaro là: il barbiere più famoso è di Rossini.",
+  "question_response_explanation": "La risposta corretta è «Gioachino Rossini». Rossini. «Giuseppe Verdi» è sbagliata: Verdi scrisse opere drammatiche. «Donizetti» è sbagliata: Donizetti scrisse L'elisir d'amore. «Mozart» è sbagliata: Mozart musicò Le nozze di Figaro, il seguito della storia."
+ },
+ {
+  "id_question": "920",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Musica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "L'opera italiana",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 9.7"
+  },
+  "text": "Quale di queste opere è di Giuseppe Verdi?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Norma"
+   },
+   {
+    "id": "b",
+    "text": "Tosca"
+   },
+   {
+    "id": "c",
+    "text": "La bohème"
+   },
+   {
+    "id": "d",
+    "text": "La traviata"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "La traviata (1853) di Giuseppe Verdi racconta Violetta Valéry; fa parte della «trilogia popolare» con Rigoletto e Il trovatore.",
+  "informal_explanation": "Violetta, la Traviata, è un personaggio di Verdi.",
+  "question_response_explanation": "La risposta corretta è «La traviata». La traviata (1853); Tosca e La bohème sono di Puccini, Norma di Bellini. «Norma» è sbagliata: Norma è di Bellini. «Tosca» è sbagliata: Tosca è di Puccini. «La bohème» è sbagliata: La bohème è di Puccini."
+ },
+ {
+  "id_question": "921",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Musica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "L'opera italiana",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 9.7"
+  },
+  "text": "Come si chiama il testo di un'opera lirica?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Libretto"
+   },
+   {
+    "id": "b",
+    "text": "Copione"
+   },
+   {
+    "id": "c",
+    "text": "Canovaccio"
+   },
+   {
+    "id": "d",
+    "text": "Spartito"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "Il libretto è il testo letterario di un'opera lirica, scritto dal librettista; il nome viene dal piccolo libro che il pubblico seguiva in sala.",
+  "informal_explanation": "La musica sta nello spartito, le parole nel libretto.",
+  "question_response_explanation": "La risposta corretta è «Libretto». Il libretto. «Copione» è sbagliata: il copione è il testo del teatro di prosa. «Canovaccio» è sbagliata: il canovaccio è la traccia della commedia dell'arte. «Spartito» è sbagliata: lo spartito contiene la musica scritta."
+ },
+ {
+  "id_question": "922",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Musica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "L'opera italiana",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 9.7"
+  },
+  "text": "Qual è la voce maschile più acuta?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Baritono"
+   },
+   {
+    "id": "b",
+    "text": "Basso"
+   },
+   {
+    "id": "c",
+    "text": "Tenore"
+   },
+   {
+    "id": "d",
+    "text": "Contralto"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Le voci maschili sono, dalla più acuta alla più grave: tenore, baritono, basso. Il contralto è una voce femminile grave.",
+  "informal_explanation": "Il tenore è l'eroe dell'opera, con la voce maschile più alta.",
+  "question_response_explanation": "La risposta corretta è «Tenore». Il tenore. «Baritono» è sbagliata: il baritono è la voce maschile media. «Basso» è sbagliata: il basso è la voce maschile più grave. «Contralto» è sbagliata: il contralto è una voce femminile."
+ },
+ {
+  "id_question": "923",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Musica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il Novecento",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 9.8"
+  },
+  "text": "Chi inventò la dodecafonia?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Stravinskij"
+   },
+   {
+    "id": "b",
+    "text": "Schönberg"
+   },
+   {
+    "id": "c",
+    "text": "Gershwin"
+   },
+   {
+    "id": "d",
+    "text": "Debussy"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "Arnold Schönberg ideò negli anni Venti la dodecafonia, metodo in cui le 12 note sono ordinate in una serie e nessuna prevale: viene superata la tonalità.",
+  "informal_explanation": "Con Schönberg nessuna nota è più importante delle altre: tutte e dodici sono alla pari.",
+  "question_response_explanation": "La risposta corretta è «Schönberg». Arnold Schönberg. «Stravinskij» è sbagliata: Stravinskij usò ritmi rivoluzionari, ma non inventò la dodecafonia. «Gershwin» è sbagliata: Gershwin unì jazz e musica classica. «Debussy» è sbagliata: Debussy è legato all'impressionismo musicale."
+ },
+ {
+  "id_question": "924",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Musica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Jazz, rock e musica pop",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 9.9"
+  },
+  "text": "In quale città nasce il jazz?",
+  "option": [
+   {
+    "id": "a",
+    "text": "New Orleans"
+   },
+   {
+    "id": "b",
+    "text": "Chicago"
+   },
+   {
+    "id": "c",
+    "text": "Liverpool"
+   },
+   {
+    "id": "d",
+    "text": "New York"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "Il jazz nasce a New Orleans all'inizio del Novecento, dall'incontro tra blues, ragtime, canti afroamericani e bande; è caratterizzato da improvvisazione e swing.",
+  "informal_explanation": "La città del jazz è New Orleans, sul delta del Mississippi.",
+  "question_response_explanation": "La risposta corretta è «New Orleans». New Orleans, all'inizio del Novecento. «Chicago» è sbagliata: Chicago fu una seconda tappa importante negli anni Venti. «Liverpool» è sbagliata: Liverpool è la città dei Beatles. «New York» è sbagliata: New York divenne poi una capitale del jazz, ma non è il luogo di nascita."
+ },
+ {
+  "id_question": "925",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Musica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "La musica in Italia oggi",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 9.10"
+  },
+  "text": "Chi compose la musica dell'inno nazionale italiano?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Giuseppe Verdi"
+   },
+   {
+    "id": "b",
+    "text": "Goffredo Mameli"
+   },
+   {
+    "id": "c",
+    "text": "Michele Novaro"
+   },
+   {
+    "id": "d",
+    "text": "Gioachino Rossini"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Il Canto degli Italiani fu scritto da Goffredo Mameli e musicato da Michele Novaro nel 1847; è l'inno nazionale ufficiale dal 2017.",
+  "informal_explanation": "Le parole sono di Mameli, la musica di Novaro: per questo si dice «inno di Mameli».",
+  "question_response_explanation": "La risposta corretta è «Michele Novaro». Michele Novaro; il testo è di Goffredo Mameli. «Giuseppe Verdi» è sbagliata: Verdi scrisse il Va' pensiero, spesso proposto come inno, ma non è l'inno nazionale. «Goffredo Mameli» è sbagliata: Mameli scrisse il testo, non la musica. «Gioachino Rossini» è sbagliata: Rossini non compose l'inno."
+ },
+ {
+  "id_question": "926",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Musica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Paradossi della musica",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 9.11"
+  },
+  "text": "Che cosa ha di particolare la scala di Shepard?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Si suona al contrario"
+   },
+   {
+    "id": "b",
+    "text": "Sembra salire all'infinito senza diventare più acuta"
+   },
+   {
+    "id": "c",
+    "text": "È stata scritta da Bach"
+   },
+   {
+    "id": "d",
+    "text": "Ha solo due note"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "La scala di Shepard (Roger Shepard, 1964) sovrappone toni a distanza di ottava con volumi calibrati: il suono sembra salire all'infinito senza diventare più acuto.",
+  "informal_explanation": "È un'illusione sonora: le note sembrano salire sempre, ma tornano al punto di partenza.",
+  "question_response_explanation": "La risposta corretta è «Sembra salire all'infinito senza diventare più acuta». Un'illusione sonora, come le scale di Escher. «Si suona al contrario» è sbagliata: non si suona al contrario. «È stata scritta da Bach» è sbagliata: Bach non c'entra: è un'illusione del 1964. «Ha solo due note» è sbagliata: non ha solo due note."
+ },
+ {
+  "id_question": "927",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Musica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Paradossi della musica",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 9.11"
+  },
+  "text": "Chi compose 4′33″, il brano fatto di silenzio?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Arnold Schönberg"
+   },
+   {
+    "id": "b",
+    "text": "Igor Stravinskij"
+   },
+   {
+    "id": "c",
+    "text": "Philip Glass"
+   },
+   {
+    "id": "d",
+    "text": "John Cage"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "4′33″ (1952) di John Cage indica all'esecutore di non suonare per tre movimenti: la musica diventa l'insieme dei rumori dell'ambiente e del pubblico.",
+  "informal_explanation": "Cage fa sentire che il silenzio assoluto non esiste: c'è sempre qualche suono.",
+  "question_response_explanation": "La risposta corretta è «John Cage». John Cage, 1952. «Arnold Schönberg» è sbagliata: Schönberg inventò la dodecafonia. «Igor Stravinskij» è sbagliata: Stravinskij scrisse La sagra della primavera. «Philip Glass» è sbagliata: Philip Glass è un compositore minimalista."
+ },
+ {
+  "id_question": "928",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Musica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Paradossi della musica",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 9.11"
+  },
+  "text": "Che cosa mostra il paradosso del tritono di Diana Deutsch?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Il tritono non si può cantare"
+   },
+   {
+    "id": "b",
+    "text": "Il silenzio è musica"
+   },
+   {
+    "id": "c",
+    "text": "Le note acute sono più forti"
+   },
+   {
+    "id": "d",
+    "text": "La stessa coppia di note sembra salire ad alcuni e scendere ad altri"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "Nel paradosso del tritono (Diana Deutsch, 1986) due toni separati da mezza ottava vengono percepiti da alcuni come ascendenti e da altri come discendenti, anche in base alla lingua e alla regione d'origine.",
+  "informal_explanation": "Lo stesso suono sembra salire a te e scendere al tuo amico: la percezione è personale.",
+  "question_response_explanation": "La risposta corretta è «La stessa coppia di note sembra salire ad alcuni e scendere ad altri». La percezione dipende da chi ascolta. «Il tritono non si può cantare» è sbagliata: il tritono si può cantare, anche se è un intervallo difficile. «Il silenzio è musica» è sbagliata: il silenzio come musica è l'idea di John Cage. «Le note acute sono più forti» è sbagliata: il volume non è il tema dell'esperimento."
+ }
+]

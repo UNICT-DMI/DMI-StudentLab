@@ -9,10 +9,12 @@ from sqlalchemy import (
     DateTime,
     ForeignKey,
     Integer,
+    String,
     UniqueConstraint,
 )
 
 from sqlalchemy.orm import (
+    deferred,
     relationship,
 )
 
@@ -57,6 +59,13 @@ class UserBlock(Base):
         nullable=False,
         index=True,
     )
+
+    # Motivo facoltativo scritto da chi blocca: lo vedono solo gli admin.
+    # deferred: le altre letture dei blocchi non toccano questa colonna.
+    reason = deferred(Column(
+        String(300),
+        nullable=True,
+    ))
 
     created_at = Column(
         DateTime(

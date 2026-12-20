@@ -1,3 +1,4 @@
+from services.admin_permissions import staff_can
 from datetime import datetime, timezone
 
 from sqlalchemy import func, or_
@@ -49,7 +50,7 @@ def _get_subject(db: Session, department: str, course: str, subject: str) -> Sub
 
 
 def _require_teacher_subject(db: Session, actor: User, subject_record: Subject) -> None:
-    if actor.role in {"admin", "creator"}:
+    if staff_can(actor, "domande"):
         return
     if actor.role != "teacher":
         raise PermissionError("Solo i docenti verificati possono assegnare quiz.")
@@ -84,7 +85,7 @@ def _require_group(db: Session, group_id: int) -> StudyGroup:
 
 
 def _teacher_can_assign_to_group(db: Session, actor: User, group_id: int) -> bool:
-    if actor.role in {"admin", "creator"}:
+    if staff_can(actor, "domande"):
         return True
     member = (
         db.query(GroupMember)
@@ -330,7 +331,7 @@ def create_quiz_assignment(db: Session, actor: User, data: QuizAssignmentCreate)
         due_at=due_at,
         question_types=question_types,
         attempts_per_item=data.attempts_per_item,
-        assigned_by_role="admin" if actor.role in {"admin", "creator"} else "teacher",
+        assigned_by_role="admin" if staff_can(actor, "domande") else "teacher",
         is_active=True,
     )
     try:
@@ -352,7 +353,7 @@ def update_quiz_assignment(
     actor: User,
     data: QuizAssignmentUpdate,
 ) -> QuizAssignment:
-    if actor.role not in {"admin", "creator"} and assignment.teacher_id != actor.id:
+    if not staff_can(actor, "domande") and assignment.teacher_id != actor.id:
         raise PermissionError("Non puoi modificare questa assegnazione.")
 
     values = data.model_dump(exclude_unset=True)
@@ -442,7 +443,7 @@ def update_quiz_assignment(
 
 
 def deactivate_quiz_assignment(db: Session, assignment: QuizAssignment, actor: User) -> QuizAssignment:
-    if actor.role not in {"admin", "creator"} and assignment.teacher_id != actor.id:
+    if not staff_can(actor, "domande") and assignment.teacher_id != actor.id:
         raise PermissionError("Non puoi disattivare questa assegnazione.")
     assignment.is_active = False
     try:
@@ -455,7 +456,7 @@ def deactivate_quiz_assignment(db: Session, assignment: QuizAssignment, actor: U
 
 
 def delete_quiz_assignment(db: Session, assignment: QuizAssignment, actor: User) -> None:
-    if actor.role not in {"admin", "creator"} and assignment.teacher_id != actor.id:
+    if not staff_can(actor, "domande") and assignment.teacher_id != actor.id:
         raise PermissionError("Non puoi eliminare questa assegnazione.")
     if _has_attempts(db, assignment.id):
         assignment.is_active = False
@@ -471,7 +472,7 @@ def delete_quiz_assignment(db: Session, assignment: QuizAssignment, actor: User)
 
 def get_teacher_quiz_assignments(db: Session, actor: User) -> list[QuizAssignment]:
     query = db.query(QuizAssignment).options(joinedload(QuizAssignment.recipients))
-    if actor.role not in {"admin", "creator"}:
+    if not staff_can(actor, "domande"):
         query = query.filter(QuizAssignment.teacher_id == actor.id)
     return query.order_by(QuizAssignment.created_at.desc(), QuizAssignment.id.desc()).all()
 
@@ -579,7 +580,7 @@ def get_student_quiz_assignments(
     )
 
 def get_quiz_assignment_results(db: Session, assignment: QuizAssignment, actor: User) -> list[QuizAttempt]:
-    if actor.role not in {"admin", "creator"} and assignment.teacher_id != actor.id:
+    if not staff_can(actor, "domande") and assignment.teacher_id != actor.id:
         raise PermissionError("Non puoi visualizzare i risultati di questa assegnazione.")
     return (
         db.query(QuizAttempt)

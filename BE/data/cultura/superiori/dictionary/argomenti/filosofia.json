@@ -1,0 +1,267 @@
+{
+  "schema": "studentlab.dictionary/1",
+  "metadata": {
+    "university": "StudentLab",
+    "department": "Cultura generale",
+    "department_code": "CULTURA",
+    "course": "Scuole superiori",
+    "course_code": "SUPERIORI",
+    "academic_year": "2025",
+    "subject": "Filosofia",
+    "source": "cultura/superiori/question/filosofia.json",
+    "generated_from": "spiegazioni delle domande (scripts/crea_voci_argomenti.py)"
+  },
+  "topics": [
+    {
+      "id": "che-cos-e-la-filosofia",
+      "title": "Che cos'è la filosofia",
+      "order": 1
+    },
+    {
+      "id": "i-presocratici",
+      "title": "I presocratici",
+      "order": 2
+    },
+    {
+      "id": "i-sofisti-e-socrate",
+      "title": "I sofisti e Socrate",
+      "order": 3
+    },
+    {
+      "id": "platone",
+      "title": "Platone",
+      "order": 4
+    },
+    {
+      "id": "aristotele",
+      "title": "Aristotele",
+      "order": 5
+    },
+    {
+      "id": "eta-ellenistica-e-medioevo",
+      "title": "Età ellenistica e Medioevo",
+      "order": 6
+    },
+    {
+      "id": "la-filosofia-moderna",
+      "title": "La filosofia moderna",
+      "order": 7
+    },
+    {
+      "id": "illuminismo-e-kant",
+      "title": "Illuminismo e Kant",
+      "order": 8
+    },
+    {
+      "id": "l-ottocento",
+      "title": "L'Ottocento",
+      "order": 9
+    },
+    {
+      "id": "il-novecento",
+      "title": "Il Novecento",
+      "order": 10
+    },
+    {
+      "id": "paradossi-e-dilemmi-della-filosofia",
+      "title": "Paradossi e dilemmi della filosofia",
+      "order": 11
+    }
+  ],
+  "entries": [
+    {
+      "id": "argomento-che-cos-e-la-filosofia",
+      "term": "Che cos'è la filosofia",
+      "aliases": [],
+      "topic": "che-cos-e-la-filosofia",
+      "formal_definition": "«Filosofia» deriva dal greco philos (amico, che ama) e sophia (sapienza): è l'amore per il sapere, la ricerca razionale dei principi della realtà, della conoscenza e dell'agire.\n\nTalete di Mileto (VI sec. a.C.), considerato il primo filosofo, indicò nell'acqua l'archè, il principio da cui tutto deriva, osservando che la vita ha bisogno di umidità.",
+      "informal_definition": "Il filosofo non è chi sa tutto, ma chi ama sapere e continua a chiedersi «perché?».\n\nTalete vede che senza acqua niente vive: per lui tutto viene dall'acqua.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "501",
+        "502"
+      ]
+    },
+    {
+      "id": "argomento-i-presocratici",
+      "term": "I presocratici",
+      "aliases": [],
+      "topic": "i-presocratici",
+      "formal_definition": "Per Eraclito di Efeso la realtà è un continuo divenire regolato dal logos: «non si può scendere due volte nello stesso fiume». La formula panta rei riassume il suo pensiero.\n\nDemocrito di Abdera (V–IV sec. a.C.), con Leucippo, sostenne che la realtà è composta da atomi, particelle indivisibili ed eterne che si muovono nel vuoto e si combinano.\n\nPer Pitagora e i pitagorici l'essenza delle cose è il numero: rapporti numerici spiegano l'armonia musicale, i moti celesti e l'ordine del cosmo.",
+      "informal_definition": "Il fiume sembra sempre lo stesso, ma l'acqua è sempre nuova: per Eraclito tutto cambia.\n\n«Atomo» in greco vuol dire «che non si può tagliare»: per Democrito tutto è fatto di questi mattoncini.\n\nI pitagorici scoprirono che le note armoniose dipendono da rapporti tra numeri: allora tutto è numero.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "503",
+        "504",
+        "505"
+      ]
+    },
+    {
+      "id": "argomento-i-sofisti-e-socrate",
+      "term": "I sofisti e Socrate",
+      "aliases": [],
+      "topic": "i-sofisti-e-socrate",
+      "formal_definition": "Protagora di Abdera, il più noto dei sofisti, affermò che «l'uomo è misura di tutte le cose»: la conoscenza è relativa a chi percepisce e giudica.\n\nLa maieutica (dal greco «arte della levatrice») è il metodo con cui Socrate, con domande, aiuta l'interlocutore a far emergere da sé la verità, dopo averne smontato le false certezze (ironia).\n\nNel 399 a.C. Socrate fu accusato di empietà e di corrompere i giovani, condannato a morte e giustiziato con la cicuta; rifiutò di fuggire per rispetto delle leggi.\n\nSocrate non scrisse nulla: il suo pensiero ci è noto soprattutto attraverso i dialoghi di Platone e gli scritti di Senofonte.",
+      "informal_definition": "Per Protagora una cosa è calda se a te sembra calda: la verità dipende da chi guarda.\n\nCome una levatrice aiuta a nascere un bambino, Socrate aiuta a «far nascere» le idee giuste.\n\nSocrate poteva scappare, ma scelse di bere il veleno per coerenza con le sue idee.\n\nSocrate insegnava solo parlando; sono i suoi allievi ad averlo messo per iscritto.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "506",
+        "507",
+        "508",
+        "509"
+      ]
+    },
+    {
+      "id": "argomento-platone",
+      "term": "Platone",
+      "aliases": [],
+      "topic": "platone",
+      "formal_definition": "Platone fondò ad Atene, verso il 387 a.C., l'Accademia, nel giardino dedicato all'eroe Academo: è il modello di tutte le scuole superiori successive.\n\nIl mito della caverna, nel libro VII della Repubblica, descrive prigionieri che vedono solo ombre: chi si libera ed esce scopre la vera realtà, il mondo delle idee.\n\nPer Platone le idee sono modelli eterni e perfetti; le cose sensibili ne sono copie imperfette e mutevoli, che «partecipano» delle idee.",
+      "informal_definition": "La parola «accademia» viene proprio dalla scuola di Platone.\n\nSiamo come prigionieri che guardano ombre su un muro e le scambiano per la realtà: la filosofia ci fa uscire alla luce.\n\nOgni cavallo che vedi è una copia imperfetta dell'«idea» di cavallo, che è perfetta.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "510",
+        "511",
+        "512"
+      ]
+    },
+    {
+      "id": "argomento-aristotele",
+      "term": "Aristotele",
+      "aliases": [],
+      "topic": "aristotele",
+      "formal_definition": "Aristotele fu chiamato da Filippo II di Macedonia come precettore del figlio Alessandro, il futuro Alessandro Magno, a partire dal 343 a.C.\n\nIl sillogismo è il ragionamento deduttivo formalizzato da Aristotele negli Analitici primi: da due premesse con un termine comune segue necessariamente una conclusione.\n\nNell'Etica Nicomachea la virtù etica è una disposizione stabile a scegliere il giusto mezzo tra due vizi opposti, uno per eccesso e uno per difetto.",
+      "informal_definition": "Il più grande conquistatore dell'antichità ebbe come maestro il più grande filosofo dell'epoca.\n\nDue frasi vere messe in fila ne fanno uscire una terza in modo obbligato: è il sillogismo.\n\nIl coraggio sta tra la vigliaccheria e la temerarietà: non troppo poco, non troppo.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "513",
+        "514",
+        "515"
+      ]
+    },
+    {
+      "id": "argomento-eta-ellenistica-e-medioevo",
+      "term": "Età ellenistica e Medioevo",
+      "aliases": [],
+      "topic": "eta-ellenistica-e-medioevo",
+      "formal_definition": "Per Epicuro la felicità coincide con il piacere inteso come assenza di dolore nel corpo (aponia) e di turbamento nell'anima (atarassia), ottenuta con una vita semplice e moderata.\n\nLa Summa theologiae di Tommaso d'Aquino (XIII secolo) è la grande sintesi tra fede cristiana e filosofia aristotelica; contiene le cinque vie per dimostrare l'esistenza di Dio.",
+      "informal_definition": "L'epicureo non è un festaiolo: cerca la pace, senza dolori e senza paure.\n\nTommaso mette insieme Aristotele e la fede in un'opera immensa: la Summa.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "516",
+        "517"
+      ]
+    },
+    {
+      "id": "argomento-la-filosofia-moderna",
+      "term": "La filosofia moderna",
+      "aliases": [],
+      "topic": "la-filosofia-moderna",
+      "formal_definition": "«Cogito ergo sum» (Penso, dunque sono) è la prima certezza che Cartesio raggiunge con il dubbio metodico, nel Discorso sul metodo (1637).\n\nPer John Locke, nel Saggio sull'intelletto umano (1690), la mente alla nascita è una tabula rasa: tutte le idee derivano dall'esperienza (sensazione e riflessione).",
+      "informal_definition": "Posso dubitare di tutto, ma non del fatto che sto dubitando: quindi esisto.\n\nNasciamo come un foglio bianco e lo riempiamo con ciò che viviamo.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "518",
+        "519"
+      ]
+    },
+    {
+      "id": "argomento-illuminismo-e-kant",
+      "term": "Illuminismo e Kant",
+      "aliases": [],
+      "topic": "illuminismo-e-kant",
+      "formal_definition": "Montesquieu, nello Spirito delle leggi (1748), teorizza la separazione dei poteri legislativo, esecutivo e giudiziario per evitare l'abuso del potere.\n\nIl contratto sociale (1762) di Jean-Jacques Rousseau fonda la legittimità del potere sulla volontà generale del popolo sovrano.",
+      "informal_definition": "Se lo stesso fa le leggi, governa e giudica, è un tiranno: per questo i poteri vanno divisi.\n\nPer Rousseau il potere è giusto solo se viene dal popolo intero.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "520",
+        "522"
+      ]
+    },
+    {
+      "id": "argomento-l-ottocento",
+      "term": "L'Ottocento",
+      "aliases": [],
+      "topic": "l-ottocento",
+      "formal_definition": "Il Manifesto del partito comunista (1848) fu scritto da Karl Marx e Friedrich Engels per la Lega dei comunisti.\n\nFriedrich Nietzsche annuncia la «morte di Dio» (La gaia scienza) e propone l'oltreuomo (Übermensch) in Così parlò Zarathustra: l'uomo che crea nuovi valori.",
+      "informal_definition": "Marx ed Engels lavorarono sempre in coppia: il Manifesto è firmato da entrambi.\n\nCaduti i vecchi valori, per Nietzsche l'uomo deve superare sé stesso e inventarne di nuovi.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "523",
+        "524"
+      ]
+    },
+    {
+      "id": "argomento-il-novecento",
+      "term": "Il Novecento",
+      "aliases": [],
+      "topic": "il-novecento",
+      "formal_definition": "Per Karl Popper una teoria è scientifica se è falsificabile: deve poter essere smentita da un esperimento o da un'osservazione. Le conferme non bastano mai a provarla definitivamente.",
+      "informal_definition": "Una teoria che non può mai essere smentita, qualunque cosa accada, non è scienza.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "525"
+      ]
+    },
+    {
+      "id": "argomento-paradossi-e-dilemmi-della-filosofia",
+      "term": "Paradossi e dilemmi della filosofia",
+      "aliases": [],
+      "topic": "paradossi-e-dilemmi-della-filosofia",
+      "formal_definition": "La nave di Teseo (Plutarco) pone il problema dell'identità nel tempo: se tutte le parti di un oggetto vengono sostituite, è ancora lo stesso oggetto? E quale sarebbe l'originale se si ricostruisse una nave con le parti vecchie?\n\nIl sorite (dal greco sōrós, «mucchio»), attribuito a Eubulide di Mileto, mostra che i concetti vaghi non hanno un confine preciso: nessun singolo granello trasforma un non-mucchio in un mucchio.\n\nL'asino di Buridano, posto a uguale distanza tra due mucchi di fieno identici (o tra acqua e fieno), non ha ragioni per preferire l'uno all'altro e muore indeciso: è un argomento sul libero arbitrio.\n\nPhilippa Foot introdusse il dilemma del carrello nel 1967, in un saggio sull'aborto e la dottrina del doppio effetto; Judith Jarvis Thomson ne sviluppò le varianti.\n\nNella Società aperta e i suoi nemici (1945) Popper osserva che una tolleranza illimitata porta alla scomparsa della tolleranza: bisogna difendersi da chi vuole distruggerla, anche con la legge se non basta la discussione.",
+      "informal_definition": "Anche il nostro corpo cambia continuamente le sue cellule: siamo ancora la stessa persona?\n\nQuanti granelli servono per fare un mucchio? Non c'è un numero esatto: è il problema della vaghezza.\n\nSe due scelte sono perfettamente uguali, la sola ragione non basta a decidere.\n\nUn esperimento mentale per chiedersi: è lo stesso uccidere e lasciar morire?\n\nUna società tollerante deve proteggersi da chi vuole abolire la tolleranza.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "526",
+        "527",
+        "528",
+        "529",
+        "530"
+      ]
+    }
+  ]
+}

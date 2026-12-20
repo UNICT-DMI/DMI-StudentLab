@@ -4,6 +4,8 @@ import '../../theme/nightTheme.dart';
 import '../../services/api_service.dart';
 
 import '../social_models.dart';
+import '../widgets/social_user_profile_page.dart';
+import '../widgets/studentlab_user_avatar.dart';
 import '../groups/models/study_group.dart';
 
 
@@ -780,29 +782,9 @@ class _GroupParticipantsLayerState
   void _openUser(
     SocialUser user,
   ) {
-    ScaffoldMessenger.of(context)
-        .showSnackBar(
-      SnackBar(
-        content:
-            Text(
-          'Apertura profilo di ${user.name}: da implementare.',
-        ),
-      ),
+    Navigator.of(context).push(
+      MaterialPageRoute<void>(builder: (_) => SocialUserProfilePage(user: user)),
     );
-
-
-    /*
-     * In seguito:
-     *
-     * Navigator.push(
-     *   context,
-     *   MaterialPageRoute(
-     *     builder: (_) => SocialUserProfilePage(
-     *       userId: user.id,
-     *     ),
-     *   ),
-     * );
-     */
   }
 
 
@@ -1162,44 +1144,7 @@ class _ParticipantCard
         child:
             Row(
           children: [
-            Container(
-              width:
-                  48,
-
-              height:
-                  48,
-
-              decoration:
-                  BoxDecoration(
-                color:
-                    AppColors.brandNightBlue,
-
-                shape:
-                    BoxShape.circle,
-              ),
-
-              child:
-                  Center(
-                child:
-                    Text(
-                  _initials(
-                    user.name,
-                  ),
-
-                  style:
-                      TextStyle(
-                    color:
-                        AppColors.skyBlue,
-
-                    fontSize:
-                        15,
-
-                    fontWeight:
-                        FontWeight.bold,
-                  ),
-                ),
-              ),
-            ),
+            StudentLabUserAvatar(type: user.type, radius: 24),
 
             const SizedBox(
               width:
@@ -1371,52 +1316,6 @@ class _ParticipantCard
   }
 
 
-  // ===========================================================================
-  // INITIALS
-  // ===========================================================================
-
-  String _initials(
-    String name,
-  ) {
-    final String trimmed =
-        name.trim();
-
-
-    if (trimmed.isEmpty) {
-      return '?';
-    }
-
-
-    final List<String> parts =
-        trimmed.split(
-      RegExp(
-        r'\s+',
-      ),
-    );
-
-
-    if (parts.length ==
-        1) {
-      return parts.first
-          .substring(
-            0,
-            1,
-          )
-          .toUpperCase();
-    }
-
-
-    return (
-      parts.first.substring(
-        0,
-        1,
-      ) +
-      parts.last.substring(
-        0,
-        1,
-      )
-    ).toUpperCase();
-  }
 }
 
 

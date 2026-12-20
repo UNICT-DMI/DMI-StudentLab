@@ -1,0 +1,338 @@
+{
+ "schema": "studentlab.dictionary/1",
+ "metadata": {
+  "university": "StudentLab",
+  "department": "Cultura generale",
+  "department_code": "CULTURA",
+  "course": "Scuole superiori",
+  "course_code": "SUPERIORI",
+  "subject": "Scienze",
+  "academic_year": "2025",
+  "teachers": [],
+  "source": "cultura/superiori/question/scienze.json",
+  "generated_from": "glossario del libro «Cultura generale»"
+ },
+ "topics": [
+  {
+   "id": "libro-scienze-1",
+   "title": "Il metodo scientifico e le unità di misura"
+  },
+  {
+   "id": "libro-scienze-2",
+   "title": "La materia e gli stati di aggregazione"
+  },
+  {
+   "id": "libro-scienze-3",
+   "title": "Elementi, composti e reazioni"
+  },
+  {
+   "id": "libro-scienze-4",
+   "title": "Forze e movimento"
+  },
+  {
+   "id": "libro-scienze-5",
+   "title": "L'energia"
+  },
+  {
+   "id": "libro-scienze-6",
+   "title": "Elettricità e magnetismo"
+  },
+  {
+   "id": "libro-scienze-7",
+   "title": "Luce e suono"
+  },
+  {
+   "id": "libro-scienze-8",
+   "title": "Il sistema solare"
+  },
+  {
+   "id": "libro-scienze-9",
+   "title": "Stelle, galassie e l'universo"
+  },
+  {
+   "id": "libro-scienze-10",
+   "title": "La Terra dentro: terremoti e vulcani"
+  },
+  {
+   "id": "libro-scienze-11",
+   "title": "Paradossi delle scienze"
+  }
+ ],
+ "entries": [
+  {
+   "id": "Metodo scientifico",
+   "term": "Metodo scientifico",
+   "aliases": [],
+   "topic": "libro-scienze-1",
+   "formal_definition": "Procedura che verifica le ipotesi con esperimenti ripetibili; introdotta da Galileo.",
+   "informal_definition": "Fai un'ipotesi e la metti alla prova con esperimenti che chiunque può ripetere.",
+   "quiz_question_ids": [
+    "301",
+    "302",
+    "303"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 1 Il metodo scientifico e le unità di misura"
+   }
+  },
+  {
+   "id": "Sistema internazionale",
+   "term": "Sistema internazionale",
+   "aliases": [
+    "SI"
+   ],
+   "topic": "libro-scienze-1",
+   "formal_definition": "Sistema di unità di misura con sette unità di base (m, kg, s, A, K, mol, cd).",
+   "informal_definition": "Le unità di misura che usa tutto il mondo: metro, chilogrammo, secondo…",
+   "quiz_question_ids": [
+    "301",
+    "302",
+    "303"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 1 Il metodo scientifico e le unità di misura"
+   }
+  },
+  {
+   "id": "Atomo",
+   "term": "Atomo",
+   "aliases": [],
+   "topic": "libro-scienze-2",
+   "formal_definition": "La più piccola parte di un elemento: nucleo di protoni e neutroni, con elettroni intorno.",
+   "informal_definition": "Il mattoncino più piccolo di un elemento: un nucleo al centro e gli elettroni intorno.",
+   "quiz_question_ids": [
+    "304",
+    "305",
+    "306"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 2 La materia e gli stati di aggregazione"
+   }
+  },
+  {
+   "id": "Numero atomico",
+   "term": "Numero atomico",
+   "aliases": [],
+   "topic": "libro-scienze-2",
+   "formal_definition": "Numero di protoni nel nucleo: identifica l'elemento.",
+   "informal_definition": "Quanti protoni ha il nucleo: è la «carta d'identità» dell'elemento.",
+   "quiz_question_ids": [
+    "304",
+    "305",
+    "306"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 2 La materia e gli stati di aggregazione"
+   }
+  },
+  {
+   "id": "Sublimazione",
+   "term": "Sublimazione",
+   "aliases": [],
+   "topic": "libro-scienze-2",
+   "formal_definition": "Passaggio diretto dallo stato solido a quello gassoso.",
+   "informal_definition": "Un solido che diventa subito gas, senza passare per il liquido, come il ghiaccio secco.",
+   "quiz_question_ids": [
+    "304",
+    "305",
+    "306"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 2 La materia e gli stati di aggregazione"
+   }
+  },
+  {
+   "id": "Tavola periodica",
+   "term": "Tavola periodica",
+   "aliases": [],
+   "topic": "libro-scienze-3",
+   "formal_definition": "Tabella degli elementi ordinati per numero atomico, proposta da Mendeleev nel 1869.",
+   "informal_definition": "La tabella di tutti gli elementi chimici, in ordine e divisi per famiglie.",
+   "quiz_question_ids": [
+    "307",
+    "308",
+    "309",
+    "310"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 3 Elementi, composti e reazioni"
+   }
+  },
+  {
+   "id": "Composto",
+   "term": "Composto",
+   "aliases": [],
+   "topic": "libro-scienze-3",
+   "formal_definition": "Sostanza formata da elementi legati chimicamente in proporzioni fisse (es. H₂O).",
+   "informal_definition": "Una sostanza fatta di elementi diversi uniti sempre nelle stesse proporzioni, come l'acqua.",
+   "quiz_question_ids": [
+    "307",
+    "308",
+    "309",
+    "310"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 3 Elementi, composti e reazioni"
+   }
+  },
+  {
+   "id": "pH",
+   "term": "pH",
+   "aliases": [],
+   "topic": "libro-scienze-3",
+   "formal_definition": "Scala da 0 a 14 che misura l'acidità: sotto 7 acido, 7 neutro, sopra 7 basico.",
+   "informal_definition": "Dice quanto è acida una sostanza: il limone è sotto 7, l'acqua pura 7, il sapone sopra.",
+   "quiz_question_ids": [
+    "307",
+    "308",
+    "309",
+    "310"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 3 Elementi, composti e reazioni"
+   }
+  },
+  {
+   "id": "Inerzia",
+   "term": "Inerzia",
+   "aliases": [],
+   "topic": "libro-scienze-4",
+   "formal_definition": "Tendenza di un corpo a restare fermo o in moto uniforme finché una forza non lo cambia.",
+   "informal_definition": "Un corpo resta fermo, o continua a muoversi dritto, finché una forza non lo cambia.",
+   "quiz_question_ids": [
+    "311",
+    "312",
+    "313"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 4 Forze e movimento"
+   }
+  },
+  {
+   "id": "Peso",
+   "term": "Peso",
+   "aliases": [],
+   "topic": "libro-scienze-4",
+   "formal_definition": "Forza con cui un pianeta attira un corpo; si misura in newton e dipende dalla gravità.",
+   "informal_definition": "Quanto un pianeta ti tira verso di sé: sulla Luna la bilancia segnerebbe meno.",
+   "quiz_question_ids": [
+    "311",
+    "312",
+    "313"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 4 Forze e movimento"
+   }
+  },
+  {
+   "id": "Joule",
+   "term": "Joule",
+   "aliases": [],
+   "topic": "libro-scienze-5",
+   "formal_definition": "Unità di misura dell'energia nel Sistema internazionale.",
+   "informal_definition": "L'unità di misura dell'energia.",
+   "quiz_question_ids": [
+    "314",
+    "315"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 5 L'energia"
+   }
+  },
+  {
+   "id": "Legge di Ohm",
+   "term": "Legge di Ohm",
+   "aliases": [],
+   "topic": "libro-scienze-6",
+   "formal_definition": "La tensione è uguale alla resistenza per la corrente: V = R · I.",
+   "informal_definition": "Più resistenza c'è, più tensione serve per far passare la stessa corrente.",
+   "quiz_question_ids": [
+    "316",
+    "317"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 6 Elettricità e magnetismo"
+   }
+  },
+  {
+   "id": "Spettro elettromagnetico",
+   "term": "Spettro elettromagnetico",
+   "aliases": [],
+   "topic": "libro-scienze-7",
+   "formal_definition": "Insieme delle onde elettromagnetiche, dalle onde radio ai raggi gamma; la luce visibile ne è una piccola parte.",
+   "informal_definition": "Tutte le onde, dalle radio ai raggi gamma: la luce che vediamo è solo una piccola fetta.",
+   "quiz_question_ids": [
+    "318",
+    "319"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 7 Luce e suono"
+   }
+  },
+  {
+   "id": "Anno luce",
+   "term": "Anno luce",
+   "aliases": [],
+   "topic": "libro-scienze-9",
+   "formal_definition": "Distanza che la luce percorre in un anno, circa 9.460 miliardi di km.",
+   "informal_definition": "Non è un tempo ma una distanza: quanta strada fa la luce in un anno.",
+   "quiz_question_ids": [
+    "323",
+    "324"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 9 Stelle, galassie e l'universo"
+   }
+  },
+  {
+   "id": "Tettonica delle placche",
+   "term": "Tettonica delle placche",
+   "aliases": [
+    "deriva dei continenti"
+   ],
+   "topic": "libro-scienze-10",
+   "formal_definition": "Teoria secondo cui la crosta terrestre è divisa in placche in lento movimento.",
+   "informal_definition": "La crosta terrestre è fatta di grandi lastre che si muovono piano: da qui terremoti e montagne.",
+   "quiz_question_ids": [
+    "325"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 10 La Terra dentro: terremoti e vulcani"
+   }
+  },
+  {
+   "id": "Paradosso di Fermi",
+   "term": "Paradosso di Fermi",
+   "aliases": [],
+   "topic": "libro-scienze-11",
+   "formal_definition": "Contrasto tra l'alta probabilità di vita extraterrestre e l'assenza di prove.",
+   "informal_definition": "Se l'universo è così grande e la vita così probabile, perché non abbiamo mai incontrato nessuno?",
+   "quiz_question_ids": [
+    "326",
+    "327",
+    "328",
+    "329"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 11 Paradossi delle scienze"
+   }
+  },
+  {
+   "id": "Paradosso di Peto",
+   "term": "Paradosso di Peto",
+   "aliases": [],
+   "topic": "libro-scienze-11",
+   "formal_definition": "I grandi animali non hanno più tumori dei piccoli, pur avendo più cellule.",
+   "informal_definition": "Un elefante ha molte più cellule di un topo, eppure non si ammala di più di tumore.",
+   "quiz_question_ids": [
+    "326",
+    "327",
+    "328",
+    "329"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 11 Paradossi delle scienze"
+   }
+  }
+ ]
+}

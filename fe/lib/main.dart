@@ -5,6 +5,7 @@ import 'package:device_info_plus/device_info_plus.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'widgets/studentlab_ui/quiet_messenger.dart';
+import 'widgets/studentlab_ui/scene_backdrop.dart';
 import 'pages/studentlab_intro.dart';
 import 'package:flutter/services.dart';
 import 'package:url_launcher/url_launcher.dart';
@@ -168,8 +169,14 @@ class _MyAppState extends State<MyApp> with WidgetsBindingObserver {
         title: 'StudentLab',
         debugShowCheckedModeBanner: false,
         // Nessun messaggio a comparsa dal basso, in tutta l'app.
-        builder: (BuildContext context, Widget? child) =>
+        // Scena del caricamento (colline, Etna, università) come velo leggerissimo su tutte le schermate.
+        builder: (BuildContext context, Widget? child) => Stack(
+          fit: StackFit.expand,
+          children: <Widget>[
             StudentLabQuietMessenger(child: child ?? const SizedBox.shrink()),
+            const StudentLabSceneBackdrop(),
+          ],
+        ),
         // Con Notte i valori sono quelli di prima. Vedi
         // StudentLabThemeController.buildTheme.
         theme: themes.buildTheme(),

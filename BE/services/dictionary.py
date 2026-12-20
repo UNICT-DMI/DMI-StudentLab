@@ -1,5 +1,6 @@
 """Dizionario delle materie: regole comuni (permessi, abbinamento materia,
 importazione JSON, scelta della versione per anno, PDF)."""
+from services.admin_permissions import staff_can
 import json
 import re
 import unicodedata
@@ -60,7 +61,7 @@ def display_name(user: User | None) -> str:
 
 
 def is_admin(user: User | None) -> bool:
-    return user is not None and (user.role or '') in ADMIN_ROLES
+    return user is not None and staff_can(user, 'contenuti')
 
 
 def is_verified_teacher(user: User | None) -> bool:

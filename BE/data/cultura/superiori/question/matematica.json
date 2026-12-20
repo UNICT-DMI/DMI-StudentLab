@@ -1,0 +1,1142 @@
+[
+ {
+  "id_question": "1001",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Matematica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Gli insiemi numerici",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 10.1"
+  },
+  "text": "Quale di questi numeri è irrazionale?",
+  "option": [
+   {
+    "id": "a",
+    "text": "0,5"
+   },
+   {
+    "id": "b",
+    "text": "√2"
+   },
+   {
+    "id": "c",
+    "text": "−7"
+   },
+   {
+    "id": "d",
+    "text": "3/4"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "Un numero reale è razionale se si può scrivere come p/q con p, q interi e q ≠ 0; altrimenti è irrazionale. Se √2 = p/q ridotta ai minimi termini, allora p² = 2q², quindi p e q sarebbero entrambi pari: contraddizione. Dunque √2 è irrazionale.",
+  "informal_explanation": "Le cifre di √2 dopo la virgola vanno avanti per sempre senza mai ripetersi: nessuna frazione può dare quel numero.",
+  "question_response_explanation": "La risposta corretta è «√2». √2 non si può scrivere come frazione. «0,5» è sbagliata: 0,5 = 1/2, quindi è razionale. «−7» è sbagliata: −7 è un intero, e ogni intero è razionale (−7/1). «3/4» è sbagliata: 3/4 è già una frazione: razionale."
+ },
+ {
+  "id_question": "1002",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Matematica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Gli insiemi numerici",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 10.1"
+  },
+  "text": "Qual è l'unico numero primo pari?",
+  "option": [
+   {
+    "id": "a",
+    "text": "0"
+   },
+   {
+    "id": "b",
+    "text": "1"
+   },
+   {
+    "id": "c",
+    "text": "2"
+   },
+   {
+    "id": "d",
+    "text": "4"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Un numero primo è un naturale maggiore di 1 con esattamente due divisori, 1 e sé stesso. Ogni pari maggiore di 2 è divisibile per 2, quindi ha almeno tre divisori: 2 è l'unico primo pari.",
+  "informal_explanation": "Tutti i pari si possono dividere per 2; il 2 si divide solo per 1 e per sé stesso.",
+  "question_response_explanation": "La risposta corretta è «2». Il 2; ogni altro pari è divisibile per 2. «0» è sbagliata: 0 non è primo: è divisibile per ogni numero. «1» è sbagliata: 1 non è primo: ha un solo divisore, ed è anche dispari. «4» è sbagliata: 4 = 2 × 2: non è primo."
+ },
+ {
+  "id_question": "1003",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Matematica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Gli insiemi numerici",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 10.1"
+  },
+  "text": "Che cosa rappresenta π?",
+  "option": [
+   {
+    "id": "a",
+    "text": "La radice di 10"
+   },
+   {
+    "id": "b",
+    "text": "Il rapporto tra circonferenza e diametro"
+   },
+   {
+    "id": "c",
+    "text": "L'area del quadrato di lato 1"
+   },
+   {
+    "id": "d",
+    "text": "Il numero aureo"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "π è definito come il rapporto costante tra la lunghezza di una circonferenza e il suo diametro, π = C/d ≈ 3,14159; è un numero irrazionale e trascendente.",
+  "informal_explanation": "Prendi un filo lungo quanto il bordo di un cerchio: ci stanno poco più di tre diametri. Quel «poco più di tre» è π.",
+  "question_response_explanation": "La risposta corretta è «Il rapporto tra circonferenza e diametro». π ≈ 3,14159. «La radice di 10» è sbagliata: la radice di 10 è circa 3,16, vicina ma diversa da π. «L'area del quadrato di lato 1» è sbagliata: l'area del quadrato di lato 1 è 1. «Il numero aureo» è sbagliata: il numero aureo è circa 1,618."
+ },
+ {
+  "id_question": "1004",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Matematica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Operazioni e potenze",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 10.2"
+  },
+  "text": "Quanto fa 3 + 4 × 2?",
+  "option": [
+   {
+    "id": "a",
+    "text": "10"
+   },
+   {
+    "id": "b",
+    "text": "24"
+   },
+   {
+    "id": "c",
+    "text": "11"
+   },
+   {
+    "id": "d",
+    "text": "14"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Per la convenzione sulla precedenza delle operazioni, moltiplicazioni e divisioni si eseguono prima di addizioni e sottrazioni: 3 + 4 × 2 = 3 + 8 = 11.",
+  "informal_explanation": "Prima la moltiplicazione, poi la somma.",
+  "question_response_explanation": "La risposta corretta è «11». Prima la moltiplicazione: 3 + 8 = 11. «10» è sbagliata: 10 non viene da nessun ordine corretto delle operazioni. «24» è sbagliata: 24 si ottiene moltiplicando tutto: 3 × 4 × 2. «14» è sbagliata: 14 si ottiene facendo prima 3 + 4 e poi × 2: ordine sbagliato."
+ },
+ {
+  "id_question": "1005",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Matematica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Operazioni e potenze",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 10.2"
+  },
+  "text": "Quanto vale 7⁰?",
+  "option": [
+   {
+    "id": "a",
+    "text": "1"
+   },
+   {
+    "id": "b",
+    "text": "7"
+   },
+   {
+    "id": "c",
+    "text": "Non si può calcolare"
+   },
+   {
+    "id": "d",
+    "text": "0"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "Per a ≠ 0 si definisce a⁰ = 1, in modo che valga sempre aⁿ / aⁿ = aⁿ⁻ⁿ = a⁰ = 1.",
+  "informal_explanation": "Dividere un numero per sé stesso dà 1: per questo qualsiasi numero (tranne 0) alla zero vale 1.",
+  "question_response_explanation": "La risposta corretta è «1». Ogni numero diverso da zero elevato a 0 vale 1. «7» è sbagliata: 7 è 7¹, non 7⁰. «Non si può calcolare» è sbagliata: si calcola: il problema esiste solo per 0⁰. «0» è sbagliata: 0 sarebbe 0⁷ (zero alla settima), non 7⁰."
+ },
+ {
+  "id_question": "1006",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Matematica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Frazioni e percentuali",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 10.3"
+  },
+  "text": "Quanto è il 20% di 50?",
+  "option": [
+   {
+    "id": "a",
+    "text": "20"
+   },
+   {
+    "id": "b",
+    "text": "5"
+   },
+   {
+    "id": "c",
+    "text": "25"
+   },
+   {
+    "id": "d",
+    "text": "10"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "Il p% di x è x · p/100: 50 · 20/100 = 10.",
+  "informal_explanation": "Il 10% di 50 è 5, quindi il 20% è il doppio: 10.",
+  "question_response_explanation": "La risposta corretta è «10». 50 × 20/100 = 10. «20» è sbagliata: 20 è il numero della percentuale, non il risultato. «5» è sbagliata: 5 è il 10% di 50. «25» è sbagliata: 25 è il 50% di 50."
+ },
+ {
+  "id_question": "1007",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Matematica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Frazioni e percentuali",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 10.3"
+  },
+  "text": "Un prezzo di 100 € aumenta del 10% e poi scende del 10%. Quanto vale?",
+  "option": [
+   {
+    "id": "a",
+    "text": "100 €"
+   },
+   {
+    "id": "b",
+    "text": "101 €"
+   },
+   {
+    "id": "c",
+    "text": "90 €"
+   },
+   {
+    "id": "d",
+    "text": "99 €"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "Le variazioni percentuali si applicano in successione e si moltiplicano: 100 · 1,10 · 0,90 = 99. Il secondo 10% si calcola su 110, non su 100.",
+  "informal_explanation": "Lo sconto del 10% si fa su 110 euro, cioè 11 euro: si scende a 99.",
+  "question_response_explanation": "La risposta corretta è «99 €». 110 € meno il 10% di 110 = 99 €. «100 €» è sbagliata: 100 € presuppone che +10% e −10% si annullino, ma le basi sono diverse. «101 €» è sbagliata: 101 € non viene da nessun calcolo corretto. «90 €» è sbagliata: 90 € si avrebbe applicando solo lo sconto al prezzo iniziale."
+ },
+ {
+  "id_question": "1008",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Matematica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Algebra ed equazioni",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 10.4"
+  },
+  "text": "Qual è la soluzione di 2x + 3 = 11?",
+  "option": [
+   {
+    "id": "a",
+    "text": "x = 3"
+   },
+   {
+    "id": "b",
+    "text": "x = 7"
+   },
+   {
+    "id": "c",
+    "text": "x = 5,5"
+   },
+   {
+    "id": "d",
+    "text": "x = 4"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "Si applicano i principi di equivalenza: sottraendo 3 a entrambi i membri 2x = 8, dividendo per 2 x = 4. Verifica: 2 · 4 + 3 = 11.",
+  "informal_explanation": "Togli 3 da entrambe le parti, poi dividi per 2: x = 4.",
+  "question_response_explanation": "La risposta corretta è «x = 4». 2x = 8, x = 4. «x = 3» è sbagliata: con x = 3 si ottiene 9, non 11. «x = 7» è sbagliata: x = 7 viene da 11 − 4: un errore nel portare i termini. «x = 5,5» è sbagliata: x = 5,5 è 11/2: si è dimenticato il +3."
+ },
+ {
+  "id_question": "1009",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Matematica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Algebra ed equazioni",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 10.4"
+  },
+  "text": "Se il discriminante Δ è negativo, quante soluzioni reali ha l'equazione?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Infinite"
+   },
+   {
+    "id": "b",
+    "text": "Nessuna"
+   },
+   {
+    "id": "c",
+    "text": "Una"
+   },
+   {
+    "id": "d",
+    "text": "Due"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "Le soluzioni di ax² + bx + c = 0 sono x = (−b ± √Δ)/2a con Δ = b² − 4ac. Se Δ < 0 la radice quadrata di un numero negativo non è reale: nessuna soluzione reale.",
+  "informal_explanation": "Il discriminante negativo vuol dire che la parabola non tocca mai l'asse x.",
+  "question_response_explanation": "La risposta corretta è «Nessuna». Con Δ < 0 non ci sono soluzioni reali. «Infinite» è sbagliata: infinite soluzioni non si hanno in un'equazione di secondo grado. «Una» è sbagliata: una sola soluzione si ha con Δ = 0. «Due» è sbagliata: due soluzioni si hanno con Δ > 0."
+ },
+ {
+  "id_question": "1010",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Matematica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Algebra ed equazioni",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 10.4"
+  },
+  "text": "A che cosa è uguale (a + b)(a − b)?",
+  "option": [
+   {
+    "id": "a",
+    "text": "2a − 2b"
+   },
+   {
+    "id": "b",
+    "text": "a² − b²"
+   },
+   {
+    "id": "c",
+    "text": "a² − 2ab + b²"
+   },
+   {
+    "id": "d",
+    "text": "a² + b²"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "Sviluppando: (a + b)(a − b) = a² − ab + ab − b² = a² − b², la differenza di quadrati.",
+  "informal_explanation": "I due termini in mezzo si cancellano e resta solo a² − b².",
+  "question_response_explanation": "La risposta corretta è «a² − b²». Differenza di quadrati. «2a − 2b» è sbagliata: 2a − 2b viene dal sommare invece di moltiplicare. «a² − 2ab + b²» è sbagliata: a² − 2ab + b² è il quadrato (a − b)². «a² + b²» è sbagliata: a² + b² non è un prodotto notevole e il segno di b² è sbagliato."
+ },
+ {
+  "id_question": "1011",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Matematica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Geometria piana",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 10.5"
+  },
+  "text": "Quanto fa la somma degli angoli interni di un triangolo?",
+  "option": [
+   {
+    "id": "a",
+    "text": "270°"
+   },
+   {
+    "id": "b",
+    "text": "90°"
+   },
+   {
+    "id": "c",
+    "text": "180°"
+   },
+   {
+    "id": "d",
+    "text": "360°"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Nella geometria euclidea la somma degli angoli interni di un triangolo è un angolo piatto, 180°; si dimostra con la parallela a un lato passante per il vertice opposto.",
+  "informal_explanation": "Strappa i tre angoli di un triangolo di carta e mettili vicini: formano una linea dritta, 180°.",
+  "question_response_explanation": "La risposta corretta è «180°». 180°. «270°» è sbagliata: 270° è tre angoli retti. «90°» è sbagliata: 90° è un solo angolo retto. «360°» è sbagliata: 360° è la somma per i quadrilateri."
+ },
+ {
+  "id_question": "1012",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Matematica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Geometria piana",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 10.5"
+  },
+  "text": "Un triangolo rettangolo ha cateti 3 e 4. Quanto misura l'ipotenusa?",
+  "option": [
+   {
+    "id": "a",
+    "text": "6"
+   },
+   {
+    "id": "b",
+    "text": "12"
+   },
+   {
+    "id": "c",
+    "text": "7"
+   },
+   {
+    "id": "d",
+    "text": "5"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "Per il teorema di Pitagora c² = a² + b² = 9 + 16 = 25, quindi c = 5: la terna (3, 4, 5) è la terna pitagorica più semplice.",
+  "informal_explanation": "3 al quadrato più 4 al quadrato fa 25, e la radice di 25 è 5.",
+  "question_response_explanation": "La risposta corretta è «5». √(9 + 16) = 5, per il teorema di Pitagora. «6» è sbagliata: 6 non soddisfa il teorema: 36 ≠ 25. «12» è sbagliata: 12 è il prodotto dei cateti, non l'ipotenusa. «7» è sbagliata: 7 è la somma dei cateti, ma i lati non si sommano così."
+ },
+ {
+  "id_question": "1013",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Matematica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Geometria piana",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 10.5"
+  },
+  "text": "Qual è la formula dell'area del cerchio?",
+  "option": [
+   {
+    "id": "a",
+    "text": "π d"
+   },
+   {
+    "id": "b",
+    "text": "4/3 π r³"
+   },
+   {
+    "id": "c",
+    "text": "2 π r"
+   },
+   {
+    "id": "d",
+    "text": "π r²"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "L'area del cerchio di raggio r è A = π r²; la lunghezza della circonferenza è C = 2 π r.",
+  "informal_explanation": "Area: π per raggio per raggio. Bordo: 2 π r.",
+  "question_response_explanation": "La risposta corretta è «π r²». π r²; 2 π r è la circonferenza. «π d» è sbagliata: π d è ancora la circonferenza, scritta con il diametro. «4/3 π r³» è sbagliata: 4/3 π r³ è il volume della sfera. «2 π r» è sbagliata: 2 π r è la circonferenza, cioè il bordo."
+ },
+ {
+  "id_question": "1014",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Matematica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Geometria solida",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 10.6"
+  },
+  "text": "Quanti sono i solidi platonici?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Infiniti"
+   },
+   {
+    "id": "b",
+    "text": "5"
+   },
+   {
+    "id": "c",
+    "text": "3"
+   },
+   {
+    "id": "d",
+    "text": "7"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "I poliedri regolari convessi (solidi platonici) sono esattamente cinque: tetraedro, cubo, ottaedro, dodecaedro e icosaedro; lo dimostrò già Euclide negli Elementi.",
+  "informal_explanation": "Con facce tutte uguali e regolari si possono costruire solo cinque solidi.",
+  "question_response_explanation": "La risposta corretta è «5». Tetraedro, cubo, ottaedro, dodecaedro, icosaedro. «Infiniti» è sbagliata: infiniti sono i poligoni regolari, non i poliedri regolari. «3» è sbagliata: 3 è troppo poco: mancherebbero dodecaedro e icosaedro. «7» è sbagliata: 7 non è possibile: gli angoli intorno a un vertice non lo permettono."
+ },
+ {
+  "id_question": "1015",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Matematica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Geometria solida",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 10.6"
+  },
+  "text": "Qual è il volume di un cubo di spigolo 3?",
+  "option": [
+   {
+    "id": "a",
+    "text": "18"
+   },
+   {
+    "id": "b",
+    "text": "81"
+   },
+   {
+    "id": "c",
+    "text": "27"
+   },
+   {
+    "id": "d",
+    "text": "9"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Il volume di un cubo di spigolo l è V = l³ = 3³ = 27.",
+  "informal_explanation": "Un cubo 3 × 3 × 3 è fatto di 27 cubetti.",
+  "question_response_explanation": "La risposta corretta è «27». 3³ = 27. «18» è sbagliata: 18 non corrisponde a nessuna formula del cubo. «81» è sbagliata: 81 è 3⁴. «9» è sbagliata: 9 è l'area di una faccia, 3²."
+ },
+ {
+  "id_question": "1016",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Matematica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il piano cartesiano e le funzioni",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 10.7"
+  },
+  "text": "Nella retta y = mx + q, che cosa indica m?",
+  "option": [
+   {
+    "id": "a",
+    "text": "L'area"
+   },
+   {
+    "id": "b",
+    "text": "Il punto più alto"
+   },
+   {
+    "id": "c",
+    "text": "L'intersezione con l'asse y"
+   },
+   {
+    "id": "d",
+    "text": "La pendenza"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "Nella retta y = mx + q, m è il coefficiente angolare (pendenza): indica di quanto varia y quando x aumenta di 1; q è l'ordinata all'origine.",
+  "informal_explanation": "m dice quanto è ripida la retta: più grande è, più sale in fretta.",
+  "question_response_explanation": "La risposta corretta è «La pendenza». m è il coefficiente angolare. «L'area» è sbagliata: una retta non ha area. «Il punto più alto» è sbagliata: una retta non ha un punto più alto. «L'intersezione con l'asse y» è sbagliata: l'intersezione con l'asse y è q."
+ },
+ {
+  "id_question": "1017",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Matematica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il piano cartesiano e le funzioni",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 10.7"
+  },
+  "text": "Che grafico ha la funzione y = ax²?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Parabola"
+   },
+   {
+    "id": "b",
+    "text": "Iperbole"
+   },
+   {
+    "id": "c",
+    "text": "Retta"
+   },
+   {
+    "id": "d",
+    "text": "Circonferenza"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "y = ax² con a ≠ 0 rappresenta una parabola con vertice nell'origine, rivolta verso l'alto se a > 0 e verso il basso se a < 0.",
+  "informal_explanation": "La traiettoria di una palla lanciata ha la forma di una parabola, come il grafico di x².",
+  "question_response_explanation": "La risposta corretta è «Parabola». Una parabola. «Iperbole» è sbagliata: l'iperbole è y = k/x. «Retta» è sbagliata: la retta ha equazione di primo grado, y = mx + q. «Circonferenza» è sbagliata: la circonferenza ha equazione x² + y² = r², non è una funzione di x."
+ },
+ {
+  "id_question": "1018",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Matematica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Probabilità e statistica",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 10.8"
+  },
+  "text": "Qual è la mediana dei dati 2, 3, 3, 8?",
+  "option": [
+   {
+    "id": "a",
+    "text": "2"
+   },
+   {
+    "id": "b",
+    "text": "3"
+   },
+   {
+    "id": "c",
+    "text": "8"
+   },
+   {
+    "id": "d",
+    "text": "4"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "La mediana è il valore centrale dei dati ordinati; con un numero pari di dati è la media dei due centrali: (3 + 3)/2 = 3.",
+  "informal_explanation": "Metti i numeri in fila e prendi quello in mezzo: qui i due in mezzo sono 3 e 3.",
+  "question_response_explanation": "La risposta corretta è «3». Il valore centrale dei dati ordinati è 3 (la media invece è 4). «2» è sbagliata: 2 è il valore minimo. «8» è sbagliata: 8 è il valore massimo. «4» è sbagliata: 4 è la media aritmetica: (2 + 3 + 3 + 8)/4."
+ },
+ {
+  "id_question": "1019",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Matematica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Probabilità e statistica",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 10.8"
+  },
+  "text": "Con un dado, qual è la probabilità di fare 6?",
+  "option": [
+   {
+    "id": "a",
+    "text": "1/2"
+   },
+   {
+    "id": "b",
+    "text": "1/12"
+   },
+   {
+    "id": "c",
+    "text": "1/6"
+   },
+   {
+    "id": "d",
+    "text": "1/3"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Nella definizione classica la probabilità è il rapporto tra casi favorevoli e casi possibili, se equiprobabili: P(6) = 1/6.",
+  "informal_explanation": "Un dado ha sei facce e una sola ha il 6: una possibilità su sei.",
+  "question_response_explanation": "La risposta corretta è «1/6». Un caso favorevole su sei. «1/2» è sbagliata: 1/2 è la probabilità di testa con una moneta. «1/12» è sbagliata: 1/12 sarebbe con un dado a dodici facce. «1/3» è sbagliata: 1/3 sarebbe con un dado a tre facce, o due facce favorevoli su sei."
+ },
+ {
+  "id_question": "1020",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Matematica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Storia della matematica",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 10.9"
+  },
+  "text": "Chi dimostrò che i numeri primi sono infiniti?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Gauss"
+   },
+   {
+    "id": "b",
+    "text": "Fibonacci"
+   },
+   {
+    "id": "c",
+    "text": "Euclide"
+   },
+   {
+    "id": "d",
+    "text": "Pitagora"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Euclide (Elementi, libro IX) dimostra che i primi sono infiniti: dati primi p₁…pₙ, il numero p₁·…·pₙ + 1 non è divisibile da nessuno di essi, quindi esiste un primo non in elenco.",
+  "informal_explanation": "Qualunque elenco di primi tu faccia, ne puoi costruire uno nuovo: non finiscono mai.",
+  "question_response_explanation": "La risposta corretta è «Euclide». Euclide, negli Elementi. «Gauss» è sbagliata: Gauss studiò la distribuzione dei primi, ma la dimostrazione è antica. «Fibonacci» è sbagliata: Fibonacci è legato alla successione e alle cifre indo-arabiche. «Pitagora» è sbagliata: Pitagora è legato al teorema sui triangoli."
+ },
+ {
+  "id_question": "1021",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Matematica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Storia della matematica",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 10.9"
+  },
+  "text": "Chi diffuse in Europa le cifre indo-arabiche?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Fibonacci"
+   },
+   {
+    "id": "b",
+    "text": "Newton"
+   },
+   {
+    "id": "c",
+    "text": "Archimede"
+   },
+   {
+    "id": "d",
+    "text": "Cartesio"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "Leonardo Fibonacci, nel Liber abaci (1202), diffuse in Europa le cifre indo-arabiche e il sistema posizionale con lo zero, imparati nel Nord Africa.",
+  "informal_explanation": "Prima in Europa si usavano i numeri romani: Fibonacci portò le cifre che usiamo oggi.",
+  "question_response_explanation": "La risposta corretta è «Fibonacci». Leonardo Fibonacci, nel Duecento. «Newton» è sbagliata: Newton è del Seicento, quando le cifre erano già diffuse. «Archimede» è sbagliata: Archimede visse prima che esistessero le cifre indo-arabiche. «Cartesio» è sbagliata: Cartesio inventò il piano cartesiano."
+ },
+ {
+  "id_question": "1022",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Matematica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Numeri famosi e infinito",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 10.10"
+  },
+  "text": "Qual è il numero che segue nella successione 1, 1, 2, 3, 5, 8 …?",
+  "option": [
+   {
+    "id": "a",
+    "text": "13"
+   },
+   {
+    "id": "b",
+    "text": "12"
+   },
+   {
+    "id": "c",
+    "text": "11"
+   },
+   {
+    "id": "d",
+    "text": "16"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "Nella successione di Fibonacci Fₙ = Fₙ₋₁ + Fₙ₋₂: dopo 5 e 8 viene 5 + 8 = 13.",
+  "informal_explanation": "Ogni numero è la somma dei due precedenti: 5 + 8 = 13.",
+  "question_response_explanation": "La risposta corretta è «13». 5 + 8 = 13: successione di Fibonacci. «12» è sbagliata: 12 non segue la regola. «11» è sbagliata: 11 non segue la regola. «16» è sbagliata: 16 è 8 × 2: si è raddoppiato invece di sommare."
+ },
+ {
+  "id_question": "1023",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Matematica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Numeri famosi e infinito",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 10.10"
+  },
+  "text": "Quanto vale circa il numero aureo φ?",
+  "option": [
+   {
+    "id": "a",
+    "text": "1,414"
+   },
+   {
+    "id": "b",
+    "text": "3,141"
+   },
+   {
+    "id": "c",
+    "text": "1,618"
+   },
+   {
+    "id": "d",
+    "text": "2,718"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Il numero aureo è φ = (1 + √5)/2 ≈ 1,618, limite del rapporto tra due termini consecutivi della successione di Fibonacci.",
+  "informal_explanation": "Dividi un numero di Fibonacci per il precedente (13/8, 21/13…): ti avvicini sempre a 1,618.",
+  "question_response_explanation": "La risposta corretta è «1,618». φ ≈ 1,618. «1,414» è sbagliata: 1,414 è √2. «3,141» è sbagliata: 3,141 è π. «2,718» è sbagliata: 2,718 è il numero e."
+ },
+ {
+  "id_question": "1024",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Matematica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Numeri famosi e infinito",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 10.10"
+  },
+  "text": "Chi dimostrò che esistono infiniti di grandezza diversa?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Georg Cantor"
+   },
+   {
+    "id": "b",
+    "text": "Leibniz"
+   },
+   {
+    "id": "c",
+    "text": "Pascal"
+   },
+   {
+    "id": "d",
+    "text": "Euclide"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "Georg Cantor dimostrò con l'argomento diagonale (1891) che i numeri reali non sono numerabili: la loro cardinalità è strettamente maggiore di quella dei naturali.",
+  "informal_explanation": "Ci sono infiniti numeri naturali, ma i numeri con la virgola sono un infinito ancora più grande.",
+  "question_response_explanation": "La risposta corretta è «Georg Cantor». Cantor: i reali sono più numerosi dei naturali. «Leibniz» è sbagliata: Leibniz inventò il calcolo infinitesimale. «Pascal» è sbagliata: Pascal lavorò su probabilità e triangolo aritmetico. «Euclide» è sbagliata: Euclide dimostrò l'infinità dei primi, non diversi infiniti."
+ },
+ {
+  "id_question": "1025",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Matematica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Paradossi della matematica",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 10.11"
+  },
+  "text": "Chi ideò il paradosso di Achille e la tartaruga?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Archimede"
+   },
+   {
+    "id": "b",
+    "text": "Aristotele"
+   },
+   {
+    "id": "c",
+    "text": "Zenone di Elea"
+   },
+   {
+    "id": "d",
+    "text": "Pitagora"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Zenone di Elea, allievo di Parmenide, formulò paradossi sul movimento (Achille e la tartaruga, la freccia, la dicotomia) per sostenere che il moto è contraddittorio.",
+  "informal_explanation": "Zenone voleva dimostrare che il movimento è un'illusione, con ragionamenti che sembrano perfetti.",
+  "question_response_explanation": "La risposta corretta è «Zenone di Elea». Zenone di Elea, V secolo a.C. «Archimede» è sbagliata: Archimede lavorò su aree e volumi. «Aristotele» è sbagliata: Aristotele discusse e criticò i paradossi di Zenone, ma non li inventò. «Pitagora» è sbagliata: Pitagora è legato al teorema e ai numeri."
+ },
+ {
+  "id_question": "1026",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Matematica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Paradossi della matematica",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 10.11"
+  },
+  "text": "Quanto fa la somma infinita ½ + ¼ + ⅛ + …?",
+  "option": [
+   {
+    "id": "a",
+    "text": "1"
+   },
+   {
+    "id": "b",
+    "text": "½"
+   },
+   {
+    "id": "c",
+    "text": "2"
+   },
+   {
+    "id": "d",
+    "text": "Infinito"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "La serie geometrica di ragione ½ converge: Σ (½)ⁿ per n da 1 a ∞ = (½)/(1 − ½) = 1.",
+  "informal_explanation": "Prendi metà di una torta, poi metà del resto, e così via: non supererai mai la torta intera.",
+  "question_response_explanation": "La risposta corretta è «1». Infiniti tratti possono avere somma finita: è la chiave del paradosso di Zenone. «½» è sbagliata: ½ è solo il primo termine. «2» è sbagliata: 2 è la somma se si parte da 1: 1 + ½ + ¼ + … «Infinito» è sbagliata: una somma di infiniti termini può avere un valore finito se i termini diventano abbastanza piccoli."
+ },
+ {
+  "id_question": "1027",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Matematica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Paradossi della matematica",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 10.11"
+  },
+  "text": "Quante persone bastano perché due abbiano il compleanno lo stesso giorno con probabilità superiore al 50%?",
+  "option": [
+   {
+    "id": "a",
+    "text": "366"
+   },
+   {
+    "id": "b",
+    "text": "23"
+   },
+   {
+    "id": "c",
+    "text": "183"
+   },
+   {
+    "id": "d",
+    "text": "50"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "La probabilità che n persone abbiano compleanni tutti diversi è 365/365 · 364/365 · … · (365 − n + 1)/365; per n = 23 scende sotto il 50%, quindi una coincidenza ha probabilità superiore al 50%.",
+  "informal_explanation": "Non conta che qualcuno sia nato nel tuo giorno, ma che due persone qualsiasi coincidano: con 23 persone ci sono già 253 coppie.",
+  "question_response_explanation": "La risposta corretta è «23». Bastano 23 persone: il paradosso del compleanno. «366» è sbagliata: 366 persone danno la certezza, non il 50%. «183» è sbagliata: 183 è la metà dei giorni: è l'errore di pensare a un giorno fissato. «50» è sbagliata: con 50 persone la probabilità è già circa il 97%."
+ },
+ {
+  "id_question": "1028",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Matematica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Paradossi della matematica",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 10.11"
+  },
+  "text": "Nel problema di Monty Hall, che cosa conviene fare dopo che il conduttore ha aperto una porta?",
+  "option": [
+   {
+    "id": "a",
+    "text": "È indifferente"
+   },
+   {
+    "id": "b",
+    "text": "Cambiare porta"
+   },
+   {
+    "id": "c",
+    "text": "Tenere la porta scelta"
+   },
+   {
+    "id": "d",
+    "text": "Ritirarsi"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "La scelta iniziale è giusta con probabilità 1/3; il conduttore, che sa dov'è l'auto, apre sempre una porta con la capra, quindi la probabilità 2/3 si concentra sulla porta rimasta: cambiando si vince con 2/3.",
+  "informal_explanation": "Se cambi, vinci tutte le volte che all'inizio avevi sbagliato: e sbagli due volte su tre.",
+  "question_response_explanation": "La risposta corretta è «Cambiare porta». Cambiando si vince con probabilità 2/3. «È indifferente» è sbagliata: non è indifferente: l'informazione del conduttore cambia le probabilità. «Tenere la porta scelta» è sbagliata: tenendo la porta si vince solo con probabilità 1/3. «Ritirarsi» è sbagliata: ritirarsi non è un'opzione del gioco."
+ },
+ {
+  "id_question": "1029",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Matematica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Paradossi della matematica",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 10.11"
+  },
+  "text": "Che cosa mostra l'albergo di Hilbert?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Che gli alberghi hanno un numero primo di stanze"
+   },
+   {
+    "id": "b",
+    "text": "Che la probabilità non supera mai 1"
+   },
+   {
+    "id": "c",
+    "text": "Che l'infinito non esiste"
+   },
+   {
+    "id": "d",
+    "text": "Che un insieme infinito «pieno» può ancora accogliere un elemento"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "Con infinite stanze tutte occupate, spostando l'ospite dalla stanza n alla n + 1 si libera la stanza 1: un insieme infinito può essere messo in corrispondenza biunivoca con una sua parte propria.",
+  "informal_explanation": "Con l'infinito «pieno» non vuol dire «senza posto»: basta far spostare tutti di una stanza.",
+  "question_response_explanation": "La risposta corretta è «Che un insieme infinito «pieno» può ancora accogliere un elemento». Spostando ogni ospite da n a n + 1 si libera una stanza. «Che gli alberghi hanno un numero primo di stanze» è sbagliata: il numero delle stanze non c'entra con i numeri primi. «Che la probabilità non supera mai 1» è sbagliata: le probabilità non sono il tema. «Che l'infinito non esiste» è sbagliata: l'albergo usa l'infinito, non lo nega."
+ },
+ {
+  "id_question": "1030",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Matematica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Paradossi della matematica",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 10.11"
+  },
+  "text": "Che cosa descrive il paradosso di Simpson?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Un errore di calcolo con lo zero"
+   },
+   {
+    "id": "b",
+    "text": "Un numero che è pari e dispari"
+   },
+   {
+    "id": "c",
+    "text": "Una figura impossibile"
+   },
+   {
+    "id": "d",
+    "text": "Una tendenza che si inverte quando si uniscono gruppi di dati"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "Il paradosso di Simpson si ha quando un'associazione presente in ciascun sottogruppo si inverte aggregando i dati, a causa di una variabile nascosta con pesi diversi nei gruppi.",
+  "informal_explanation": "Una cura può funzionare meglio sia negli uomini sia nelle donne, ma peggio sul totale se i gruppi hanno dimensioni diverse.",
+  "question_response_explanation": "La risposta corretta è «Una tendenza che si inverte quando si uniscono gruppi di dati». Per questo i dati aggregati vanno letti con cura. «Un errore di calcolo con lo zero» è sbagliata: non riguarda la divisione per zero. «Un numero che è pari e dispari» è sbagliata: un numero non può essere pari e dispari. «Una figura impossibile» è sbagliata: le figure impossibili sono un'altra cosa, come il triangolo di Penrose."
+ }
+]

@@ -6,6 +6,7 @@ verificati (appelli ed eventi delle loro materie). Import da PDF, CSV, iCal,
 JSON e pagine web; lo studente segue gli appelli e sceglie i promemoria
 (standard: 7 e 1 giorno prima).
 """
+from services.admin_permissions import staff_can
 import hmac
 import ipaddress
 import json
@@ -51,7 +52,7 @@ def _name(user: User | None) -> str:
 
 
 def _is_admin(user: User | None) -> bool:
-    return user is not None and (user.role or '') in ADMIN_ROLES
+    return user is not None and staff_can(user, 'didattica')
 
 
 def _teacher_subject_ids(db: Session, user: User | None) -> set[int]:

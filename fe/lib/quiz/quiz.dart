@@ -29,6 +29,11 @@ class QuizPage extends StatefulWidget {
   final String executionMode;
   final String externalActivityPolicy;
 
+  /// Consegna fatta da altri (sfide degli ospiti): riceve le risposte e torna {'answers': [...]} nella forma di
+  /// /quiz-attempts/{id}/complete, così il risultato è lo stesso del quiz di sempre.
+  final Future<Map<String, dynamic>> Function(List<Map<String, dynamic>> answers, int elapsedSeconds)?
+      submitAnswers;
+
   const QuizPage({
     super.key,
     required this.department,
@@ -42,7 +47,8 @@ class QuizPage extends StatefulWidget {
        timeLimitSeconds = null,
        assignedStartedAt = null,
        executionMode = 'practice',
-       externalActivityPolicy = 'disabled';
+       externalActivityPolicy = 'disabled',
+       submitAnswers = null;
 
   const QuizPage.assigned({
     super.key,
@@ -55,6 +61,7 @@ class QuizPage extends StatefulWidget {
     this.assignedStartedAt,
     this.executionMode = 'practice',
     this.externalActivityPolicy = 'disabled',
+    this.submitAnswers,
   }) : arguments = const <String>[],
        numberOfQuestions = 0,
        reviewQuestionIds = const <String>[];
@@ -84,6 +91,7 @@ class _QuizPageState extends State<QuizPage> {
   String? _loadError;
   bool isLocked = false;
   bool modalIsOpen = false;
+  final Map<String, (String, String)> _bookCache = <String, (String, String)>{};
   bool _completing = false;
   bool _reportingQuestion = false;
   int idx = 0;
@@ -262,8 +270,22 @@ class _QuizPageState extends State<QuizPage> {
         .inSeconds;
 
     try {
-      final FreeQuizAnswerValidation validation = await _freeQuizApiService
-          .validateAnswer(
+      final int? lockAttemptId = _freeAttemptId;
+      FreeQuizAnswerValidation? lockedValidation;
+      if (lockAttemptId != null) {
+        try {
+          lockedValidation = await _attemptApiService.answerQuestion(
+            attemptId: lockAttemptId,
+            questionId: idQuestion,
+            optionId: idChoice,
+            responseSeconds: responseSeconds,
+          );
+        } catch (_) {
+          lockedValidation = null;
+        }
+      }
+      final FreeQuizAnswerValidation validation = lockedValidation ??
+          await _freeQuizApiService.validateAnswer(
             questionId: idQuestion,
             optionId: idChoice,
             department: widget.department,
@@ -354,49 +376,18 @@ class _QuizPageState extends State<QuizPage> {
 
     final int? attemptId = _freeAttemptId;
 
+    // Risultati subito: le risposte sono già salvate sul server, la consegna parte in sottofondo.
     if (attemptId != null) {
-      setState(() {
-        _completing = true;
-      });
-
-      try {
-        final Map<String, dynamic> completed = await _attemptApiService
-            .completeAttempt(
-              attemptId: attemptId,
-              answers: _freeServerAnswers,
-              elapsedSeconds: DateTime.now()
-                  .difference(_quizStartedAt)
-                  .inSeconds,
-              completionReason: 'completed',
-              interruptionCount: 0,
-            );
-
-        if (!mounted) return;
-
-        final List<QuizQuestionResult> serverResults =
-            _resultsFromCompletedAttempt(completed);
-
-        if (serverResults.isNotEmpty) {
-          results = serverResults;
-        }
-      } catch (_) {
-        if (!mounted) return;
-
-        setState(() {
-          _completing = false;
-          isLocked = false;
-        });
-
-        ScaffoldMessenger.of(context).showSnackBar(
-          const SnackBar(
-            content: Text('Impossibile salvare il tentativo. Riprova.'),
-          ),
-        );
-        return;
-      }
+      unawaited(
+        _completeFreeInBackground(
+          service: _attemptApiService,
+          studyPlanSync: _studyPlanSync,
+          attemptId: attemptId,
+          answers: List<Map<String, dynamic>>.of(_freeServerAnswers),
+          elapsedSeconds: DateTime.now().difference(_quizStartedAt).inSeconds,
+        ),
+      );
     }
-
-    await _refreshStudyPlanAfterQuiz();
 
     if (!mounted) return;
     _showQuizResult();
@@ -459,20 +450,21 @@ class _QuizPageState extends State<QuizPage> {
     try {
       final int elapsed = DateTime.now().difference(_quizStartedAt).inSeconds;
 
-      final Map<String, dynamic> completed = await _attemptApiService
-          .completeAttempt(
-            attemptId: widget.attemptId!,
-            answers: _assignedAnswers,
-            elapsedSeconds: elapsed,
-            completionReason: reason,
-            interruptionCount: 0,
-          );
+      final Map<String, dynamic> completed = widget.submitAnswers != null
+          ? await widget.submitAnswers!(_assignedAnswers, elapsed)
+          : await _attemptApiService.completeAttempt(
+              attemptId: widget.attemptId!,
+              answers: _assignedAnswers,
+              elapsedSeconds: elapsed,
+              completionReason: reason,
+              interruptionCount: 0,
+            );
 
       if (!mounted) return;
 
       results = _resultsFromCompletedAttempt(completed);
 
-      await _refreshStudyPlanAfterQuiz();
+      unawaited(_refreshStudyPlanAfterQuiz());
 
       if (!mounted) return;
       _showQuizResult();
@@ -636,6 +628,38 @@ class _QuizPageState extends State<QuizPage> {
       modalIsOpen = true;
     });
 
+    // Dal 2/12 le domande arrivano senza spiegazioni (contengono la risposta): il libro le chiede al server.
+    // Aperto prima di rispondere, con l'account la domanda vale 0 punti (BE: answer_guard.open_book).
+    String formalText = currentQuestion.formalExplanation;
+    String informalText = currentQuestion.informalExplanation;
+    if (formalText.trim().isEmpty && informalText.trim().isEmpty) {
+      final (String, String)? cached = _bookCache[currentQuestion.idQuestion];
+      if (cached != null) {
+        (formalText, informalText) = cached;
+      } else {
+        try {
+          final int? attemptId = _freeAttemptId;
+          final Map<String, dynamic> book = attemptId != null
+              ? await _attemptApiService.questionExplanation(
+                  attemptId: attemptId,
+                  questionId: currentQuestion.idQuestion,
+                )
+              : await _freeQuizApiService.questionExplanation(
+                  questionId: currentQuestion.idQuestion,
+                  department: widget.department,
+                  course: widget.course,
+                  subject: widget.sub,
+                );
+          formalText = book['formal_explanation']?.toString() ?? '';
+          informalText = book['informal_explanation']?.toString() ?? '';
+          _bookCache[currentQuestion.idQuestion] = (formalText, informalText);
+        } catch (_) {
+          // Senza rete restano i testi «Nessuna … disponibile».
+        }
+      }
+      if (!mounted) return;
+    }
+
     await showModalBottomSheet<void>(
       context: context,
       backgroundColor: AppColors.secondaryNightBlue,
@@ -697,8 +721,8 @@ class _QuizPageState extends State<QuizPage> {
                   ),
                   const SizedBox(height: 6),
                   Text(
-                    currentQuestion.formalExplanation.isNotEmpty
-                        ? currentQuestion.formalExplanation
+                    formalText.isNotEmpty
+                        ? formalText
                         : 'Nessuna definizione formale disponibile.',
                     style: TextStyle(
                       color: AppColors.pureWhite.withOpacity(0.85),
@@ -717,8 +741,8 @@ class _QuizPageState extends State<QuizPage> {
                   ),
                   const SizedBox(height: 6),
                   Text(
-                    currentQuestion.informalExplanation.isNotEmpty
-                        ? currentQuestion.informalExplanation
+                    informalText.isNotEmpty
+                        ? informalText
                         : 'Nessuna spiegazione informale disponibile.',
                     style: TextStyle(
                       color: AppColors.pureWhite.withOpacity(0.70),
@@ -1175,4 +1199,31 @@ class _QuizOptionView {
   final String text;
 
   const _QuizOptionView({required this.id, required this.text});
+}
+
+/// Consegna del «Quiz» dopo aver mostrato i risultati: riprova da sola se la rete non risponde.
+Future<void> _completeFreeInBackground({
+  required QuizAttemptApiService service,
+  required StudyPlanSyncService studyPlanSync,
+  required int attemptId,
+  required List<Map<String, dynamic>> answers,
+  required int elapsedSeconds,
+}) async {
+  const List<int> waits = <int>[0, 3, 10, 30];
+  for (final int wait in waits) {
+    if (wait > 0) await Future<void>.delayed(Duration(seconds: wait));
+    try {
+      await service.completeAttempt(
+        attemptId: attemptId,
+        answers: answers,
+        elapsedSeconds: elapsedSeconds,
+        completionReason: 'completed',
+        interruptionCount: 0,
+      );
+      break;
+    } catch (_) {}
+  }
+  try {
+    await studyPlanSync.refreshAfterQuizCompletion();
+  } catch (_) {}
 }

@@ -1,0 +1,341 @@
+{
+ "schema": "studentlab.dictionary/1",
+ "metadata": {
+  "university": "StudentLab",
+  "department": "Cultura generale",
+  "department_code": "CULTURA",
+  "course": "Scuole superiori",
+  "course_code": "SUPERIORI",
+  "subject": "Filosofia",
+  "academic_year": "2025",
+  "teachers": [],
+  "source": "cultura/superiori/question/filosofia.json",
+  "generated_from": "glossario del libro «Cultura generale»"
+ },
+ "topics": [
+  {
+   "id": "libro-filosofia-1",
+   "title": "Che cos'è la filosofia"
+  },
+  {
+   "id": "libro-filosofia-2",
+   "title": "I presocratici"
+  },
+  {
+   "id": "libro-filosofia-3",
+   "title": "I sofisti e Socrate"
+  },
+  {
+   "id": "libro-filosofia-4",
+   "title": "Platone"
+  },
+  {
+   "id": "libro-filosofia-5",
+   "title": "Aristotele"
+  },
+  {
+   "id": "libro-filosofia-6",
+   "title": "Età ellenistica e Medioevo"
+  },
+  {
+   "id": "libro-filosofia-7",
+   "title": "La filosofia moderna"
+  },
+  {
+   "id": "libro-filosofia-8",
+   "title": "Illuminismo e Kant"
+  },
+  {
+   "id": "libro-filosofia-9",
+   "title": "L'Ottocento"
+  },
+  {
+   "id": "libro-filosofia-10",
+   "title": "Il Novecento"
+  },
+  {
+   "id": "libro-filosofia-11",
+   "title": "Paradossi e dilemmi della filosofia"
+  }
+ ],
+ "entries": [
+  {
+   "id": "Archè",
+   "term": "Archè",
+   "aliases": [
+    "arché"
+   ],
+   "topic": "libro-filosofia-1",
+   "formal_definition": "Il principio da cui derivano tutte le cose, cercato dai primi filosofi greci.",
+   "informal_definition": "La «materia prima» da cui nasce tutto: per Talete era l'acqua.",
+   "quiz_question_ids": [
+    "501",
+    "502"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 1 Che cos'è la filosofia"
+   }
+  },
+  {
+   "id": "Etica",
+   "term": "Etica",
+   "aliases": [],
+   "topic": "libro-filosofia-1",
+   "formal_definition": "Parte della filosofia che studia come si deve agire.",
+   "informal_definition": "La parte della filosofia che si chiede: come è giusto comportarsi?",
+   "quiz_question_ids": [
+    "501",
+    "502"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 1 Che cos'è la filosofia"
+   }
+  },
+  {
+   "id": "Presocratici",
+   "term": "Presocratici",
+   "aliases": [],
+   "topic": "libro-filosofia-2",
+   "formal_definition": "I filosofi greci venuti prima di Socrate.",
+   "informal_definition": "I primi filosofi greci, quelli venuti prima di Socrate, che si chiedevano di cosa è fatto il mondo.",
+   "quiz_question_ids": [
+    "503",
+    "504",
+    "505"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 2 I presocratici"
+   }
+  },
+  {
+   "id": "Divenire",
+   "term": "Divenire",
+   "aliases": [],
+   "topic": "libro-filosofia-2",
+   "formal_definition": "Il continuo cambiamento della realtà; per Eraclito è la legge del mondo.",
+   "informal_definition": "Tutto cambia continuamente: «non ti bagni mai due volte nello stesso fiume».",
+   "quiz_question_ids": [
+    "503",
+    "504",
+    "505"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 2 I presocratici"
+   }
+  },
+  {
+   "id": "Sofisti",
+   "term": "Sofisti",
+   "aliases": [
+    "sofista"
+   ],
+   "topic": "libro-filosofia-3",
+   "formal_definition": "Maestri dell'arte di parlare e convincere, nell'Atene del V secolo a.C.",
+   "informal_definition": "Insegnanti a pagamento dell'arte di convincere, anche a prescindere dalla verità.",
+   "quiz_question_ids": [
+    "506",
+    "507",
+    "508",
+    "509"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 3 I sofisti e Socrate"
+   }
+  },
+  {
+   "id": "Maieutica",
+   "term": "Maieutica",
+   "aliases": [],
+   "topic": "libro-filosofia-3",
+   "formal_definition": "Il metodo di Socrate: con le domande aiutare l'altro a scoprire la verità.",
+   "informal_definition": "Socrate non dà risposte: fa domande finché sei tu a trovare la verità.",
+   "quiz_question_ids": [
+    "506",
+    "507",
+    "508",
+    "509"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 3 I sofisti e Socrate"
+   }
+  },
+  {
+   "id": "Mondo delle idee",
+   "term": "Mondo delle idee",
+   "aliases": [
+    "idee"
+   ],
+   "topic": "libro-filosofia-4",
+   "formal_definition": "Per Platone, la realtà eterna e perfetta di cui le cose sono copie.",
+   "informal_definition": "Per Platone esiste un mondo perfetto di modelli; le cose che vediamo ne sono solo copie.",
+   "quiz_question_ids": [
+    "510",
+    "511",
+    "512"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 4 Platone"
+   }
+  },
+  {
+   "id": "Sillogismo",
+   "term": "Sillogismo",
+   "aliases": [],
+   "topic": "libro-filosofia-5",
+   "formal_definition": "Ragionamento in cui da due premesse segue una conclusione; introdotto da Aristotele.",
+   "informal_definition": "Due frasi vere che portano a una terza: tutti gli uomini sono mortali, Socrate è un uomo, quindi Socrate è mortale.",
+   "quiz_question_ids": [
+    "513",
+    "514",
+    "515"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 5 Aristotele"
+   }
+  },
+  {
+   "id": "Stoicismo",
+   "term": "Stoicismo",
+   "aliases": [],
+   "topic": "libro-filosofia-6",
+   "formal_definition": "Scuola ellenistica che insegna a vivere secondo ragione e ad accettare il destino.",
+   "informal_definition": "Ragiona, accetta quello che non puoi cambiare e non farti travolgere dalle emozioni.",
+   "quiz_question_ids": [
+    "516",
+    "517"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 6 Età ellenistica e Medioevo"
+   }
+  },
+  {
+   "id": "Razionalismo",
+   "term": "Razionalismo",
+   "aliases": [],
+   "topic": "libro-filosofia-7",
+   "formal_definition": "Posizione secondo cui la conoscenza vera viene dalla ragione; Cartesio.",
+   "informal_definition": "Per conoscere davvero devi usare la ragione, non fidarti solo dei sensi.",
+   "quiz_question_ids": [
+    "518",
+    "519"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 7 La filosofia moderna"
+   }
+  },
+  {
+   "id": "Empirismo",
+   "term": "Empirismo",
+   "aliases": [],
+   "topic": "libro-filosofia-7",
+   "formal_definition": "Posizione secondo cui la conoscenza viene dall'esperienza; Locke, Hume.",
+   "informal_definition": "Tutto quello che sappiamo viene dall'esperienza: prima vedi e tocchi, poi capisci.",
+   "quiz_question_ids": [
+    "518",
+    "519"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 7 La filosofia moderna"
+   }
+  },
+  {
+   "id": "Illuminismo",
+   "term": "Illuminismo",
+   "aliases": [],
+   "topic": "libro-filosofia-8",
+   "formal_definition": "Movimento del Settecento che vuole rischiarare ogni campo con la ragione.",
+   "informal_definition": "Il Settecento che vuole «accendere la luce» della ragione contro ignoranza e superstizione.",
+   "quiz_question_ids": [
+    "520",
+    "521",
+    "522"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 8 Illuminismo e Kant"
+   }
+  },
+  {
+   "id": "Imperativo categorico",
+   "term": "Imperativo categorico",
+   "aliases": [],
+   "topic": "libro-filosofia-8",
+   "formal_definition": "In Kant, il comando morale di agire secondo regole valide per tutti.",
+   "informal_definition": "Comportati come se la tua regola dovesse valere per tutti.",
+   "quiz_question_ids": [
+    "520",
+    "521",
+    "522"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 8 Illuminismo e Kant"
+   }
+  },
+  {
+   "id": "Dialettica",
+   "term": "Dialettica",
+   "aliases": [],
+   "topic": "libro-filosofia-9",
+   "formal_definition": "In Hegel, il processo per cui una posizione genera il suo opposto e i due si superano.",
+   "informal_definition": "Un'idea fa nascere il suo contrario e dallo scontro nasce qualcosa di nuovo.",
+   "quiz_question_ids": [
+    "523",
+    "524"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 9 L'Ottocento"
+   }
+  },
+  {
+   "id": "Falsificabilità",
+   "term": "Falsificabilità",
+   "aliases": [],
+   "topic": "libro-filosofia-10",
+   "formal_definition": "Per Popper, la possibilità che una teoria sia smentita dai fatti: segno della scientificità.",
+   "informal_definition": "Una teoria è scientifica se si può immaginare un esperimento che la smentisca.",
+   "quiz_question_ids": [
+    "525"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 10 Il Novecento"
+   }
+  },
+  {
+   "id": "Nave di Teseo",
+   "term": "Nave di Teseo",
+   "aliases": [],
+   "topic": "libro-filosofia-11",
+   "formal_definition": "Paradosso sull'identità di un oggetto le cui parti vengono tutte sostituite.",
+   "informal_definition": "Se cambi una alla volta tutte le assi di una nave, è ancora la stessa nave?",
+   "quiz_question_ids": [
+    "526",
+    "527",
+    "528",
+    "529",
+    "530"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 11 Paradossi e dilemmi della filosofia"
+   }
+  },
+  {
+   "id": "Dilemma del carrello",
+   "term": "Dilemma del carrello",
+   "aliases": [
+    "trolley problem"
+   ],
+   "topic": "libro-filosofia-11",
+   "formal_definition": "Esperimento mentale: deviare un carrello per salvare cinque persone sacrificandone una?",
+   "informal_definition": "Sposteresti lo scambio per salvare cinque persone, sapendo che così ne muore una?",
+   "quiz_question_ids": [
+    "526",
+    "527",
+    "528",
+    "529",
+    "530"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 11 Paradossi e dilemmi della filosofia"
+   }
+  }
+ ]
+}

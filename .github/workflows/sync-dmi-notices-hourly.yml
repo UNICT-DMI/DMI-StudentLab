@@ -16,6 +16,8 @@ concurrency:
 jobs:
   sync:
     if: github.repository == 'FranzAmoroso/DMI-StudentLab'
+    # Solo sul repository di StudentLab, che ha i secret: nelle copie (es. il DMI) il job viene saltato.
+    if: github.repository == 'FranzAmoroso/DMI-StudentLab'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:

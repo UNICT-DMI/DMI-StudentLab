@@ -2734,6 +2734,8 @@ class SocialUser {
   final String studentVerificationStatus;
   final bool isActive;
   final List<SocialReview> reviews;
+  /// «Staff StudentLab» per creator e amministratori visibili; vuoto = ruolo normale.
+  final String communityLabel;
 
   const SocialUser({
     required this.id,
@@ -2760,6 +2762,7 @@ class SocialUser {
     this.studentVerificationStatus = 'none',
     required this.isActive,
     this.reviews = const [],
+    this.communityLabel = '',
   });
 
   String get name =>
@@ -3096,6 +3099,7 @@ class SocialUser {
       availableForPrivateLessons: availableForPrivateLessons,
       institutionalTutorStatus: json['institutional_tutor_status']?.toString() ?? 'none',
       studentVerificationStatus: json['student_verification_status']?.toString() ?? 'none',
+      communityLabel: json['community_label']?.toString().trim() ?? '',
       isActive: _toBool(json['is_active']) ?? true,
       reviews: parsedReviews,
     );
@@ -3197,6 +3201,7 @@ class SocialUser {
       availableForPrivateLessons:
           availableForPrivateLessons ?? this.availableForPrivateLessons,
       institutionalTutorStatus: institutionalTutorStatus ?? this.institutionalTutorStatus,
+      communityLabel: communityLabel,
       studentVerificationStatus: studentVerificationStatus ?? this.studentVerificationStatus,
       isActive: isActive ?? this.isActive,
       reviews: reviews ?? this.reviews,

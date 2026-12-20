@@ -6,6 +6,8 @@ import '../../theme/nightTheme.dart';
 
 import '../social_models.dart';
 
+import 'academic_catalog_tools.dart';
+
 
 
 class AdminAcademicPathsPage
@@ -946,6 +948,10 @@ super.initState();
 
             },
 
+              onCatalogChanged: () {
+                _loadPaths(refresh: true);
+              },
+
           );
 
         },
@@ -1088,6 +1094,9 @@ class _AcademicPathVerificationCard
 
   final VoidCallback onReject;
 
+  // Dopo associazione o correzione la lista si ricarica.
+  final VoidCallback? onCatalogChanged;
+
 
 
   const _AcademicPathVerificationCard({
@@ -1099,6 +1108,8 @@ class _AcademicPathVerificationCard
     required this.onApprove,
 
     required this.onReject,
+
+    this.onCatalogChanged,
 
   });
 
@@ -1734,7 +1745,12 @@ class _AcademicPathVerificationCard
 
           ],
 
-          const SizedBox(
+          AdminPathCatalogSection(
+              path: path,
+              onChanged: onCatalogChanged,
+            ),
+
+            const SizedBox(
 
             height:
 

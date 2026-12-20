@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../../services/auth_service.dart';
 import '../../theme/nightTheme.dart';
 import '../social_models.dart';
+import '../widgets/studentlab_user_avatar.dart';
 
 enum ContactRequestType { general, help, privateLesson, institutionalTutoring }
 
@@ -213,18 +214,7 @@ class _ContactUserPageState extends State<ContactUserPage> {
       ),
       child: Row(
         children: [
-          CircleAvatar(
-            radius: 27,
-            backgroundColor: roleColor,
-            child: Text(
-              _initial(),
-              style: TextStyle(
-                color: AppColors.pureWhite,
-                fontWeight: FontWeight.bold,
-                fontSize: 18,
-              ),
-            ),
-          ),
+          StudentLabUserAvatar(type: widget.user.type, radius: 27),
           const SizedBox(width: 13),
           Expanded(
             child: Column(
@@ -781,11 +771,6 @@ class _ContactUserPageState extends State<ContactUserPage> {
         .split(RegExp(r'\s+'))
         .where((part) => part.isNotEmpty)
         .join(' ');
-  }
-
-  String _initial() {
-    final String name = widget.user.name.trim();
-    return name.isEmpty ? '?' : name.substring(0, 1).toUpperCase();
   }
 
   void _showMessage(String message) {

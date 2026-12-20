@@ -19,6 +19,7 @@ from services.exercise_generators import GENERATORS
 from services.exercise_types import TYPES, clean_data
 from services.quiz_service import DATA_ROOT, _normalize_directory, _normalize_subject
 from core.config import settings
+from services.question_json_storage import BLOB_STORAGE
 
 SCHEMA = 'studentlab.exercise/1'
 MAX_EXERCISES_PER_FILE = 3000
@@ -62,7 +63,7 @@ def _safe_path(path: Path) -> Path:
 
 def read_exercises(department: str, course: str, subject: str) -> list[dict[str, Any]]:
     path = _safe_path(exercise_file(department, course, subject))
-    if settings.is_vercel and settings.blob_read_write_token:
+    if BLOB_STORAGE and settings.is_vercel and settings.blob_read_write_token:
         from vercel.blob import BlobClient, BlobNotFoundError
         try:
             with BlobClient(token=settings.blob_read_write_token) as client:
@@ -124,6 +125,8 @@ def _locked(path: Path):
 
 def _write(path: Path, exercises: list[dict]) -> None:
     if settings.is_vercel:
+        if not BLOB_STORAGE:
+            raise ValueError('Online gli esercizi non si modificano dall\'app: cambia il JSON in BE/data e pubblica.')
         if not settings.blob_read_write_token:
             raise ValueError('Lo storage degli esercizi non è configurato.')
         from vercel.blob import BlobClient

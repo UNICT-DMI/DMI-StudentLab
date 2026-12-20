@@ -11,6 +11,13 @@ import '../services/auth_session.dart';
 import '../social/social_models.dart';
 
 import 'assigned_quizzes_page.dart';
+import 'game/game_score_card.dart';
+import 'game/game_widgets.dart' show WiggleComingSoonBadge, gameError, openChallengeAttempt;
+import 'game/guest_challenges_page.dart';
+import 'game/launch_challenge_page.dart';
+import 'game/challenge_result_page.dart';
+import 'game/challenge_setup_page.dart';
+import 'game/my_challenges_page.dart';
 
 import 'quiz.dart';
 
@@ -30,8 +37,20 @@ const bool kExerciseCatalogEnabled = false;
 /// 2. **Materia**, poi **cosa vuoi fare**: quiz, esercizi (quando attivi),
 ///    quiz assegnati, proposta di una domanda. Sotto resta la configurazione
 ///    del quiz di sempre (argomenti e numero di domande).
+///
+/// Dal 7/12: si apre con il punteggio e le schede (Quiz, Quiz assegnati, Lancia una sfida, Le mie sfide,
+/// Proponi una domanda, Sfida in diretta). «Quiz» apre la pagina di sempre (percorso con «Cambia», materia,
+/// argomenti, numero di domande). Con [challengeOpponent] la stessa pagina prepara una sfida: percorso e
+/// materia con gli argomenti (12 domande uguali per tutti e due), oppure senza materia «Casuale» con l'ambito
+/// Università, Cultura generale o Tutti. Con [counterChallengeId] è una controproposta.
 class SubjectSelection extends StatefulWidget {
-  const SubjectSelection({super.key});
+  const SubjectSelection({super.key, this.challengeOpponent, this.counterChallengeId, this.guestNickname});
+
+  final Map<String, dynamic>? challengeOpponent;
+  final int? counterChallengeId;
+
+  /// Sfida lanciata da un ospite (guest_challenges_page.dart): niente punti, solo Cultura generale per «Casuale».
+  final String? guestNickname;
 
   @override
   State<SubjectSelection> createState() => _SubjectSelectionState();
@@ -98,10 +117,21 @@ class _SubjectSelectionState extends State<SubjectSelection> {
 
   final GlobalKey _quizSectionKey = GlobalKey();
 
-  // StudentLab: flusso quiz progressivo v1.
-  bool _quizChosen = false;
-  bool get _showQuizConfiguration => _selectedSubject != null &&
-      (!_isAuthenticated || _quizChosen);
+  // Schede prima di tutto: true dopo aver toccato «Quiz».
+  bool _quizFlow = false;
+  bool get _isChallenge => widget.challengeOpponent != null;
+  bool get _showQuizConfiguration =>
+      _selectedSubject != null && (_quizFlow || (_isChallenge && _challengeMode == 'materia'));
+
+  // Sfida: cosa si può proporre a questo avversario (GET /game/challenge-modes/setup).
+  Map<String, dynamic>? _challengeSetup;
+  bool _sendingChallenge = false;
+
+  // Sfida: prima l'ambito (universita | cultura), poi la modalità (casuale | materia).
+  String? _challengeScope;
+  String? _challengeMode;
+  bool get _showPathSection => !_isChallenge || _challengeScope == 'universita';
+  bool get _showSubjectSection => !_isChallenge || _challengeMode == 'materia';
 
   bool get _isAuthenticated => _authSession.isAuthenticated;
 
@@ -134,6 +164,143 @@ class _SubjectSelectionState extends State<SubjectSelection> {
     _authSession.addListener(_onAuthChanged);
 
     _loadUniversities();
+
+    if (_isChallenge) unawaited(_loadChallengeSetup());
+  }
+
+  // ---------------------------------------------------------------- sfida
+
+  Future<void> _loadChallengeSetup() async {
+    final int? id = int.tryParse('${widget.challengeOpponent?['id']}');
+    if (id == null) return;
+    if (widget.guestNickname != null) {
+      setState(() => _challengeSetup = <String, dynamic>{
+            'scopes': <String, bool>{'cultura': true, 'universita': false},
+          });
+      return;
+    }
+    try {
+      final Map<String, dynamic> setup = await _apiService.getChallengeSetup(id);
+      if (!mounted) return;
+      setState(() => _challengeSetup = setup);
+    } catch (error) {
+      _showMessage(gameError(error, 'Sfida non disponibile'));
+    }
+  }
+
+  bool get _canLaunchSubject =>
+      _selectedDepartment != null &&
+      _selectedCourse != null &&
+      _selectedSubject != null &&
+      _selectedArguments.isNotEmpty &&
+      _availableQuestions > 0 &&
+      !_loadingQuestions &&
+      !_sendingChallenge;
+
+  Map<String, dynamic> _subjectChallengeConfig() {
+    final bool all = _selectedArguments.length == _availableArguments.length;
+    return <String, dynamic>{
+      'mode': 'materia',
+      'scope': _isCultureSelected ? 'cultura' : 'universita',
+      'selections': <Map<String, dynamic>>[
+        <String, dynamic>{
+          'department': _selectedDepartment!.code,
+          'course': _selectedCourse!.code,
+          'subject': _selectedSubject!,
+          'arguments': all ? <String>[] : List<String>.from(_selectedArguments),
+        },
+      ],
+    };
+  }
+
+  /// Casuale: Cultura generale mescolata, oppure le materie del percorso scelto (fino a 8, a caso).
+  Map<String, dynamic> _casualChallengeConfig() {
+    if (_challengeScope != 'universita') {
+      return <String, dynamic>{'mode': 'casuale', 'scope': 'cultura', 'pick': 'stesse'};
+    }
+    final List<String> subjects = List<String>.from(_subjects)..shuffle();
+    return <String, dynamic>{
+      'mode': 'materia',
+      'scope': 'universita',
+      'selections': <Map<String, dynamic>>[
+        for (final String subject in subjects.take(8))
+          <String, dynamic>{
+            'department': _selectedDepartment!.code,
+            'course': _selectedCourse!.code,
+            'subject': subject,
+            'arguments': <String>[],
+          },
+      ],
+    };
+  }
+
+  bool get _canLaunchCasual =>
+      !_sendingChallenge &&
+      _challengeSetup != null &&
+      (_challengeScope == 'cultura' ||
+          (_challengeScope == 'universita' &&
+              !_isCultureSelected &&
+              _selectedDepartment != null &&
+              _selectedCourse != null &&
+              _subjects.isNotEmpty));
+
+  Future<void> _chooseChallengeScope(String scope) async {
+    if (_challengeScope == scope) return;
+    setState(() {
+      _challengeScope = scope;
+      _selectedSubject = null;
+      _selectedArguments.clear();
+    });
+    if (scope == 'cultura') {
+      await _openCulture();
+      return;
+    }
+    if (_isCultureSelected || _selectedCourse == null) {
+      final List<SocialAcademicPath> profile = _profilePaths;
+      if (profile.isNotEmpty) {
+        final SocialAcademicPath path = profile.first;
+        await _applyPath(
+          universityCode: path.universityCode,
+          departmentCode: path.departmentCode,
+          courseCode: path.courseCode,
+          courseName: path.course,
+        );
+      } else if (mounted) {
+        setState(() => _editingPath = true);
+      }
+    }
+  }
+
+  Future<void> _launchChallenge(Map<String, dynamic> config) async {
+    final int? opponentId = int.tryParse('${widget.challengeOpponent?['id']}');
+    if (opponentId == null || _sendingChallenge) return;
+    setState(() => _sendingChallenge = true);
+    final String? nickname = widget.guestNickname;
+    if (nickname != null) {
+      await _launchGuestChallenge(nickname, opponentId, config);
+      return;
+    }
+    try {
+      final Map<String, dynamic> data = widget.counterChallengeId != null
+          ? await _apiService.counterChallenge(widget.counterChallengeId!, config)
+          : await _apiService.createChallengeWithConfig(opponentId, config);
+      final Map<String, dynamic> attempt =
+          Map<String, dynamic>.from(data['attempt'] as Map? ?? const <String, dynamic>{});
+      final int? challengeId = int.tryParse('${(data['challenge'] as Map?)?['id']}');
+      if (!mounted) return;
+      await openChallengeAttempt(context, attempt);
+      if (!mounted) return;
+      if (challengeId != null) {
+        await Navigator.of(context).pushReplacement(
+            MaterialPageRoute<void>(builder: (_) => ChallengeResultPage(challengeId: challengeId)));
+      } else {
+        Navigator.of(context).pop();
+      }
+    } catch (error) {
+      _showMessage(gameError(error, 'Sfida non inviata'));
+    } finally {
+      if (mounted) setState(() => _sendingChallenge = false);
+    }
   }
 
   @override
@@ -150,7 +317,7 @@ class _SubjectSelectionState extends State<SubjectSelection> {
       return;
     }
 
-    setState(() => _quizChosen = false);
+    setState(() {});
 
     // Sessione ripristinata dopo il caricamento degli atenei: si propone il percorso del profilo.
     if (_selectedUniversity == null && _universities.isNotEmpty) {
@@ -221,7 +388,6 @@ class _SubjectSelectionState extends State<SubjectSelection> {
       _selectedCourse = null;
 
       _selectedSubject = null;
-      _quizChosen = false;
 
       _selectedArguments.clear();
 
@@ -280,7 +446,6 @@ class _SubjectSelectionState extends State<SubjectSelection> {
       _selectedCourse = null;
 
       _selectedSubject = null;
-      _quizChosen = false;
 
       _selectedArguments.clear();
 
@@ -334,7 +499,6 @@ class _SubjectSelectionState extends State<SubjectSelection> {
       _subjects = [];
       _availableArguments = [];
       _selectedSubject = null;
-      _quizChosen = false;
       _selectedArguments.clear();
       _resetQuestions();
       _loadingSubjects = true;
@@ -394,7 +558,6 @@ class _SubjectSelectionState extends State<SubjectSelection> {
 
     setState(() {
       _selectedSubject = subject;
-      _quizChosen = false;
 
       _availableArguments = [];
 
@@ -497,12 +660,34 @@ class _SubjectSelectionState extends State<SubjectSelection> {
       );
       return;
     }
-    if (last == null) return;
+    if (last == null) {
+      // Senza percorso (o da ospite): Cultura generale è già pronta.
+      await _openCulture();
+      return;
+    }
     await _applyPath(
       universityCode: last['university']?.toString() ?? '',
       departmentCode: last['department']?.toString() ?? '',
       courseCode: last['course']?.toString() ?? '',
       subject: last['subject']?.toString(),
+    );
+  }
+
+  /// Cultura generale: ateneo StudentLab → Cultura generale → Scuole superiori, poi si sceglie la materia.
+  bool get _hasCulture =>
+      _universities.any((AcademicUniversity u) => u.code.toUpperCase() == 'STUDENTLAB');
+
+  bool get _isCultureSelected =>
+      (_selectedDepartment?.code ?? '').toUpperCase() == 'CULTURA' &&
+      (_selectedCourse?.code ?? '').toUpperCase() == 'SUPERIORI';
+
+  Future<void> _openCulture() async {
+    if (!_hasCulture || _isCultureSelected) return;
+    await _applyPath(
+      universityCode: 'STUDENTLAB',
+      departmentCode: 'CULTURA',
+      courseCode: 'SUPERIORI',
+      courseName: 'Scuole superiori',
     );
   }
 
@@ -574,19 +759,6 @@ class _SubjectSelectionState extends State<SubjectSelection> {
     } finally {
       if (mounted) setState(() => _applyingPath = false);
     }
-  }
-
-  void _scrollToQuiz() {
-    if (_selectedSubject == null) return;
-    setState(() => _quizChosen = true);
-    WidgetsBinding.instance.addPostFrameCallback((_) {
-      if (!mounted) return;
-      final BuildContext? target = _quizSectionKey.currentContext;
-      if (target != null) {
-        Scrollable.ensureVisible(target,
-            duration: const Duration(milliseconds: 300), alignment: 0.05);
-      }
-    });
   }
 
   Future<void> _selectArguments() async {
@@ -869,6 +1041,26 @@ class _SubjectSelectionState extends State<SubjectSelection> {
     );
   }
 
+  ChallengeSubject? get _challengeSubject {
+    final AcademicDepartment? department = _selectedDepartment;
+    final AcademicCourse? course = _selectedCourse;
+    final String? subject = _selectedSubject;
+    if (department == null || course == null || subject == null) return null;
+    return ChallengeSubject(department: department.code, course: course.code, subject: subject);
+  }
+
+  Future<void> _openLaunchChallenge() async {
+    await Navigator.of(context).push(
+      MaterialPageRoute<void>(builder: (_) => ChallengeSetupPage(initialSubject: _challengeSubject)),
+    );
+  }
+
+  Future<void> _openMyChallenges() async {
+    await Navigator.of(context).push(
+      MaterialPageRoute<void>(builder: (_) => MyChallengesPage(initialSubject: _challengeSubject)),
+    );
+  }
+
   Future<void> _openAssignedQuizzes() async {
     if (!_isAuthenticated) {
       return;
@@ -978,10 +1170,185 @@ class _SubjectSelectionState extends State<SubjectSelection> {
     ).showSnackBar(SnackBar(content: Text(message)));
   }
 
+  Future<void> _launchGuestChallenge(String nickname, int opponentId, Map<String, dynamic> config) async {
+    try {
+      final Map<String, dynamic> data =
+          await GuestChallengeApi.create(nickname: nickname, opponentId: opponentId, config: config);
+      final int? id = int.tryParse('${data['id']}');
+      final String token = '${data['token'] ?? ''}';
+      if (id == null || token.isEmpty) throw Exception('Sfida non inviata.');
+      final String opponent = '${data['opponent'] ?? widget.challengeOpponent?['name'] ?? ''}';
+      await GuestChallengeStore.add(<String, dynamic>{
+        'id': id,
+        'token': token,
+        'opponent': opponent,
+        'created_at': DateTime.now().toIso8601String(),
+      });
+      if (!mounted) return;
+      await playGuestChallenge(
+        context,
+        challengeId: id,
+        token: token,
+        questions: (data['questions'] as List? ?? const <dynamic>[])
+            .whereType<Map>()
+            .map((Map item) => Map<String, dynamic>.from(item))
+            .toList(),
+        opponent: opponent,
+        replace: true,
+      );
+    } catch (error) {
+      _showMessage(gameError(error, 'Sfida non inviata'));
+    } finally {
+      if (mounted) setState(() => _sendingChallenge = false);
+    }
+  }
+
+  Future<void> _openGuestLaunch() async {
+    String? nickname = await GuestChallengeStore.nickname();
+    if (!mounted) return;
+    nickname ??= await askGuestNickname(context);
+    if (nickname == null || !mounted) return;
+    await Navigator.of(context).push(
+      MaterialPageRoute<void>(builder: (_) => ChallengeSetupPage(guestNickname: nickname)),
+    );
+  }
+
+  Future<void> _openGuestChallenges() async {
+    await Navigator.of(context).push(
+      MaterialPageRoute<void>(builder: (_) => const GuestMyChallengesPage()),
+    );
+  }
+
+  List<Widget> _hubChildren() {
+    return <Widget>[
+      if (_isAuthenticated) ...[
+        const GameScoreCard(),
+        const SizedBox(height: 16),
+      ],
+      _HubGrid(
+        children: [
+          _HubCard(
+            icon: Icons.quiz_outlined,
+            title: 'Quiz',
+            description: 'Domande a risposta multipla sugli argomenti che scegli.',
+            onTap: () => setState(() => _quizFlow = true),
+          ),
+          if (kExerciseCatalogEnabled)
+            _HubCard(
+              icon: Icons.extension_outlined,
+              title: 'Esercizi',
+              description: 'Ordina, abbina, casi pratici e quiz su misura.',
+              onTap: _selectedSubject == null ? null : _openExercises,
+            ),
+          if (_isAuthenticated)
+            _HubCard(
+              icon: Icons.assignment_outlined,
+              title: 'Quiz assegnati',
+              description: 'Ricevuti dai docenti o da StudentLab.',
+              onTap: _openAssignedQuizzes,
+            ),
+          _HubCard(
+            icon: Icons.sports_kabaddi_outlined,
+            title: 'Lancia una sfida',
+            description: "L'altro gioca entro 48 ore.",
+            onTap: _isAuthenticated ? _openLaunchChallenge : _openGuestLaunch,
+          ),
+          _HubCard(
+            icon: Icons.history_rounded,
+            title: 'Le mie sfide',
+            description: 'Da giocare, in attesa e storico.',
+            onTap: _isAuthenticated ? _openMyChallenges : _openGuestChallenges,
+          ),
+          if (_isAuthenticated)
+            _HubCard(
+              icon: Icons.add_comment_outlined,
+              title: 'Proponi una domanda',
+              description: 'Form guidato o JSON, con revisione.',
+              onTap: _openQuestionProposal,
+            ),
+          const _HubCard(
+            icon: Icons.bolt_rounded,
+            title: 'Sfida in diretta',
+            description: 'Giocate insieme, punti ×2.',
+            onTap: null,
+            badge: WiggleComingSoonBadge(seed: 1),
+          ),
+        ],
+      ),
+    ];
+  }
+
+  Widget _choiceRow(List<(String, String)> items, String? value, ValueChanged<String>? onSelected) {
+    return Wrap(
+      spacing: 8,
+      runSpacing: 8,
+      children: [
+        for (final (String, String) item in items)
+          ChoiceChip(
+            label: Text(item.$2),
+            selected: value == item.$1,
+            onSelected: onSelected == null ? null : (_) => onSelected(item.$1),
+          ),
+      ],
+    );
+  }
+
+  /// Sfida: Università o Cultura generale, poi Casuale o Materia.
+  List<Widget> _challengeChoiceChildren() {
+    return <Widget>[
+      const _StepTitle(number: 1, title: 'Ambito'),
+      const SizedBox(height: 10),
+      _choiceRow(
+        const <(String, String)>[('universita', 'Università'), ('cultura', 'Cultura generale')],
+        _challengeScope,
+        _applyingPath ? null : _chooseChallengeScope,
+      ),
+      const SizedBox(height: 20),
+      const _StepTitle(number: 2, title: 'Casuale o materia'),
+      const SizedBox(height: 10),
+      _choiceRow(
+        const <(String, String)>[('casuale', 'Casuale'), ('materia', 'Materia')],
+        _challengeMode,
+        _challengeScope == null ? null : (String value) => setState(() => _challengeMode = value),
+      ),
+      const SizedBox(height: 20),
+    ];
+  }
+
+  List<Widget> _casualChallengeChildren() {
+    return <Widget>[
+      SizedBox(
+        height: 52,
+        child: ElevatedButton.icon(
+          onPressed: _canLaunchCasual ? () => _launchChallenge(_casualChallengeConfig()) : null,
+          icon: _sendingChallenge
+              ? const SizedBox(width: 18, height: 18, child: CircularProgressIndicator(strokeWidth: 2))
+              : const Icon(Icons.casino_outlined),
+          label: Text(
+            widget.counterChallengeId != null ? 'Proponi e gioca' : 'Lancia e gioca',
+            style: const TextStyle(fontSize: 16, fontWeight: FontWeight.bold),
+          ),
+        ),
+      ),
+      const SizedBox(height: 10),
+    ];
+  }
+
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(title: const Text('Esercitazione')),
+    final bool hub = !_isChallenge && !_quizFlow;
+    final String title = !_isChallenge
+        ? 'Esercitazione'
+        : widget.counterChallengeId != null
+            ? 'Cambia proposta'
+            : 'Sfida a ${widget.challengeOpponent?['name'] ?? ''}';
+    return PopScope(
+      canPop: !_quizFlow,
+      onPopInvokedWithResult: (bool didPop, Object? result) {
+        if (!didPop && _quizFlow) setState(() => _quizFlow = false);
+      },
+      child: Scaffold(
+      appBar: AppBar(title: Text(title)),
 
       body: SafeArea(
         child: Center(
@@ -991,18 +1358,26 @@ class _SubjectSelectionState extends State<SubjectSelection> {
             child: ListView(
               padding: const EdgeInsets.all(20),
 
-              children: [
-                const Text(
-                  'Scegli il percorso e la materia, poi cosa vuoi fare.',
-
-                  style: TextStyle(color: Colors.grey, fontSize: 12),
-                ),
-
-                const SizedBox(height: 20),
+              children: hub ? _hubChildren() : [
+                if (_isChallenge) ..._challengeChoiceChildren(),
 
                 if (_applyingPath) ...[
                   const LinearProgressIndicator(),
                   const SizedBox(height: 12),
+                ],
+
+                if (_showPathSection) ...[
+                if (!_isChallenge && _hasCulture && !_isCultureSelected) ...[
+                  Card(
+                    margin: EdgeInsets.zero,
+                    child: ListTile(
+                      leading: const Icon(Icons.public_rounded),
+                      title: const Text('Cultura generale'),
+                      trailing: const Icon(Icons.chevron_right_rounded),
+                      onTap: _applyingPath ? null : _openCulture,
+                    ),
+                  ),
+                  const SizedBox(height: 16),
                 ],
 
                 if (_selectedCourse != null && !_editingPath)
@@ -1015,7 +1390,7 @@ class _SubjectSelectionState extends State<SubjectSelection> {
                 else ...[
                   Row(
                     children: [
-                      const Expanded(child: _StepTitle(number: 1, title: 'Il tuo percorso')),
+                      Expanded(child: _StepTitle(number: _isChallenge ? 3 : 1, title: 'Il tuo percorso')),
                       if (_editingPath && _selectedCourse != null)
                         TextButton(
                           onPressed: () => setState(() => _editingPath = false),
@@ -1110,10 +1485,15 @@ class _SubjectSelectionState extends State<SubjectSelection> {
                     },
                   ),
                 ],
+                ], // percorso
 
+                if (_showSubjectSection) ...[
                 const SizedBox(height: 20),
 
-                const _StepTitle(number: 2, title: 'Materia'),
+                _StepTitle(
+                  number: !_isChallenge ? 2 : (_challengeScope == 'universita' ? 4 : 3),
+                  title: 'Materia',
+                ),
 
                 const SizedBox(height: 10),
 
@@ -1134,57 +1514,12 @@ class _SubjectSelectionState extends State<SubjectSelection> {
                 ),
 
                 const SizedBox(height: 20),
+                ], // materia
 
-                if (_isAuthenticated) ...[
-                const _StepTitle(number: 3, title: 'Cosa vuoi fare?'),
-
-                const SizedBox(height: 10),
-
-                _HubGrid(
-                  children: [
-                    _HubCard(
-                      icon: Icons.quiz_outlined,
-                      title: 'Quiz',
-                      description: 'Domande a risposta multipla sugli argomenti che scegli.',
-                      onTap: _selectedSubject == null ? null : _scrollToQuiz,
-                    ),
-                    if (kExerciseCatalogEnabled)
-                      _HubCard(
-                        icon: Icons.extension_outlined,
-                        title: 'Esercizi',
-                        description: 'Ordina, abbina, casi pratici e quiz su misura.',
-                        onTap: _selectedSubject == null ? null : _openExercises,
-                      ),
-                    if (_isAuthenticated)
-                      _HubCard(
-                        icon: Icons.assignment_outlined,
-                        title: 'Quiz assegnati',
-                        description: 'Ricevuti dai docenti o da StudentLab.',
-                        onTap: _openAssignedQuizzes,
-                      ),
-                    if (_isAuthenticated)
-                      _HubCard(
-                        icon: Icons.add_comment_outlined,
-                        title: 'Proponi una domanda',
-                        description: 'Form guidato o JSON, con revisione.',
-                        onTap: _openQuestionProposal,
-                      ),
-                  ],
-                ),
-
-                const SizedBox(height: 24),
-
-                ],
+                if (_isChallenge && _challengeMode == 'casuale') ..._casualChallengeChildren(),
 
                 if (_showQuizConfiguration) ...[
-                Text(
-                  'Configura il quiz',
-                  key: _quizSectionKey,
-
-                  style: const TextStyle(fontSize: 19, fontWeight: FontWeight.bold),
-                ),
-
-                const SizedBox(height: 12),
+                SizedBox(key: _quizSectionKey, height: 0),
 
                 InkWell(
                   onTap: _canSelectArguments ? _selectArguments : null,
@@ -1239,7 +1574,7 @@ class _SubjectSelectionState extends State<SubjectSelection> {
                   hasArguments: _selectedArguments.isNotEmpty,
                 ),
 
-                if (_availableQuestions > 0) ...[
+                if (_availableQuestions > 0 && !_isChallenge) ...[
                   const SizedBox(height: 20),
 
                   const Text(
@@ -1309,14 +1644,22 @@ class _SubjectSelectionState extends State<SubjectSelection> {
                   height: 52,
 
                   child: ElevatedButton.icon(
-                    onPressed: _canStart ? _startQuiz : null,
+                    onPressed: _isChallenge
+                        ? (_canLaunchSubject ? () => _launchChallenge(_subjectChallengeConfig()) : null)
+                        : (_canStart ? _startQuiz : null),
 
-                    icon: const Icon(Icons.play_arrow_rounded),
+                    icon: _sendingChallenge
+                        ? const SizedBox(width: 18, height: 18, child: CircularProgressIndicator(strokeWidth: 2))
+                        : const Icon(Icons.play_arrow_rounded),
 
-                    label: const Text(
-                      'Avvia quiz',
+                    label: Text(
+                      !_isChallenge
+                          ? 'Avvia quiz'
+                          : widget.counterChallengeId != null
+                              ? 'Proponi e gioca'
+                              : 'Lancia e gioca',
 
-                      style: TextStyle(
+                      style: const TextStyle(
                         fontSize: 16,
 
                         fontWeight: FontWeight.bold,
@@ -1333,6 +1676,7 @@ class _SubjectSelectionState extends State<SubjectSelection> {
             ),
           ),
         ),
+      ),
       ),
     );
   }
@@ -1631,20 +1975,31 @@ class _HubCard extends StatelessWidget {
   final String title;
   final String description;
   final VoidCallback? onTap;
+  final Widget? badge;
 
-  const _HubCard({required this.icon, required this.title, required this.description, required this.onTap});
+  const _HubCard({required this.icon, required this.title, required this.description, required this.onTap, this.badge});
 
   @override
   Widget build(BuildContext context) {
+    final Widget card = _card(context);
+    if (badge == null) return card;
+    // Lo Stack dà al riquadro vincoli larghi: senza la larghezza piena si stringeva sul testo e il badge
+    // finiva fuori dal bordo.
+    return Stack(children: [SizedBox(width: double.infinity, child: card), Positioned(top: 10, right: 10, child: badge!)]);
+  }
+
+  Widget _card(BuildContext context) {
     final ColorScheme colors = Theme.of(context).colorScheme;
+    // Il riquadro intero anche quando è «In arrivo»: il badge resta dentro e il testo si legge.
     return Opacity(
-      opacity: onTap == null ? 0.5 : 1,
+      opacity: onTap == null ? 0.78 : 1,
       child: Material(
         color: Colors.transparent,
         child: InkWell(
           onTap: onTap,
           borderRadius: BorderRadius.circular(14),
           child: Ink(
+            width: double.infinity,
             padding: const EdgeInsets.all(14),
             decoration: BoxDecoration(
               color: colors.secondaryContainer.withOpacity(0.25),

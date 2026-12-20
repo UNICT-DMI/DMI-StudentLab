@@ -12,6 +12,7 @@ import '../../social/admin/admin_material_storage_api_service.dart';
 import 'admin_material_publications_page.dart';
 import 'admin_material_course_proposals_page.dart';
 import 'admin_drive_catalog_page.dart';
+import 'admin_structure_page.dart';
 import 'admin_studentlab_material_requests_page.dart';
 import 'admin_material_upload_page.dart';
 import 'admin_teacher_request_dialog.dart';
@@ -337,7 +338,8 @@ class _AdminMaterialStoragePageState extends State<AdminMaterialStoragePage> {
 
   /// Azioni rapide sotto le metriche (canvas: Punti di ingresso).
   Widget _buildQuickActions(bool wide) {
-    Widget action(IconData icon, SlTone tone, String title, String description, VoidCallback onTap) {
+    Widget action(IconData icon, SlTone tone, String title, String description, VoidCallback onTap,
+        {String? badge}) {
       final p = context.palette;
       return Material(
         color: p.eleganceMidnight,
@@ -355,7 +357,22 @@ class _AdminMaterialStoragePageState extends State<AdminMaterialStoragePage> {
               const SizedBox(width: 12),
               Expanded(
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                  Text(title, style: TextStyle(color: p.pureWhite, fontSize: 15, fontWeight: FontWeight.w700)),
+                  Row(children: <Widget>[
+                    Flexible(
+                      child: Text(title, style: TextStyle(color: p.pureWhite, fontSize: 15, fontWeight: FontWeight.w700)),
+                    ),
+                    if (badge != null) ...<Widget>[
+                      const SizedBox(width: 8),
+                      Container(
+                        padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 2),
+                        decoration: BoxDecoration(
+                          color: p.adminAmber.withValues(alpha: 0.16),
+                          borderRadius: BorderRadius.circular(99),
+                        ),
+                        child: Text(badge, style: TextStyle(color: p.adminAmber, fontSize: 11, fontWeight: FontWeight.w600)),
+                      ),
+                    ],
+                  ]),
                   const SizedBox(height: 2),
                   Text(description, style: SlText.muted(p)),
                 ]),
@@ -375,8 +392,10 @@ class _AdminMaterialStoragePageState extends State<AdminMaterialStoragePage> {
         final sent = await showAdminTeacherRequestDialog(context);
         if (sent && mounted) await _load();
       }),
-      action(Icons.account_tree_outlined, SlTone.cyan, 'Catalogo Drive', 'Struttura per gli studenti',
-          () => _open(const AdminDriveCatalogPage())),
+      action(Icons.account_tree_outlined, SlTone.success, 'Struttura Drive', 'Cartelle e file delle materie',
+          () => _open(const AdminStructurePage())),
+      action(Icons.hub_outlined, SlTone.cyan, 'Strutture esterne', 'Drive, MEGA e ricerca nel catalogo',
+          () => _open(const AdminDriveCatalogPage()), badge: 'In costruzione'),
       // v31
       action(Icons.cleaning_services_outlined, SlTone.warning, 'Pulizia storage', 'Libera spazio sul Blob',
           () async {

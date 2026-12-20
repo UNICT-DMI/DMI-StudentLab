@@ -8,6 +8,15 @@ from vercel.blob import AsyncBlobClient, BlobClient
 from core.config import settings
 
 
+def _drive_row(stored_name):
+    """File caricato su Google Drive (services/drive_uploads.py) invece che su Blob?"""
+    try:
+        from services.drive_uploads import find_row
+        return find_row(stored_name)
+    except Exception:  # database non raggiungibile: resta il comportamento di prima
+        return None
+
+
 def require_blob_storage():
     if not settings.blob_read_write_token:
         raise HTTPException(
@@ -52,6 +61,11 @@ async def verify_private_blob(
     l'hash dichiarato dal client non basta per riconoscere duplicati o
     nuove versioni, perché potrebbe essere falsificato.
     """
+    row = _drive_row(stored_name)
+    if row is not None:
+        from services import drive_uploads
+        return await drive_uploads.verify(row, expected_size=expected_size, expected_mime_type=expected_mime_type,
+                                          expected_sha256=expected_sha256)
     require_blob_storage()
     try:
         async with AsyncBlobClient(token=settings.blob_read_write_token) as client:
@@ -106,6 +120,10 @@ async def private_blob_response(
     mime_type: str,
     inline: bool = False,
 ):
+    row = _drive_row(stored_name)
+    if row is not None:
+        from services import drive_uploads
+        return await drive_uploads.response_for(row, original_name=original_name, mime_type=mime_type, inline=inline)
     result = await get_private_blob(stored_name)
     disposition = "inline" if inline else "attachment"
     filename = safe_download_name(original_name)
@@ -156,6 +174,10 @@ async def find_private_blob(stored_name: str):
     normalized = stored_name.strip()
     if not normalized:
         return None
+    row = _drive_row(normalized)
+    if row is not None:
+        from services import drive_uploads
+        return None if row.status == 'deleted' else await drive_uploads.probe(row)
 
     blobs = await list_private_blobs(prefix=normalized)
     for blob in blobs:
@@ -169,6 +191,10 @@ async def private_blob_exists(stored_name: str) -> bool:
 
 
 async def delete_private_blob(stored_name: str) -> bool:
+    row = _drive_row(stored_name)
+    if row is not None:
+        from services import drive_uploads
+        return await drive_uploads.delete_located(row)
     require_blob_storage()
     blob = await find_private_blob(stored_name)
     if blob is None:
@@ -193,6 +219,10 @@ async def delete_private_blob(stored_name: str) -> bool:
 
 
 def delete_private_blob_sync(stored_name: str) -> bool:
+    row = _drive_row(stored_name)
+    if row is not None:
+        from services import drive_uploads
+        return drive_uploads.delete_sync(row)
     require_blob_storage()
     normalized = stored_name.strip()
     if not normalized:

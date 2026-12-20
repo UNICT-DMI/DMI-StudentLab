@@ -1,0 +1,266 @@
+{
+  "schema": "studentlab.dictionary/1",
+  "metadata": {
+    "university": "StudentLab",
+    "department": "Cultura generale",
+    "department_code": "CULTURA",
+    "course": "Scuole superiori",
+    "course_code": "SUPERIORI",
+    "academic_year": "2025",
+    "subject": "Storia",
+    "source": "cultura/superiori/question/storia.json",
+    "generated_from": "spiegazioni delle domande (scripts/crea_voci_argomenti.py)"
+  },
+  "topics": [
+    {
+      "id": "che-cos-e-la-storia-fonti-e-periodi",
+      "title": "Che cos'è la storia: fonti e periodi",
+      "order": 1
+    },
+    {
+      "id": "le-prime-civilta-mesopotamia-ed-egitto",
+      "title": "Le prime civiltà: Mesopotamia ed Egitto",
+      "order": 2
+    },
+    {
+      "id": "la-grecia-antica",
+      "title": "La Grecia antica",
+      "order": 3
+    },
+    {
+      "id": "roma-dalla-monarchia-all-impero",
+      "title": "Roma: dalla monarchia all'impero",
+      "order": 4
+    },
+    {
+      "id": "il-medioevo",
+      "title": "Il Medioevo",
+      "order": 5
+    },
+    {
+      "id": "l-eta-moderna",
+      "title": "L'età moderna",
+      "order": 6
+    },
+    {
+      "id": "l-eta-delle-rivoluzioni",
+      "title": "L'età delle rivoluzioni",
+      "order": 7
+    },
+    {
+      "id": "l-unita-d-italia",
+      "title": "L'Unità d'Italia",
+      "order": 8
+    },
+    {
+      "id": "il-novecento-le-guerre-mondiali",
+      "title": "Il Novecento: le guerre mondiali",
+      "order": 9
+    },
+    {
+      "id": "dal-dopoguerra-a-oggi",
+      "title": "Dal dopoguerra a oggi",
+      "order": 10
+    },
+    {
+      "id": "paradossi-e-dilemmi-della-storia",
+      "title": "Paradossi e dilemmi della storia",
+      "order": 11
+    }
+  ],
+  "entries": [
+    {
+      "id": "argomento-che-cos-e-la-storia-fonti-e-periodi",
+      "term": "Che cos'è la storia: fonti e periodi",
+      "aliases": [],
+      "topic": "che-cos-e-la-storia-fonti-e-periodi",
+      "formal_definition": "Per convenzione la storia comincia con le fonti scritte. La prima scrittura conosciuta è il cuneiforme dei Sumeri, nato in Mesopotamia verso il 3200 a.C. per registrare beni e tributi; tutto ciò che viene prima è preistoria.\n\nLa storiografia fa iniziare il Medioevo nel 476 d.C., quando Odoacre depone Romolo Augustolo, ultimo imperatore romano d'Occidente; il periodo termina convenzionalmente nel 1492.\n\nL'età moderna va dal 1492 al 1789: la Rivoluzione francese, abbattendo l'Antico regime, segna convenzionalmente l'inizio dell'età contemporanea.",
+      "informal_definition": "Senza documenti scritti non sappiamo nomi, leggi e fatti precisi: per questo si fa partire la storia da quando qualcuno ha iniziato a scrivere, cioè dai Sumeri.\n\nFinito l'Impero romano in Occidente, l'Europa cambia volto: regni barbarici, feudi, Chiesa al centro. Quel momento, il 476, è la porta d'ingresso del Medioevo.\n\nCon il 1789 finisce il mondo dei re assoluti e dei privilegi di nascita: da lì parte la storia «di oggi».",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "101",
+        "102",
+        "103"
+      ]
+    },
+    {
+      "id": "argomento-le-prime-civilta-mesopotamia-ed-egitto",
+      "term": "Le prime civiltà: Mesopotamia ed Egitto",
+      "aliases": [],
+      "topic": "le-prime-civilta-mesopotamia-ed-egitto",
+      "formal_definition": "La Stele di Rosetta (196 a.C.) riporta lo stesso decreto in geroglifico, demotico e greco antico. Confrontando il testo greco, leggibile, con i geroglifici, Champollion li decifrò nel 1822.\n\nLa Grande Piramide di Giza, alta in origine circa 146 m, fu costruita per il faraone Cheope (Khufu) della IV dinastia, verso il 2560 a.C.; è l'unica delle sette meraviglie antiche ancora in piedi.",
+      "informal_definition": "È come un cartello con la stessa frase in tre lingue: se ne capisci una, puoi scoprire le altre.\n\nDelle tre piramidi di Giza, la più grande è quella del padre, Cheope; le altre due sono di Chefren e Micerino.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "104",
+        "106"
+      ]
+    },
+    {
+      "id": "argomento-la-grecia-antica",
+      "term": "La Grecia antica",
+      "aliases": [],
+      "topic": "la-grecia-antica",
+      "formal_definition": "Con le riforme di Clistene (508–507 a.C.) i cittadini ateniesi vengono divisi in dieci tribù su base territoriale e l'assemblea diventa centrale: è la nascita della democrazia.\n\nLa battaglia di Maratona (490 a.C.), vinta dagli Ateniesi guidati da Milziade, chiude la prima guerra persiana; Salamina (480 a.C.) appartiene alla seconda.\n\nAlessandro Magno morì a Babilonia nel 323 a.C., a 32 anni. La sua morte apre l'età ellenistica e la spartizione dell'impero tra i suoi generali.",
+      "informal_definition": "Clistene mescola le famiglie nobili con il resto dei cittadini e dà il potere all'assemblea: per questo è considerato il padre della democrazia ateniese.\n\nPrima Maratona, dieci anni dopo le Termopili e Salamina: le due guerre persiane hanno due date simbolo, 490 e 480.\n\nDopo aver conquistato l'impero persiano, Alessandro si fermò a Babilonia, che voleva come capitale: lì morì di febbre.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "107",
+        "108",
+        "109"
+      ]
+    },
+    {
+      "id": "argomento-roma-dalla-monarchia-all-impero",
+      "term": "Roma: dalla monarchia all'impero",
+      "aliases": [],
+      "topic": "roma-dalla-monarchia-all-impero",
+      "formal_definition": "Secondo la tradizione, tramandata da Varrone, Roma fu fondata da Romolo il 21 aprile 753 a.C.; il 509 a.C. segna la cacciata dell'ultimo re e l'inizio della Repubblica.\n\nOttaviano, figlio adottivo di Cesare, sconfitti Antonio e Cleopatra, riceve dal Senato nel 27 a.C. il titolo di Augusto: è il primo imperatore.\n\nLe tre guerre puniche (264–146 a.C.) opposero Roma a Cartagine, città fenicia del Nord Africa; i Romani chiamavano i Cartaginesi «Poeni», da cui «punici».\n\nCon l'Editto di Milano del 313 gli imperatori Costantino e Licinio concedono la libertà di culto a tutti, in particolare ai cristiani, ponendo fine alle persecuzioni.",
+      "informal_definition": "Il 21 aprile si festeggia ancora il «Natale di Roma»: l'anno tradizionale è il 753 a.C.\n\nCesare ebbe un potere enorme ma fu ucciso prima di diventare imperatore; il primo a esserlo fu suo nipote Ottaviano, cioè Augusto.\n\n«Punico» vuol dire cartaginese: è la guerra di Annibale e degli elefanti.\n\nDopo secoli di persecuzioni, i cristiani possono finalmente pregare liberamente: è il 313.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "110",
+        "111",
+        "112",
+        "113"
+      ]
+    },
+    {
+      "id": "argomento-il-medioevo",
+      "term": "Il Medioevo",
+      "aliases": [],
+      "topic": "il-medioevo",
+      "formal_definition": "Carlo Magno, re dei Franchi, fu incoronato imperatore da papa Leone III nella basilica di San Pietro la notte di Natale dell'anno 800: nasce il Sacro Romano Impero.\n\nLa Magna Carta, concessa nel 1215 da Giovanni Senzaterra ai baroni inglesi, stabilisce che anche il re è soggetto alla legge: è un precedente fondamentale delle costituzioni moderne.\n\nIl 29 maggio 1453 Maometto II conquista Costantinopoli: cade l'Impero romano d'Oriente e la città diventa la capitale ottomana.",
+      "informal_definition": "Una data facile da ricordare: Natale dell'800, a Roma, con la corona messa dal papa.\n\nPer la prima volta il re d'Inghilterra mette per iscritto che non può fare tutto ciò che vuole.\n\nCon la caduta di Costantinopoli finisce davvero l'ultimo pezzo dell'Impero romano: è il 1453.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "114",
+        "115",
+        "116"
+      ]
+    },
+    {
+      "id": "argomento-l-eta-moderna",
+      "term": "L'età moderna",
+      "aliases": [],
+      "topic": "l-eta-moderna",
+      "formal_definition": "Johannes Gutenberg, a Magonza, introduce in Europa la stampa a caratteri mobili in metallo; la Bibbia di 42 linee, verso il 1455, è il primo grande libro stampato.\n\nNel 1517 Martin Lutero pubblica a Wittenberg le 95 tesi contro la vendita delle indulgenze: è l'inizio della Riforma protestante.\n\nNel 1543 Niccolò Copernico pubblica il De revolutionibus, che pone il Sole al centro dell'universo (eliocentrismo) al posto della Terra.",
+      "informal_definition": "Prima i libri si copiavano a mano; Gutenberg inventa un modo per comporre le pagine con lettere riutilizzabili, e il primo grande libro è la Bibbia.\n\nLutero protesta contro l'idea di «comprare» il perdono dei peccati e lo scrive in 95 punti.\n\nCopernico propone l'idea; Galileo, decenni dopo, la difende con il telescopio.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "117",
+        "118",
+        "119"
+      ]
+    },
+    {
+      "id": "argomento-l-eta-delle-rivoluzioni",
+      "term": "L'età delle rivoluzioni",
+      "aliases": [],
+      "topic": "l-eta-delle-rivoluzioni",
+      "formal_definition": "Il 14 luglio 1789 il popolo di Parigi assalta la Bastiglia, prigione simbolo del potere assoluto: è la festa nazionale francese.\n\nIl 18 giugno 1815, a Waterloo, in Belgio, Napoleone è sconfitto dagli eserciti di Wellington e Blücher; viene esiliato a Sant'Elena, dove muore nel 1821.",
+      "informal_definition": "La Bastiglia era il simbolo del re che poteva imprigionare chiunque: abbatterla vuol dire cominciare la rivoluzione.\n\nWaterloo è la sconfitta definitiva: da allora «una Waterloo» vuol dire una disfatta.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "120",
+        "121"
+      ]
+    },
+    {
+      "id": "argomento-l-unita-d-italia",
+      "term": "L'Unità d'Italia",
+      "aliases": [],
+      "topic": "l-unita-d-italia",
+      "formal_definition": "Il 17 marzo 1861 il Parlamento proclama Vittorio Emanuele II re d'Italia: nasce il Regno d'Italia, anche se Roma e il Veneto non ne fanno ancora parte.\n\nLa prima capitale del Regno d'Italia fu Torino (1861); poi Firenze (1865) e infine Roma, dal 1871.",
+      "informal_definition": "Il 17 marzo è l'anniversario dell'Unità: dal 2012 è la Giornata dell'Unità nazionale.\n\nIl regno nasce dal Piemonte dei Savoia, quindi la prima capitale è la loro città, Torino.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "122",
+        "123"
+      ]
+    },
+    {
+      "id": "argomento-il-novecento-le-guerre-mondiali",
+      "term": "Il Novecento: le guerre mondiali",
+      "aliases": [],
+      "topic": "il-novecento-le-guerre-mondiali",
+      "formal_definition": "Il 28 giugno 1914 l'arciduca Francesco Ferdinando, erede al trono austro-ungarico, viene ucciso a Sarajevo; l'Austria dichiara guerra alla Serbia e le alleanze trascinano l'Europa nel conflitto.",
+      "informal_definition": "Un attentato fa da scintilla: dietro c'erano già tensioni tra le potenze, ma l'omicidio di Sarajevo fa esplodere tutto.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "124"
+      ]
+    },
+    {
+      "id": "argomento-dal-dopoguerra-a-oggi",
+      "term": "Dal dopoguerra a oggi",
+      "aliases": [],
+      "topic": "dal-dopoguerra-a-oggi",
+      "formal_definition": "Il 2 giugno 1946 gli italiani, con il primo voto a suffragio universale anche per le donne, scelgono con un referendum la Repubblica invece della monarchia.",
+      "informal_definition": "Il 2 giugno si festeggia la Festa della Repubblica proprio per quel referendum.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "125"
+      ]
+    },
+    {
+      "id": "argomento-paradossi-e-dilemmi-della-storia",
+      "term": "Paradossi e dilemmi della storia",
+      "aliases": [],
+      "topic": "paradossi-e-dilemmi-della-storia",
+      "formal_definition": "Nel 279 a.C., ad Ascoli Satriano, Pirro re dell'Epiro sconfisse i Romani ma perse una parte enorme del suo esercito; da qui «vittoria di Pirro»: un successo che costa più di quanto rende.\n\nPirro intervenne in Italia per aiutare Taranto contro Roma: le sue vittorie di Eraclea (280 a.C.) e Ascoli (279 a.C.) furono contro i Romani.\n\nAlexis de Tocqueville, studiando la Francia del 1789, notò che la rivoluzione era scoppiata dove le condizioni stavano migliorando: crescono le aspettative e i problemi residui diventano intollerabili.\n\nIl dilemma della sicurezza descrive come le misure difensive di uno Stato appaiano minacciose agli altri, che reagiscono armandosi: la corsa agli armamenti tra USA e URSS ne è l'esempio tipico.",
+      "informal_definition": "Vincere una battaglia e perdere la guerra per lo sforzo fatto: è una vittoria di Pirro.\n\nPirro combatté in Italia del sud contro Roma, che stava conquistando la Magna Grecia.\n\nQuando le cose iniziano ad andare meglio, la gente si aspetta di più e si arrabbia di più per ciò che ancora non va.\n\nIo mi armo per difendermi, tu ti spaventi e ti armi a tua volta: alla fine siamo tutti più armati e meno sicuri.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "126",
+        "127",
+        "128",
+        "129"
+      ]
+    }
+  ]
+}

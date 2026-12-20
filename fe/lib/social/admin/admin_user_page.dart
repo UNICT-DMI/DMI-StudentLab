@@ -1,5 +1,9 @@
 import 'package:flutter/material.dart';
 
+import 'admin_account_edit_page.dart';
+import 'admin_community_visibility_page.dart';
+import 'admin_user_blocks_page.dart';
+
 import '../../services/api_service.dart';
 import '../../services/auth_session.dart';
 import '../../theme/nightTheme.dart';
@@ -21,6 +25,7 @@ class _AdminUsersPageState extends State<AdminUsersPage> {
   final Set<int> _processingIds = {};
 
   bool _loading = true;
+  Map<String, dynamic> _blockCounts = {};
   bool _refreshing = false;
   String? _error;
 
@@ -94,7 +99,13 @@ class _AdminUsersPageState extends State<AdminUsersPage> {
     }
 
     try {
-      final List<SocialUser> users = await _apiService.getSocialUsers();
+      // Tutti gli account: anche disattivati, senza percorso o non «Disponibili».
+      final List<SocialUser> users = await _apiService.getAdminUsers();
+      try {
+        _blockCounts = await _apiService.getAdminUserBlockCounts();
+      } catch (_) {
+        _blockCounts = {}; // senza conteggi la pagina funziona lo stesso
+      }
 
       users.sort((SocialUser first, SocialUser second) {
         if (first.isActive != second.isActive) {
@@ -564,6 +575,9 @@ class _AdminUsersPageState extends State<AdminUsersPage> {
             processing: _isProcessing(user),
             onToggleStatus: () => _toggleUserStatus(user),
             onDelete: () => _deleteUser(user),
+            blocks: _blockCounts['${user.id}'] is Map
+                ? Map<String, dynamic>.from(_blockCounts['${user.id}'] as Map)
+                : null,
           );
         },
       ),
@@ -597,6 +611,7 @@ class _AdminUserCard extends StatelessWidget {
   final bool processing;
   final VoidCallback onToggleStatus;
   final VoidCallback onDelete;
+  final Map<String, dynamic>? blocks;
 
   const _AdminUserCard({
     required this.user,
@@ -604,6 +619,7 @@ class _AdminUserCard extends StatelessWidget {
     required this.processing,
     required this.onToggleStatus,
     required this.onDelete,
+    this.blocks,
   });
 
   @override
@@ -729,6 +745,18 @@ class _AdminUserCard extends StatelessWidget {
               ),
             ],
           ],
+          if (path == null) ...[
+            const SizedBox(height: 14),
+            const _UserInfoRow(
+              icon: Icons.school_outlined,
+              label: 'Percorso',
+              value: 'Non indicato',
+            ),
+          ],
+          if (blocks != null)
+            AdminUserBlocksLine(userId: user.id, userName: user.name, counts: blocks!),
+          AdminVisibilityLine(userId: user.id),
+          AdminAccountEditButton(userId: user.id),
           const SizedBox(height: 16),
           if (processing)
             const LinearProgressIndicator()

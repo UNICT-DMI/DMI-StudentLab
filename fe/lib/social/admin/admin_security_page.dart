@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 
+import 'admin_community_visibility_page.dart';
+
 import '../../services/auth_session.dart';
 import '../../theme/nightTheme.dart';
 
@@ -123,6 +125,8 @@ class _AdminSecurityPageState
 
               children: [
                 _buildSecurityHeader(),
+                const SizedBox(height: 16),
+                const AdminCommunityVisibilityTile(),
 
                 const SizedBox(
                   height:

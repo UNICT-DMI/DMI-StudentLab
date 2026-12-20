@@ -1,0 +1,1724 @@
+[
+  {
+    "id_question": "1",
+    "estimed_time": "45",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "Tipi, variabili e operatori",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Che cosa stampa print(7 // 2, 7 % 2, 7 / 2)?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "4 1 3.5"
+      },
+      {
+        "id": "b",
+        "text": "3 1 3.5"
+      },
+      {
+        "id": "c",
+        "text": "3 1 3"
+      },
+      {
+        "id": "d",
+        "text": "3.5 1 3.5"
+      }
+    ],
+    "id_correct": "b",
+    "formal_explanation": "L'operatore // esegue la divisione intera (con arrotondamento verso meno infinito), % restituisce il resto e / la divisione reale, che in Python 3 produce sempre un float.",
+    "informal_explanation": "// tiene solo la parte intera, % il resto, / il risultato con la virgola.",
+    "question_response_explanation": {
+      "a": "«4 1 3.5» è sbagliata. // arrotonda verso il basso, non al numero più vicino: 3, non 4.",
+      "b": "La risposta corretta è «3 1 3.5». 7 = 2·3 + 1, quindi quoziente intero 3, resto 1 e divisione reale 3.5.",
+      "c": "«3 1 3» è sbagliata. In Python 3 l'operatore / restituisce sempre un float: 3.5.",
+      "d": "«3.5 1 3.5» è sbagliata. // non restituisce 3.5: tronca alla parte intera."
+    },
+    "difficulty": 1,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "2",
+    "estimed_time": "50",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "Tipi, variabili e operatori",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Che cosa restituisce -7 // 2 in Python?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "3"
+      },
+      {
+        "id": "b",
+        "text": "-3"
+      },
+      {
+        "id": "c",
+        "text": "-4"
+      },
+      {
+        "id": "d",
+        "text": "-3.5"
+      }
+    ],
+    "id_correct": "c",
+    "formal_explanation": "La divisione intera // arrotonda verso meno infinito (floor), non verso zero: -3.5 diventa -4. Di conseguenza -7 % 2 vale 1, così che (-7 // 2) * 2 + (-7 % 2) == -7.",
+    "informal_explanation": "// arrotonda sempre verso il basso: con i negativi «il basso» è -4, non -3.",
+    "question_response_explanation": {
+      "a": "«3» è sbagliata. Il segno resta negativo.",
+      "b": "«-3» è sbagliata. -3 sarebbe il troncamento verso zero, come in C o Java; Python usa il floor.",
+      "c": "La risposta corretta è «-4». -3.5 arrotondato verso meno infinito è -4.",
+      "d": "«-3.5» è sbagliata. // restituisce un intero, non -3.5."
+    },
+    "difficulty": 2,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "3",
+    "estimed_time": "50",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "Tipi, variabili e operatori",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Che cosa stampa print(0.1 + 0.2 == 0.3)?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "Errore di tipo"
+      },
+      {
+        "id": "b",
+        "text": "False"
+      },
+      {
+        "id": "c",
+        "text": "True"
+      },
+      {
+        "id": "d",
+        "text": "None"
+      }
+    ],
+    "id_correct": "b",
+    "formal_explanation": "I float seguono lo standard IEEE 754 in base 2: 0.1 e 0.2 non sono rappresentabili esattamente e la loro somma vale 0.30000000000000004. Per confronti si usa math.isclose; per importi monetari il modulo decimal.",
+    "informal_explanation": "I numeri con la virgola nel computer sono approssimati: 0.1 + 0.2 non fa esattamente 0.3.",
+    "question_response_explanation": {
+      "a": "«Errore di tipo» è sbagliata. Sommare e confrontare float è lecito: nessun errore.",
+      "b": "La risposta corretta è «False». Il risultato è False per l'errore di rappresentazione dei float in base 2.",
+      "c": "«True» è sbagliata. La somma vale 0.30000000000000004, quindi l'uguaglianza esatta è falsa.",
+      "d": "«None» è sbagliata. Il confronto restituisce un booleano, non None."
+    },
+    "difficulty": 2,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "4",
+    "estimed_time": "60",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "Tipi, variabili e operatori",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Per calcolare correttamente importi in euro con i centesimi, quale scelta è la più adatta?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "Usare float e arrotondare solo alla fine"
+      },
+      {
+        "id": "b",
+        "text": "Usare decimal.Decimal costruito da stringhe, per esempio Decimal('0.10')"
+      },
+      {
+        "id": "c",
+        "text": "Usare int dividendo per 100 a ogni operazione"
+      },
+      {
+        "id": "d",
+        "text": "Usare complex"
+      }
+    ],
+    "id_correct": "b",
+    "formal_explanation": "decimal.Decimal rappresenta i numeri in base 10 con precisione controllata e arrotondamenti configurabili (per esempio ROUND_HALF_UP), come richiesto nei calcoli contabili. Va costruito da stringhe: Decimal(0.1) eredita l'errore del float.",
+    "informal_explanation": "Per i soldi servono numeri decimali «veri»: Decimal('0.10') vale esattamente dieci centesimi.",
+    "question_response_explanation": {
+      "a": "«Usare float e arrotondare solo alla fine» è sbagliata. Con i float gli errori si accumulano nelle somme e l'arrotondamento finale non sempre li corregge.",
+      "b": "La risposta corretta è «Usare decimal.Decimal costruito da stringhe, per esempio Decimal('0.10')». Decimal('0.10') + Decimal('0.20') == Decimal('0.30') è True.",
+      "c": "«Usare int dividendo per 100 a ogni operazione» è sbagliata. Dividere per 100 a ogni passo riporta ai float; si possono usare interi in centesimi, ma senza dividere.",
+      "d": "«Usare complex» è sbagliata. complex serve per i numeri complessi, non per la moneta."
+    },
+    "difficulty": 2,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "5",
+    "estimed_time": "45",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "Tipi, variabili e operatori",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Quale di questi tipi è immutabile?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "dict"
+      },
+      {
+        "id": "b",
+        "text": "set"
+      },
+      {
+        "id": "c",
+        "text": "list"
+      },
+      {
+        "id": "d",
+        "text": "tuple"
+      }
+    ],
+    "id_correct": "d",
+    "formal_explanation": "Una tupla non può essere modificata dopo la creazione (non ha append né assegnazione per indice); per questo, se contiene solo oggetti immutabili, è hashable e può fare da chiave di un dizionario. list, dict e set sono mutabili.",
+    "informal_explanation": "La tupla, una volta creata, resta com'è.",
+    "question_response_explanation": {
+      "a": "«dict» è sbagliata. Ai dizionari si aggiungono e tolgono chiavi.",
+      "b": "«set» è sbagliata. Ai set si aggiungono e tolgono elementi (frozenset è la versione immutabile).",
+      "c": "«list» è sbagliata. Le liste si modificano con append, insert, assegnazione per indice.",
+      "d": "La risposta corretta è «tuple». Le tuple sono immutabili."
+    },
+    "difficulty": 1,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "6",
+    "estimed_time": "50",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "Tipi, variabili e operatori",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Dopo a = [1, 2]; b = a; b.append(3), che cosa contiene a?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "[3]"
+      },
+      {
+        "id": "b",
+        "text": "[1, 2]"
+      },
+      {
+        "id": "c",
+        "text": "Errore: a non è più definita"
+      },
+      {
+        "id": "d",
+        "text": "[1, 2, 3]"
+      }
+    ],
+    "id_correct": "d",
+    "formal_explanation": "L'assegnazione b = a non copia la lista: crea un secondo nome per lo stesso oggetto. Modificando l'oggetto tramite b la modifica si vede anche da a. Per una copia si usa a.copy(), list(a) o a[:].",
+    "informal_explanation": "a e b sono due etichette sulla stessa scatola: se cambi il contenuto, lo vedi da entrambe.",
+    "question_response_explanation": {
+      "a": "«[3]» è sbagliata. append aggiunge in coda, non sostituisce.",
+      "b": "«[1, 2]» è sbagliata. b non è una copia: punta alla stessa lista.",
+      "c": "«Errore: a non è più definita» è sbagliata. a resta definita e punta alla lista modificata.",
+      "d": "La risposta corretta è «[1, 2, 3]». a e b sono lo stesso oggetto, quindi a vale [1, 2, 3]."
+    },
+    "difficulty": 2,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "7",
+    "estimed_time": "50",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "Tipi, variabili e operatori",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Qual è la differenza tra == e is?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "== confronta i valori, is verifica che sia lo stesso oggetto"
+      },
+      {
+        "id": "b",
+        "text": "is si usa solo con i numeri"
+      },
+      {
+        "id": "c",
+        "text": "Nessuna, sono sinonimi"
+      },
+      {
+        "id": "d",
+        "text": "is confronta i valori, == l'identità"
+      }
+    ],
+    "id_correct": "a",
+    "formal_explanation": "== invoca il confronto di uguaglianza (__eq__); is verifica l'identità, cioè che i due nomi si riferiscano allo stesso oggetto in memoria. is si usa tipicamente con None: if x is None.",
+    "informal_explanation": "== chiede «sono uguali?», is chiede «sono proprio la stessa cosa?».",
+    "question_response_explanation": {
+      "a": "La risposta corretta è «== confronta i valori, is verifica che sia lo stesso oggetto». [1] == [1] è True, [1] is [1] è False.",
+      "b": "«is si usa solo con i numeri» è sbagliata. is vale per qualunque oggetto ed è l'idioma corretto con None.",
+      "c": "«Nessuna, sono sinonimi» è sbagliata. Due liste uguali ma distinte danno == True e is False.",
+      "d": "«is confronta i valori, == l'identità» è sbagliata. È l'inverso."
+    },
+    "difficulty": 2,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "8",
+    "estimed_time": "45",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "Tipi, variabili e operatori",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Che cosa produce f\"{1234.5678:,.2f}\"?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "'1.234,57'"
+      },
+      {
+        "id": "b",
+        "text": "'1234.57'"
+      },
+      {
+        "id": "c",
+        "text": "'1,234.57'"
+      },
+      {
+        "id": "d",
+        "text": "'1,234.5678'"
+      }
+    ],
+    "id_correct": "c",
+    "formal_explanation": "Nelle f-string, dopo i due punti si scrive la specifica di formato: la virgola aggiunge il separatore delle migliaia (in stile inglese) e .2f arrotonda a due decimali.",
+    "informal_explanation": "La virgola mette il separatore delle migliaia, .2f lascia due decimali.",
+    "question_response_explanation": {
+      "a": "«'1.234,57'» è sbagliata. Il formato standard usa la convenzione inglese; per quella italiana serve locale o una sostituzione.",
+      "b": "«'1234.57'» è sbagliata. Manca il separatore delle migliaia richiesto dalla virgola.",
+      "c": "La risposta corretta è «'1,234.57'». Il risultato è '1,234.57'.",
+      "d": "«'1,234.5678'» è sbagliata. .2f arrotonda a due decimali."
+    },
+    "difficulty": 1,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "9",
+    "estimed_time": "45",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "Strutture dati",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Dato s = 'Python', che cosa restituisce s[1:4]?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "'yth'"
+      },
+      {
+        "id": "b",
+        "text": "'ytho'"
+      },
+      {
+        "id": "c",
+        "text": "'Pyth'"
+      },
+      {
+        "id": "d",
+        "text": "'Pyt'"
+      }
+    ],
+    "id_correct": "a",
+    "formal_explanation": "Lo slicing s[inizio:fine] include l'indice di inizio ed esclude quello di fine; gli indici partono da 0. Quindi s[1:4] prende i caratteri di indice 1, 2 e 3.",
+    "informal_explanation": "Si parte dall'indice 1 e ci si ferma prima del 4.",
+    "question_response_explanation": {
+      "a": "La risposta corretta è «'yth'». Indici 1, 2, 3: 'y', 't', 'h'.",
+      "b": "«'ytho'» è sbagliata. L'indice 4 è escluso.",
+      "c": "«'Pyth'» è sbagliata. 'Pyth' sarebbe s[0:4].",
+      "d": "«'Pyt'» è sbagliata. 'Pyt' sarebbe s[0:3]."
+    },
+    "difficulty": 1,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "10",
+    "estimed_time": "45",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "Strutture dati",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Che cosa restituisce [1, 2, 3, 4, 5][::-1]?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "[5]"
+      },
+      {
+        "id": "b",
+        "text": "[5, 4, 3, 2, 1]"
+      },
+      {
+        "id": "c",
+        "text": "Errore"
+      },
+      {
+        "id": "d",
+        "text": "[1, 2, 3, 4, 5]"
+      }
+    ],
+    "id_correct": "b",
+    "formal_explanation": "Nello slicing il terzo valore è il passo: con passo -1 la sequenza viene percorsa dalla fine all'inizio e si ottiene una copia invertita.",
+    "informal_explanation": "Passo -1 vuol dire «leggi al contrario».",
+    "question_response_explanation": {
+      "a": "«[5]» è sbagliata. Lo slicing restituisce tutti gli elementi, non solo l'ultimo.",
+      "b": "La risposta corretta è «[5, 4, 3, 2, 1]». Si ottiene la lista invertita.",
+      "c": "«Errore» è sbagliata. È una sintassi valida.",
+      "d": "«[1, 2, 3, 4, 5]» è sbagliata. Il passo -1 inverte l'ordine."
+    },
+    "difficulty": 1,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "11",
+    "estimed_time": "50",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "Strutture dati",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Quale espressione crea la lista dei quadrati dei numeri pari da 0 a 9?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "[for x in range(10): x**2]"
+      },
+      {
+        "id": "b",
+        "text": "(x**2 for x in range(10) if x % 2 == 0)"
+      },
+      {
+        "id": "c",
+        "text": "[x**2 for x in range(10) if x % 2 == 0]"
+      },
+      {
+        "id": "d",
+        "text": "[x**2 if x % 2 for x in range(10)]"
+      }
+    ],
+    "id_correct": "c",
+    "formal_explanation": "Una list comprehension ha la forma [espressione for variabile in iterabile if condizione]; il filtro if va dopo il for. Con le parentesi tonde si ottiene un generatore, non una lista.",
+    "informal_explanation": "Prima cosa vuoi (x**2), poi da dove prenderlo (for), poi il filtro (if).",
+    "question_response_explanation": {
+      "a": "«[for x in range(10): x**2]» è sbagliata. Non è una sintassi valida.",
+      "b": "«(x**2 for x in range(10) if x % 2 == 0)» è sbagliata. Le parentesi tonde creano un generatore, non una lista.",
+      "c": "La risposta corretta è «[x**2 for x in range(10) if x % 2 == 0]». Il risultato è [0, 4, 16, 36, 64].",
+      "d": "«[x**2 if x % 2 for x in range(10)]» è sbagliata. Un if senza else prima del for è un errore di sintassi."
+    },
+    "difficulty": 1,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "12",
+    "estimed_time": "50",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "Strutture dati",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Dato prezzi = {'ENI': 14.2, 'ENEL': 6.8}, che cosa restituisce prezzi.get('STLA', 0)?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "0"
+      },
+      {
+        "id": "b",
+        "text": "'STLA'"
+      },
+      {
+        "id": "c",
+        "text": "KeyError"
+      },
+      {
+        "id": "d",
+        "text": "None"
+      }
+    ],
+    "id_correct": "a",
+    "formal_explanation": "dict.get(chiave, predefinito) restituisce il valore se la chiave esiste, altrimenti il valore predefinito (None se non indicato), senza sollevare KeyError come farebbe prezzi['STLA'].",
+    "informal_explanation": "get è la versione «gentile» delle parentesi quadre: se la chiave manca ti dà il valore di riserva.",
+    "question_response_explanation": {
+      "a": "La risposta corretta è «0». La chiave manca, quindi si ottiene 0.",
+      "b": "«'STLA'» è sbagliata. Viene restituito il valore predefinito, non la chiave.",
+      "c": "«KeyError» è sbagliata. KeyError lo solleverebbe prezzi['STLA'], non get.",
+      "d": "«None» è sbagliata. None è il predefinito solo se non se ne indica un altro; qui è 0."
+    },
+    "difficulty": 2,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "13",
+    "estimed_time": "45",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "Strutture dati",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Che cosa restituisce len(set([1, 2, 2, 3, 3, 3]))?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "3"
+      },
+      {
+        "id": "b",
+        "text": "2"
+      },
+      {
+        "id": "c",
+        "text": "6"
+      },
+      {
+        "id": "d",
+        "text": "1"
+      }
+    ],
+    "id_correct": "a",
+    "formal_explanation": "Un set contiene elementi distinti: convertendo la lista si eliminano i doppioni, quindi restano 1, 2 e 3. È il modo più rapido per contare i valori unici.",
+    "informal_explanation": "Il set tiene una sola copia di ogni valore.",
+    "question_response_explanation": {
+      "a": "La risposta corretta è «3». I valori distinti sono 1, 2, 3.",
+      "b": "«2» è sbagliata. I valori distinti sono tre.",
+      "c": "«6» è sbagliata. 6 è la lunghezza della lista con i doppioni.",
+      "d": "«1» è sbagliata. I valori distinti sono tre."
+    },
+    "difficulty": 1,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "14",
+    "estimed_time": "50",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "Strutture dati",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Perché una lista non può essere chiave di un dizionario?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "Perché è troppo lunga"
+      },
+      {
+        "id": "b",
+        "text": "Perché è mutabile e quindi non hashable"
+      },
+      {
+        "id": "c",
+        "text": "Può esserlo, senza limiti"
+      },
+      {
+        "id": "d",
+        "text": "Perché le chiavi devono essere stringhe"
+      }
+    ],
+    "id_correct": "b",
+    "formal_explanation": "Le chiavi di un dict devono essere hashable: il loro hash non deve cambiare nel tempo. Le liste sono mutabili e non definiscono __hash__; si può usare invece una tupla di valori immutabili.",
+    "informal_explanation": "Se la chiave potesse cambiare, il dizionario non saprebbe più dove l'ha messa.",
+    "question_response_explanation": {
+      "a": "«Perché è troppo lunga» è sbagliata. La lunghezza non c'entra.",
+      "b": "La risposta corretta è «Perché è mutabile e quindi non hashable». Le chiavi devono essere hashable e le liste non lo sono.",
+      "c": "«Può esserlo, senza limiti» è sbagliata. d[[1, 2]] = 0 solleva TypeError: unhashable type: 'list'.",
+      "d": "«Perché le chiavi devono essere stringhe» è sbagliata. Sono ammessi numeri, tuple, frozenset e qualsiasi oggetto hashable."
+    },
+    "difficulty": 2,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "15",
+    "estimed_time": "50",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "Strutture dati",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Che cosa restituisce list(zip(['a', 'b', 'c'], [1, 2]))?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "[('a', 1), ('b', 2), ('c', None)]"
+      },
+      {
+        "id": "b",
+        "text": "Errore: lunghezze diverse"
+      },
+      {
+        "id": "c",
+        "text": "[('a', 1), ('b', 2)]"
+      },
+      {
+        "id": "d",
+        "text": "[('a', 'b', 'c'), (1, 2)]"
+      }
+    ],
+    "id_correct": "c",
+    "formal_explanation": "zip accoppia gli elementi alla stessa posizione e si ferma alla sequenza più corta. Per arrivare alla più lunga riempiendo i vuoti c'è itertools.zip_longest; con strict=True (Python 3.10+) le lunghezze diverse sollevano un errore.",
+    "informal_explanation": "zip fa le coppie finché ce ne sono da entrambe le parti.",
+    "question_response_explanation": {
+      "a": "«[('a', 1), ('b', 2), ('c', None)]» è sbagliata. Il riempimento con None lo fa itertools.zip_longest, non zip.",
+      "b": "«Errore: lunghezze diverse» è sbagliata. Senza strict=True non c'è errore.",
+      "c": "La risposta corretta è «[('a', 1), ('b', 2)]». Si ferma alla lista più corta: due coppie.",
+      "d": "«[('a', 'b', 'c'), (1, 2)]» è sbagliata. zip accoppia per posizione, non raggruppa le sequenze."
+    },
+    "difficulty": 2,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "16",
+    "estimed_time": "60",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "Controllo del flusso e funzioni",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Dato def aggiungi(x, lista=[]): lista.append(x); return lista, che cosa stampa print(aggiungi(1), aggiungi(2))?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "[1] [1, 2]"
+      },
+      {
+        "id": "b",
+        "text": "[1, 2] [1, 2]"
+      },
+      {
+        "id": "c",
+        "text": "[1] [2]"
+      },
+      {
+        "id": "d",
+        "text": "Errore"
+      }
+    ],
+    "id_correct": "b",
+    "formal_explanation": "I valori predefiniti sono valutati una sola volta, quando la funzione viene definita: la stessa lista è condivisa da tutte le chiamate. Entrambe le chiamate restituiscono quell'unica lista, che alla stampa contiene [1, 2]. Si usa lista=None e si crea la lista nel corpo.",
+    "informal_explanation": "La lista di default è una sola e sopravvive tra una chiamata e l'altra.",
+    "question_response_explanation": {
+      "a": "«[1] [1, 2]» è sbagliata. Le due chiamate restituiscono lo stesso oggetto, stampato dopo entrambe le append.",
+      "b": "La risposta corretta è «[1, 2] [1, 2]». Le due chiamate restituiscono la stessa lista, che alla fine contiene [1, 2].",
+      "c": "«[1] [2]» è sbagliata. Le chiamate non ricevono liste nuove: condividono quella di default.",
+      "d": "«Errore» è sbagliata. Il codice è valido, anche se è una trappola nota."
+    },
+    "difficulty": 3,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "17",
+    "estimed_time": "50",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "Controllo del flusso e funzioni",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "In def f(*args, **kwargs), che cosa sono args e kwargs?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "args è una tupla degli argomenti posizionali in più, kwargs un dizionario di quelli con nome"
+      },
+      {
+        "id": "b",
+        "text": "Due liste"
+      },
+      {
+        "id": "c",
+        "text": "Parole riservate obbligatorie"
+      },
+      {
+        "id": "d",
+        "text": "Due dizionari"
+      }
+    ],
+    "id_correct": "a",
+    "formal_explanation": "Con *args la funzione raccoglie gli argomenti posizionali in eccesso in una tupla; con **kwargs raccoglie gli argomenti con nome non previsti in un dizionario. I nomi args e kwargs sono una convenzione: conta l'asterisco.",
+    "informal_explanation": "Un asterisco raccoglie gli argomenti «in fila», due asterischi quelli «con nome».",
+    "question_response_explanation": {
+      "a": "La risposta corretta è «args è una tupla degli argomenti posizionali in più, kwargs un dizionario di quelli con nome». f(1, 2, a=3) dà args == (1, 2) e kwargs == {'a': 3}.",
+      "b": "«Due liste» è sbagliata. args è una tupla e kwargs un dizionario.",
+      "c": "«Parole riservate obbligatorie» è sbagliata. Sono nomi convenzionali: si potrebbero chiamare diversamente.",
+      "d": "«Due dizionari» è sbagliata. args è una tupla."
+    },
+    "difficulty": 2,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "18",
+    "estimed_time": "55",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "Controllo del flusso e funzioni",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Che cosa stampa questo codice?\nx = 10\ndef f():\n    x = 5\nf()\nprint(x)",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "Errore"
+      },
+      {
+        "id": "b",
+        "text": "10"
+      },
+      {
+        "id": "c",
+        "text": "None"
+      },
+      {
+        "id": "d",
+        "text": "5"
+      }
+    ],
+    "id_correct": "b",
+    "formal_explanation": "Un'assegnazione dentro una funzione crea una variabile locale: la x di f non è quella globale. Per modificare la variabile globale servirebbe la dichiarazione global x (da usare con parsimonia).",
+    "informal_explanation": "La x dentro la funzione è un'altra x: quella fuori resta 10.",
+    "question_response_explanation": {
+      "a": "«Errore» è sbagliata. Il codice è valido.",
+      "b": "La risposta corretta è «10». La variabile globale non cambia.",
+      "c": "«None» è sbagliata. x vale ancora 10.",
+      "d": "«5» è sbagliata. La x = 5 è locale alla funzione."
+    },
+    "difficulty": 2,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "19",
+    "estimed_time": "50",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "Controllo del flusso e funzioni",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Che cosa restituisce sorted(['ENEL', 'eni', 'A2A'], key=str.lower)?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "['A2A', 'eni', 'ENEL']"
+      },
+      {
+        "id": "b",
+        "text": "['ENEL', 'eni', 'A2A']"
+      },
+      {
+        "id": "c",
+        "text": "['A2A', 'ENEL', 'eni']"
+      },
+      {
+        "id": "d",
+        "text": "['eni', 'ENEL', 'A2A']"
+      }
+    ],
+    "id_correct": "c",
+    "formal_explanation": "sorted restituisce una nuova lista ordinata; il parametro key indica una funzione applicata a ogni elemento solo per il confronto. Con str.lower l'ordinamento ignora maiuscole e minuscole, ma gli elementi restano quelli originali.",
+    "informal_explanation": "key dice «confronta così», ma nella lista finale restano le parole com'erano.",
+    "question_response_explanation": {
+      "a": "«['A2A', 'eni', 'ENEL']» è sbagliata. In minuscolo 'enel' viene prima di 'eni': alla terza lettera 'e' precede 'i'.",
+      "b": "«['ENEL', 'eni', 'A2A']» è sbagliata. Questo è l'ordine originale, non ordinato.",
+      "c": "La risposta corretta è «['A2A', 'ENEL', 'eni']». Confrontando in minuscolo: 'a2a' < 'enel' < 'eni'.",
+      "d": "«['eni', 'ENEL', 'A2A']» è sbagliata. L'ordine è crescente, non decrescente."
+    },
+    "difficulty": 2,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "20",
+    "estimed_time": "55",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "Controllo del flusso e funzioni",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Che cosa fa la parola chiave yield in una funzione?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "Termina la funzione restituendo un valore"
+      },
+      {
+        "id": "b",
+        "text": "Mette in pausa il programma per un secondo"
+      },
+      {
+        "id": "c",
+        "text": "Solleva un'eccezione"
+      },
+      {
+        "id": "d",
+        "text": "Trasforma la funzione in un generatore che produce i valori uno alla volta"
+      }
+    ],
+    "id_correct": "d",
+    "formal_explanation": "Una funzione che contiene yield, quando viene chiamata, restituisce un generatore: a ogni next() l'esecuzione riprende dal punto in cui si era fermata fino al successivo yield. I valori sono prodotti su richiesta, senza tenerli tutti in memoria.",
+    "informal_explanation": "yield «consegna» un valore e si ferma lì, pronta a ripartire quando gliene chiedi un altro.",
+    "question_response_explanation": {
+      "a": "«Termina la funzione restituendo un valore» è sbagliata. Questo lo fa return.",
+      "b": "«Mette in pausa il programma per un secondo» è sbagliata. Per le pause si usa time.sleep.",
+      "c": "«Solleva un'eccezione» è sbagliata. Per le eccezioni si usa raise.",
+      "d": "La risposta corretta è «Trasforma la funzione in un generatore che produce i valori uno alla volta». La funzione diventa un generatore."
+    },
+    "difficulty": 2,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "21",
+    "estimed_time": "45",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "Controllo del flusso e funzioni",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Quante volte stampa il ciclo for i in range(2, 10, 3): print(i)?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "4 volte (2, 5, 8, 11)"
+      },
+      {
+        "id": "b",
+        "text": "3 volte (2, 5, 8)"
+      },
+      {
+        "id": "c",
+        "text": "2 volte (2, 5)"
+      },
+      {
+        "id": "d",
+        "text": "8 volte"
+      }
+    ],
+    "id_correct": "b",
+    "formal_explanation": "range(inizio, fine, passo) genera i valori da inizio (incluso) a fine (escluso) con il passo indicato: 2, 5, 8; il valore 11 supera il limite.",
+    "informal_explanation": "Si parte da 2, si salta di 3 e ci si ferma prima di 10.",
+    "question_response_explanation": {
+      "a": "«4 volte (2, 5, 8, 11)» è sbagliata. 11 non è minore di 10, quindi è escluso.",
+      "b": "La risposta corretta è «3 volte (2, 5, 8)». Valori 2, 5, 8.",
+      "c": "«2 volte (2, 5)» è sbagliata. Anche 8 è minore di 10.",
+      "d": "«8 volte» è sbagliata. Il passo è 3, non 1."
+    },
+    "difficulty": 1,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "22",
+    "estimed_time": "50",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "Controllo del flusso e funzioni",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Che cosa restituisce list(map(lambda r: round(r * 100, 1), [0.0123, 0.05]))?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "[1.2, 5.0]"
+      },
+      {
+        "id": "b",
+        "text": "Errore: lambda non accetta round"
+      },
+      {
+        "id": "c",
+        "text": "[1.23, 5.0]"
+      },
+      {
+        "id": "d",
+        "text": "[0.0123, 0.05]"
+      }
+    ],
+    "id_correct": "a",
+    "formal_explanation": "map applica la funzione a ogni elemento dell'iterabile; la lambda è una funzione anonima di una sola espressione. Qui trasforma i rendimenti in percentuali con un decimale.",
+    "informal_explanation": "La lambda moltiplica per 100 e arrotonda a un decimale, map la applica a tutti.",
+    "question_response_explanation": {
+      "a": "La risposta corretta è «[1.2, 5.0]». 0.0123·100 = 1.23 → 1.2; 0.05·100 = 5.0.",
+      "b": "«Errore: lambda non accetta round» è sbagliata. Nel corpo di una lambda si può chiamare qualunque funzione.",
+      "c": "«[1.23, 5.0]» è sbagliata. round(..., 1) arrotonda a un solo decimale: 1.2.",
+      "d": "«[0.0123, 0.05]» è sbagliata. map applica la trasformazione, non restituisce i valori originali."
+    },
+    "difficulty": 2,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "23",
+    "estimed_time": "50",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "Eccezioni, file e moduli",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Quale blocco viene eseguito sempre, sia che si verifichi un'eccezione sia che non si verifichi?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "raise"
+      },
+      {
+        "id": "b",
+        "text": "except"
+      },
+      {
+        "id": "c",
+        "text": "else"
+      },
+      {
+        "id": "d",
+        "text": "finally"
+      }
+    ],
+    "id_correct": "d",
+    "formal_explanation": "In try/except/else/finally il blocco except gestisce l'eccezione, else viene eseguito solo se non ci sono eccezioni e finally viene eseguito in ogni caso: si usa per rilasciare risorse (file, connessioni).",
+    "informal_explanation": "finally è il «comunque»: succeda quel che succeda, viene eseguito.",
+    "question_response_explanation": {
+      "a": "«raise» è sbagliata. raise solleva un'eccezione, non è un blocco.",
+      "b": "«except» è sbagliata. except viene eseguito solo se c'è un'eccezione compatibile.",
+      "c": "«else» è sbagliata. else viene eseguito solo se non c'è eccezione.",
+      "d": "La risposta corretta è «finally». finally viene eseguito sempre."
+    },
+    "difficulty": 1,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "24",
+    "estimed_time": "50",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "Eccezioni, file e moduli",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Che cosa stampa questo codice?\ntry:\n    int('12,5')\nexcept ValueError:\n    print('valore')\nexcept Exception:\n    print('altro')",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "valore"
+      },
+      {
+        "id": "b",
+        "text": "valore e altro"
+      },
+      {
+        "id": "c",
+        "text": "altro"
+      },
+      {
+        "id": "d",
+        "text": "12"
+      }
+    ],
+    "id_correct": "a",
+    "formal_explanation": "int('12,5') solleva ValueError perché la stringa non è un intero valido. Python esegue il primo except compatibile, nell'ordine in cui compaiono; per questo le eccezioni più specifiche vanno prima di Exception.",
+    "informal_explanation": "La prima clausola che va bene vince: è un ValueError, quindi 'valore'.",
+    "question_response_explanation": {
+      "a": "La risposta corretta è «valore». Viene sollevato ValueError e gestito dal primo except.",
+      "b": "«valore e altro» è sbagliata. Viene eseguito un solo blocco except.",
+      "c": "«altro» è sbagliata. Si esegue solo il primo except compatibile, che è ValueError.",
+      "d": "«12» è sbagliata. La conversione fallisce: la virgola non è ammessa."
+    },
+    "difficulty": 2,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "25",
+    "estimed_time": "50",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "Eccezioni, file e moduli",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Qual è il vantaggio di aprire un file con with open('dati.csv') as f:?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "Il file viene letto più velocemente"
+      },
+      {
+        "id": "b",
+        "text": "Il file viene chiuso automaticamente all'uscita dal blocco, anche in caso di errore"
+      },
+      {
+        "id": "c",
+        "text": "Il file viene creato se non esiste"
+      },
+      {
+        "id": "d",
+        "text": "Il file diventa di sola lettura per sempre"
+      }
+    ],
+    "id_correct": "b",
+    "formal_explanation": "with usa il protocollo dei context manager (__enter__ e __exit__): all'uscita dal blocco il file viene chiuso in ogni caso, anche se si verifica un'eccezione, senza bisogno di chiamare f.close().",
+    "informal_explanation": "Con with non ti devi ricordare di chiudere il file: lo fa Python.",
+    "question_response_explanation": {
+      "a": "«Il file viene letto più velocemente» è sbagliata. La velocità di lettura non cambia.",
+      "b": "La risposta corretta è «Il file viene chiuso automaticamente all'uscita dal blocco, anche in caso di errore». La chiusura è garantita dal context manager.",
+      "c": "«Il file viene creato se non esiste» è sbagliata. La creazione dipende dalla modalità ('w', 'a', 'x'), non da with.",
+      "d": "«Il file diventa di sola lettura per sempre» è sbagliata. La modalità dipende dal secondo argomento di open, non da with."
+    },
+    "difficulty": 1,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "26",
+    "estimed_time": "45",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "Eccezioni, file e moduli",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Che cosa fa import numpy as np?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "Importa il modulo numpy rendendolo disponibile con il nome abbreviato np"
+      },
+      {
+        "id": "b",
+        "text": "Rinomina il pacchetto sul disco"
+      },
+      {
+        "id": "c",
+        "text": "Copia il codice di NumPy nel file"
+      },
+      {
+        "id": "d",
+        "text": "Installa NumPy"
+      }
+    ],
+    "id_correct": "a",
+    "formal_explanation": "import carica un modulo già installato; as definisce un alias da usare nel codice. Per installare un pacchetto esterno si usa pip install numpy, fuori dal programma.",
+    "informal_explanation": "as è solo un soprannome: np al posto di numpy.",
+    "question_response_explanation": {
+      "a": "La risposta corretta è «Importa il modulo numpy rendendolo disponibile con il nome abbreviato np». np diventa il nome con cui usare numpy.",
+      "b": "«Rinomina il pacchetto sul disco» è sbagliata. L'alias vale solo dentro il programma.",
+      "c": "«Copia il codice di NumPy nel file» è sbagliata. import non copia codice: carica il modulo.",
+      "d": "«Installa NumPy» è sbagliata. Per installare serve pip install, non import."
+    },
+    "difficulty": 1,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "27",
+    "estimed_time": "50",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "Eccezioni, file e moduli",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "A che cosa serve il blocco if __name__ == '__main__':?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "A rendere il codice più veloce"
+      },
+      {
+        "id": "b",
+        "text": "A importare il modulo main"
+      },
+      {
+        "id": "c",
+        "text": "A definire la funzione principale obbligatoria"
+      },
+      {
+        "id": "d",
+        "text": "A eseguire quel codice solo quando il file viene lanciato direttamente e non quando viene importato"
+      }
+    ],
+    "id_correct": "d",
+    "formal_explanation": "Ogni modulo ha la variabile __name__: vale '__main__' se il file viene eseguito come programma, e il nome del modulo se viene importato. Così le istruzioni di prova o di avvio non partono quando il file è usato come libreria.",
+    "informal_explanation": "È il modo per dire: «fai questo solo se mi lanci tu, non se mi importa qualcun altro».",
+    "question_response_explanation": {
+      "a": "«A rendere il codice più veloce» è sbagliata. Non incide sulla velocità.",
+      "b": "«A importare il modulo main» è sbagliata. Non importa nulla.",
+      "c": "«A definire la funzione principale obbligatoria» è sbagliata. In Python non esiste una funzione principale obbligatoria.",
+      "d": "La risposta corretta è «A eseguire quel codice solo quando il file viene lanciato direttamente e non quando viene importato». Separa l'uso come programma dall'uso come modulo."
+    },
+    "difficulty": 2,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "28",
+    "estimed_time": "50",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "Programmazione a oggetti",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "In una classe, che cosa rappresenta self?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "L'istanza su cui viene chiamato il metodo"
+      },
+      {
+        "id": "b",
+        "text": "Una parola chiave riservata"
+      },
+      {
+        "id": "c",
+        "text": "Il modulo corrente"
+      },
+      {
+        "id": "d",
+        "text": "La classe stessa"
+      }
+    ],
+    "id_correct": "a",
+    "formal_explanation": "self è il primo parametro dei metodi d'istanza e si riferisce all'oggetto su cui il metodo è invocato: conto.deposita(100) equivale a Conto.deposita(conto, 100). Il nome self è una convenzione.",
+    "informal_explanation": "self è «questo oggetto qui», quello su cui stai lavorando.",
+    "question_response_explanation": {
+      "a": "La risposta corretta è «L'istanza su cui viene chiamato il metodo». self è l'istanza.",
+      "b": "«Una parola chiave riservata» è sbagliata. È solo un nome convenzionale, non una parola riservata.",
+      "c": "«Il modulo corrente» è sbagliata. Non ha a che fare con il modulo.",
+      "d": "«La classe stessa» è sbagliata. Per la classe si usa cls nei classmethod."
+    },
+    "difficulty": 1,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "29",
+    "estimed_time": "50",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "Programmazione a oggetti",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Quale metodo viene chiamato automaticamente quando si crea un oggetto con Conto('Mario', 100)?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "__call__"
+      },
+      {
+        "id": "b",
+        "text": "__str__"
+      },
+      {
+        "id": "c",
+        "text": "__init__"
+      },
+      {
+        "id": "d",
+        "text": "__del__"
+      }
+    ],
+    "id_correct": "c",
+    "formal_explanation": "__init__ inizializza l'istanza appena creata, ricevendo gli argomenti passati alla classe; __str__ fornisce la rappresentazione leggibile usata da print, __call__ rende l'oggetto invocabile come una funzione.",
+    "informal_explanation": "__init__ prepara l'oggetto appena nasce.",
+    "question_response_explanation": {
+      "a": "«__call__» è sbagliata. __call__ si usa quando si chiama l'oggetto come una funzione.",
+      "b": "«__str__» è sbagliata. __str__ si usa quando l'oggetto viene stampato.",
+      "c": "La risposta corretta è «__init__». Il costruttore è __init__.",
+      "d": "«__del__» è sbagliata. __del__ riguarda la distruzione dell'oggetto."
+    },
+    "difficulty": 1,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "30",
+    "estimed_time": "60",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "Programmazione a oggetti",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Che cosa stampa questo codice?\nclass Titolo:\n    def rendimento(self):\n        return 0\nclass Bond(Titolo):\n    def rendimento(self):\n        return 3\nprint(Bond().rendimento())",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "None"
+      },
+      {
+        "id": "b",
+        "text": "0"
+      },
+      {
+        "id": "c",
+        "text": "3"
+      },
+      {
+        "id": "d",
+        "text": "Errore"
+      }
+    ],
+    "id_correct": "c",
+    "formal_explanation": "Bond eredita da Titolo e ridefinisce (override) il metodo rendimento: la ricerca del metodo parte dalla classe dell'oggetto, quindi viene usata la versione di Bond. Con super().rendimento() si potrebbe richiamare quella della classe base.",
+    "informal_explanation": "La classe figlia ha la sua versione del metodo, e vince quella.",
+    "question_response_explanation": {
+      "a": "«None» è sbagliata. Il metodo restituisce 3.",
+      "b": "«0» è sbagliata. Il metodo della classe base viene sovrascritto da quello di Bond.",
+      "c": "La risposta corretta è «3». Si usa il metodo ridefinito in Bond.",
+      "d": "«Errore» è sbagliata. L'ereditarietà è scritta correttamente."
+    },
+    "difficulty": 2,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "31",
+    "estimed_time": "55",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "Programmazione a oggetti",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Che cosa ottiene il decoratore @property applicato a un metodo prezzo_lordo?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "Il metodo viene eseguito una sola volta"
+      },
+      {
+        "id": "b",
+        "text": "Il metodo diventa statico"
+      },
+      {
+        "id": "c",
+        "text": "Il metodo diventa privato"
+      },
+      {
+        "id": "d",
+        "text": "Il metodo si legge come un attributo: obj.prezzo_lordo senza parentesi"
+      }
+    ],
+    "id_correct": "d",
+    "formal_explanation": "@property trasforma un metodo in un attributo calcolato in sola lettura (a meno di definire anche un setter). È utile per valori derivati da altri attributi, come un prezzo con IVA.",
+    "informal_explanation": "Con @property chiami il metodo come se fosse una variabile.",
+    "question_response_explanation": {
+      "a": "«Il metodo viene eseguito una sola volta» è sbagliata. Il valore viene ricalcolato a ogni accesso (per memorizzarlo c'è functools.cached_property).",
+      "b": "«Il metodo diventa statico» è sbagliata. Per i metodi statici c'è @staticmethod.",
+      "c": "«Il metodo diventa privato» è sbagliata. In Python non esiste un vero «privato»; la convenzione è il prefisso _.",
+      "d": "La risposta corretta è «Il metodo si legge come un attributo: obj.prezzo_lordo senza parentesi». obj.prezzo_lordo si usa senza parentesi."
+    },
+    "difficulty": 2,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "32",
+    "estimed_time": "50",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "NumPy",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Che cosa restituisce np.array([1, 2, 3]) * 2?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "6"
+      },
+      {
+        "id": "b",
+        "text": "array([2, 4, 6])"
+      },
+      {
+        "id": "c",
+        "text": "[1, 2, 3, 1, 2, 3]"
+      },
+      {
+        "id": "d",
+        "text": "Errore"
+      }
+    ],
+    "id_correct": "b",
+    "formal_explanation": "Le operazioni aritmetiche su un ndarray sono vettorizzate: si applicano elemento per elemento, senza cicli espliciti. Con una lista Python, invece, * 2 ripete la sequenza.",
+    "informal_explanation": "Con NumPy il conto si fa su ogni numero: raddoppia tutto.",
+    "question_response_explanation": {
+      "a": "«6» è sbagliata. Il risultato è un array, non la somma.",
+      "b": "La risposta corretta è «array([2, 4, 6])». Il prodotto è elemento per elemento.",
+      "c": "«[1, 2, 3, 1, 2, 3]» è sbagliata. Questo è il comportamento delle liste Python, non degli array.",
+      "d": "«Errore» è sbagliata. Moltiplicare un array per uno scalare è lecito."
+    },
+    "difficulty": 1,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "33",
+    "estimed_time": "55",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "NumPy",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Qual è la forma (shape) di np.zeros((3, 4)) + np.arange(4)?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "(3,)"
+      },
+      {
+        "id": "b",
+        "text": "Errore di dimensioni"
+      },
+      {
+        "id": "c",
+        "text": "(3, 4)"
+      },
+      {
+        "id": "d",
+        "text": "(4,)"
+      }
+    ],
+    "id_correct": "c",
+    "formal_explanation": "Con il broadcasting un array di forma (4,) viene «esteso» lungo la prima dimensione per combinarsi con uno (3, 4): le dimensioni si confrontano da destra e sono compatibili se uguali o pari a 1.",
+    "informal_explanation": "La riga di 4 numeri viene sommata a ognuna delle 3 righe.",
+    "question_response_explanation": {
+      "a": "«(3,)» è sbagliata. Le colonne restano 4.",
+      "b": "«Errore di dimensioni» è sbagliata. Le ultime dimensioni coincidono (4 e 4): il broadcasting è possibile.",
+      "c": "La risposta corretta è «(3, 4)». Il risultato ha forma (3, 4).",
+      "d": "«(4,)» è sbagliata. Il risultato mantiene la forma più grande, (3, 4)."
+    },
+    "difficulty": 2,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "34",
+    "estimed_time": "55",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "NumPy",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Dati i prezzi p = np.array([100, 110, 99]), quale espressione calcola i rendimenti semplici giornalieri?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "p[1:] / p[:-1] - 1"
+      },
+      {
+        "id": "b",
+        "text": "np.diff(p)"
+      },
+      {
+        "id": "c",
+        "text": "p[:-1] / p[1:] - 1"
+      },
+      {
+        "id": "d",
+        "text": "p / p - 1"
+      }
+    ],
+    "id_correct": "a",
+    "formal_explanation": "Il rendimento semplice è P_t / P_{t-1} − 1: si divide ogni prezzo per quello precedente allineando gli array con lo slicing. np.diff restituisce le differenze assolute, non i rendimenti.",
+    "informal_explanation": "Ogni prezzo diviso il precedente, meno 1.",
+    "question_response_explanation": {
+      "a": "La risposta corretta è «p[1:] / p[:-1] - 1». Si ottiene array([0.1, -0.1]).",
+      "b": "«np.diff(p)» è sbagliata. np.diff dà le variazioni in euro (10, -11), non in percentuale.",
+      "c": "«p[:-1] / p[1:] - 1» è sbagliata. È invertito: divide il prezzo precedente per quello successivo.",
+      "d": "«p / p - 1» è sbagliata. Dà sempre zero: divide ogni prezzo per sé stesso."
+    },
+    "difficulty": 2,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "35",
+    "estimed_time": "50",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "NumPy",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Che cosa restituisce a[a > 0] se a = np.array([-1, 2, -3, 4])?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "array([1, 3])"
+      },
+      {
+        "id": "b",
+        "text": "Errore"
+      },
+      {
+        "id": "c",
+        "text": "array([False, True, False, True])"
+      },
+      {
+        "id": "d",
+        "text": "array([2, 4])"
+      }
+    ],
+    "id_correct": "d",
+    "formal_explanation": "a > 0 produce un array booleano (maschera); usandolo come indice si selezionano solo gli elementi corrispondenti a True. È il modo vettorizzato di filtrare i dati.",
+    "informal_explanation": "La maschera dice quali tenere: restano i positivi.",
+    "question_response_explanation": {
+      "a": "«array([1, 3])» è sbagliata. Vengono restituiti i valori, non le loro posizioni.",
+      "b": "«Errore» è sbagliata. L'indicizzazione booleana è lecita.",
+      "c": "«array([False, True, False, True])» è sbagliata. Questo è il risultato di a > 0, non di a[a > 0].",
+      "d": "La risposta corretta è «array([2, 4])». Restano 2 e 4."
+    },
+    "difficulty": 2,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "36",
+    "estimed_time": "50",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "pandas per i dati finanziari",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "In pandas, qual è la differenza tra df.loc e df.iloc?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "loc seleziona per posizione, iloc per etichetta"
+      },
+      {
+        "id": "b",
+        "text": "Nessuna"
+      },
+      {
+        "id": "c",
+        "text": "iloc funziona solo sulle colonne"
+      },
+      {
+        "id": "d",
+        "text": "loc seleziona per etichetta, iloc per posizione intera"
+      }
+    ],
+    "id_correct": "d",
+    "formal_explanation": "loc usa le etichette dell'indice e delle colonne (con gli slice che includono l'estremo finale); iloc usa le posizioni intere da 0, come le liste (estremo finale escluso).",
+    "informal_explanation": "loc = per nome, iloc = per numero di posizione.",
+    "question_response_explanation": {
+      "a": "«loc seleziona per posizione, iloc per etichetta» è sbagliata. È l'inverso.",
+      "b": "«Nessuna» è sbagliata. Con un indice di date o di stringhe la differenza è evidente.",
+      "c": "«iloc funziona solo sulle colonne» è sbagliata. iloc seleziona righe e colonne.",
+      "d": "La risposta corretta è «loc seleziona per etichetta, iloc per posizione intera». loc lavora per etichetta, iloc per posizione."
+    },
+    "difficulty": 1,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "37",
+    "estimed_time": "55",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "pandas per i dati finanziari",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Data una Series di prezzi s = pd.Series([100, 110, 99]), che cosa restituisce s.pct_change()?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "[0, 10, -11]"
+      },
+      {
+        "id": "b",
+        "text": "[NaN, 0.1, -0.1]"
+      },
+      {
+        "id": "c",
+        "text": "[100, 110, 99]"
+      },
+      {
+        "id": "d",
+        "text": "[0.1, -0.1]"
+      }
+    ],
+    "id_correct": "b",
+    "formal_explanation": "pct_change calcola la variazione percentuale rispetto all'elemento precedente: (P_t − P_{t−1}) / P_{t−1}. Il primo valore non ha un precedente e risulta NaN; mantiene lo stesso indice della serie.",
+    "informal_explanation": "Variazione rispetto al giorno prima; il primo giorno non ha confronto, quindi NaN.",
+    "question_response_explanation": {
+      "a": "«[0, 10, -11]» è sbagliata. Queste sono le differenze assolute, ottenibili con s.diff().",
+      "b": "La risposta corretta è «[NaN, 0.1, -0.1]». Si ottiene NaN, 0.1, -0.1.",
+      "c": "«[100, 110, 99]» è sbagliata. Sono i prezzi originali.",
+      "d": "«[0.1, -0.1]» è sbagliata. La serie risultante ha la stessa lunghezza: il primo valore è NaN."
+    },
+    "difficulty": 2,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "38",
+    "estimed_time": "55",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "pandas per i dati finanziari",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Che cosa calcola df.groupby('settore')['rendimento'].mean()?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "La media di tutti i rendimenti"
+      },
+      {
+        "id": "b",
+        "text": "La media dei rendimenti per ciascun settore"
+      },
+      {
+        "id": "c",
+        "text": "Il numero di titoli per settore"
+      },
+      {
+        "id": "d",
+        "text": "Ordina il DataFrame per settore"
+      }
+    ],
+    "id_correct": "b",
+    "formal_explanation": "groupby divide le righe in gruppi in base ai valori della colonna indicata (split), applica una funzione a ciascun gruppo (apply) e combina i risultati (combine): si ottiene una Series con un valore per settore.",
+    "informal_explanation": "Raggruppa per settore e fa la media dentro ogni gruppo.",
+    "question_response_explanation": {
+      "a": "«La media di tutti i rendimenti» è sbagliata. La media complessiva sarebbe df['rendimento'].mean().",
+      "b": "La risposta corretta è «La media dei rendimenti per ciascun settore». Una media per ogni settore.",
+      "c": "«Il numero di titoli per settore» è sbagliata. Il conteggio si ottiene con .size() o .count().",
+      "d": "«Ordina il DataFrame per settore» è sbagliata. Per ordinare si usa sort_values."
+    },
+    "difficulty": 2,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "39",
+    "estimed_time": "55",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "pandas per i dati finanziari",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Quale istruzione calcola la media mobile a 20 giorni di una Series di prezzi s?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "s.rolling(20).mean()"
+      },
+      {
+        "id": "b",
+        "text": "s.resample(20).mean()"
+      },
+      {
+        "id": "c",
+        "text": "s.mean(20)"
+      },
+      {
+        "id": "d",
+        "text": "s.shift(20).mean()"
+      }
+    ],
+    "id_correct": "a",
+    "formal_explanation": "rolling(n) crea una finestra mobile di n osservazioni; .mean() ne calcola la media in ogni posizione. I primi n − 1 valori sono NaN perché la finestra non è ancora completa (salvo min_periods).",
+    "informal_explanation": "rolling fa scorrere una finestra di 20 giorni e calcola la media in ognuna.",
+    "question_response_explanation": {
+      "a": "La risposta corretta è «s.rolling(20).mean()». La media mobile si ottiene con rolling(20).mean().",
+      "b": "«s.resample(20).mean()» è sbagliata. resample raggruppa per frequenza temporale (es. 'ME'), non crea finestre mobili.",
+      "c": "«s.mean(20)» è sbagliata. mean non ha un parametro per la finestra.",
+      "d": "«s.shift(20).mean()» è sbagliata. shift sposta la serie: la media che ne risulta è un solo numero."
+    },
+    "difficulty": 2,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "40",
+    "estimed_time": "50",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "pandas per i dati finanziari",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Che cosa fa df.dropna()?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "Restituisce un DataFrame senza le righe che contengono valori mancanti"
+      },
+      {
+        "id": "b",
+        "text": "Elimina le colonne con nomi duplicati"
+      },
+      {
+        "id": "c",
+        "text": "Sostituisce i valori mancanti con zero"
+      },
+      {
+        "id": "d",
+        "text": "Elimina il DataFrame"
+      }
+    ],
+    "id_correct": "a",
+    "formal_explanation": "dropna rimuove le righe (per default) che contengono almeno un NaN e restituisce un nuovo oggetto; con axis=1 rimuove le colonne. Per riempire i valori mancanti si usa fillna.",
+    "informal_explanation": "Butta via le righe con dati mancanti.",
+    "question_response_explanation": {
+      "a": "La risposta corretta è «Restituisce un DataFrame senza le righe che contengono valori mancanti». Toglie le righe con NaN.",
+      "b": "«Elimina le colonne con nomi duplicati» è sbagliata. I duplicati si gestiscono con altri metodi.",
+      "c": "«Sostituisce i valori mancanti con zero» è sbagliata. Questo lo fa fillna(0).",
+      "d": "«Elimina il DataFrame» è sbagliata. Restituisce un nuovo DataFrame filtrato."
+    },
+    "difficulty": 2,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "41",
+    "estimed_time": "55",
+    "metadata": {
+      "university": "Università degli Studi di Torino",
+      "argoment": "pandas per i dati finanziari",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Perché in pandas si preferiscono operazioni vettorizzate come df['a'] * df['b'] invece di un ciclo for sulle righe?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "Perché il risultato è più preciso"
+      },
+      {
+        "id": "b",
+        "text": "Perché i cicli modificano l'indice"
+      },
+      {
+        "id": "c",
+        "text": "Perché i cicli for non sono ammessi"
+      },
+      {
+        "id": "d",
+        "text": "Perché il calcolo avviene in codice compilato su interi array ed è molto più veloce"
+      }
+    ],
+    "id_correct": "d",
+    "formal_explanation": "Le operazioni vettorizzate delegano il lavoro a NumPy, che opera su interi blocchi di memoria in codice compilato; un ciclo Python (o iterrows) esegue l'interprete riga per riga ed è di ordini di grandezza più lento sui grandi dataset.",
+    "informal_explanation": "Un'operazione su tutta la colonna fa lavorare NumPy in un colpo solo; il ciclo fa lavorare Python una riga alla volta.",
+    "question_response_explanation": {
+      "a": "«Perché il risultato è più preciso» è sbagliata. Il risultato numerico è lo stesso.",
+      "b": "«Perché i cicli modificano l'indice» è sbagliata. Un ciclo non modifica l'indice.",
+      "c": "«Perché i cicli for non sono ammessi» è sbagliata. I cicli sono ammessi, solo più lenti.",
+      "d": "La risposta corretta è «Perché il calcolo avviene in codice compilato su interi array ed è molto più veloce». Il vantaggio è la velocità del calcolo vettorizzato."
+    },
+    "difficulty": 2,
+    "is_hidden": false,
+    "is_active": true
+  }
+]

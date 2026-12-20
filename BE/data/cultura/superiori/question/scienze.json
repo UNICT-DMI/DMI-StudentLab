@@ -1,0 +1,1104 @@
+[
+ {
+  "id_question": "301",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Scienze",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il metodo scientifico e le unità di misura",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 3.1"
+  },
+  "text": "Chi è considerato il padre del metodo scientifico?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Aristotele"
+   },
+   {
+    "id": "b",
+    "text": "Galileo Galilei"
+   },
+   {
+    "id": "c",
+    "text": "Albert Einstein"
+   },
+   {
+    "id": "d",
+    "text": "Isaac Newton"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "Galileo Galilei (1564–1642) fondò il metodo sperimentale: osservazione, ipotesi, esperimento ripetibile e misurabile, verifica dei risultati espressi in linguaggio matematico.",
+  "informal_explanation": "Galileo non si fidava di ciò che «si era sempre detto»: provava, misurava e ripeteva gli esperimenti.",
+  "question_response_explanation": "La risposta corretta è «Galileo Galilei». Galileo introdusse l'esperimento ripetibile come prova delle ipotesi. «Aristotele» è sbagliata: Aristotele osservava la natura, ma senza esperimenti controllati e misurati. «Albert Einstein» è sbagliata: Einstein appartiene al Novecento, molto dopo la nascita del metodo. «Isaac Newton» è sbagliata: Newton applicò il metodo con grande successo, ma venne dopo Galileo."
+ },
+ {
+  "id_question": "302",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Scienze",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il metodo scientifico e le unità di misura",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 3.1"
+  },
+  "text": "Qual è l'unità di misura della massa nel Sistema internazionale?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Grammo"
+   },
+   {
+    "id": "b",
+    "text": "Newton"
+   },
+   {
+    "id": "c",
+    "text": "Libbra"
+   },
+   {
+    "id": "d",
+    "text": "Chilogrammo"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "Nel Sistema internazionale l'unità di base della massa è il chilogrammo (kg), dal 2019 definito tramite la costante di Planck.",
+  "informal_explanation": "Il grammo si usa tanto, ma l'unità «ufficiale» di base è il chilogrammo.",
+  "question_response_explanation": "La risposta corretta è «Chilogrammo». Il chilogrammo (kg) è una delle sette unità di base del SI. «Grammo» è sbagliata: il grammo è un sottomultiplo del chilogrammo, non l'unità di base. «Newton» è sbagliata: il newton misura le forze, quindi il peso, non la massa. «Libbra» è sbagliata: la libbra è un'unità anglosassone, non del SI."
+ },
+ {
+  "id_question": "303",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Scienze",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il metodo scientifico e le unità di misura",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 3.1"
+  },
+  "text": "Quante sono le unità di base del Sistema internazionale?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Dieci"
+   },
+   {
+    "id": "b",
+    "text": "Dodici"
+   },
+   {
+    "id": "c",
+    "text": "Sette"
+   },
+   {
+    "id": "d",
+    "text": "Cinque"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Il SI ha sette unità di base: metro (lunghezza), chilogrammo (massa), secondo (tempo), ampere (corrente), kelvin (temperatura), mole (quantità di sostanza), candela (intensità luminosa).",
+  "informal_explanation": "Sette grandezze fondamentali; tutte le altre unità si ottengono combinandole.",
+  "question_response_explanation": "La risposta corretta è «Sette». Metro, chilogrammo, secondo, ampere, kelvin, mole, candela. «Dieci» è sbagliata: dieci è troppo. «Dodici» è sbagliata: dodici è troppo. «Cinque» è sbagliata: cinque è troppo poco: mancherebbero mole e candela."
+ },
+ {
+  "id_question": "304",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Scienze",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "La materia e gli stati di aggregazione",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 3.2"
+  },
+  "text": "Quale particella dell'atomo ha carica negativa?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Neutrone"
+   },
+   {
+    "id": "b",
+    "text": "Nucleo"
+   },
+   {
+    "id": "c",
+    "text": "Protone"
+   },
+   {
+    "id": "d",
+    "text": "Elettrone"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "L'atomo ha un nucleo con protoni (carica positiva) e neutroni (neutri), circondato da elettroni con carica negativa.",
+  "informal_explanation": "Il «meno» dell'atomo sta negli elettroni, che girano intorno al nucleo.",
+  "question_response_explanation": "La risposta corretta è «Elettrone». Gli elettroni sono negativi, i protoni positivi, i neutroni senza carica. «Neutrone» è sbagliata: il neutrone non ha carica, come dice il nome. «Nucleo» è sbagliata: il nucleo, con i protoni, ha carica positiva. «Protone» è sbagliata: il protone ha carica positiva."
+ },
+ {
+  "id_question": "305",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Scienze",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "La materia e gli stati di aggregazione",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 3.2"
+  },
+  "text": "Come si chiama il passaggio diretto da solido a gas?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Evaporazione"
+   },
+   {
+    "id": "b",
+    "text": "Sublimazione"
+   },
+   {
+    "id": "c",
+    "text": "Fusione"
+   },
+   {
+    "id": "d",
+    "text": "Brinamento"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "La sublimazione è il passaggio diretto dallo stato solido a quello aeriforme senza passare dal liquido (per esempio il ghiaccio secco, la naftalina); il passaggio inverso è il brinamento.",
+  "informal_explanation": "Il ghiaccio secco «fuma» senza fare pozzanghere: va direttamente da solido a gas.",
+  "question_response_explanation": "La risposta corretta è «Sublimazione». Il passaggio inverso, da gas a solido, è il brinamento. «Evaporazione» è sbagliata: l'evaporazione è il passaggio da liquido a gas. «Fusione» è sbagliata: la fusione è il passaggio da solido a liquido. «Brinamento» è sbagliata: il brinamento è il passaggio opposto, da gas a solido."
+ },
+ {
+  "id_question": "306",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Scienze",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "La materia e gli stati di aggregazione",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 3.2"
+  },
+  "text": "Che cosa stabilisce di quale elemento è un atomo?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Il numero di neutroni"
+   },
+   {
+    "id": "b",
+    "text": "La massa"
+   },
+   {
+    "id": "c",
+    "text": "Il numero di protoni"
+   },
+   {
+    "id": "d",
+    "text": "Il numero di molecole"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "L'elemento chimico è determinato dal numero atomico Z, cioè dal numero di protoni nel nucleo; atomi dello stesso elemento con diverso numero di neutroni sono isotopi.",
+  "informal_explanation": "Sei protoni? È carbonio, sempre. Cambiare i neutroni dà solo una «versione» diversa dello stesso elemento.",
+  "question_response_explanation": "La risposta corretta è «Il numero di protoni». Il numero di protoni è il numero atomico. «Il numero di neutroni» è sbagliata: il numero di neutroni distingue gli isotopi, non gli elementi. «La massa» è sbagliata: la massa dipende anche dai neutroni, quindi non basta a identificare l'elemento. «Il numero di molecole» è sbagliata: le molecole sono insiemi di atomi: non definiscono un elemento."
+ },
+ {
+  "id_question": "307",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Scienze",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Elementi, composti e reazioni",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 3.3"
+  },
+  "text": "Qual è il simbolo chimico dell'oro?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Go"
+   },
+   {
+    "id": "b",
+    "text": "Au"
+   },
+   {
+    "id": "c",
+    "text": "Ag"
+   },
+   {
+    "id": "d",
+    "text": "Or"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "Il simbolo dell'oro è Au, dal latino aurum; molti simboli derivano dal nome latino dell'elemento.",
+  "informal_explanation": "Au come «aurum», il nome latino dell'oro.",
+  "question_response_explanation": "La risposta corretta è «Au». Au, dal latino aurum; Ag è l'argento. «Go» è sbagliata: Go non è un simbolo chimico: viene dall'inglese gold. «Ag» è sbagliata: Ag (argentum) è l'argento. «Or» è sbagliata: Or non è un simbolo chimico: è la parola francese per oro."
+ },
+ {
+  "id_question": "308",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Scienze",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Elementi, composti e reazioni",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 3.3"
+  },
+  "text": "Chi propose la tavola periodica degli elementi nel 1869?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Antoine Lavoisier"
+   },
+   {
+    "id": "b",
+    "text": "John Dalton"
+   },
+   {
+    "id": "c",
+    "text": "Marie Curie"
+   },
+   {
+    "id": "d",
+    "text": "Dmitrij Mendeleev"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "Nel 1869 Dmitrij Mendeleev ordinò gli elementi per massa atomica e proprietà ricorrenti, lasciando caselle vuote per elementi non ancora scoperti, di cui previde le proprietà.",
+  "informal_explanation": "Mendeleev mise in fila gli elementi come in un calendario e capì che le proprietà si ripetono.",
+  "question_response_explanation": "La risposta corretta è «Dmitrij Mendeleev». Mendeleev ordinò gli elementi e lasciò spazi per quelli non ancora scoperti. «Antoine Lavoisier» è sbagliata: Lavoisier formulò la legge di conservazione della massa nel Settecento. «John Dalton» è sbagliata: Dalton propose la teoria atomica all'inizio dell'Ottocento. «Marie Curie» è sbagliata: Marie Curie scoprì polonio e radio, decenni dopo."
+ },
+ {
+  "id_question": "309",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Scienze",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Elementi, composti e reazioni",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 3.3"
+  },
+  "text": "Qual è il gas più abbondante nell'aria?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Azoto"
+   },
+   {
+    "id": "b",
+    "text": "Anidride carbonica"
+   },
+   {
+    "id": "c",
+    "text": "Ossigeno"
+   },
+   {
+    "id": "d",
+    "text": "Argon"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "L'aria secca è composta da circa 78% di azoto (N₂), 21% di ossigeno (O₂), 0,9% di argon e circa 0,04% di anidride carbonica.",
+  "informal_explanation": "Respiriamo soprattutto azoto: l'ossigeno è solo un quinto dell'aria.",
+  "question_response_explanation": "La risposta corretta è «Azoto». L'azoto è circa il 78%, l'ossigeno circa il 21%. «Anidride carbonica» è sbagliata: l'anidride carbonica è appena lo 0,04%. «Ossigeno» è sbagliata: l'ossigeno è il secondo, circa il 21%. «Argon» è sbagliata: l'argon è meno dell'1%."
+ },
+ {
+  "id_question": "310",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Scienze",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Elementi, composti e reazioni",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 3.3"
+  },
+  "text": "Una soluzione con pH 3 è:",
+  "option": [
+   {
+    "id": "a",
+    "text": "Acida"
+   },
+   {
+    "id": "b",
+    "text": "Neutra"
+   },
+   {
+    "id": "c",
+    "text": "Impossibile"
+   },
+   {
+    "id": "d",
+    "text": "Basica"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "La scala del pH va da 0 a 14: valori minori di 7 indicano soluzioni acide, 7 neutre, maggiori di 7 basiche. pH 3 (come il succo di limone o l'aceto) è acido.",
+  "informal_explanation": "Più il numero è basso, più la soluzione è acida: 3 è decisamente acido.",
+  "question_response_explanation": "La risposta corretta è «Acida». Sotto 7 è acida, 7 è neutra, sopra 7 è basica. «Neutra» è sbagliata: neutro è solo pH 7, come l'acqua pura. «Impossibile» è sbagliata: pH 3 è comunissimo: limone, aceto, bevande gassate. «Basica» è sbagliata: basico vuol dire sopra 7."
+ },
+ {
+  "id_question": "311",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Scienze",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Forze e movimento",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 3.4"
+  },
+  "text": "Che cosa afferma la seconda legge di Newton?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Un corpo resta in quiete se nessuna forza agisce"
+   },
+   {
+    "id": "b",
+    "text": "F = m · a"
+   },
+   {
+    "id": "c",
+    "text": "L'energia si conserva"
+   },
+   {
+    "id": "d",
+    "text": "Ogni azione ha una reazione uguale e contraria"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "La seconda legge della dinamica afferma che la forza risultante su un corpo è uguale al prodotto della sua massa per l'accelerazione: F = m · a.",
+  "informal_explanation": "Più spingi forte, più acceleri; più il corpo è pesante, più fai fatica ad accelerarlo.",
+  "question_response_explanation": "La risposta corretta è «F = m · a». La forza è uguale alla massa per l'accelerazione. «Un corpo resta in quiete se nessuna forza agisce» è sbagliata: la quiete in assenza di forze è la prima legge, l'inerzia. «L'energia si conserva» è sbagliata: la conservazione dell'energia è un principio diverso, non una legge di Newton. «Ogni azione ha una reazione uguale e contraria» è sbagliata: azione e reazione è la terza legge."
+ },
+ {
+  "id_question": "312",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Scienze",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Forze e movimento",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 3.4"
+  },
+  "text": "Sulla Luna, rispetto alla Terra, la massa di un astronauta:",
+  "option": [
+   {
+    "id": "a",
+    "text": "È sei volte più grande"
+   },
+   {
+    "id": "b",
+    "text": "Resta la stessa"
+   },
+   {
+    "id": "c",
+    "text": "È un sesto"
+   },
+   {
+    "id": "d",
+    "text": "Si annulla"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "La massa è una proprietà del corpo e non dipende dal luogo; il peso è la forza di gravità (P = m·g) e sulla Luna, dove g è circa un sesto, diminuisce.",
+  "informal_explanation": "Sulla Luna sei «leggero» perché pesi meno, ma sei fatto della stessa quantità di materia.",
+  "question_response_explanation": "La risposta corretta è «Resta la stessa». La massa non cambia; è il peso a diventare circa un sesto. «È sei volte più grande» è sbagliata: niente diventa più grande: anzi, il peso diminuisce. «È un sesto» è sbagliata: a diventare un sesto è il peso, non la massa. «Si annulla» è sbagliata: la massa non si annulla mai, nemmeno nello spazio."
+ },
+ {
+  "id_question": "313",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Scienze",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Forze e movimento",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 3.4"
+  },
+  "text": "Qual è la velocità approssimata della luce nel vuoto?",
+  "option": [
+   {
+    "id": "a",
+    "text": "343 m/s"
+   },
+   {
+    "id": "b",
+    "text": "300.000 km/s"
+   },
+   {
+    "id": "c",
+    "text": "30.000 km/h"
+   },
+   {
+    "id": "d",
+    "text": "1.000 km/s"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "La velocità della luce nel vuoto è c = 299.792,458 km/s, circa 300.000 km/s; è una costante fondamentale della fisica.",
+  "informal_explanation": "La luce fa circa sette giri e mezzo della Terra in un secondo.",
+  "question_response_explanation": "La risposta corretta è «300.000 km/s». 299.792,458 km/s; 343 m/s è il suono nell'aria. «343 m/s» è sbagliata: 343 m/s è la velocità del suono nell'aria. «30.000 km/h» è sbagliata: 30.000 km/h è più o meno la velocità di un razzo, enormemente meno della luce. «1.000 km/s» è sbagliata: 1.000 km/s è circa trecento volte meno della luce."
+ },
+ {
+  "id_question": "314",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Scienze",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "L'energia",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 3.5"
+  },
+  "text": "In quale unità si misura l'energia nel Sistema internazionale?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Volt"
+   },
+   {
+    "id": "b",
+    "text": "Joule"
+   },
+   {
+    "id": "c",
+    "text": "Watt"
+   },
+   {
+    "id": "d",
+    "text": "Newton"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "Nel SI l'energia, il lavoro e il calore si misurano in joule (J); 1 J è il lavoro di una forza di 1 N per uno spostamento di 1 m.",
+  "informal_explanation": "Joule per l'energia, watt per quanta energia usi al secondo.",
+  "question_response_explanation": "La risposta corretta è «Joule». Il joule; il watt misura la potenza. «Volt» è sbagliata: il volt misura la tensione elettrica. «Watt» è sbagliata: il watt misura la potenza, cioè energia al secondo. «Newton» è sbagliata: il newton misura la forza."
+ },
+ {
+  "id_question": "315",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Scienze",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "L'energia",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 3.5"
+  },
+  "text": "Quale di queste è una fonte rinnovabile?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Carbone"
+   },
+   {
+    "id": "b",
+    "text": "Gas naturale"
+   },
+   {
+    "id": "c",
+    "text": "Vento"
+   },
+   {
+    "id": "d",
+    "text": "Petrolio"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Una fonte è rinnovabile se si rigenera nei tempi umani: sole, vento, acqua, geotermia, biomasse. Le fonti fossili si sono formate in milioni di anni e si esauriscono.",
+  "informal_explanation": "Il vento torna sempre; il petrolio, una volta bruciato, è finito.",
+  "question_response_explanation": "La risposta corretta è «Vento». Sole, vento, acqua, geotermia e biomasse si rinnovano; i combustibili fossili no. «Carbone» è sbagliata: il carbone è un combustibile fossile. «Gas naturale» è sbagliata: il gas naturale è un combustibile fossile. «Petrolio» è sbagliata: il petrolio è un combustibile fossile."
+ },
+ {
+  "id_question": "316",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Scienze",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Elettricità e magnetismo",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 3.6"
+  },
+  "text": "Chi inventò la pila elettrica nel 1799?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Alessandro Volta"
+   },
+   {
+    "id": "b",
+    "text": "Luigi Galvani"
+   },
+   {
+    "id": "c",
+    "text": "Thomas Edison"
+   },
+   {
+    "id": "d",
+    "text": "Michael Faraday"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "Alessandro Volta costruì nel 1799 la pila, dischi di zinco e rame separati da panno imbevuto di soluzione salina: il primo generatore di corrente continua. Il volt prende il suo nome.",
+  "informal_explanation": "La pila è italiana: Volta impilò dischi di metallo e ottenne corrente elettrica.",
+  "question_response_explanation": "La risposta corretta è «Alessandro Volta». Da Volta prende il nome il volt, unità della tensione. «Luigi Galvani» è sbagliata: Galvani studiò l'«elettricità animale» con le rane; Volta lo contestò inventando la pila. «Thomas Edison» è sbagliata: Edison inventò la lampadina commerciale e il fonografo, decenni dopo. «Michael Faraday» è sbagliata: Faraday scoprì l'induzione elettromagnetica nel 1831."
+ },
+ {
+  "id_question": "317",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Scienze",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Elettricità e magnetismo",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 3.6"
+  },
+  "text": "Con una tensione di 12 V e una resistenza di 6 Ω, quanta corrente passa?",
+  "option": [
+   {
+    "id": "a",
+    "text": "0,5 A"
+   },
+   {
+    "id": "b",
+    "text": "72 A"
+   },
+   {
+    "id": "c",
+    "text": "6 A"
+   },
+   {
+    "id": "d",
+    "text": "2 A"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "La legge di Ohm lega tensione, resistenza e corrente: V = R·I, quindi I = V/R = 12 V / 6 Ω = 2 A.",
+  "informal_explanation": "Dividi i volt per gli ohm: 12 diviso 6 fa 2 ampere.",
+  "question_response_explanation": "La risposta corretta è «2 A». Legge di Ohm: I = V / R = 12 / 6 = 2 A. «0,5 A» è sbagliata: 0,5 è 6/12: si è diviso al contrario. «72 A» è sbagliata: 72 è 12 × 6: si è moltiplicato invece di dividere. «6 A» è sbagliata: 6 A è il valore della resistenza scambiato per la corrente."
+ },
+ {
+  "id_question": "318",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Scienze",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Luce e suono",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 3.7"
+  },
+  "text": "Perché il cielo di giorno è blu?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Perché l'aria diffonde soprattutto la luce blu"
+   },
+   {
+    "id": "b",
+    "text": "Perché riflette il colore del mare"
+   },
+   {
+    "id": "c",
+    "text": "Perché l'ossigeno è blu"
+   },
+   {
+    "id": "d",
+    "text": "Perché il Sole emette solo luce blu"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "La luce solare è diffusa dalle molecole dell'aria con intensità inversamente proporzionale alla quarta potenza della lunghezza d'onda (diffusione di Rayleigh): le lunghezze d'onda corte, il blu, sono diffuse molto di più.",
+  "informal_explanation": "L'aria «sparpaglia» il blu in tutte le direzioni molto più del rosso, così da ovunque guardi vedi blu.",
+  "question_response_explanation": "La risposta corretta è «Perché l'aria diffonde soprattutto la luce blu». È la diffusione di Rayleigh. «Perché riflette il colore del mare» è sbagliata: il cielo è blu anche nel deserto, lontano dal mare: non è un riflesso. «Perché l'ossigeno è blu» è sbagliata: l'ossigeno è incolore. «Perché il Sole emette solo luce blu» è sbagliata: il Sole emette luce di tutti i colori, quasi bianca."
+ },
+ {
+  "id_question": "319",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Scienze",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Luce e suono",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 3.7"
+  },
+  "text": "Perché nel vuoto il suono non si propaga?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Perché è un'onda che ha bisogno di un mezzo"
+   },
+   {
+    "id": "b",
+    "text": "Perché nel vuoto fa troppo freddo"
+   },
+   {
+    "id": "c",
+    "text": "Perché il vuoto lo assorbe"
+   },
+   {
+    "id": "d",
+    "text": "Perché è troppo lento"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "Il suono è un'onda meccanica: si propaga facendo vibrare le particelle di un mezzo materiale (aria, acqua, solidi). Nel vuoto non ci sono particelle, quindi non si propaga.",
+  "informal_explanation": "Il suono è una spinta passata da molecola a molecola: senza molecole non c'è nessuno a passarla.",
+  "question_response_explanation": "La risposta corretta è «Perché è un'onda che ha bisogno di un mezzo». Il suono è un'onda meccanica: vibra attraverso aria, acqua o solidi. «Perché nel vuoto fa troppo freddo» è sbagliata: la temperatura non è il motivo. «Perché il vuoto lo assorbe» è sbagliata: il vuoto non assorbe nulla: semplicemente manca il mezzo. «Perché è troppo lento» è sbagliata: la velocità non c'entra: senza mezzo il suono non viaggia affatto."
+ },
+ {
+  "id_question": "320",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Scienze",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il sistema solare",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 3.8"
+  },
+  "text": "Qual è il pianeta più grande del sistema solare?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Nettuno"
+   },
+   {
+    "id": "b",
+    "text": "Terra"
+   },
+   {
+    "id": "c",
+    "text": "Saturno"
+   },
+   {
+    "id": "d",
+    "text": "Giove"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "Giove ha un diametro di circa 143.000 km, circa 11 volte quello terrestre, e una massa superiore a quella di tutti gli altri pianeti messi insieme.",
+  "informal_explanation": "Giove è il gigante del sistema solare: dentro ci starebbero più di mille Terre.",
+  "question_response_explanation": "La risposta corretta è «Giove». Giove è il più grande; Saturno è il secondo. «Nettuno» è sbagliata: Nettuno è un gigante ghiacciato, molto più piccolo di Giove. «Terra» è sbagliata: la Terra è il più grande dei pianeti rocciosi, ma piccola rispetto ai giganti gassosi. «Saturno» è sbagliata: Saturno è il secondo pianeta per grandezza."
+ },
+ {
+  "id_question": "321",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Scienze",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il sistema solare",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 3.8"
+  },
+  "text": "Qual è il pianeta più caldo del sistema solare?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Giove"
+   },
+   {
+    "id": "b",
+    "text": "Marte"
+   },
+   {
+    "id": "c",
+    "text": "Venere"
+   },
+   {
+    "id": "d",
+    "text": "Mercurio"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Venere ha un'atmosfera densissima di anidride carbonica che produce un effetto serra estremo: la temperatura superficiale è di circa 460 °C, più alta di quella di Mercurio.",
+  "informal_explanation": "Venere è una pentola con il coperchio: l'atmosfera trattiene il calore, così è più calda di Mercurio.",
+  "question_response_explanation": "La risposta corretta è «Venere». Venere, per il suo fortissimo effetto serra, anche se Mercurio è più vicino al Sole. «Giove» è sbagliata: Giove è lontano e freddo in superficie. «Marte» è sbagliata: Marte è un pianeta freddo. «Mercurio» è sbagliata: Mercurio è più vicino al Sole, ma senza atmosfera disperde il calore e di notte gela."
+ },
+ {
+  "id_question": "322",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Scienze",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il sistema solare",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 3.8"
+  },
+  "text": "Chi fu il primo uomo a camminare sulla Luna, nel 1969?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Buzz Aldrin"
+   },
+   {
+    "id": "b",
+    "text": "Michael Collins"
+   },
+   {
+    "id": "c",
+    "text": "Jurij Gagarin"
+   },
+   {
+    "id": "d",
+    "text": "Neil Armstrong"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "Il 20 luglio 1969, con la missione Apollo 11, Neil Armstrong fu il primo uomo a scendere sulla Luna, seguito da Buzz Aldrin; Michael Collins restò in orbita.",
+  "informal_explanation": "Primo sulla Luna: Armstrong. Primo nello spazio: Gagarin, nel 1961.",
+  "question_response_explanation": "La risposta corretta è «Neil Armstrong». Armstrong scese per primo il 20 luglio 1969, missione Apollo 11; Gagarin fu il primo uomo nello spazio. «Buzz Aldrin» è sbagliata: Aldrin scese secondo, pochi minuti dopo Armstrong. «Michael Collins» è sbagliata: Collins rimase in orbita lunare sul modulo di comando. «Jurij Gagarin» è sbagliata: Gagarin fu il primo uomo nello spazio, ma non andò sulla Luna."
+ },
+ {
+  "id_question": "323",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Scienze",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Stelle, galassie e l'universo",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 3.9"
+  },
+  "text": "Che cosa misura l'anno luce?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Un tempo"
+   },
+   {
+    "id": "b",
+    "text": "Una distanza"
+   },
+   {
+    "id": "c",
+    "text": "Un'energia"
+   },
+   {
+    "id": "d",
+    "text": "Una velocità"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "L'anno luce è un'unità di lunghezza: la distanza percorsa dalla luce nel vuoto in un anno giuliano, circa 9,46 × 10¹² km.",
+  "informal_explanation": "Nonostante il nome, l'anno luce non misura il tempo ma la distanza.",
+  "question_response_explanation": "La risposta corretta è «Una distanza». La distanza percorsa dalla luce in un anno, circa 9.460 miliardi di km. «Un tempo» è sbagliata: contiene la parola «anno», ma non è un tempo. «Un'energia» è sbagliata: non è un'unità di energia. «Una velocità» è sbagliata: la velocità della luce è un'altra cosa: l'anno luce è una distanza."
+ },
+ {
+  "id_question": "324",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Scienze",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Stelle, galassie e l'universo",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 3.9"
+  },
+  "text": "Quanti anni fa ha avuto origine l'universo secondo il Big Bang?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Circa 100 milioni"
+   },
+   {
+    "id": "b",
+    "text": "Circa 13,8 miliardi"
+   },
+   {
+    "id": "c",
+    "text": "Circa 1 miliardo"
+   },
+   {
+    "id": "d",
+    "text": "Circa 4,5 miliardi"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "Le misure della radiazione cosmica di fondo e dell'espansione indicano che l'universo ha circa 13,8 miliardi di anni.",
+  "informal_explanation": "L'universo è circa tre volte più vecchio della Terra: 13,8 miliardi di anni contro 4,5.",
+  "question_response_explanation": "La risposta corretta è «Circa 13,8 miliardi». 4,5 miliardi di anni è invece l'età della Terra. «Circa 100 milioni» è sbagliata: 100 milioni di anni è troppo poco: i dinosauri sono più antichi. «Circa 1 miliardo» è sbagliata: un miliardo di anni è troppo poco anche per la Terra. «Circa 4,5 miliardi» è sbagliata: 4,5 miliardi di anni è l'età della Terra e del sistema solare."
+ },
+ {
+  "id_question": "325",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Scienze",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "La Terra dentro: terremoti e vulcani",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 3.10"
+  },
+  "text": "Che cosa misura la scala Mercalli?",
+  "option": [
+   {
+    "id": "a",
+    "text": "La durata del terremoto"
+   },
+   {
+    "id": "b",
+    "text": "La profondità del terremoto"
+   },
+   {
+    "id": "c",
+    "text": "Gli effetti di un terremoto su persone ed edifici"
+   },
+   {
+    "id": "d",
+    "text": "L'energia liberata da un terremoto"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "La scala Mercalli misura l'intensità di un terremoto in base agli effetti osservati su persone, edifici e ambiente (12 gradi); la magnitudo (Richter) misura l'energia liberata.",
+  "informal_explanation": "Mercalli guarda ai danni, Richter all'energia.",
+  "question_response_explanation": "La risposta corretta è «Gli effetti di un terremoto su persone ed edifici». La magnitudo misura l'energia; la Mercalli gli effetti osservati. «La durata del terremoto» è sbagliata: la durata non è ciò che misura la scala. «La profondità del terremoto» è sbagliata: la profondità dell'ipocentro si misura in chilometri, non con la Mercalli. «L'energia liberata da un terremoto» è sbagliata: l'energia liberata si misura con la magnitudo."
+ },
+ {
+  "id_question": "326",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Scienze",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Paradossi delle scienze",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 3.11"
+  },
+  "text": "Quale domanda riassume il paradosso di Fermi?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Quanto pesa la Terra?"
+   },
+   {
+    "id": "b",
+    "text": "Dove sono tutti?"
+   },
+   {
+    "id": "c",
+    "text": "Perché il cielo è blu?"
+   },
+   {
+    "id": "d",
+    "text": "Che cos'è il tempo?"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "Il paradosso di Fermi è il contrasto tra le stime che rendono probabile la vita intelligente nella galassia e l'assenza di qualsiasi prova o contatto. Fermi lo riassunse nel 1950 con «Dove sono tutti?».",
+  "informal_explanation": "Se ci sono così tanti pianeti, perché nessuno ci ha mai fatto un saluto?",
+  "question_response_explanation": "La risposta corretta è «Dove sono tutti?». Se la vita intelligente è comune, perché non ne vediamo traccia? «Quanto pesa la Terra?» è sbagliata: il peso della Terra non riguarda la vita extraterrestre. «Perché il cielo è blu?» è sbagliata: il blu del cielo si spiega con la diffusione di Rayleigh. «Che cos'è il tempo?» è sbagliata: il tempo non c'entra con questo paradosso."
+ },
+ {
+  "id_question": "327",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Scienze",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Paradossi delle scienze",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 3.11"
+  },
+  "text": "Secondo la biologia evolutiva, è nato prima l'uovo o la gallina?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Non si può dire"
+   },
+   {
+    "id": "b",
+    "text": "L'uovo"
+   },
+   {
+    "id": "c",
+    "text": "Insieme"
+   },
+   {
+    "id": "d",
+    "text": "La gallina"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "Le uova amniotiche esistevano centinaia di milioni di anni prima degli uccelli. Inoltre l'evoluzione procede per piccole mutazioni: il primo pollo nacque da un uovo deposto da un uccello quasi uguale, non ancora gallina.",
+  "informal_explanation": "Dinosauri e rettili deponevano uova molto prima che esistessero galline: l'uovo viene prima.",
+  "question_response_explanation": "La risposta corretta è «L'uovo». Le uova esistevano molto prima delle galline. «Non si può dire» è sbagliata: la biologia evolutiva una risposta la dà. «Insieme» è sbagliata: non possono nascere insieme: un animale nasce sempre da un uovo o da un genitore precedente. «La gallina» è sbagliata: la gallina è comparsa tardi nell'evoluzione, nata da un uovo."
+ },
+ {
+  "id_question": "328",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Scienze",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Paradossi delle scienze",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 3.11"
+  },
+  "text": "Che cosa osserva il paradosso di Peto?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Le balene non dormono"
+   },
+   {
+    "id": "b",
+    "text": "I grandi animali non si ammalano di tumore più spesso dei piccoli"
+   },
+   {
+    "id": "c",
+    "text": "Gli animali piccoli vivono di più"
+   },
+   {
+    "id": "d",
+    "text": "I topi non invecchiano"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "Più cellule e una vita più lunga dovrebbero aumentare le probabilità di mutazioni tumorali; eppure l'incidenza dei tumori non cresce con le dimensioni delle specie. Gli elefanti, per esempio, hanno molte copie del gene oncosoppressore TP53.",
+  "informal_explanation": "Una balena ha miliardi di cellule in più di un topo, ma non si ammala di più: ha difese migliori.",
+  "question_response_explanation": "La risposta corretta è «I grandi animali non si ammalano di tumore più spesso dei piccoli». Nonostante abbiano molte più cellule. «Le balene non dormono» è sbagliata: il sonno delle balene non è il tema del paradosso. «Gli animali piccoli vivono di più» è sbagliata: gli animali piccoli, anzi, vivono in genere meno. «I topi non invecchiano» è sbagliata: i topi invecchiano, e anche in fretta."
+ },
+ {
+  "id_question": "329",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Scienze",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Paradossi delle scienze",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 3.11"
+  },
+  "text": "Quale scienziato italiano diede il nome al paradosso sulla vita extraterrestre?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Galileo Galilei"
+   },
+   {
+    "id": "b",
+    "text": "Enrico Fermi"
+   },
+   {
+    "id": "c",
+    "text": "Giovanni Schiaparelli"
+   },
+   {
+    "id": "d",
+    "text": "Margherita Hack"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "Enrico Fermi, premio Nobel 1938, pose la domanda a Los Alamos nel 1950 durante una conversazione con colleghi sulla vita extraterrestre.",
+  "informal_explanation": "Il paradosso porta il nome del grande fisico italiano Fermi.",
+  "question_response_explanation": "La risposta corretta è «Enrico Fermi». Enrico Fermi, nel 1950. «Galileo Galilei» è sbagliata: Galileo è legato al telescopio, non a questo paradosso. «Giovanni Schiaparelli» è sbagliata: Schiaparelli osservò i «canali» di Marte, non formulò questo paradosso. «Margherita Hack» è sbagliata: Margherita Hack fu una grande astrofisica divulgatrice, ma il paradosso non porta il suo nome."
+ }
+]

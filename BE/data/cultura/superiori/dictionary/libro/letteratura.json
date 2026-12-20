@@ -1,0 +1,333 @@
+{
+ "schema": "studentlab.dictionary/1",
+ "metadata": {
+  "university": "StudentLab",
+  "department": "Cultura generale",
+  "department_code": "CULTURA",
+  "course": "Scuole superiori",
+  "course_code": "SUPERIORI",
+  "subject": "Letteratura",
+  "academic_year": "2025",
+  "teachers": [],
+  "source": "cultura/superiori/question/letteratura.json",
+  "generated_from": "glossario del libro «Cultura generale»"
+ },
+ "topics": [
+  {
+   "id": "libro-letteratura-1",
+   "title": "Le origini"
+  },
+  {
+   "id": "libro-letteratura-2",
+   "title": "Dante Alighieri"
+  },
+  {
+   "id": "libro-letteratura-3",
+   "title": "Petrarca e Boccaccio"
+  },
+  {
+   "id": "libro-letteratura-4",
+   "title": "Umanesimo e Rinascimento"
+  },
+  {
+   "id": "libro-letteratura-5",
+   "title": "Seicento e Settecento"
+  },
+  {
+   "id": "libro-letteratura-6",
+   "title": "L'Ottocento: Foscolo, Leopardi, Manzoni"
+  },
+  {
+   "id": "libro-letteratura-7",
+   "title": "Verismo e Decadentismo"
+  },
+  {
+   "id": "libro-letteratura-8",
+   "title": "Il primo Novecento"
+  },
+  {
+   "id": "libro-letteratura-9",
+   "title": "Il secondo Novecento"
+  },
+  {
+   "id": "libro-letteratura-10",
+   "title": "Strumenti: metrica e figure retoriche"
+  },
+  {
+   "id": "libro-letteratura-11",
+   "title": "Paradossi e dilemmi in letteratura"
+  }
+ ],
+ "entries": [
+  {
+   "id": "Volgare",
+   "term": "Volgare",
+   "aliases": [],
+   "topic": "libro-letteratura-1",
+   "formal_definition": "La lingua parlata dal popolo nel Medioevo, contrapposta al latino scritto.",
+   "informal_definition": "La lingua che la gente parlava davvero nel Medioevo, al posto del latino dei libri.",
+   "quiz_question_ids": [
+    "401",
+    "402",
+    "403"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 1 Le origini"
+   }
+  },
+  {
+   "id": "Sonetto",
+   "term": "Sonetto",
+   "aliases": [],
+   "topic": "libro-letteratura-1",
+   "formal_definition": "Componimento di 14 versi, due quartine e due terzine, nato con la Scuola siciliana.",
+   "informal_definition": "Una poesia di 14 versi: due strofe da quattro e due da tre.",
+   "quiz_question_ids": [
+    "401",
+    "402",
+    "403"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 1 Le origini"
+   }
+  },
+  {
+   "id": "Dolce stil novo",
+   "term": "Dolce stil novo",
+   "aliases": [
+    "stilnovo"
+   ],
+   "topic": "libro-letteratura-1",
+   "formal_definition": "Movimento poetico del Duecento che vede nella donna un angelo che avvicina a Dio.",
+   "informal_definition": "Poeti del Duecento per cui la donna amata è un angelo che avvicina a Dio.",
+   "quiz_question_ids": [
+    "401",
+    "402",
+    "403"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 1 Le origini"
+   }
+  },
+  {
+   "id": "Cantica",
+   "term": "Cantica",
+   "aliases": [],
+   "topic": "libro-letteratura-2",
+   "formal_definition": "Ciascuna delle tre parti della Divina Commedia: Inferno, Purgatorio, Paradiso.",
+   "informal_definition": "Le tre grandi parti della Divina Commedia: Inferno, Purgatorio e Paradiso.",
+   "quiz_question_ids": [
+    "404",
+    "405",
+    "406",
+    "407"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 2 Dante Alighieri"
+   }
+  },
+  {
+   "id": "Terzina",
+   "term": "Terzina",
+   "aliases": [],
+   "topic": "libro-letteratura-2",
+   "formal_definition": "Strofa di tre versi; nella Commedia le terzine sono a rima incatenata.",
+   "informal_definition": "Una strofa di tre versi; Dante le lega tra loro con la rima.",
+   "quiz_question_ids": [
+    "404",
+    "405",
+    "406",
+    "407"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 2 Dante Alighieri"
+   }
+  },
+  {
+   "id": "Petrarchismo",
+   "term": "Petrarchismo",
+   "aliases": [],
+   "topic": "libro-letteratura-3",
+   "formal_definition": "Imitazione dello stile amoroso del Canzoniere di Petrarca, diffusa in tutta Europa.",
+   "informal_definition": "Scrivere d'amore imitando Petrarca: una moda che dura secoli in tutta Europa.",
+   "quiz_question_ids": [
+    "408",
+    "409",
+    "410"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 3 Petrarca e Boccaccio"
+   }
+  },
+  {
+   "id": "Novella",
+   "term": "Novella",
+   "aliases": [],
+   "topic": "libro-letteratura-3",
+   "formal_definition": "Racconto breve in prosa, come quelli del Decameron.",
+   "informal_definition": "Un racconto breve, come quelli del Decameron.",
+   "quiz_question_ids": [
+    "408",
+    "409",
+    "410"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 3 Petrarca e Boccaccio"
+   }
+  },
+  {
+   "id": "Umanesimo",
+   "term": "Umanesimo",
+   "aliases": [],
+   "topic": "libro-letteratura-4",
+   "formal_definition": "Movimento del Quattrocento che riscopre i classici greci e latini.",
+   "informal_definition": "Il Quattrocento che riscopre i testi greci e latini e rimette l'uomo al centro.",
+   "quiz_question_ids": [
+    "411",
+    "412",
+    "413"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 4 Umanesimo e Rinascimento"
+   }
+  },
+  {
+   "id": "Ottava",
+   "term": "Ottava",
+   "aliases": [],
+   "topic": "libro-letteratura-4",
+   "formal_definition": "Strofa di otto versi (ABABABCC), metro dei poemi cavallereschi.",
+   "informal_definition": "Una strofa di otto versi, usata per i poemi dei cavalieri come l'Orlando furioso.",
+   "quiz_question_ids": [
+    "411",
+    "412",
+    "413"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 4 Umanesimo e Rinascimento"
+   }
+  },
+  {
+   "id": "Commedia dell'arte",
+   "term": "Commedia dell'arte",
+   "aliases": [],
+   "topic": "libro-letteratura-5",
+   "formal_definition": "Teatro di attori professionisti che improvvisano con le maschere; Goldoni lo riforma.",
+   "informal_definition": "Attori professionisti con le maschere (Arlecchino, Pulcinella) che improvvisano su una traccia.",
+   "quiz_question_ids": [
+    "414"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 5 Seicento e Settecento"
+   }
+  },
+  {
+   "id": "Verismo",
+   "term": "Verismo",
+   "aliases": [],
+   "topic": "libro-letteratura-7",
+   "formal_definition": "Movimento di fine Ottocento che racconta la realtà senza l'intervento dell'autore; Verga.",
+   "informal_definition": "Raccontare la realtà così com'è, come se l'autore non ci fosse: Verga e i vinti.",
+   "quiz_question_ids": [
+    "419",
+    "420",
+    "421"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 7 Verismo e Decadentismo"
+   }
+  },
+  {
+   "id": "Decadentismo",
+   "term": "Decadentismo",
+   "aliases": [],
+   "topic": "libro-letteratura-7",
+   "formal_definition": "Corrente di fine Ottocento che esplora l'irrazionale e il mistero; Pascoli, D'Annunzio.",
+   "informal_definition": "Poeti di fine Ottocento attratti dal mistero, dai sogni e da ciò che la ragione non spiega.",
+   "quiz_question_ids": [
+    "419",
+    "420",
+    "421"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 7 Verismo e Decadentismo"
+   }
+  },
+  {
+   "id": "Endecasillabo",
+   "term": "Endecasillabo",
+   "aliases": [],
+   "topic": "libro-letteratura-10",
+   "formal_definition": "Verso di undici sillabe, il più usato nella poesia italiana.",
+   "informal_definition": "Il verso di undici sillabe, il più usato nella poesia italiana.",
+   "quiz_question_ids": [
+    "425"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 10 Strumenti: metrica e figure retoriche"
+   }
+  },
+  {
+   "id": "Metafora",
+   "term": "Metafora",
+   "aliases": [],
+   "topic": "libro-letteratura-10",
+   "formal_definition": "Figura retorica che sostituisce una parola con un'altra per somiglianza, senza «come».",
+   "informal_definition": "Un paragone senza «come»: «sei un leone» invece di «sei forte come un leone».",
+   "quiz_question_ids": [
+    "425"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 10 Strumenti: metrica e figure retoriche"
+   }
+  },
+  {
+   "id": "Similitudine",
+   "term": "Similitudine",
+   "aliases": [],
+   "topic": "libro-letteratura-10",
+   "formal_definition": "Paragone esplicito tra due cose, con «come» o parole simili.",
+   "informal_definition": "Un paragone dichiarato con «come»: «forte come un leone».",
+   "quiz_question_ids": [
+    "425"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 10 Strumenti: metrica e figure retoriche"
+   }
+  },
+  {
+   "id": "Ossimoro",
+   "term": "Ossimoro",
+   "aliases": [],
+   "topic": "libro-letteratura-11",
+   "formal_definition": "Figura retorica che accosta due termini di significato opposto.",
+   "informal_definition": "Due parole opposte messe insieme: «ghiaccio bollente», «silenzio assordante».",
+   "quiz_question_ids": [
+    "426",
+    "427",
+    "428",
+    "429"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 11 Paradossi e dilemmi in letteratura"
+   }
+  },
+  {
+   "id": "Comma 22",
+   "term": "Comma 22",
+   "aliases": [],
+   "topic": "libro-letteratura-11",
+   "formal_definition": "Regola che si contraddice e non lascia vie d'uscita; dal romanzo di Heller.",
+   "informal_definition": "Una regola fatta in modo che non puoi mai uscirne, qualunque cosa fai.",
+   "quiz_question_ids": [
+    "426",
+    "427",
+    "428",
+    "429"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 11 Paradossi e dilemmi in letteratura"
+   }
+  }
+ ]
+}

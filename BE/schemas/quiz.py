@@ -24,6 +24,10 @@ class AnswerRequest(BaseModel):
     course: str
     subject: str
 
+    # sessione firmata data da /shuffle_filter (ospiti) e tempo di risposta
+    quiz_session: str | None = None
+    response_time_seconds: int | None = None
+
 
 class QuestionCountRequest(BaseModel):
     department: str

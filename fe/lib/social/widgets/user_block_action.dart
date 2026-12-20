@@ -23,6 +23,7 @@ class _UserBlockActionState extends State<UserBlockAction> {
 
   bool _loading = true;
   bool _changing = false;
+  String? _blockReason;
   bool _blocked = false;
 
   @override
@@ -76,6 +77,7 @@ class _UserBlockActionState extends State<UserBlockAction> {
     if (_changing || _isSelf) return;
 
     if (!_blocked) {
+      final TextEditingController reasonController = TextEditingController();
       final bool? confirmed = await showDialog<bool>(
         context: context,
         builder: (BuildContext dialogContext) {
@@ -85,12 +87,31 @@ class _UserBlockActionState extends State<UserBlockAction> {
               'Blocca utente',
               style: TextStyle(color: AppColors.pureWhite),
             ),
-            content: Text(
-              'Vuoi bloccare ${widget.userName}? Non riceverai contenuti o comunicazioni dirette da questo utente secondo le regole di StudentLab.',
-              style: TextStyle(
-                color: AppColors.pureWhite.withValues(alpha: 0.68),
-                height: 1.4,
-              ),
+            content: Column(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                Text(
+                  'Vuoi bloccare ${widget.userName}? Non riceverai contenuti o comunicazioni dirette da questo utente secondo le regole di StudentLab.',
+                  style: TextStyle(
+                    color: AppColors.pureWhite.withValues(alpha: 0.68),
+                    height: 1.4,
+                  ),
+                ),
+                const SizedBox(height: 14),
+                TextField(
+                  controller: reasonController,
+                  maxLines: 3,
+                  maxLength: 300,
+                  style: TextStyle(color: AppColors.pureWhite),
+                  decoration: InputDecoration(
+                    labelText: 'Motivo (facoltativo)',
+                    helperText: 'Lo vedono solo gli amministratori.',
+                    labelStyle: TextStyle(color: AppColors.pureWhite.withValues(alpha: 0.68)),
+                    helperStyle: TextStyle(color: AppColors.pureWhite.withValues(alpha: 0.5)),
+                    border: const OutlineInputBorder(),
+                  ),
+                ),
+              ],
             ),
             actions: [
               TextButton(
@@ -105,6 +126,9 @@ class _UserBlockActionState extends State<UserBlockAction> {
           );
         },
       );
+      _blockReason = reasonController.text.trim();
+      // chiuso dopo l'animazione della finestra, che mostra ancora il campo per un attimo
+      Future<void>.delayed(const Duration(milliseconds: 600), reasonController.dispose);
       if (confirmed != true || !mounted) return;
     }
 
@@ -116,7 +140,7 @@ class _UserBlockActionState extends State<UserBlockAction> {
       if (_blocked) {
         await _apiService.unblockUser(widget.userId);
       } else {
-        await _apiService.blockUser(widget.userId);
+        await _apiService.blockUser(widget.userId, reason: _blockReason);
       }
       if (!mounted) return;
       setState(() {

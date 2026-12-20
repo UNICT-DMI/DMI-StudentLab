@@ -17,6 +17,9 @@ import '../../theme/nightTheme.dart';
 
 import 'admin_hub_page.dart';
 import 'admin_app_updates_page.dart';
+import 'admin_scene_page.dart';
+import 'admin_access.dart';
+import 'admin_roles_page.dart';
 import 'admin_engagement_page.dart';
 import '../../services/teacher_promotion_api_service.dart';
 
@@ -29,6 +32,10 @@ import '../social_models.dart';
 
 import 'admin_academic_paths_page.dart';
 import 'admin_academic_catalog_page.dart';
+import 'admin_medals_page.dart';
+import 'admin_subjects_cfu_page.dart';
+import 'admin_email_domains_page.dart';
+import 'admin_user_blocks_page.dart';
 
 import 'admin_grades_page.dart';
 
@@ -113,6 +120,9 @@ class _AdminPanelPageState extends State<AdminPanelPage> {
 
       final bool authorized =
           isDeveloper || await _apiService.canAccessAdminPanel();
+
+      // Aree concesse dal creator: il pannello mostra solo quelle.
+      if (authorized && !isDeveloper) await AdminAccess.load();
 
       if (!mounted) return;
 
@@ -475,8 +485,9 @@ class _AdminPanelPageState extends State<AdminPanelPage> {
   AdminHubEntry get _coursesEntry => AdminHubEntry(
         icon: Icons.add_link_rounded,
         title: 'Corsi da associare',
-        description: 'Corsi indicati dagli studenti che non sono ancora nel catalogo.',
+        description: 'Corsi dichiarati che non sono nel catalogo, e corsi aggiunti con passi ancora da fare.',
         builder: (_) => const AdminAcademicCatalogPage(),
+        count: _countOf(() => _apiService.getAcademicCatalogRequests(admin: true)),
       );
 
   AdminHubEntry get _questionsEntry => AdminHubEntry(
@@ -663,6 +674,24 @@ class _AdminPanelPageState extends State<AdminPanelPage> {
               ]),
               AdminHubGroup(title: 'Catalogo', entries: [
                 _coursesEntry,
+                AdminHubEntry(
+                  icon: Icons.scale_outlined,
+                  title: 'Peso delle materie (CFU)',
+                  description: 'I CFU pesano i punti delle Esercitazioni: 6 CFU ×1, 9 CFU ×1,5, 12 CFU ×2.',
+                  builder: (_) => const AdminSubjectsCfuPage(),
+                ),
+                AdminHubEntry(
+                  icon: Icons.workspace_premium_outlined,
+                  title: 'Medaglie',
+                  description: 'Medaglie per argomento: come si ottengono, argomenti, dipendenze e visibilità.',
+                  builder: (_) => const AdminMedalsPage(),
+                ),
+                AdminHubEntry(
+                  icon: Icons.alternate_email_rounded,
+                  title: 'Domini email degli atenei',
+                  description: 'Con un dominio studenti la verifica del profilo passa dall\'email dell\'ateneo.',
+                  builder: (_) => const AdminEmailDomainsPage(),
+                ),
                 const AdminHubEntry.comingSoon(
                   icon: Icons.domain_add_outlined,
                   title: 'Atenei, dipartimenti e corsi',
@@ -689,6 +718,13 @@ class _AdminPanelPageState extends State<AdminPanelPage> {
                   builder: (_) => const AdminUsersPage(),
                 ),
                 AdminHubEntry(
+                  icon: Icons.block_rounded,
+                  title: 'Blocchi tra utenti',
+                  description: 'Chi ha bloccato chi, quando e perché; sblocca per conto dell\'utente.',
+                  builder: (_) => const AdminUserBlocksPage(),
+                  count: _countOf(() => _apiService.getAdminUserBlocks()),
+                ),
+                AdminHubEntry(
                   icon: Icons.local_fire_department_outlined,
                   title: 'Continuità di accesso',
                   description: 'Giorni di fila in cui ogni utente usa l’app, record e punti.',
@@ -713,6 +749,7 @@ class _AdminPanelPageState extends State<AdminPanelPage> {
                 _tutorsEntry,
                 _gradesEntry,
                 _pathsEntry,
+                _coursesEntry,
               ]),
               AdminHubGroup(title: 'Recensioni', entries: [_reviewsEntry]),
             ],
@@ -723,6 +760,18 @@ class _AdminPanelPageState extends State<AdminPanelPage> {
           title: 'Aggiornamenti dell’app',
           description: 'Versione più recente e minima, avvisi di aggiornamento e link per Android, computer e APK.',
           onTap: () => _openProtectedPage(const AdminAppUpdatesPage()),
+        ),
+        _AdminModuleCard(
+          icon: Icons.landscape_outlined,
+          title: 'Sfondo dell\u2019app',
+          description: 'Quanto si vede la scena (Etna, università, Liotru, mare) nei temi chiari e scuri.',
+          onTap: () => _openProtectedPage(const AdminScenePage()),
+        ),
+        _AdminModuleCard(
+          icon: Icons.admin_panel_settings_outlined,
+          title: 'Ruoli e permessi',
+          description: 'Cosa può gestire ogni admin.',
+          onTap: () => _openProtectedPage(const AdminRolesPage()),
         ),
         _AdminModuleCard(
           icon: Icons.shield_outlined,
@@ -791,7 +840,10 @@ class _AdminGrid extends StatelessWidget {
 
           mainAxisExtent: 190,
 
-          children: children,
+          // Solo i riquadri delle aree concesse (il creator li vede tutti).
+          children: children
+              .where((Widget w) => w is! _AdminModuleCard || AdminAccess.showsTitle(w.title))
+              .toList(),
         );
       },
     );

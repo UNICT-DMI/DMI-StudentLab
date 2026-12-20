@@ -57,6 +57,22 @@ export class Drive {
     if(rows.some(x=>x.name===name))throw new Fault(409,'File omonimo già presente su Drive: nessuna sovrascrittura.');
     return null;
   }
+  // File d'appoggio dei trasferimenti: il backend lo etichetta con slkey = sha256(percorso)[:40].
+  async staged(pathname) {
+    const slkey=createHash('sha256').update(pathname.trim()).digest('hex').slice(0,40);
+    const q=new URLSearchParams({q:`appProperties has { key='slkey' and value='${slkey}' } and trashed=false`,fields:'files(id,size,appProperties)',pageSize:'10',supportsAllDrives:'true',includeItemsFromAllDrives:'true'});
+    const rows=(await this.json(`${API}?${q}`)).files||[];
+    if(rows.length>1)throw new Fault(409,'File d’appoggio duplicato.');
+    return rows[0]||null;
+  }
+  async download(id) {
+    const r=await this.fetch(`${API}/${encodeURIComponent(id)}?alt=media&supportsAllDrives=true`,{headers:{Authorization:`Bearer ${await this.access()}`},signal:AbortSignal.timeout(300000)});
+    if(!r.ok||!r.body)throw new Fault(503,'File d’appoggio non scaricabile.');return r.body;
+  }
+  async remove(id) {
+    const r=await this.fetch(`${API}/${encodeURIComponent(id)}?supportsAllDrives=true`,{method:'DELETE',headers:{Authorization:`Bearer ${await this.access()}`},signal:AbortSignal.timeout(60000)});
+    if(!r.ok&&r.status!==404)throw new Fault(503,'File d’appoggio non eliminato.');
+  }
   async upload(local,entry,parent,fingerprint,sha256,md5,progress) {
     cleanName(entry.name);
     const start=await this.fetch('https://www.googleapis.com/upload/drive/v3/files?uploadType=resumable&fields=id,name,size&supportsAllDrives=true',{method:'POST',signal:AbortSignal.timeout(60000),headers:{Authorization:`Bearer ${await this.access()}`,'Content-Type':'application/json','X-Upload-Content-Type':entry.mime_type,'X-Upload-Content-Length':String(entry.size)},body:JSON.stringify({name:entry.name,mimeType:entry.mime_type,parents:[parent],appProperties:{studentlab_mega_copy:fingerprint,studentlab_mega_md5:md5,studentlab_origin:'temporary-blob',sha256}})});

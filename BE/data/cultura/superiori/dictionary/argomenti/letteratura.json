@@ -1,0 +1,267 @@
+{
+  "schema": "studentlab.dictionary/1",
+  "metadata": {
+    "university": "StudentLab",
+    "department": "Cultura generale",
+    "department_code": "CULTURA",
+    "course": "Scuole superiori",
+    "course_code": "SUPERIORI",
+    "academic_year": "2025",
+    "subject": "Letteratura",
+    "source": "cultura/superiori/question/letteratura.json",
+    "generated_from": "spiegazioni delle domande (scripts/crea_voci_argomenti.py)"
+  },
+  "topics": [
+    {
+      "id": "le-origini",
+      "title": "Le origini",
+      "order": 1
+    },
+    {
+      "id": "dante-alighieri",
+      "title": "Dante Alighieri",
+      "order": 2
+    },
+    {
+      "id": "petrarca-e-boccaccio",
+      "title": "Petrarca e Boccaccio",
+      "order": 3
+    },
+    {
+      "id": "umanesimo-e-rinascimento",
+      "title": "Umanesimo e Rinascimento",
+      "order": 4
+    },
+    {
+      "id": "seicento-e-settecento",
+      "title": "Seicento e Settecento",
+      "order": 5
+    },
+    {
+      "id": "l-ottocento-foscolo-leopardi-manzoni",
+      "title": "L'Ottocento: Foscolo, Leopardi, Manzoni",
+      "order": 6
+    },
+    {
+      "id": "verismo-e-decadentismo",
+      "title": "Verismo e Decadentismo",
+      "order": 7
+    },
+    {
+      "id": "il-primo-novecento",
+      "title": "Il primo Novecento",
+      "order": 8
+    },
+    {
+      "id": "il-secondo-novecento",
+      "title": "Il secondo Novecento",
+      "order": 9
+    },
+    {
+      "id": "strumenti-metrica-e-figure-retoriche",
+      "title": "Strumenti: metrica e figure retoriche",
+      "order": 10
+    },
+    {
+      "id": "paradossi-e-dilemmi-in-letteratura",
+      "title": "Paradossi e dilemmi in letteratura",
+      "order": 11
+    }
+  ],
+  "entries": [
+    {
+      "id": "argomento-le-origini",
+      "term": "Le origini",
+      "aliases": [],
+      "topic": "le-origini",
+      "formal_definition": "Il Cantico delle creature (o di Frate Sole), composto da Francesco d'Assisi verso il 1224–1226 in volgare umbro, è considerato il più antico testo poetico della letteratura italiana di autore noto.\n\nGiacomo da Lentini, notaio alla corte di Federico II e caposcuola della Scuola siciliana (prima metà del Duecento), è considerato l'inventore del sonetto.\n\nIl Dolce stil novo (fine Duecento: Guinizzelli, Cavalcanti, Dante) rappresenta la donna come creatura angelica, tramite tra l'uomo e Dio, capace di nobilitare il cuore gentile.",
+      "informal_definition": "Francesco loda Dio per il sole, la luna, l'acqua e il fuoco, in una lingua che la gente capiva: il volgare, non il latino.\n\nIl sonetto, la forma poetica più famosa, nasce in Sicilia, alla corte dell'imperatore: il suo autore è il «Notaro», Giacomo da Lentini.\n\nPer gli stilnovisti la donna amata è quasi un angelo che rende migliori: è la «donna angelo».",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "401",
+        "402",
+        "403"
+      ]
+    },
+    {
+      "id": "argomento-dante-alighieri",
+      "term": "Dante Alighieri",
+      "aliases": [],
+      "topic": "dante-alighieri",
+      "formal_definition": "La Divina Commedia ha 100 canti: uno di proemio e 33 per ciascuna cantica (Inferno, Purgatorio, Paradiso); il numero 3 e i suoi multipli strutturano tutta l'opera.\n\nVirgilio, poeta dell'Eneide, simbolo della ragione umana, guida Dante nell'Inferno e nel Purgatorio; nel Paradiso lo guida Beatrice, simbolo della grazia, e alla fine san Bernardo.\n\nDante intitolò l'opera «Commedia»; fu Giovanni Boccaccio, nel Trattatello in laude di Dante, a definirla «divina». Il titolo Divina Commedia compare a stampa nell'edizione veneziana del 1555.\n\nDante, esiliato da Firenze nel 1302, trascorse gli ultimi anni a Ravenna presso Guido Novello da Polenta e vi morì nel 1321; lì si trova la sua tomba.",
+      "informal_definition": "1 + 33 + 33 + 33 = 100: il numero perfetto per un poema perfetto.\n\nLa ragione (Virgilio) basta fino in cima al Purgatorio; per salire in Paradiso serve la fede (Beatrice).\n\nDante la chiamò solo Commedia; il suo grande ammiratore Boccaccio aggiunse «Divina».\n\nDante non tornò mai a Firenze: morì in esilio a Ravenna, dove è ancora sepolto.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "404",
+        "405",
+        "406",
+        "407"
+      ]
+    },
+    {
+      "id": "argomento-petrarca-e-boccaccio",
+      "term": "Petrarca e Boccaccio",
+      "aliases": [],
+      "topic": "petrarca-e-boccaccio",
+      "formal_definition": "Il Canzoniere (Rerum vulgarium fragmenta) di Francesco Petrarca raccoglie 366 componimenti, quasi tutti dedicati all'amore per Laura, vista per la prima volta ad Avignone nel 1327.\n\nNel Decameron dieci giovani, fuggiti dalla peste di Firenze del 1348, raccontano dieci novelle al giorno per dieci giorni: in totale 100 novelle.\n\nDante, Petrarca e Boccaccio sono chiamati le «tre corone» del Trecento fiorentino: hanno fondato la lingua e la tradizione letteraria italiana.",
+      "informal_definition": "Dante ha Beatrice, Petrarca ha Laura.\n\nDieci ragazzi per dieci giornate: 10 × 10 = 100.\n\nI tre grandi del Trecento, tutti toscani, sono le «corone» della nostra letteratura.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "408",
+        "409",
+        "410"
+      ]
+    },
+    {
+      "id": "argomento-umanesimo-e-rinascimento",
+      "term": "Umanesimo e Rinascimento",
+      "aliases": [],
+      "topic": "umanesimo-e-rinascimento",
+      "formal_definition": "Niccolò Machiavelli scrisse Il Principe nel 1513: un trattato su come si conquista e si mantiene lo Stato, che separa la politica dalla morale.\n\nL'Orlando furioso di Ludovico Ariosto è scritto in ottave (strofe di otto endecasillabi con rima ABABABCC), il metro tipico dei poemi cavallereschi.\n\nLa Gerusalemme liberata (1581) di Torquato Tasso narra la prima crociata e la conquista di Gerusalemme guidata da Goffredo di Buglione nel 1099.",
+      "informal_definition": "Il Principe è il manuale del potere: per Machiavelli il governante deve guardare a ciò che funziona.\n\nOttava: strofa da otto versi, il ritmo dei poemi di cavalieri.\n\nIl titolo lo dice: Gerusalemme viene liberata dai crociati.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "411",
+        "412",
+        "413"
+      ]
+    },
+    {
+      "id": "argomento-seicento-e-settecento",
+      "term": "Seicento e Settecento",
+      "aliases": [],
+      "topic": "seicento-e-settecento",
+      "formal_definition": "Carlo Goldoni, nel Settecento, sostituì l'improvvisazione su canovaccio e le maschere fisse della commedia dell'arte con testi scritti e personaggi tratti dalla realtà.",
+      "informal_definition": "Goldoni porta in scena persone vere al posto delle solite maschere.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "414"
+      ]
+    },
+    {
+      "id": "argomento-l-ottocento-foscolo-leopardi-manzoni",
+      "term": "L'Ottocento: Foscolo, Leopardi, Manzoni",
+      "aliases": [],
+      "topic": "l-ottocento-foscolo-leopardi-manzoni",
+      "formal_definition": "Dei Sepolcri, carme in endecasillabi sciolti di Ugo Foscolo (1807), nato in reazione all'editto di Saint-Cloud sulle sepolture, celebra il valore delle tombe come memoria e legame tra vivi e morti.\n\nGiacomo Leopardi nacque a Recanati, nelle Marche, nel 1798; il paese natale compare in molte sue poesie, come L'infinito e Il sabato del villaggio.\n\nI promessi sposi di Alessandro Manzoni raccontano Renzo Tramaglino e Lucia Mondella, ostacolati da don Rodrigo, nella Lombardia del 1628–1630.\n\nCon «risciacquare i panni in Arno» Manzoni indicava la revisione linguistica del romanzo sul fiorentino colto parlato, che portò all'edizione definitiva del 1840–1842.",
+      "informal_definition": "Foscolo spiega perché le tombe contano: tengono viva la memoria dei grandi.\n\nIl «colle» dell'Infinito è a Recanati, la città di Leopardi.\n\nDue giovani che vogliono sposarsi e un prepotente che non vuole: Renzo e Lucia.\n\nManzoni «lava» la lingua del romanzo nell'Arno, il fiume di Firenze: la rende fiorentina.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "415",
+        "416",
+        "417",
+        "418"
+      ]
+    },
+    {
+      "id": "argomento-verismo-e-decadentismo",
+      "term": "Verismo e Decadentismo",
+      "aliases": [],
+      "topic": "verismo-e-decadentismo",
+      "formal_definition": "I Malavoglia (1881) di Giovanni Verga raccontano la famiglia di pescatori Toscano, detti Malavoglia, ad Aci Trezza, vicino a Catania.\n\nNel saggio Il fanciullino (1897) Giovanni Pascoli sostiene che in ogni uomo vive un bambino capace di stupirsi e di vedere le cose per la prima volta: il poeta è chi sa ascoltarlo.\n\nGiosuè Carducci ricevette il Nobel per la letteratura nel 1906, primo italiano; seguirono Grazia Deledda (1926), Pirandello (1934), Quasimodo, Montale, Fo.",
+      "informal_definition": "La barca Provvidenza, il mare, il paese: siamo ad Aci Trezza, in Sicilia.\n\nIl poeta, per Pascoli, guarda il mondo con gli occhi meravigliati di un bambino.\n\nIl primo Nobel italiano per la letteratura è di Carducci, nel 1906.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "419",
+        "420",
+        "421"
+      ]
+    },
+    {
+      "id": "argomento-il-primo-novecento",
+      "term": "Il primo Novecento",
+      "aliases": [],
+      "topic": "il-primo-novecento",
+      "formal_definition": "Nel Fu Mattia Pascal (1904) di Luigi Pirandello il protagonista, creduto morto, si costruisce una nuova identità come Adriano Meis, ma scopre di non poter vivere fuori dalle convenzioni sociali.\n\nLa coscienza di Zeno (1923) di Italo Svevo è il diario di Zeno Cosini scritto su invito dello psicanalista: un romanzo dell'inettitudine e della psicoanalisi.",
+      "informal_definition": "Mattia approfitta di essere dato per morto per ricominciare: ma senza un'identità ufficiale non si vive.\n\nZeno racconta la sua vita e le sue «ultime sigarette» per il suo psicanalista.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "422",
+        "423"
+      ]
+    },
+    {
+      "id": "argomento-il-secondo-novecento",
+      "term": "Il secondo Novecento",
+      "aliases": [],
+      "topic": "il-secondo-novecento",
+      "formal_definition": "Se questo è un uomo (1947) è la testimonianza di Primo Levi, chimico torinese deportato ad Auschwitz nel 1944.",
+      "informal_definition": "Levi racconta il lager da sopravvissuto, con la precisione di uno scienziato.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "424"
+      ]
+    },
+    {
+      "id": "argomento-strumenti-metrica-e-figure-retoriche",
+      "term": "Strumenti: metrica e figure retoriche",
+      "aliases": [],
+      "topic": "strumenti-metrica-e-figure-retoriche",
+      "formal_definition": "Il sonetto italiano è formato da 14 endecasillabi: due quartine e due terzine.",
+      "informal_definition": "Due strofe da quattro e due da tre: 4 + 4 + 3 + 3 = 14 versi.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "425"
+      ]
+    },
+    {
+      "id": "argomento-paradossi-e-dilemmi-in-letteratura",
+      "term": "Paradossi e dilemmi in letteratura",
+      "aliases": [],
+      "topic": "paradossi-e-dilemmi-in-letteratura",
+      "formal_definition": "L'ossimoro accosta due termini di significato opposto in una stessa espressione («silenzio assordante», «ghiaccio bollente»): è la figura retorica del paradosso.\n\nComma 22 (Catch-22, 1961) è il romanzo satirico di Joseph Heller ambientato tra i piloti americani nella Seconda guerra mondiale.\n\nNel romanzo, chi chiede di essere esonerato perché pazzo dimostra di essere sano, e quindi deve volare: «comma 22» indica una regola autocontraddittoria che non lascia via d'uscita.\n\nLa biblioteca di Babele (1941) di Jorge Luis Borges descrive un universo-biblioteca con tutti i libri possibili: contiene ogni verità, ma è impossibile trovarla tra infiniti volumi senza senso.",
+      "informal_definition": "Due parole che «litigano» messe insieme: è un ossimoro.\n\nHeller ha inventato una regola assurda così famosa che è diventata un modo di dire.\n\nUna trappola fatta di regole: qualunque cosa fai, la regola ti blocca.\n\nUna biblioteca dove c'è tutto, ma proprio per questo non trovi niente: è di Borges.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "426",
+        "427",
+        "428",
+        "429"
+      ]
+    }
+  ]
+}

@@ -1,6 +1,7 @@
 from fastapi import (
     Depends,
     HTTPException,
+    Request,
     status,
 )
 
@@ -202,12 +203,21 @@ def get_optional_current_user(
     return user
 
 
+def _admin_route_path(request: Request) -> str:
+    """Indirizzo della rotta (es. /admin/users/{user_id}) per i permessi per area degli admin."""
+    route = request.scope.get("route")
+    return getattr(route, "path", None) or request.url.path
+
+
 def get_admin_user(
     current_user: User = Depends(
         get_current_user,
     ),
     db: Session = Depends(
         get_db,
+    ),
+    route_path: str = Depends(
+        _admin_route_path,
     ),
 ) -> User:
     user = get_user_by_id(
@@ -244,6 +254,17 @@ def get_admin_user(
                 "agli amministratori."
             ),
         )
+
+    # Creator: tutto. Admin: solo le aree concesse dal creator (services/admin_permissions.py).
+    # (chiamata diretta da codice o test, senza richiesta: route_path non è un testo e il controllo si salta)
+    if isinstance(route_path, str):
+        from services.admin_permissions import check_request
+        denied = check_request(user, route_path)
+        if denied:
+            raise HTTPException(
+                status_code=status.HTTP_403_FORBIDDEN,
+                detail=denied,
+            )
 
     return user
 

@@ -256,6 +256,9 @@ class PublicUserResponse(BaseModel):
         from_attributes=True,
     )
 
+    # «Staff StudentLab» per creator e amministratori visibili (vuoto = ruolo normale).
+    community_label: str | None = None
+
     id: int
 
     first_name: str

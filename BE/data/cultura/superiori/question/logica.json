@@ -1,0 +1,1142 @@
+[
+ {
+  "id_question": "1101",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Logica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Che cos'è la logica",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 11.1"
+  },
+  "text": "Quale di queste frasi è una proposizione logica?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Magari piovesse!"
+   },
+   {
+    "id": "b",
+    "text": "Chiudi la porta!"
+   },
+   {
+    "id": "c",
+    "text": "Roma è in Italia."
+   },
+   {
+    "id": "d",
+    "text": "Che ore sono?"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Una proposizione è un enunciato dichiarativo a cui si può attribuire uno e un solo valore di verità, vero o falso. Ordini, domande ed esclamazioni non sono proposizioni.",
+  "informal_explanation": "Se puoi chiedere «è vero o falso?», è una proposizione: «Roma è in Italia» sì, «Chiudi la porta!» no.",
+  "question_response_explanation": "La risposta corretta è «Roma è in Italia.». Solo un'affermazione può essere vera o falsa. «Magari piovesse!» è sbagliata: un'esclamazione o un desiderio non è né vero né falso. «Chiudi la porta!» è sbagliata: un ordine non è né vero né falso. «Che ore sono?» è sbagliata: una domanda non è né vera né falsa."
+ },
+ {
+  "id_question": "1102",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Logica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Che cos'è la logica",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 11.1"
+  },
+  "text": "Chi è considerato il fondatore della logica?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Platone"
+   },
+   {
+    "id": "b",
+    "text": "Socrate"
+   },
+   {
+    "id": "c",
+    "text": "Aristotele"
+   },
+   {
+    "id": "d",
+    "text": "Pitagora"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Aristotele (IV sec. a.C.) fu il primo a studiare in modo sistematico le forme del ragionamento valido, nelle opere poi raccolte nell'Organon.",
+  "informal_explanation": "Le regole del ragionamento le ha scritte per primo Aristotele.",
+  "question_response_explanation": "La risposta corretta è «Aristotele». Aristotele, con gli scritti raccolti nell'Organon. «Platone» è sbagliata: Platone usava la dialettica, ma non sistematizzò la logica. «Socrate» è sbagliata: Socrate non scrisse nulla. «Pitagora» è sbagliata: Pitagora si occupò di numeri e armonia."
+ },
+ {
+  "id_question": "1103",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Logica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Che cos'è la logica",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 11.1"
+  },
+  "text": "Che cosa afferma il principio di non contraddizione?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Ogni proposizione è vera"
+   },
+   {
+    "id": "b",
+    "text": "Una proposizione non può essere vera e falsa insieme"
+   },
+   {
+    "id": "c",
+    "text": "Tutto è relativo"
+   },
+   {
+    "id": "d",
+    "text": "Le premesse sono sempre vere"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "Il principio di non contraddizione: ¬(A ∧ ¬A), cioè una proposizione e la sua negazione non possono essere vere insieme.",
+  "informal_explanation": "Non può piovere e non piovere nello stesso posto nello stesso momento.",
+  "question_response_explanation": "La risposta corretta è «Una proposizione non può essere vera e falsa insieme». Non A e non-A nello stesso tempo. «Ogni proposizione è vera» è sbagliata: le proposizioni possono essere false. «Tutto è relativo» è sbagliata: il relativismo non è un principio logico. «Le premesse sono sempre vere» è sbagliata: le premesse possono essere false: la logica dice solo cosa ne segue."
+ },
+ {
+  "id_question": "1104",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Logica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "I connettivi logici",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 11.2"
+  },
+  "text": "Quando è vera la congiunzione «A e B»?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Quando entrambe sono false"
+   },
+   {
+    "id": "b",
+    "text": "Quando entrambe sono vere"
+   },
+   {
+    "id": "c",
+    "text": "Quando almeno una è vera"
+   },
+   {
+    "id": "d",
+    "text": "Sempre"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "La congiunzione A ∧ B è vera se e solo se A e B sono entrambe vere; in tutti gli altri casi è falsa.",
+  "informal_explanation": "«Prendo il pane e il latte» è vero solo se li prendi tutti e due.",
+  "question_response_explanation": "La risposta corretta è «Quando entrambe sono vere». Servono entrambe vere. «Quando entrambe sono false» è sbagliata: con entrambe false la congiunzione è falsa. «Quando almeno una è vera» è sbagliata: «almeno una vera» è la disgiunzione (o). «Sempre» è sbagliata: non è sempre vera: basta una falsa per renderla falsa."
+ },
+ {
+  "id_question": "1105",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Logica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "I connettivi logici",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 11.2"
+  },
+  "text": "Quando è falsa l'implicazione «se A allora B»?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Quando B è vera"
+   },
+   {
+    "id": "b",
+    "text": "Quando A è falsa"
+   },
+   {
+    "id": "c",
+    "text": "Quando A è vera e B è falsa"
+   },
+   {
+    "id": "d",
+    "text": "Quando A e B sono false"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "L'implicazione materiale A → B è falsa solo quando l'antecedente A è vero e il conseguente B è falso; in tutti gli altri casi è vera.",
+  "informal_explanation": "«Se piove, prendo l'ombrello» è smentita solo se piove e non prendi l'ombrello.",
+  "question_response_explanation": "La risposta corretta è «Quando A è vera e B è falsa». È l'unico caso falso. «Quando B è vera» è sbagliata: con B vera l'implicazione è sempre vera. «Quando A è falsa» è sbagliata: con A falsa l'implicazione è vera, qualunque sia B. «Quando A e B sono false» è sbagliata: con A e B false l'implicazione è vera."
+ },
+ {
+  "id_question": "1106",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Logica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Tavole di verità",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 11.3"
+  },
+  "text": "Quante righe ha la tavola di verità di tre proposizioni?",
+  "option": [
+   {
+    "id": "a",
+    "text": "8"
+   },
+   {
+    "id": "b",
+    "text": "6"
+   },
+   {
+    "id": "c",
+    "text": "3"
+   },
+   {
+    "id": "d",
+    "text": "9"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "Ogni proposizione può essere vera o falsa, quindi con n proposizioni le combinazioni sono 2ⁿ: con 3 proposizioni 2³ = 8 righe.",
+  "informal_explanation": "Ogni nuova proposizione raddoppia i casi: 2, 4, 8.",
+  "question_response_explanation": "La risposta corretta è «8». 2³ = 8. «6» è sbagliata: 6 è 2 × 3: si è moltiplicato invece di elevare a potenza. «3» è sbagliata: 3 è il numero delle proposizioni, non dei casi. «9» è sbagliata: 9 è 3²: base ed esponente invertiti."
+ },
+ {
+  "id_question": "1107",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Logica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Tavole di verità",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 11.3"
+  },
+  "text": "Come si chiama una formula sempre vera, come «A o non A»?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Tautologia"
+   },
+   {
+    "id": "b",
+    "text": "Contraddizione"
+   },
+   {
+    "id": "c",
+    "text": "Paradosso"
+   },
+   {
+    "id": "d",
+    "text": "Fallacia"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "Una tautologia è una formula vera per ogni assegnazione di valori di verità alle sue variabili, come A ∨ ¬A (terzo escluso).",
+  "informal_explanation": "«Domani piove o non piove» è vera sempre, qualunque tempo faccia.",
+  "question_response_explanation": "La risposta corretta è «Tautologia». Una tautologia. «Contraddizione» è sbagliata: una contraddizione è sempre falsa, come A ∧ ¬A. «Paradosso» è sbagliata: un paradosso porta a conclusioni contraddittorie, non è sempre vero. «Fallacia» è sbagliata: una fallacia è un ragionamento scorretto."
+ },
+ {
+  "id_question": "1108",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Logica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Tavole di verità",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 11.3"
+  },
+  "text": "Secondo De Morgan, «non (A e B)» equivale a…",
+  "option": [
+   {
+    "id": "a",
+    "text": "non A o non B"
+   },
+   {
+    "id": "b",
+    "text": "A o B"
+   },
+   {
+    "id": "c",
+    "text": "A e non B"
+   },
+   {
+    "id": "d",
+    "text": "non A e non B"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "La prima legge di De Morgan: ¬(A ∧ B) ≡ ¬A ∨ ¬B. Negando una congiunzione si ottiene la disgiunzione delle negazioni.",
+  "informal_explanation": "«Non è vero che ho preso pane e latte» vuol dire che almeno uno dei due non l'ho preso.",
+  "question_response_explanation": "La risposta corretta è «non A o non B». ¬(A ∧ B) = ¬A ∨ ¬B. «A o B» è sbagliata: A ∨ B non contiene negazioni. «A e non B» è sbagliata: A ∧ ¬B è solo uno dei casi possibili. «non A e non B» è sbagliata: ¬A ∧ ¬B è la negazione di A ∨ B, l'altra legge di De Morgan."
+ },
+ {
+  "id_question": "1109",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Logica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il sillogismo",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 11.4"
+  },
+  "text": "Da quante premesse è formato un sillogismo?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Una"
+   },
+   {
+    "id": "b",
+    "text": "Quattro"
+   },
+   {
+    "id": "c",
+    "text": "Due"
+   },
+   {
+    "id": "d",
+    "text": "Tre"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Il sillogismo categorico è formato da una premessa maggiore, una premessa minore e una conclusione, legate da un termine medio che compare nelle premesse.",
+  "informal_explanation": "Due frasi di partenza e una conclusione.",
+  "question_response_explanation": "La risposta corretta è «Due». Due premesse e una conclusione. «Una» è sbagliata: una sola premessa non basta a un sillogismo. «Quattro» è sbagliata: quattro premesse non fanno un sillogismo classico. «Tre» è sbagliata: tre premesse non fanno un sillogismo classico."
+ },
+ {
+  "id_question": "1110",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Logica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il sillogismo",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 11.4"
+  },
+  "text": "«Tutti i gatti volano; Fufi è un gatto; quindi Fufi vola». Il ragionamento è…",
+  "option": [
+   {
+    "id": "a",
+    "text": "Una tautologia"
+   },
+   {
+    "id": "b",
+    "text": "Valido ma con una premessa falsa"
+   },
+   {
+    "id": "c",
+    "text": "Non valido"
+   },
+   {
+    "id": "d",
+    "text": "Valido e fondato"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "La validità dipende solo dalla forma: se le premesse fossero vere, la conclusione lo sarebbe. Un ragionamento valido con una premessa falsa non è fondato (sound).",
+  "informal_explanation": "La logica funziona, ma è partita da un'informazione sbagliata: i gatti non volano.",
+  "question_response_explanation": "La risposta corretta è «Valido ma con una premessa falsa». La forma è corretta, ma una premessa è falsa. «Una tautologia» è sbagliata: non è una tautologia: dipende dalle premesse. «Non valido» è sbagliata: la forma è corretta, quindi il ragionamento è valido. «Valido e fondato» è sbagliata: non è fondato, perché una premessa è falsa."
+ },
+ {
+  "id_question": "1111",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Logica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Deduzione, induzione e abduzione",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 11.5"
+  },
+  "text": "Quale ragionamento va dai casi osservati a una regola generale?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Sillogismo"
+   },
+   {
+    "id": "b",
+    "text": "Abduzione"
+   },
+   {
+    "id": "c",
+    "text": "Deduzione"
+   },
+   {
+    "id": "d",
+    "text": "Induzione"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "L'induzione generalizza da casi particolari osservati a una regola generale; la conclusione è probabile, non necessaria.",
+  "informal_explanation": "Ogni mattina sorge il Sole, quindi sorgerà anche domani: è induzione.",
+  "question_response_explanation": "La risposta corretta è «Induzione». L'induzione: conclusioni probabili, non certe. «Sillogismo» è sbagliata: il sillogismo è una forma di deduzione. «Abduzione» è sbagliata: l'abduzione cerca la spiegazione più plausibile di un fatto. «Deduzione» è sbagliata: la deduzione va dal generale al particolare."
+ },
+ {
+  "id_question": "1112",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Logica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Deduzione, induzione e abduzione",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 11.5"
+  },
+  "text": "Che cosa mostra la scoperta dei cigni neri in Australia?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Il limite dell'induzione"
+   },
+   {
+    "id": "b",
+    "text": "Un errore di calcolo"
+   },
+   {
+    "id": "c",
+    "text": "La forza della deduzione"
+   },
+   {
+    "id": "d",
+    "text": "Il principio del terzo escluso"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "La scoperta dei cigni neri in Australia (fine Seicento) smentì la generalizzazione «tutti i cigni sono bianchi»: un solo controesempio basta a falsificare una legge induttiva.",
+  "informal_explanation": "Mille cigni bianchi non provano la regola; un solo cigno nero la fa cadere.",
+  "question_response_explanation": "La risposta corretta è «Il limite dell'induzione». Un solo controesempio smentisce «tutti i cigni sono bianchi». «Un errore di calcolo» è sbagliata: non c'è nessun errore di calcolo. «La forza della deduzione» è sbagliata: la deduzione non c'entra: è la generalizzazione induttiva a cadere. «Il principio del terzo escluso» è sbagliata: il terzo escluso riguarda vero e falso, non i cigni."
+ },
+ {
+  "id_question": "1113",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Logica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Le fallacie",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 11.6"
+  },
+  "text": "Come si chiama la fallacia che attacca la persona invece dell'argomento?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Post hoc"
+   },
+   {
+    "id": "b",
+    "text": "Uomo di paglia"
+   },
+   {
+    "id": "c",
+    "text": "Ad hominem"
+   },
+   {
+    "id": "d",
+    "text": "Ad populum"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "L'argumentum ad hominem attacca la persona che sostiene una tesi (carattere, interessi, provenienza) invece di discutere la tesi stessa.",
+  "informal_explanation": "«Non ascoltarlo, è un ignorante»: non dice perché ha torto, attacca chi parla.",
+  "question_response_explanation": "La risposta corretta è «Ad hominem». Ad hominem, «contro la persona». «Post hoc» è sbagliata: il post hoc scambia la successione per causa. «Uomo di paglia» è sbagliata: l'uomo di paglia deforma la tesi dell'altro. «Ad populum» è sbagliata: l'ad populum usa l'opinione della maggioranza."
+ },
+ {
+  "id_question": "1114",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Logica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Le fallacie",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 11.6"
+  },
+  "text": "Quale fallacia presenta solo due alternative quando ce ne sono altre?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Ad hominem"
+   },
+   {
+    "id": "b",
+    "text": "Falsa dicotomia"
+   },
+   {
+    "id": "c",
+    "text": "Pendio scivoloso"
+   },
+   {
+    "id": "d",
+    "text": "Uomo di paglia"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "La falsa dicotomia (falso dilemma) presenta due sole alternative escludendo indebitamente le altre possibilità.",
+  "informal_explanation": "«O sei con me o sei contro di me»: e se fossi d'accordo solo in parte?",
+  "question_response_explanation": "La risposta corretta è «Falsa dicotomia». La falsa dicotomia. «Ad hominem» è sbagliata: l'ad hominem attacca la persona. «Pendio scivoloso» è sbagliata: il pendio scivoloso prevede una catena di conseguenze catastrofiche. «Uomo di paglia» è sbagliata: l'uomo di paglia deforma la tesi."
+ },
+ {
+  "id_question": "1115",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Logica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Le fallacie",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 11.6"
+  },
+  "text": "«Ho indossato la maglia rossa e la squadra ha vinto: è merito della maglia». Che fallacia è?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Uomo di paglia"
+   },
+   {
+    "id": "b",
+    "text": "Post hoc"
+   },
+   {
+    "id": "c",
+    "text": "Ad populum"
+   },
+   {
+    "id": "d",
+    "text": "Tautologia"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "Post hoc ergo propter hoc: dedurre che A è causa di B solo perché B è avvenuto dopo A.",
+  "informal_explanation": "La squadra ha vinto dopo la maglia rossa, non per la maglia rossa.",
+  "question_response_explanation": "La risposta corretta è «Post hoc». Post hoc: scambiare la successione per causa. «Uomo di paglia» è sbagliata: l'uomo di paglia deforma una tesi. «Ad populum» è sbagliata: l'ad populum si appella all'opinione dei più. «Tautologia» è sbagliata: una tautologia è una formula sempre vera, non un errore."
+ },
+ {
+  "id_question": "1116",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Logica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Quantificatori e insiemi",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 11.7"
+  },
+  "text": "Qual è la negazione di «tutti i corvi sono neri»?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Nessun corvo è nero"
+   },
+   {
+    "id": "b",
+    "text": "Alcuni corvi sono neri"
+   },
+   {
+    "id": "c",
+    "text": "Tutti i corvi sono bianchi"
+   },
+   {
+    "id": "d",
+    "text": "Almeno un corvo non è nero"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "La negazione di ∀x P(x) è ∃x ¬P(x): «non tutti i corvi sono neri» equivale a «esiste almeno un corvo non nero».",
+  "informal_explanation": "Per smentire «tutti» basta trovarne uno che fa eccezione.",
+  "question_response_explanation": "La risposta corretta è «Almeno un corvo non è nero». Basta un corvo non nero. «Nessun corvo è nero» è sbagliata: «nessun corvo è nero» è troppo forte: non è la negazione, ma il contrario. «Alcuni corvi sono neri» è sbagliata: «alcuni sono neri» è compatibile con la frase iniziale, quindi non la nega. «Tutti i corvi sono bianchi» è sbagliata: «tutti bianchi» è un'affermazione diversa e più forte."
+ },
+ {
+  "id_question": "1117",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Logica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Quantificatori e insiemi",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 11.7"
+  },
+  "text": "Che cosa significa il simbolo ∃?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Esiste almeno un"
+   },
+   {
+    "id": "b",
+    "text": "Per ogni"
+   },
+   {
+    "id": "c",
+    "text": "Non"
+   },
+   {
+    "id": "d",
+    "text": "Se e solo se"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "∃ è il quantificatore esistenziale: ∃x P(x) significa «esiste almeno un x per cui vale P».",
+  "informal_explanation": "∃ è una E rovesciata: «esiste».",
+  "question_response_explanation": "La risposta corretta è «Esiste almeno un». Quantificatore esistenziale. «Per ogni» è sbagliata: «per ogni» si scrive ∀. «Non» è sbagliata: la negazione si scrive ¬. «Se e solo se» è sbagliata: «se e solo se» si scrive ↔."
+ },
+ {
+  "id_question": "1118",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Logica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Logica e computer",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 11.8"
+  },
+  "text": "Chi creò l'algebra con i soli valori 0 e 1?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Alan Turing"
+   },
+   {
+    "id": "b",
+    "text": "Aristotele"
+   },
+   {
+    "id": "c",
+    "text": "Kurt Gödel"
+   },
+   {
+    "id": "d",
+    "text": "George Boole"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "George Boole, nell'Analisi matematica della logica (1847) e nelle Leggi del pensiero (1854), trasforma la logica in un'algebra con i valori 0 e 1.",
+  "informal_explanation": "Boole riduce il vero e il falso a 1 e 0: la base dei computer.",
+  "question_response_explanation": "La risposta corretta è «George Boole». L'algebra di Boole. «Alan Turing» è sbagliata: Turing descrisse la macchina universale. «Aristotele» è sbagliata: Aristotele fondò la logica del sillogismo. «Kurt Gödel» è sbagliata: Gödel dimostrò i teoremi di incompletezza."
+ },
+ {
+  "id_question": "1119",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Logica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Logica e computer",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 11.8"
+  },
+  "text": "Quale porta logica dà 1 solo se entrambi gli ingressi valgono 1?",
+  "option": [
+   {
+    "id": "a",
+    "text": "OR"
+   },
+   {
+    "id": "b",
+    "text": "NOT"
+   },
+   {
+    "id": "c",
+    "text": "AND"
+   },
+   {
+    "id": "d",
+    "text": "XOR"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "La porta AND restituisce 1 se e solo se tutti gli ingressi valgono 1: realizza la congiunzione.",
+  "informal_explanation": "AND = «e»: serve che siano accesi entrambi.",
+  "question_response_explanation": "La risposta corretta è «AND». AND, come la congiunzione. «OR» è sbagliata: OR dà 1 se almeno un ingresso è 1. «NOT» è sbagliata: NOT ha un solo ingresso e lo inverte. «XOR» è sbagliata: XOR dà 1 solo se gli ingressi sono diversi."
+ },
+ {
+  "id_question": "1120",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Logica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Logica e computer",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 11.8"
+  },
+  "text": "Chi descrisse nel 1936 il modello teorico di ogni computer?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Leibniz"
+   },
+   {
+    "id": "b",
+    "text": "George Boole"
+   },
+   {
+    "id": "c",
+    "text": "Alan Turing"
+   },
+   {
+    "id": "d",
+    "text": "Claude Shannon"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Alan Turing, nel 1936, definì la macchina di Turing, modello astratto di calcolo che può eseguire qualsiasi algoritmo: è il fondamento teorico dell'informatica.",
+  "informal_explanation": "Prima ancora che esistessero i computer, Turing descrisse come dovrebbe funzionare una macchina che calcola.",
+  "question_response_explanation": "La risposta corretta è «Alan Turing». La macchina di Turing. «Leibniz» è sbagliata: Leibniz sognò un calcolo universale, ma nel Seicento. «George Boole» è sbagliata: Boole fornì l'algebra della logica, nell'Ottocento. «Claude Shannon» è sbagliata: Shannon applicò l'algebra di Boole ai circuiti nel 1937."
+ },
+ {
+  "id_question": "1121",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Logica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Indovinelli logici",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 11.9"
+  },
+  "text": "Sull'isola dei cavalieri (sempre sinceri) e dei furfanti (sempre bugiardi), chi può dire «Io sono un furfante»?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Entrambi"
+   },
+   {
+    "id": "b",
+    "text": "Solo un furfante"
+   },
+   {
+    "id": "c",
+    "text": "Nessuno dei due"
+   },
+   {
+    "id": "d",
+    "text": "Solo un cavaliere"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Se lo dicesse un cavaliere direbbe il falso, ma i cavalieri non mentono; se lo dicesse un furfante direbbe il vero, ma i furfanti mentono sempre. Nessuno dei due può pronunciare la frase.",
+  "informal_explanation": "È una frase che si «morde la coda»: nessuno sull'isola può dirla senza contraddirsi.",
+  "question_response_explanation": "La risposta corretta è «Nessuno dei due». Un cavaliere mentirebbe, un furfante direbbe il vero. «Entrambi» è sbagliata: se non può dirlo nessuno dei due, tanto meno entrambi. «Solo un furfante» è sbagliata: un furfante che lo dicesse direbbe la verità. «Solo un cavaliere» è sbagliata: un cavaliere che lo dicesse mentirebbe."
+ },
+ {
+  "id_question": "1122",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Logica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "I grandi logici",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 11.10"
+  },
+  "text": "Chi scrisse i Principia Mathematica con Whitehead?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Bertrand Russell"
+   },
+   {
+    "id": "b",
+    "text": "Gödel"
+   },
+   {
+    "id": "c",
+    "text": "Frege"
+   },
+   {
+    "id": "d",
+    "text": "Boole"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "I Principia Mathematica (1910–1913) di Bertrand Russell e Alfred North Whitehead tentano di fondare tutta la matematica sulla logica.",
+  "informal_explanation": "Russell, dopo aver trovato il suo paradosso, provò a ricostruire la matematica con Whitehead.",
+  "question_response_explanation": "La risposta corretta è «Bertrand Russell». Bertrand Russell. «Gödel» è sbagliata: Gödel mostrò i limiti di progetti come quello dei Principia. «Frege» è sbagliata: Frege aveva tentato un'impresa simile prima, da solo. «Boole» è sbagliata: Boole visse nell'Ottocento."
+ },
+ {
+  "id_question": "1123",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Logica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "I grandi logici",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 11.10"
+  },
+  "text": "Chi fondò la logica moderna dei predicati nell'Ottocento?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Kant"
+   },
+   {
+    "id": "b",
+    "text": "Gottlob Frege"
+   },
+   {
+    "id": "c",
+    "text": "Hegel"
+   },
+   {
+    "id": "d",
+    "text": "Leibniz"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "Gottlob Frege, con l'Ideografia (Begriffsschrift, 1879), introdusse la logica dei predicati e i quantificatori moderni.",
+  "informal_explanation": "Frege inventò il linguaggio formale che usano ancora oggi i logici.",
+  "question_response_explanation": "La risposta corretta è «Gottlob Frege». Gottlob Frege. «Kant» è sbagliata: Kant considerava la logica aristotelica già completa. «Hegel» è sbagliata: Hegel elaborò una logica dialettica, non formale. «Leibniz» è sbagliata: Leibniz anticipò alcune idee, ma due secoli prima."
+ },
+ {
+  "id_question": "1124",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Logica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Paradossi della logica",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 11.11"
+  },
+  "text": "Quale frase esprime il paradosso del mentitore?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Questa frase è falsa"
+   },
+   {
+    "id": "b",
+    "text": "Penso, dunque sono"
+   },
+   {
+    "id": "c",
+    "text": "So di non sapere"
+   },
+   {
+    "id": "d",
+    "text": "Tutti gli uomini sono mortali"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "«Questa frase è falsa» è autoreferenziale: se è vera ciò che dice è il caso, quindi è falsa; se è falsa, ciò che dice non è il caso, quindi è vera.",
+  "informal_explanation": "La frase parla di sé stessa e si contraddice in entrambi i casi.",
+  "question_response_explanation": "La risposta corretta è «Questa frase è falsa». Se è vera è falsa, se è falsa è vera. «Penso, dunque sono» è sbagliata: «penso, dunque sono» è il cogito di Cartesio. «So di non sapere» è sbagliata: «so di non sapere» è attribuito a Socrate. «Tutti gli uomini sono mortali» è sbagliata: «tutti gli uomini sono mortali» è una premessa di sillogismo."
+ },
+ {
+  "id_question": "1125",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Logica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Paradossi della logica",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 11.11"
+  },
+  "text": "A quale paradosso è legato il barbiere che rade chi non si rade da solo?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Paradosso dei gemelli"
+   },
+   {
+    "id": "b",
+    "text": "Paradosso di Fermi"
+   },
+   {
+    "id": "c",
+    "text": "Paradosso di Russell"
+   },
+   {
+    "id": "d",
+    "text": "Paradosso di Zenone"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Il paradosso di Russell: l'insieme R degli insiemi che non contengono sé stessi; R ∈ R se e solo se R ∉ R. Il barbiere ne è la versione divulgativa.",
+  "informal_explanation": "Il barbiere che rade chi non si rade da solo non sa se radersi: come l'insieme di Russell.",
+  "question_response_explanation": "La risposta corretta è «Paradosso di Russell». L'insieme degli insiemi che non contengono se stessi. «Paradosso dei gemelli» è sbagliata: il paradosso dei gemelli riguarda la relatività. «Paradosso di Fermi» è sbagliata: Fermi riguarda la vita extraterrestre. «Paradosso di Zenone» è sbagliata: Zenone riguarda il movimento."
+ },
+ {
+  "id_question": "1126",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Logica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Paradossi della logica",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 11.11"
+  },
+  "text": "Che cosa dimostrano i teoremi di incompletezza di Gödel (1931)?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Che esistono verità non dimostrabili dentro un sistema"
+   },
+   {
+    "id": "b",
+    "text": "Che ogni affermazione è dimostrabile"
+   },
+   {
+    "id": "c",
+    "text": "Che i computer non possono sbagliare"
+   },
+   {
+    "id": "d",
+    "text": "Che la matematica è contraddittoria"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "Il primo teorema di incompletezza (1931): in ogni sistema formale coerente in grado di esprimere l'aritmetica esistono enunciati veri che non sono dimostrabili nel sistema.",
+  "informal_explanation": "Qualunque insieme di regole tu scelga per la matematica, resteranno verità che quelle regole non riescono a dimostrare.",
+  "question_response_explanation": "La risposta corretta è «Che esistono verità non dimostrabili dentro un sistema». In ogni sistema abbastanza potente ci sono verità indimostrabili. «Che ogni affermazione è dimostrabile» è sbagliata: è proprio il contrario: non tutto è dimostrabile. «Che i computer non possono sbagliare» è sbagliata: non riguarda gli errori dei computer. «Che la matematica è contraddittoria» è sbagliata: Gödel non dimostra che la matematica è contraddittoria."
+ },
+ {
+  "id_question": "1127",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Logica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Paradossi della logica",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 11.11"
+  },
+  "text": "A quale personaggio antico è attribuita una forma del paradosso del mentitore?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Talete"
+   },
+   {
+    "id": "b",
+    "text": "Pericle"
+   },
+   {
+    "id": "c",
+    "text": "Diogene"
+   },
+   {
+    "id": "d",
+    "text": "Epimenide"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "Epimenide di Creta avrebbe detto «tutti i cretesi mentono»: una frase che, detta da un cretese, sembra contraddirsi; è considerata un antenato del paradosso del mentitore.",
+  "informal_explanation": "Un cretese che dice che tutti i cretesi mentono: sta mentendo o no?",
+  "question_response_explanation": "La risposta corretta è «Epimenide». Il cretese Epimenide: «tutti i cretesi mentono». «Talete» è sbagliata: Talete è il primo filosofo, legato all'acqua. «Pericle» è sbagliata: Pericle fu un politico ateniese. «Diogene» è sbagliata: Diogene è il filosofo cinico della botte."
+ },
+ {
+  "id_question": "1128",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Logica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Paradossi della logica",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 11.11"
+  },
+  "text": "Nel paradosso dell'impiccagione a sorpresa, che cosa succede alla fine?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Il condannato indovina il giorno"
+   },
+   {
+    "id": "b",
+    "text": "Il boia arriva e il condannato è sorpreso"
+   },
+   {
+    "id": "c",
+    "text": "Il condannato viene liberato"
+   },
+   {
+    "id": "d",
+    "text": "Il giudice cambia idea"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "Il ragionamento del condannato (escludere venerdì, poi giovedì, e così via) è scorretto: proprio perché crede che non accadrà, l'esecuzione arriva come sorpresa, e l'annuncio risulta vero.",
+  "informal_explanation": "Il condannato si convince di essere salvo con un ragionamento sbagliato, e la sorpresa arriva.",
+  "question_response_explanation": "La risposta corretta è «Il boia arriva e il condannato è sorpreso». Il ragionamento che escludeva ogni giorno era sbagliato. «Il condannato indovina il giorno» è sbagliata: non indovina il giorno: per questo è una sorpresa. «Il condannato viene liberato» è sbagliata: nel paradosso il condannato non viene liberato. «Il giudice cambia idea» è sbagliata: il giudice non cambia idea."
+ },
+ {
+  "id_question": "1129",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Logica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Paradossi della logica",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 11.11"
+  },
+  "text": "Quale teoria matematica fu messa in crisi dal paradosso di Russell?",
+  "option": [
+   {
+    "id": "a",
+    "text": "L'aritmetica dei numeri primi"
+   },
+   {
+    "id": "b",
+    "text": "Il calcolo delle probabilità"
+   },
+   {
+    "id": "c",
+    "text": "La teoria degli insiemi"
+   },
+   {
+    "id": "d",
+    "text": "La geometria euclidea"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Il paradosso di Russell (1901) mostrò una contraddizione nella teoria «ingenua» degli insiemi di Cantor e Frege, portando a teorie assiomatiche come quella di Zermelo-Fraenkel.",
+  "informal_explanation": "L'idea che ogni proprietà definisca un insieme portava a una contraddizione: bisognava cambiare le regole degli insiemi.",
+  "question_response_explanation": "La risposta corretta è «La teoria degli insiemi». Nel 1901, la teoria «ingenua» degli insiemi. «L'aritmetica dei numeri primi» è sbagliata: l'aritmetica dei primi non è coinvolta. «Il calcolo delle probabilità» è sbagliata: il calcolo delle probabilità non è il tema. «La geometria euclidea» è sbagliata: la geometria euclidea non è toccata dal paradosso."
+ },
+ {
+  "id_question": "1130",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Logica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Deduzione, induzione e abduzione",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 11.5"
+  },
+  "text": "«L'erba è bagnata, quindi probabilmente ha piovuto». Che ragionamento è?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Tautologia"
+   },
+   {
+    "id": "b",
+    "text": "Abduzione"
+   },
+   {
+    "id": "c",
+    "text": "Deduzione"
+   },
+   {
+    "id": "d",
+    "text": "Sillogismo"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "L'abduzione (Peirce) inferisce l'ipotesi che spiega meglio un fatto osservato: è plausibile, ma non certa, perché altre cause sono possibili.",
+  "informal_explanation": "L'erba è bagnata: forse ha piovuto, ma potrebbero essere anche gli irrigatori.",
+  "question_response_explanation": "La risposta corretta è «Abduzione». La spiegazione più plausibile di un fatto. «Tautologia» è sbagliata: una tautologia è una formula sempre vera. «Deduzione» è sbagliata: la deduzione darebbe una conclusione certa. «Sillogismo» è sbagliata: il sillogismo è una forma di deduzione."
+ }
+]

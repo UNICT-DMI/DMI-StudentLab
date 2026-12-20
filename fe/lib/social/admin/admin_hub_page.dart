@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../../theme/nightTheme.dart';
+import 'admin_access.dart';
 
 /// Una voce dentro una sezione dell'Admin Panel.
 ///
@@ -79,8 +80,18 @@ class _AdminHubPageState extends State<AdminHubPage> {
     _loadCounts();
   }
 
+  /// Solo le voci delle aree concesse; i gruppi rimasti vuoti spariscono.
+  List<AdminHubGroup> get _visibleGroups => <AdminHubGroup>[
+        for (final AdminHubGroup g in widget.groups)
+          if (g.entries.any((AdminHubEntry e) => AdminAccess.showsTitle(e.title)))
+            AdminHubGroup(
+              title: g.title,
+              entries: g.entries.where((AdminHubEntry e) => AdminAccess.showsTitle(e.title)).toList(),
+            ),
+      ];
+
   Future<void> _loadCounts() async {
-    for (final AdminHubGroup group in widget.groups) {
+    for (final AdminHubGroup group in _visibleGroups) {
       for (final AdminHubEntry entry in group.entries) {
         final Future<int?> Function()? count = entry.count;
         if (count == null) continue;
@@ -137,7 +148,7 @@ class _AdminHubPageState extends State<AdminHubPage> {
                       ),
                     ),
                   ]),
-                  for (final AdminHubGroup group in widget.groups) ...<Widget>[
+                  for (final AdminHubGroup group in _visibleGroups) ...<Widget>[
                     const SizedBox(height: 20),
                     if (group.title != null)
                       Padding(

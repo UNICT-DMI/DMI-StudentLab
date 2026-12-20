@@ -1,0 +1,339 @@
+{
+ "schema": "studentlab.dictionary/1",
+ "metadata": {
+  "university": "StudentLab",
+  "department": "Cultura generale",
+  "department_code": "CULTURA",
+  "course": "Scuole superiori",
+  "course_code": "SUPERIORI",
+  "subject": "Arte",
+  "academic_year": "2025",
+  "teachers": [],
+  "source": "cultura/superiori/question/arte.json",
+  "generated_from": "glossario del libro «Cultura generale»"
+ },
+ "topics": [
+  {
+   "id": "libro-arte-1",
+   "title": "L'arte antica"
+  },
+  {
+   "id": "libro-arte-2",
+   "title": "L'arte romana"
+  },
+  {
+   "id": "libro-arte-3",
+   "title": "Il Medioevo"
+  },
+  {
+   "id": "libro-arte-4",
+   "title": "Il Quattrocento"
+  },
+  {
+   "id": "libro-arte-5",
+   "title": "Il Rinascimento maturo"
+  },
+  {
+   "id": "libro-arte-6",
+   "title": "Il Barocco"
+  },
+  {
+   "id": "libro-arte-7",
+   "title": "Neoclassicismo e Romanticismo"
+  },
+  {
+   "id": "libro-arte-8",
+   "title": "Impressionismo e oltre"
+  },
+  {
+   "id": "libro-arte-9",
+   "title": "Le avanguardie del Novecento"
+  },
+  {
+   "id": "libro-arte-10",
+   "title": "Tecniche e musei"
+  },
+  {
+   "id": "libro-arte-11",
+   "title": "Paradossi nell'arte"
+  }
+ ],
+ "entries": [
+  {
+   "id": "Ordine architettonico",
+   "term": "Ordine architettonico",
+   "aliases": [
+    "ordini"
+   ],
+   "topic": "libro-arte-1",
+   "formal_definition": "Insieme di regole per colonna e trabeazione: dorico, ionico, corinzio.",
+   "informal_definition": "Le «regole di stile» delle colonne greche: il dorico è semplice, lo ionico ha le volute a ricciolo, il corinzio le foglie d'acanto.",
+   "quiz_question_ids": [
+    "601",
+    "602",
+    "603",
+    "604"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 1 L'arte antica"
+   }
+  },
+  {
+   "id": "Capitello",
+   "term": "Capitello",
+   "aliases": [],
+   "topic": "libro-arte-1",
+   "formal_definition": "Parte superiore della colonna, diversa in ogni ordine.",
+   "informal_definition": "La «testa» della colonna: guardandola capisci subito di che ordine è.",
+   "quiz_question_ids": [
+    "601",
+    "602",
+    "603",
+    "604"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 1 L'arte antica"
+   }
+  },
+  {
+   "id": "Canone",
+   "term": "Canone",
+   "aliases": [],
+   "topic": "libro-arte-1",
+   "formal_definition": "Regola delle proporzioni ideali del corpo, fissata da Policleto.",
+   "informal_definition": "La ricetta delle proporzioni perfette del corpo umano, usata dagli scultori greci.",
+   "quiz_question_ids": [
+    "601",
+    "602",
+    "603",
+    "604"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 1 L'arte antica"
+   }
+  },
+  {
+   "id": "Cupola",
+   "term": "Cupola",
+   "aliases": [],
+   "topic": "libro-arte-2",
+   "formal_definition": "Copertura a forma di mezza sfera; celebri quelle del Pantheon e di Santa Maria del Fiore.",
+   "informal_definition": "Il tetto tondo a forma di mezza palla che copre chiese e templi.",
+   "quiz_question_ids": [
+    "605",
+    "606"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 2 L'arte romana"
+   }
+  },
+  {
+   "id": "Mosaico",
+   "term": "Mosaico",
+   "aliases": [],
+   "topic": "libro-arte-3",
+   "formal_definition": "Immagine fatta di piccole tessere di pietra o vetro accostate.",
+   "informal_definition": "Un'immagine fatta come un puzzle, accostando tanti pezzetti colorati.",
+   "quiz_question_ids": [
+    "607",
+    "608",
+    "609"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 3 Il Medioevo"
+   }
+  },
+  {
+   "id": "Arco a sesto acuto",
+   "term": "Arco a sesto acuto",
+   "aliases": [
+    "sesto acuto"
+   ],
+   "topic": "libro-arte-3",
+   "formal_definition": "Arco appuntito tipico del gotico.",
+   "informal_definition": "L'arco a punta delle cattedrali gotiche, che spinge lo sguardo verso l'alto.",
+   "quiz_question_ids": [
+    "607",
+    "608",
+    "609"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 3 Il Medioevo"
+   }
+  },
+  {
+   "id": "Prospettiva",
+   "term": "Prospettiva",
+   "aliases": [],
+   "topic": "libro-arte-4",
+   "formal_definition": "Tecnica per rappresentare lo spazio in profondità su una superficie piana.",
+   "informal_definition": "Il trucco per far sembrare profondo un quadro piatto: le cose lontane diventano più piccole.",
+   "quiz_question_ids": [
+    "610",
+    "611",
+    "612"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 4 Il Quattrocento"
+   }
+  },
+  {
+   "id": "Sfumato",
+   "term": "Sfumato",
+   "aliases": [],
+   "topic": "libro-arte-5",
+   "formal_definition": "Tecnica di Leonardo che rende i contorni morbidi e velati.",
+   "informal_definition": "Niente linee nette: i contorni si perdono piano piano, come nella Gioconda.",
+   "quiz_question_ids": [
+    "613",
+    "614",
+    "615",
+    "616",
+    "617"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 5 Il Rinascimento maturo"
+   }
+  },
+  {
+   "id": "Barocco",
+   "term": "Barocco",
+   "aliases": [],
+   "topic": "libro-arte-6",
+   "formal_definition": "Stile del Seicento che cerca stupore, movimento e teatralità.",
+   "informal_definition": "L'arte che vuole stupire: curve, movimento, effetti da teatro.",
+   "quiz_question_ids": [
+    "618",
+    "619"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 6 Il Barocco"
+   }
+  },
+  {
+   "id": "Neoclassicismo",
+   "term": "Neoclassicismo",
+   "aliases": [],
+   "topic": "libro-arte-7",
+   "formal_definition": "Stile di fine Settecento che torna alla bellezza calma dell'arte greca.",
+   "informal_definition": "Il ritorno all'eleganza calma e ordinata delle statue greche.",
+   "quiz_question_ids": [
+    "620",
+    "621"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 7 Neoclassicismo e Romanticismo"
+   }
+  },
+  {
+   "id": "Impressionismo",
+   "term": "Impressionismo",
+   "aliases": [],
+   "topic": "libro-arte-8",
+   "formal_definition": "Movimento dell'Ottocento che dipinge all'aperto la luce del momento.",
+   "informal_definition": "Pittori che escono all'aperto per catturare la luce di un attimo, con pennellate veloci.",
+   "quiz_question_ids": [
+    "622",
+    "623"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 8 Impressionismo e oltre"
+   }
+  },
+  {
+   "id": "Puntinismo",
+   "term": "Puntinismo",
+   "aliases": [],
+   "topic": "libro-arte-8",
+   "formal_definition": "Tecnica a piccoli punti di colore puro; Seurat.",
+   "informal_definition": "Quadri fatti di tanti puntini di colore che l'occhio mescola da lontano.",
+   "quiz_question_ids": [
+    "622",
+    "623"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 8 Impressionismo e oltre"
+   }
+  },
+  {
+   "id": "Avanguardia",
+   "term": "Avanguardia",
+   "aliases": [
+    "avanguardie"
+   ],
+   "topic": "libro-arte-9",
+   "formal_definition": "Movimento artistico che rompe con la tradizione, come Cubismo e Futurismo.",
+   "informal_definition": "Gli artisti che rompono le regole del passato per inventare modi nuovi di fare arte.",
+   "quiz_question_ids": [
+    "624"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 9 Le avanguardie del Novecento"
+   }
+  },
+  {
+   "id": "Affresco",
+   "term": "Affresco",
+   "aliases": [],
+   "topic": "libro-arte-10",
+   "formal_definition": "Pittura su intonaco ancora fresco: il colore resta nel muro.",
+   "informal_definition": "Si dipinge sul muro finché l'intonaco è bagnato: asciugando, il colore diventa parte della parete.",
+   "quiz_question_ids": [
+    "625"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 10 Tecniche e musei"
+   }
+  },
+  {
+   "id": "Pittura a olio",
+   "term": "Pittura a olio",
+   "aliases": [
+    "olio"
+   ],
+   "topic": "libro-arte-10",
+   "formal_definition": "Tecnica con pigmenti nell'olio: colori brillanti e asciugatura lenta.",
+   "informal_definition": "Colori impastati con l'olio: restano brillanti e asciugano lentamente, così si possono ritoccare.",
+   "quiz_question_ids": [
+    "625"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 10 Tecniche e musei"
+   }
+  },
+  {
+   "id": "Figura impossibile",
+   "term": "Figura impossibile",
+   "aliases": [],
+   "topic": "libro-arte-11",
+   "formal_definition": "Disegno che sembra un oggetto reale ma non può esistere nello spazio.",
+   "informal_definition": "Un disegno che sembra vero, ma che nella realtà non si potrebbe costruire.",
+   "quiz_question_ids": [
+    "626",
+    "627",
+    "628",
+    "629"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 11 Paradossi nell'arte"
+   }
+  },
+  {
+   "id": "Ready-made",
+   "term": "Ready-made",
+   "aliases": [],
+   "topic": "libro-arte-11",
+   "formal_definition": "Oggetto comune scelto ed esposto come opera d'arte, come fece Duchamp.",
+   "informal_definition": "Un oggetto qualunque, come un orinatoio, messo in un museo e chiamato opera d'arte.",
+   "quiz_question_ids": [
+    "626",
+    "627",
+    "628",
+    "629"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 11 Paradossi nell'arte"
+   }
+  }
+ ]
+}

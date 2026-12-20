@@ -1,0 +1,1104 @@
+[
+ {
+  "id_question": "801",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teatro",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il teatro greco",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 8.1"
+  },
+  "text": "In onore di quale dio nascono le feste teatrali ad Atene?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Atena"
+   },
+   {
+    "id": "b",
+    "text": "Apollo"
+   },
+   {
+    "id": "c",
+    "text": "Zeus"
+   },
+   {
+    "id": "d",
+    "text": "Dioniso"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "Il teatro greco nasce ad Atene nel V secolo a.C. all'interno delle Grandi Dionisie, feste in onore di Dioniso, dio del vino e dell'ebbrezza, con gare tra tragediografi e commediografi.",
+  "informal_explanation": "Il teatro era una festa religiosa per Dioniso: si andava a vedere le tragedie come a un rito.",
+  "question_response_explanation": "La risposta corretta è «Dioniso». Le feste dionisiache, con gare tra autori. «Atena» è sbagliata: Atena era la protettrice di Atene, con altre feste (Panatenee). «Apollo» è sbagliata: Apollo era il dio delle arti e della luce, ma le feste teatrali erano per Dioniso. «Zeus» è sbagliata: Zeus era il re degli dèi, non il patrono del teatro."
+ },
+ {
+  "id_question": "802",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teatro",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il teatro greco",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 8.1"
+  },
+  "text": "Chi scrisse Edipo re?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Eschilo"
+   },
+   {
+    "id": "b",
+    "text": "Aristofane"
+   },
+   {
+    "id": "c",
+    "text": "Euripide"
+   },
+   {
+    "id": "d",
+    "text": "Sofocle"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "Edipo re di Sofocle (verso il 429 a.C.) racconta Edipo che scopre di aver ucciso il padre e sposato la madre: è il modello di tragedia per Aristotele.",
+  "informal_explanation": "Edipo e Antigone sono personaggi di Sofocle.",
+  "question_response_explanation": "La risposta corretta è «Sofocle». Sofocle, autore anche di Antigone. «Eschilo» è sbagliata: Eschilo scrisse l'Orestea. «Aristofane» è sbagliata: Aristofane scriveva commedie. «Euripide» è sbagliata: Euripide scrisse Medea e Le Baccanti."
+ },
+ {
+  "id_question": "803",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teatro",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il teatro greco",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 8.1"
+  },
+  "text": "Quale autore greco scrisse commedie come Le rane?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Aristofane"
+   },
+   {
+    "id": "b",
+    "text": "Euripide"
+   },
+   {
+    "id": "c",
+    "text": "Seneca"
+   },
+   {
+    "id": "d",
+    "text": "Plauto"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "Aristofane (V–IV sec. a.C.) è il principale autore della commedia antica: Le rane, Le nuvole, Lisistrata, con satira politica e personale.",
+  "informal_explanation": "Il comico di Atene che prendeva in giro politici e filosofi è Aristofane.",
+  "question_response_explanation": "La risposta corretta è «Aristofane». Aristofane, il grande autore comico di Atene. «Euripide» è sbagliata: Euripide scrisse tragedie. «Seneca» è sbagliata: Seneca scrisse tragedie in latino. «Plauto» è sbagliata: Plauto è un commediografo latino."
+ },
+ {
+  "id_question": "804",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teatro",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il teatro greco",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 8.1"
+  },
+  "text": "Chi scrisse la trilogia dell'Orestea?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Euripide"
+   },
+   {
+    "id": "b",
+    "text": "Omero"
+   },
+   {
+    "id": "c",
+    "text": "Sofocle"
+   },
+   {
+    "id": "d",
+    "text": "Eschilo"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "L'Orestea di Eschilo (458 a.C.), formata da Agamennone, Coefore ed Eumenidi, è l'unica trilogia greca giunta completa.",
+  "informal_explanation": "La storia di Oreste e della famiglia di Agamennone in tre tragedie è di Eschilo.",
+  "question_response_explanation": "La risposta corretta è «Eschilo». Eschilo. «Euripide» è sbagliata: Euripide trattò il mito di Oreste, ma l'Orestea è di Eschilo. «Omero» è sbagliata: Omero è autore dei poemi epici, non di tragedie. «Sofocle» è sbagliata: Sofocle scrisse Edipo re e Antigone."
+ },
+ {
+  "id_question": "805",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teatro",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Roma e il Medioevo",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 8.2"
+  },
+  "text": "Quale di questi è un autore di commedie latine?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Sofocle"
+   },
+   {
+    "id": "b",
+    "text": "Goldoni"
+   },
+   {
+    "id": "c",
+    "text": "Plauto"
+   },
+   {
+    "id": "d",
+    "text": "Molière"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Plauto (III–II sec. a.C.) e Terenzio sono i grandi commediografi latini, che rielaborarono la commedia nuova greca.",
+  "informal_explanation": "La commedia a Roma ha due nomi: Plauto e Terenzio.",
+  "question_response_explanation": "La risposta corretta è «Plauto». Plauto, insieme a Terenzio. «Sofocle» è sbagliata: Sofocle è un tragediografo greco. «Goldoni» è sbagliata: Goldoni è veneziano del Settecento. «Molière» è sbagliata: Molière è francese del Seicento."
+ },
+ {
+  "id_question": "806",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teatro",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Roma e il Medioevo",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 8.2"
+  },
+  "text": "Che cosa sono le sacre rappresentazioni medievali?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Gare sportive"
+   },
+   {
+    "id": "b",
+    "text": "Episodi religiosi messi in scena"
+   },
+   {
+    "id": "c",
+    "text": "Opere liriche"
+   },
+   {
+    "id": "d",
+    "text": "Commedie di Goldoni"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "Le sacre rappresentazioni sono spettacoli religiosi medievali (in Italia soprattutto dal Quattrocento) che mettono in scena episodi della Bibbia e vite di santi.",
+  "informal_explanation": "Nel Medioevo il teatro serve a raccontare le storie sacre a chi non sapeva leggere.",
+  "question_response_explanation": "La risposta corretta è «Episodi religiosi messi in scena». Storie della Bibbia e dei santi recitate per i fedeli. «Gare sportive» è sbagliata: le gare sportive non sono teatro. «Opere liriche» è sbagliata: l'opera lirica nasce intorno al 1600. «Commedie di Goldoni» è sbagliata: le commedie di Goldoni sono del Settecento."
+ },
+ {
+  "id_question": "807",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teatro",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "La commedia dell'arte",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 8.3"
+  },
+  "text": "Su che cosa improvvisavano gli attori della commedia dell'arte?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Uno spartito"
+   },
+   {
+    "id": "b",
+    "text": "Un libretto"
+   },
+   {
+    "id": "c",
+    "text": "Un canovaccio"
+   },
+   {
+    "id": "d",
+    "text": "Un copione completo"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Nella commedia dell'arte gli attori improvvisavano sulla base di un canovaccio, una traccia della trama con entrate e uscite, senza un testo scritto delle battute.",
+  "informal_explanation": "Avevano solo uno schema della storia: le battute le inventavano sul momento.",
+  "question_response_explanation": "La risposta corretta è «Un canovaccio». Il canovaccio era una traccia della trama. «Uno spartito» è sbagliata: lo spartito contiene la musica. «Un libretto» è sbagliata: il libretto è il testo di un'opera lirica. «Un copione completo» è sbagliata: il copione completo è proprio ciò che la commedia dell'arte non aveva."
+ },
+ {
+  "id_question": "808",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teatro",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "La commedia dell'arte",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 8.3"
+  },
+  "text": "Di quale città è la maschera di Pulcinella?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Venezia"
+   },
+   {
+    "id": "b",
+    "text": "Bologna"
+   },
+   {
+    "id": "c",
+    "text": "Napoli"
+   },
+   {
+    "id": "d",
+    "text": "Bergamo"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Pulcinella, maschera napoletana vestita di bianco con la mezza maschera nera, è un servo furbo e pigro della commedia dell'arte.",
+  "informal_explanation": "Pulcinella è il simbolo di Napoli.",
+  "question_response_explanation": "La risposta corretta è «Napoli». Pulcinella è napoletano. «Venezia» è sbagliata: Venezia è la città di Pantalone e Colombina. «Bologna» è sbagliata: Bologna è la città di Balanzone. «Bergamo» è sbagliata: Bergamo è la città di Arlecchino."
+ },
+ {
+  "id_question": "809",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teatro",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "La commedia dell'arte",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 8.3"
+  },
+  "text": "Quale maschera rappresenta un vecchio mercante veneziano avaro?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Brighella"
+   },
+   {
+    "id": "b",
+    "text": "Balanzone"
+   },
+   {
+    "id": "c",
+    "text": "Pantalone"
+   },
+   {
+    "id": "d",
+    "text": "Arlecchino"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Pantalone è la maschera veneziana del vecchio mercante avaro, spesso innamorato di ragazze giovani e ingannato dai servi.",
+  "informal_explanation": "Il vecchio ricco e tirchio di Venezia è Pantalone.",
+  "question_response_explanation": "La risposta corretta è «Pantalone». Pantalone. «Brighella» è sbagliata: Brighella è un servo furbo bergamasco. «Balanzone» è sbagliata: Balanzone è il dottore bolognese. «Arlecchino» è sbagliata: Arlecchino è un servo bergamasco."
+ },
+ {
+  "id_question": "810",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teatro",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Shakespeare",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 8.4"
+  },
+  "text": "In quale teatro londinese andavano in scena molte opere di Shakespeare?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Royal Albert Hall"
+   },
+   {
+    "id": "b",
+    "text": "Covent Garden"
+   },
+   {
+    "id": "c",
+    "text": "Globe Theatre"
+   },
+   {
+    "id": "d",
+    "text": "Old Vic"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Il Globe Theatre, costruito nel 1599 sulla riva sud del Tamigi dalla compagnia di Shakespeare, era un teatro rotondo in legno a cielo aperto; una ricostruzione è stata aperta nel 1997.",
+  "informal_explanation": "Il «Globo» era il teatro rotondo dove si vedevano le prime di Shakespeare.",
+  "question_response_explanation": "La risposta corretta è «Globe Theatre». Il Globe, teatro rotondo in legno. «Royal Albert Hall» è sbagliata: la Royal Albert Hall è una sala da concerti vittoriana. «Covent Garden» è sbagliata: Covent Garden è la sede dell'opera reale. «Old Vic» è sbagliata: l'Old Vic è un teatro londinese dell'Ottocento."
+ },
+ {
+  "id_question": "811",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teatro",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Shakespeare",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 8.4"
+  },
+  "text": "In quale città è ambientata Romeo e Giulietta?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Mantova"
+   },
+   {
+    "id": "b",
+    "text": "Verona"
+   },
+   {
+    "id": "c",
+    "text": "Venezia"
+   },
+   {
+    "id": "d",
+    "text": "Padova"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "Romeo e Giulietta di Shakespeare è ambientata a Verona, con le famiglie rivali dei Montecchi e dei Capuleti.",
+  "informal_explanation": "Ancora oggi a Verona si visita la «casa di Giulietta».",
+  "question_response_explanation": "La risposta corretta è «Verona». Verona. «Mantova» è sbagliata: a Mantova Romeo va in esilio, ma la storia è ambientata a Verona. «Venezia» è sbagliata: Venezia è l'ambientazione di Otello e del Mercante di Venezia. «Padova» è sbagliata: Padova è l'ambientazione della Bisbetica domata."
+ },
+ {
+  "id_question": "812",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teatro",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Shakespeare",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 8.4"
+  },
+  "text": "Quale di queste opere è una tragedia di Shakespeare?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Macbeth"
+   },
+   {
+    "id": "b",
+    "text": "Il malato immaginario"
+   },
+   {
+    "id": "c",
+    "text": "Medea"
+   },
+   {
+    "id": "d",
+    "text": "La locandiera"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "Macbeth (verso il 1606) è una delle grandi tragedie di Shakespeare, con Amleto, Otello e Re Lear: l'ambizione porta un generale scozzese all'omicidio e alla rovina.",
+  "informal_explanation": "Macbeth uccide il re per ambizione: è una tragedia di Shakespeare.",
+  "question_response_explanation": "La risposta corretta è «Macbeth». Macbeth, come Amleto, Otello e Re Lear. «Il malato immaginario» è sbagliata: Il malato immaginario è una commedia di Molière. «Medea» è sbagliata: Medea è una tragedia di Euripide. «La locandiera» è sbagliata: La locandiera è una commedia di Goldoni."
+ },
+ {
+  "id_question": "813",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teatro",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il Seicento in Spagna e Francia",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 8.5"
+  },
+  "text": "Chi scrisse Il malato immaginario?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Goldoni"
+   },
+   {
+    "id": "b",
+    "text": "Molière"
+   },
+   {
+    "id": "c",
+    "text": "Corneille"
+   },
+   {
+    "id": "d",
+    "text": "Racine"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "Il malato immaginario (1673) è l'ultima commedia di Molière, che satireggia l'ipocondria e i medici; Molière morì dopo la quarta replica.",
+  "informal_explanation": "L'ipocondriaco Argante è un personaggio di Molière.",
+  "question_response_explanation": "La risposta corretta è «Molière». Molière, autore anche di Tartufo e L'avaro. «Goldoni» è sbagliata: Goldoni è italiano e del secolo successivo. «Corneille» è sbagliata: Corneille scrisse tragedie come Il Cid. «Racine» è sbagliata: Racine scrisse tragedie."
+ },
+ {
+  "id_question": "814",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teatro",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il Seicento in Spagna e Francia",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 8.5"
+  },
+  "text": "Chi scrisse La vita è sogno?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Shakespeare"
+   },
+   {
+    "id": "b",
+    "text": "Lope de Vega"
+   },
+   {
+    "id": "c",
+    "text": "Calderón de la Barca"
+   },
+   {
+    "id": "d",
+    "text": "Cervantes"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "La vita è sogno (1635) di Pedro Calderón de la Barca, del Siglo de Oro spagnolo, riflette su libero arbitrio e destino attraverso il principe Sigismondo.",
+  "informal_explanation": "La vita è sogno è il capolavoro di Calderón.",
+  "question_response_explanation": "La risposta corretta è «Calderón de la Barca». Calderón de la Barca, Siglo de Oro spagnolo. «Shakespeare» è sbagliata: Shakespeare è inglese. «Lope de Vega» è sbagliata: Lope de Vega è l'altro grande drammaturgo spagnolo, ma non scrisse quest'opera. «Cervantes» è sbagliata: Cervantes è l'autore del Don Chisciotte."
+ },
+ {
+  "id_question": "815",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teatro",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il Seicento in Spagna e Francia",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 8.5"
+  },
+  "text": "Quali sono le unità aristoteliche della tragedia classica francese?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Tempo, luogo e azione"
+   },
+   {
+    "id": "b",
+    "text": "Coro, attori e pubblico"
+   },
+   {
+    "id": "c",
+    "text": "Atto, scena e battuta"
+   },
+   {
+    "id": "d",
+    "text": "Prologo, dramma ed epilogo"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "Le unità aristoteliche, codificate nel Cinquecento e seguite dalla tragedia classica francese, chiedono un'azione unica, svolta in un solo luogo e in un tempo non superiore a un giorno.",
+  "informal_explanation": "Una storia, un posto, un giorno: questa è la regola delle tre unità.",
+  "question_response_explanation": "La risposta corretta è «Tempo, luogo e azione». Un solo giorno, un solo luogo, una sola vicenda. «Coro, attori e pubblico» è sbagliata: coro, attori e pubblico sono elementi dello spettacolo. «Atto, scena e battuta» è sbagliata: atti, scene e battute sono le parti di un testo, non le unità. «Prologo, dramma ed epilogo» è sbagliata: prologo ed epilogo sono parti del testo, non le unità."
+ },
+ {
+  "id_question": "816",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teatro",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Goldoni e il Settecento",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 8.6"
+  },
+  "text": "In che cosa consiste la riforma teatrale di Goldoni?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Recitare solo in latino"
+   },
+   {
+    "id": "b",
+    "text": "Commedie scritte per intero con personaggi realistici"
+   },
+   {
+    "id": "c",
+    "text": "Introdurre le maschere"
+   },
+   {
+    "id": "d",
+    "text": "Eliminare le donne dalla scena"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "La riforma di Carlo Goldoni sostituisce il canovaccio improvvisato con testi scritti per intero e le maschere fisse con caratteri realistici presi dalla società del tempo.",
+  "informal_explanation": "Goldoni toglie le maschere e scrive le battute: personaggi veri, come le persone che vedeva a Venezia.",
+  "question_response_explanation": "La risposta corretta è «Commedie scritte per intero con personaggi realistici». Dal canovaccio al testo scritto, dalle maschere ai caratteri. «Recitare solo in latino» è sbagliata: Goldoni scriveva in italiano e in veneziano, non in latino. «Introdurre le maschere» è sbagliata: le maschere esistevano già: Goldoni le superò. «Eliminare le donne dalla scena» è sbagliata: le donne recitavano già nella commedia dell'arte."
+ },
+ {
+  "id_question": "817",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teatro",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Goldoni e il Settecento",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 8.6"
+  },
+  "text": "Chi è la protagonista de La locandiera?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Colombina"
+   },
+   {
+    "id": "b",
+    "text": "Filumena"
+   },
+   {
+    "id": "c",
+    "text": "Mirra"
+   },
+   {
+    "id": "d",
+    "text": "Mirandolina"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "Mirandolina, padrona di una locanda a Firenze, è la protagonista della Locandiera (1753): seduce tutti, incluso il misogino Cavaliere, e poi sposa il cameriere Fabrizio.",
+  "informal_explanation": "La locandiera furba che fa innamorare tutti è Mirandolina.",
+  "question_response_explanation": "La risposta corretta è «Mirandolina». Mirandolina, padrona della locanda. «Colombina» è sbagliata: Colombina è una maschera della commedia dell'arte. «Filumena» è sbagliata: Filumena è la protagonista di Filumena Marturano di Eduardo. «Mirra» è sbagliata: Mirra è una tragedia di Alfieri."
+ },
+ {
+  "id_question": "818",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teatro",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il teatro moderno",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 8.7"
+  },
+  "text": "Chi scrisse Casa di bambola (1879)?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Anton Čechov"
+   },
+   {
+    "id": "b",
+    "text": "Henrik Ibsen"
+   },
+   {
+    "id": "c",
+    "text": "August Strindberg"
+   },
+   {
+    "id": "d",
+    "text": "Oscar Wilde"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "Casa di bambola (1879) del norvegese Henrik Ibsen racconta Nora, che lascia marito e figli per ritrovare sé stessa: fece scandalo e anticipò i temi dell'emancipazione femminile.",
+  "informal_explanation": "Nora che sbatte la porta alla fine è un personaggio di Ibsen.",
+  "question_response_explanation": "La risposta corretta è «Henrik Ibsen». Il norvegese Henrik Ibsen. «Anton Čechov» è sbagliata: Čechov è russo e scrisse Il gabbiano. «August Strindberg» è sbagliata: Strindberg è svedese, autore della Signorina Julie. «Oscar Wilde» è sbagliata: Wilde scrisse commedie brillanti."
+ },
+ {
+  "id_question": "819",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teatro",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il teatro moderno",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 8.7"
+  },
+  "text": "Chi scrisse Il giardino dei ciliegi?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Čechov"
+   },
+   {
+    "id": "b",
+    "text": "Gogol"
+   },
+   {
+    "id": "c",
+    "text": "Tolstoj"
+   },
+   {
+    "id": "d",
+    "text": "Dostoevskij"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "Il giardino dei ciliegi (1904) è l'ultima opera di Anton Čechov: una famiglia aristocratica perde la sua tenuta, simbolo della fine di un mondo.",
+  "informal_explanation": "Il giardino venduto e i ciliegi abbattuti sono di Čechov.",
+  "question_response_explanation": "La risposta corretta è «Čechov». Anton Čechov. «Gogol» è sbagliata: Gogol scrisse Il revisore. «Tolstoj» è sbagliata: Tolstoj è il romanziere di Guerra e pace. «Dostoevskij» è sbagliata: Dostoevskij è il romanziere di Delitto e castigo."
+ },
+ {
+  "id_question": "820",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teatro",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Pirandello e il Novecento",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 8.8"
+  },
+  "text": "Chi scrisse Sei personaggi in cerca d'autore?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Gabriele D'Annunzio"
+   },
+   {
+    "id": "b",
+    "text": "Italo Svevo"
+   },
+   {
+    "id": "c",
+    "text": "Eduardo De Filippo"
+   },
+   {
+    "id": "d",
+    "text": "Luigi Pirandello"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "Sei personaggi in cerca d'autore (1921) di Luigi Pirandello porta in scena personaggi rifiutati dal loro autore che interrompono una prova teatrale: è il «teatro nel teatro».",
+  "informal_explanation": "Personaggi che chiedono di vivere la loro storia sul palco: è Pirandello.",
+  "question_response_explanation": "La risposta corretta è «Luigi Pirandello». Pirandello, 1921; Nobel nel 1934. «Gabriele D'Annunzio» è sbagliata: D'Annunzio scrisse La figlia di Iorio. «Italo Svevo» è sbagliata: Svevo è soprattutto romanziere. «Eduardo De Filippo» è sbagliata: Eduardo scrisse commedie napoletane."
+ },
+ {
+  "id_question": "821",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teatro",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Pirandello e il Novecento",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 8.8"
+  },
+  "text": "Quale autore è legato al teatro epico e allo straniamento?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Samuel Beckett"
+   },
+   {
+    "id": "b",
+    "text": "Henrik Ibsen"
+   },
+   {
+    "id": "c",
+    "text": "Bertolt Brecht"
+   },
+   {
+    "id": "d",
+    "text": "Eugène Ionesco"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Bertolt Brecht teorizza il teatro epico e l'effetto di straniamento (Verfremdungseffekt): lo spettatore deve restare distaccato e ragionare criticamente, non immedesimarsi.",
+  "informal_explanation": "Brecht non vuole farti piangere ma farti pensare: per questo ti ricorda che sei a teatro.",
+  "question_response_explanation": "La risposta corretta è «Bertolt Brecht». Brecht, autore de L'opera da tre soldi. «Samuel Beckett» è sbagliata: Beckett è il drammaturgo dell'assurdo. «Henrik Ibsen» è sbagliata: Ibsen è il drammaturgo realista dell'Ottocento. «Eugène Ionesco» è sbagliata: Ionesco è un autore del teatro dell'assurdo."
+ },
+ {
+  "id_question": "822",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teatro",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Pirandello e il Novecento",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 8.8"
+  },
+  "text": "Chi scrisse Aspettando Godot?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Bertolt Brecht"
+   },
+   {
+    "id": "b",
+    "text": "Luigi Pirandello"
+   },
+   {
+    "id": "c",
+    "text": "Harold Pinter"
+   },
+   {
+    "id": "d",
+    "text": "Samuel Beckett"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "Aspettando Godot (1953) di Samuel Beckett mostra Vladimiro ed Estragone che aspettano un Godot che non arriva mai: è il simbolo del teatro dell'assurdo.",
+  "informal_explanation": "Due personaggi aspettano qualcuno che non arriverà: è Beckett.",
+  "question_response_explanation": "La risposta corretta è «Samuel Beckett». Beckett, teatro dell'assurdo. «Bertolt Brecht» è sbagliata: Brecht è il teatro epico. «Luigi Pirandello» è sbagliata: Pirandello è il teatro nel teatro. «Harold Pinter» è sbagliata: Pinter è un drammaturgo inglese vicino all'assurdo, ma non scrisse Godot."
+ },
+ {
+  "id_question": "823",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teatro",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il teatro italiano del Novecento",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 8.9"
+  },
+  "text": "Chi scrisse Natale in casa Cupiello?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Totò"
+   },
+   {
+    "id": "b",
+    "text": "Eduardo De Filippo"
+   },
+   {
+    "id": "c",
+    "text": "Luigi Pirandello"
+   },
+   {
+    "id": "d",
+    "text": "Dario Fo"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "Natale in casa Cupiello (1931) di Eduardo De Filippo racconta Luca Cupiello e il suo presepe, mentre la famiglia va in pezzi.",
+  "informal_explanation": "«Te piace 'o presepio?»: è la celebre commedia di Eduardo.",
+  "question_response_explanation": "La risposta corretta è «Eduardo De Filippo». Eduardo De Filippo. «Totò» è sbagliata: Totò fu un grandissimo attore, non l'autore di questa commedia. «Luigi Pirandello» è sbagliata: Pirandello scrisse Sei personaggi in cerca d'autore. «Dario Fo» è sbagliata: Dario Fo scrisse Mistero buffo."
+ },
+ {
+  "id_question": "824",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teatro",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il teatro italiano del Novecento",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 8.9"
+  },
+  "text": "Quale autore e attore italiano vinse il Nobel per la letteratura nel 1997?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Vittorio Gassman"
+   },
+   {
+    "id": "b",
+    "text": "Eduardo De Filippo"
+   },
+   {
+    "id": "c",
+    "text": "Giorgio Strehler"
+   },
+   {
+    "id": "d",
+    "text": "Dario Fo"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "Dario Fo ricevette il Nobel per la letteratura nel 1997, motivato dalla sua satira del potere nella tradizione dei giullari; Mistero buffo è la sua opera più nota.",
+  "informal_explanation": "Il giullare moderno che vinse il Nobel è Dario Fo.",
+  "question_response_explanation": "La risposta corretta è «Dario Fo». Dario Fo, autore di Mistero buffo. «Vittorio Gassman» è sbagliata: Gassman fu un grande attore, non un premio Nobel. «Eduardo De Filippo» è sbagliata: Eduardo non ricevette il Nobel. «Giorgio Strehler» è sbagliata: Strehler fu un grande regista, non un premio Nobel."
+ },
+ {
+  "id_question": "825",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teatro",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Le parole del teatro",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 8.10"
+  },
+  "text": "Come si chiama la galleria più alta del teatro, con i posti più economici?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Proscenio"
+   },
+   {
+    "id": "b",
+    "text": "Quinta"
+   },
+   {
+    "id": "c",
+    "text": "Loggione"
+   },
+   {
+    "id": "d",
+    "text": "Platea"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Il loggione è la galleria più alta dei teatri all'italiana, con i posti più economici; il suo pubblico, i «loggionisti», è noto per essere molto esigente.",
+  "informal_explanation": "Lassù in cima, dove i biglietti costano meno, c'è il loggione.",
+  "question_response_explanation": "La risposta corretta è «Loggione». Il loggione. «Proscenio» è sbagliata: il proscenio è la parte del palco vicina al pubblico. «Quinta» è sbagliata: le quinte sono ai lati del palco. «Platea» è sbagliata: la platea è al piano terra."
+ },
+ {
+  "id_question": "826",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teatro",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Paradossi e dilemmi del teatro",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 8.11"
+  },
+  "text": "Quale scelta deve fare Antigone?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Tra la ricchezza e la fama"
+   },
+   {
+    "id": "b",
+    "text": "Tra due pretendenti"
+   },
+   {
+    "id": "c",
+    "text": "Tra la legge del re e la legge degli dei"
+   },
+   {
+    "id": "d",
+    "text": "Tra Atene e Sparta"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Nella tragedia di Sofocle, Antigone seppellisce il fratello Polinice contro l'editto di Creonte, obbedendo alle leggi non scritte degli dèi: conflitto tra legge dello Stato e coscienza.",
+  "informal_explanation": "Antigone deve scegliere se obbedire al re o a ciò che sente giusto.",
+  "question_response_explanation": "La risposta corretta è «Tra la legge del re e la legge degli dei». Seppellire il fratello contro il divieto di Creonte. «Tra la ricchezza e la fama» è sbagliata: ricchezza e fama non sono il tema. «Tra due pretendenti» è sbagliata: non c'è una scelta tra pretendenti. «Tra Atene e Sparta» è sbagliata: Atene e Sparta non c'entrano: la vicenda è a Tebe."
+ },
+ {
+  "id_question": "827",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teatro",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Paradossi e dilemmi del teatro",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 8.11"
+  },
+  "text": "Chi scrisse Il paradosso dell'attore?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Molière"
+   },
+   {
+    "id": "b",
+    "text": "Carlo Goldoni"
+   },
+   {
+    "id": "c",
+    "text": "Voltaire"
+   },
+   {
+    "id": "d",
+    "text": "Denis Diderot"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "Il paradosso dell'attore di Denis Diderot, scritto nel Settecento e pubblicato nel 1830, sostiene che il grande attore recita con lucidità e controllo, senza provare le emozioni del personaggio.",
+  "informal_explanation": "Il filosofo dell'Enciclopedia, Diderot, scrisse questo saggio sull'arte dell'attore.",
+  "question_response_explanation": "La risposta corretta è «Denis Diderot». Diderot; fu pubblicato nel 1830. «Molière» è sbagliata: Molière era attore e autore, ma non scrisse il saggio. «Carlo Goldoni» è sbagliata: Goldoni scrisse commedie e memorie. «Voltaire» è sbagliata: Voltaire scrisse tragedie e saggi, non questo."
+ },
+ {
+  "id_question": "828",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teatro",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Paradossi e dilemmi del teatro",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 8.11"
+  },
+  "text": "Secondo il paradosso dell'attore, il grande attore…",
+  "option": [
+   {
+    "id": "a",
+    "text": "Deve immedesimarsi del tutto nel personaggio"
+   },
+   {
+    "id": "b",
+    "text": "Deve improvvisare sempre"
+   },
+   {
+    "id": "c",
+    "text": "Deve recitare con la maschera"
+   },
+   {
+    "id": "d",
+    "text": "Non deve provare davvero le emozioni che recita"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "Per Diderot l'attore che si abbandona all'emozione recita in modo diseguale; quello che studia e controlla i segni esteriori delle emozioni le riproduce uguali ogni sera.",
+  "informal_explanation": "Il grande attore fa piangere il pubblico restando lui lucido.",
+  "question_response_explanation": "La risposta corretta è «Non deve provare davvero le emozioni che recita». Deve restare lucido per riprodurle ogni sera. «Deve immedesimarsi del tutto nel personaggio» è sbagliata: è proprio l'immedesimazione totale che Diderot critica. «Deve improvvisare sempre» è sbagliata: l'improvvisazione appartiene alla commedia dell'arte. «Deve recitare con la maschera» è sbagliata: la maschera non è il tema del saggio."
+ },
+ {
+  "id_question": "829",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Teatro",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Paradossi e dilemmi del teatro",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 8.11"
+  },
+  "text": "Quale personaggio di Shakespeare è il simbolo del dubbio e dell'esitazione?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Amleto"
+   },
+   {
+    "id": "b",
+    "text": "Macbeth"
+   },
+   {
+    "id": "c",
+    "text": "Romeo"
+   },
+   {
+    "id": "d",
+    "text": "Otello"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "Amleto, principe di Danimarca, esita a lungo prima di vendicare il padre: il monologo dell'«essere o non essere» è il simbolo del dubbio.",
+  "informal_explanation": "Amleto pensa, dubita e rimanda: è il personaggio del dubbio.",
+  "question_response_explanation": "La risposta corretta è «Amleto». Il principe di Danimarca. «Macbeth» è sbagliata: Macbeth è il personaggio dell'ambizione. «Romeo» è sbagliata: Romeo è il personaggio dell'amore impetuoso. «Otello» è sbagliata: Otello è il personaggio della gelosia."
+ }
+]

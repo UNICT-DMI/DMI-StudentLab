@@ -75,6 +75,7 @@ class PublicNews {
   final bool canModerate;
   final bool canReport;
   final bool canBlockAuthor;
+  final DateTime? pinnedAt;
 
   const PublicNews({
     required this.id,
@@ -99,7 +100,10 @@ class PublicNews {
     required this.canModerate,
     required this.canReport,
     required this.canBlockAuthor,
+    this.pinnedAt,
   });
+
+  bool get isPinned => pinnedAt != null;
 
   bool get isActive => status == 'active';
 
@@ -148,6 +152,7 @@ class PublicNews {
       canModerate: json['can_moderate'] == true,
       canReport: json['can_report'] == true,
       canBlockAuthor: json['can_block_author'] == true,
+      pinnedAt: DateTime.tryParse('${json['pinned_at'] ?? ''}')?.toLocal(),
     );
   }
 }

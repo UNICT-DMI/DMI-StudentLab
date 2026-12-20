@@ -25,6 +25,7 @@ from typing import Any
 
 from services.exercise_types import TYPES
 from core.config import settings
+from services.question_json_storage import BLOB_STORAGE
 
 try:
     from services.quiz_service import DATA_ROOT
@@ -200,7 +201,7 @@ def validate(config: Any) -> dict:
 
 def load() -> dict:
     """Configurazione attuale: quella salvata dall'admin, altrimenti quella predefinita."""
-    if settings.is_vercel and settings.blob_read_write_token:
+    if BLOB_STORAGE and settings.is_vercel and settings.blob_read_write_token:
         from vercel.blob import BlobClient, BlobNotFoundError
         try:
             with BlobClient(token=settings.blob_read_write_token) as client:
@@ -235,6 +236,8 @@ def load() -> dict:
 def save(config: Any) -> dict:
     clean = validate(config)
     if settings.is_vercel:
+        if not BLOB_STORAGE:
+            raise ValueError('Online le aree non si modificano dall\'app: cambia data/exercise_areas.json e pubblica.')
         if not settings.blob_read_write_token:
             raise ValueError('Storage della configurazione non disponibile.')
         from vercel.blob import BlobClient

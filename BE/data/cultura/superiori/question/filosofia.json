@@ -1,0 +1,1142 @@
+[
+ {
+  "id_question": "501",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Filosofia",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Che cos'è la filosofia",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 5.1"
+  },
+  "text": "Che cosa significa la parola «filosofia»?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Amore per la sapienza"
+   },
+   {
+    "id": "b",
+    "text": "Arte del discorso"
+   },
+   {
+    "id": "c",
+    "text": "Studio della natura"
+   },
+   {
+    "id": "d",
+    "text": "Ricerca di Dio"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "«Filosofia» deriva dal greco philos (amico, che ama) e sophia (sapienza): è l'amore per il sapere, la ricerca razionale dei principi della realtà, della conoscenza e dell'agire.",
+  "informal_explanation": "Il filosofo non è chi sa tutto, ma chi ama sapere e continua a chiedersi «perché?».",
+  "question_response_explanation": "La risposta corretta è «Amore per la sapienza». Dal greco philo (amore) e sophìa (sapienza). «Arte del discorso» è sbagliata: l'arte del discorso è la retorica. «Studio della natura» è sbagliata: lo studio della natura è la fisica, che per i Greci era una parte della filosofia. «Ricerca di Dio» è sbagliata: la ricerca di Dio è il campo della teologia."
+ },
+ {
+  "id_question": "502",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Filosofia",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Che cos'è la filosofia",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 5.1"
+  },
+  "text": "Per Talete, qual è il principio di tutte le cose?",
+  "option": [
+   {
+    "id": "a",
+    "text": "L'acqua"
+   },
+   {
+    "id": "b",
+    "text": "Il numero"
+   },
+   {
+    "id": "c",
+    "text": "Il fuoco"
+   },
+   {
+    "id": "d",
+    "text": "L'aria"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "Talete di Mileto (VI sec. a.C.), considerato il primo filosofo, indicò nell'acqua l'archè, il principio da cui tutto deriva, osservando che la vita ha bisogno di umidità.",
+  "informal_explanation": "Talete vede che senza acqua niente vive: per lui tutto viene dall'acqua.",
+  "question_response_explanation": "La risposta corretta è «L'acqua». Talete di Mileto, il primo filosofo, indicava l'acqua. «Il numero» è sbagliata: il numero è il principio dei pitagorici. «Il fuoco» è sbagliata: il fuoco è legato a Eraclito. «L'aria» è sbagliata: l'aria è il principio di Anassimene."
+ },
+ {
+  "id_question": "503",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Filosofia",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "I presocratici",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 5.2"
+  },
+  "text": "Quale filosofo è associato all'espressione «tutto scorre» (panta rei)?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Democrito"
+   },
+   {
+    "id": "b",
+    "text": "Parmenide"
+   },
+   {
+    "id": "c",
+    "text": "Pitagora"
+   },
+   {
+    "id": "d",
+    "text": "Eraclito"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "Per Eraclito di Efeso la realtà è un continuo divenire regolato dal logos: «non si può scendere due volte nello stesso fiume». La formula panta rei riassume il suo pensiero.",
+  "informal_explanation": "Il fiume sembra sempre lo stesso, ma l'acqua è sempre nuova: per Eraclito tutto cambia.",
+  "question_response_explanation": "La risposta corretta è «Eraclito». Per Eraclito la realtà è un continuo divenire. «Democrito» è sbagliata: Democrito parla di atomi e vuoto. «Parmenide» è sbagliata: Parmenide sostiene il contrario: l'essere è immutabile e il divenire è apparenza. «Pitagora» è sbagliata: Pitagora vede nel numero l'ordine del mondo."
+ },
+ {
+  "id_question": "504",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Filosofia",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "I presocratici",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 5.2"
+  },
+  "text": "Quale filosofo affermò che la materia è fatta di atomi?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Parmenide"
+   },
+   {
+    "id": "b",
+    "text": "Talete"
+   },
+   {
+    "id": "c",
+    "text": "Anassimene"
+   },
+   {
+    "id": "d",
+    "text": "Democrito"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "Democrito di Abdera (V–IV sec. a.C.), con Leucippo, sostenne che la realtà è composta da atomi, particelle indivisibili ed eterne che si muovono nel vuoto e si combinano.",
+  "informal_explanation": "«Atomo» in greco vuol dire «che non si può tagliare»: per Democrito tutto è fatto di questi mattoncini.",
+  "question_response_explanation": "La risposta corretta è «Democrito». Democrito: atomi indivisibili che si muovono nel vuoto. «Parmenide» è sbagliata: Parmenide negava il vuoto e il movimento. «Talete» è sbagliata: Talete indicava l'acqua. «Anassimene» è sbagliata: Anassimene indicava l'aria come principio."
+ },
+ {
+  "id_question": "505",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Filosofia",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "I presocratici",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 5.2"
+  },
+  "text": "Per quale filosofo «tutto è numero»?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Anassimandro"
+   },
+   {
+    "id": "b",
+    "text": "Pitagora"
+   },
+   {
+    "id": "c",
+    "text": "Eraclito"
+   },
+   {
+    "id": "d",
+    "text": "Socrate"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "Per Pitagora e i pitagorici l'essenza delle cose è il numero: rapporti numerici spiegano l'armonia musicale, i moti celesti e l'ordine del cosmo.",
+  "informal_explanation": "I pitagorici scoprirono che le note armoniose dipendono da rapporti tra numeri: allora tutto è numero.",
+  "question_response_explanation": "La risposta corretta è «Pitagora». Pitagora e i pitagorici vedevano nel numero l'ordine del mondo. «Anassimandro» è sbagliata: Anassimandro indica l'àpeiron, l'indefinito. «Eraclito» è sbagliata: Eraclito pone al centro il divenire e il logos. «Socrate» è sbagliata: Socrate si occupa dell'uomo e della morale, non dei numeri."
+ },
+ {
+  "id_question": "506",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Filosofia",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "I sofisti e Socrate",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 5.3"
+  },
+  "text": "Chi disse che «l'uomo è misura di tutte le cose»?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Aristotele"
+   },
+   {
+    "id": "b",
+    "text": "Platone"
+   },
+   {
+    "id": "c",
+    "text": "Socrate"
+   },
+   {
+    "id": "d",
+    "text": "Protagora"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "Protagora di Abdera, il più noto dei sofisti, affermò che «l'uomo è misura di tutte le cose»: la conoscenza è relativa a chi percepisce e giudica.",
+  "informal_explanation": "Per Protagora una cosa è calda se a te sembra calda: la verità dipende da chi guarda.",
+  "question_response_explanation": "La risposta corretta è «Protagora». Protagora, il più noto dei sofisti. «Aristotele» è sbagliata: Aristotele cercò verità universali, non relative. «Platone» è sbagliata: Platone criticò Protagora nel dialogo che porta il suo nome. «Socrate» è sbagliata: Socrate combatté il relativismo dei sofisti."
+ },
+ {
+  "id_question": "507",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Filosofia",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "I sofisti e Socrate",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 5.3"
+  },
+  "text": "Come si chiama il metodo di Socrate?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Sillogismo"
+   },
+   {
+    "id": "b",
+    "text": "Maieutica"
+   },
+   {
+    "id": "c",
+    "text": "Dubbio metodico"
+   },
+   {
+    "id": "d",
+    "text": "Dialettica hegeliana"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "La maieutica (dal greco «arte della levatrice») è il metodo con cui Socrate, con domande, aiuta l'interlocutore a far emergere da sé la verità, dopo averne smontato le false certezze (ironia).",
+  "informal_explanation": "Come una levatrice aiuta a nascere un bambino, Socrate aiuta a «far nascere» le idee giuste.",
+  "question_response_explanation": "La risposta corretta è «Maieutica». L'arte della levatrice: aiutare l'altro a far nascere la verità. «Sillogismo» è sbagliata: il sillogismo è lo strumento logico di Aristotele. «Dubbio metodico» è sbagliata: il dubbio metodico è di Cartesio. «Dialettica hegeliana» è sbagliata: la dialettica hegeliana è dell'Ottocento."
+ },
+ {
+  "id_question": "508",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Filosofia",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "I sofisti e Socrate",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 5.3"
+  },
+  "text": "Come morì Socrate nel 399 a.C.?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Di vecchiaia"
+   },
+   {
+    "id": "b",
+    "text": "In esilio"
+   },
+   {
+    "id": "c",
+    "text": "Bevendo la cicuta"
+   },
+   {
+    "id": "d",
+    "text": "In battaglia"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Nel 399 a.C. Socrate fu accusato di empietà e di corrompere i giovani, condannato a morte e giustiziato con la cicuta; rifiutò di fuggire per rispetto delle leggi.",
+  "informal_explanation": "Socrate poteva scappare, ma scelse di bere il veleno per coerenza con le sue idee.",
+  "question_response_explanation": "La risposta corretta è «Bevendo la cicuta». Condannato a morte, bevve la cicuta. «Di vecchiaia» è sbagliata: fu condannato a morte, non morì di vecchiaia. «In esilio» è sbagliata: rifiutò proprio l'esilio come alternativa. «In battaglia» è sbagliata: non morì in battaglia, anche se da giovane aveva combattuto come oplita."
+ },
+ {
+  "id_question": "509",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Filosofia",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "I sofisti e Socrate",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 5.3"
+  },
+  "text": "Quali opere scrisse Socrate?",
+  "option": [
+   {
+    "id": "a",
+    "text": "La Repubblica"
+   },
+   {
+    "id": "b",
+    "text": "Le Leggi"
+   },
+   {
+    "id": "c",
+    "text": "Nessuna"
+   },
+   {
+    "id": "d",
+    "text": "L'Apologia"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Socrate non scrisse nulla: il suo pensiero ci è noto soprattutto attraverso i dialoghi di Platone e gli scritti di Senofonte.",
+  "informal_explanation": "Socrate insegnava solo parlando; sono i suoi allievi ad averlo messo per iscritto.",
+  "question_response_explanation": "La risposta corretta è «Nessuna». Socrate non scrisse nulla; l'Apologia di Socrate è di Platone. «La Repubblica» è sbagliata: la Repubblica è un dialogo di Platone. «Le Leggi» è sbagliata: le Leggi sono l'ultima opera di Platone. «L'Apologia» è sbagliata: l'Apologia racconta il processo di Socrate, ma l'ha scritta Platone."
+ },
+ {
+  "id_question": "510",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Filosofia",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Platone",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 5.4"
+  },
+  "text": "Quale scuola fondò Platone ad Atene?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Il Portico"
+   },
+   {
+    "id": "b",
+    "text": "Il Giardino"
+   },
+   {
+    "id": "c",
+    "text": "L'Accademia"
+   },
+   {
+    "id": "d",
+    "text": "Il Liceo"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Platone fondò ad Atene, verso il 387 a.C., l'Accademia, nel giardino dedicato all'eroe Academo: è il modello di tutte le scuole superiori successive.",
+  "informal_explanation": "La parola «accademia» viene proprio dalla scuola di Platone.",
+  "question_response_explanation": "La risposta corretta è «L'Accademia». L'Accademia; il Liceo è di Aristotele. «Il Portico» è sbagliata: il Portico (Stoà) è la scuola degli stoici. «Il Giardino» è sbagliata: il Giardino è la scuola di Epicuro. «Il Liceo» è sbagliata: il Liceo è la scuola di Aristotele."
+ },
+ {
+  "id_question": "511",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Filosofia",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Platone",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 5.4"
+  },
+  "text": "In quale opera di Platone si trova il mito della caverna?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Repubblica"
+   },
+   {
+    "id": "b",
+    "text": "Simposio"
+   },
+   {
+    "id": "c",
+    "text": "Apologia"
+   },
+   {
+    "id": "d",
+    "text": "Fedone"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "Il mito della caverna, nel libro VII della Repubblica, descrive prigionieri che vedono solo ombre: chi si libera ed esce scopre la vera realtà, il mondo delle idee.",
+  "informal_explanation": "Siamo come prigionieri che guardano ombre su un muro e le scambiano per la realtà: la filosofia ci fa uscire alla luce.",
+  "question_response_explanation": "La risposta corretta è «Repubblica». Nel VII libro della Repubblica. «Simposio» è sbagliata: il Simposio parla dell'amore. «Apologia» è sbagliata: l'Apologia riporta la difesa di Socrate al processo. «Fedone» è sbagliata: il Fedone parla dell'immortalità dell'anima e della morte di Socrate."
+ },
+ {
+  "id_question": "512",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Filosofia",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Platone",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 5.4"
+  },
+  "text": "Per Platone le cose del mondo sensibile sono:",
+  "option": [
+   {
+    "id": "a",
+    "text": "Composte di atomi"
+   },
+   {
+    "id": "b",
+    "text": "Illusioni senza rapporto con le idee"
+   },
+   {
+    "id": "c",
+    "text": "La vera realtà"
+   },
+   {
+    "id": "d",
+    "text": "Copie imperfette delle idee"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "Per Platone le idee sono modelli eterni e perfetti; le cose sensibili ne sono copie imperfette e mutevoli, che «partecipano» delle idee.",
+  "informal_explanation": "Ogni cavallo che vedi è una copia imperfetta dell'«idea» di cavallo, che è perfetta.",
+  "question_response_explanation": "La risposta corretta è «Copie imperfette delle idee». Il mondo delle idee è eterno e perfetto, le cose ne sono copie. «Composte di atomi» è sbagliata: gli atomi appartengono alla teoria di Democrito. «Illusioni senza rapporto con le idee» è sbagliata: le cose non sono pure illusioni: somigliano alle idee e ne partecipano. «La vera realtà» è sbagliata: la vera realtà, per Platone, sono le idee, non le cose sensibili."
+ },
+ {
+  "id_question": "513",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Filosofia",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Aristotele",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 5.5"
+  },
+  "text": "Di quale celebre sovrano fu maestro Aristotele?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Giulio Cesare"
+   },
+   {
+    "id": "b",
+    "text": "Filippo II"
+   },
+   {
+    "id": "c",
+    "text": "Alessandro Magno"
+   },
+   {
+    "id": "d",
+    "text": "Pericle"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Aristotele fu chiamato da Filippo II di Macedonia come precettore del figlio Alessandro, il futuro Alessandro Magno, a partire dal 343 a.C.",
+  "informal_explanation": "Il più grande conquistatore dell'antichità ebbe come maestro il più grande filosofo dell'epoca.",
+  "question_response_explanation": "La risposta corretta è «Alessandro Magno». Aristotele fu precettore del giovane Alessandro. «Giulio Cesare» è sbagliata: Giulio Cesare visse tre secoli dopo. «Filippo II» è sbagliata: Filippo II fu il padre di Alessandro e il committente, non l'allievo. «Pericle» è sbagliata: Pericle visse un secolo prima."
+ },
+ {
+  "id_question": "514",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Filosofia",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Aristotele",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 5.5"
+  },
+  "text": "Quale strumento della logica si deve ad Aristotele?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Il sillogismo"
+   },
+   {
+    "id": "b",
+    "text": "Il rasoio"
+   },
+   {
+    "id": "c",
+    "text": "Il cogito"
+   },
+   {
+    "id": "d",
+    "text": "La dialettica servo-padrone"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "Il sillogismo è il ragionamento deduttivo formalizzato da Aristotele negli Analitici primi: da due premesse con un termine comune segue necessariamente una conclusione.",
+  "informal_explanation": "Due frasi vere messe in fila ne fanno uscire una terza in modo obbligato: è il sillogismo.",
+  "question_response_explanation": "La risposta corretta è «Il sillogismo». «Tutti gli uomini sono mortali; Socrate è un uomo; dunque Socrate è mortale». «Il rasoio» è sbagliata: il «rasoio» è di Guglielmo di Ockham. «Il cogito» è sbagliata: il cogito è di Cartesio. «La dialettica servo-padrone» è sbagliata: la dialettica servo-padrone è di Hegel."
+ },
+ {
+  "id_question": "515",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Filosofia",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Aristotele",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 5.5"
+  },
+  "text": "Secondo Aristotele dove si trova la virtù?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Nella rinuncia a tutto"
+   },
+   {
+    "id": "b",
+    "text": "Nel piacere"
+   },
+   {
+    "id": "c",
+    "text": "Nel giusto mezzo tra due eccessi"
+   },
+   {
+    "id": "d",
+    "text": "Nell'eccesso"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Nell'Etica Nicomachea la virtù etica è una disposizione stabile a scegliere il giusto mezzo tra due vizi opposti, uno per eccesso e uno per difetto.",
+  "informal_explanation": "Il coraggio sta tra la vigliaccheria e la temerarietà: non troppo poco, non troppo.",
+  "question_response_explanation": "La risposta corretta è «Nel giusto mezzo tra due eccessi». Il coraggio, per esempio, sta tra viltà e temerarietà. «Nella rinuncia a tutto» è sbagliata: la rinuncia totale è un estremo, non il giusto mezzo. «Nel piacere» è sbagliata: il piacere non è la virtù, anche se la accompagna. «Nell'eccesso» è sbagliata: l'eccesso, per Aristotele, è un vizio."
+ },
+ {
+  "id_question": "516",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Filosofia",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Età ellenistica e Medioevo",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 5.6"
+  },
+  "text": "Per Epicuro la felicità consiste soprattutto:",
+  "option": [
+   {
+    "id": "a",
+    "text": "Nell'assenza di dolore"
+   },
+   {
+    "id": "b",
+    "text": "Nella conoscenza di Dio"
+   },
+   {
+    "id": "c",
+    "text": "Nella ricchezza"
+   },
+   {
+    "id": "d",
+    "text": "Nella gloria"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "Per Epicuro la felicità coincide con il piacere inteso come assenza di dolore nel corpo (aponia) e di turbamento nell'anima (atarassia), ottenuta con una vita semplice e moderata.",
+  "informal_explanation": "L'epicureo non è un festaiolo: cerca la pace, senza dolori e senza paure.",
+  "question_response_explanation": "La risposta corretta è «Nell'assenza di dolore». Il piacere epicureo è anzitutto assenza di dolore e turbamento. «Nella conoscenza di Dio» è sbagliata: per Epicuro gli dèi non si occupano degli uomini: la felicità non dipende da loro. «Nella ricchezza» è sbagliata: la ricchezza per Epicuro non serve: bastano pochi desideri naturali. «Nella gloria» è sbagliata: la gloria è un desiderio vano che porta turbamento."
+ },
+ {
+  "id_question": "517",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Filosofia",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Età ellenistica e Medioevo",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 5.6"
+  },
+  "text": "Chi scrisse la Summa theologiae?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Tommaso d'Aquino"
+   },
+   {
+    "id": "b",
+    "text": "Guglielmo di Ockham"
+   },
+   {
+    "id": "c",
+    "text": "Agostino d'Ippona"
+   },
+   {
+    "id": "d",
+    "text": "Anselmo d'Aosta"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "La Summa theologiae di Tommaso d'Aquino (XIII secolo) è la grande sintesi tra fede cristiana e filosofia aristotelica; contiene le cinque vie per dimostrare l'esistenza di Dio.",
+  "informal_explanation": "Tommaso mette insieme Aristotele e la fede in un'opera immensa: la Summa.",
+  "question_response_explanation": "La risposta corretta è «Tommaso d'Aquino». Tommaso d'Aquino, nel XIII secolo. «Guglielmo di Ockham» è sbagliata: Ockham è noto per il «rasoio». «Agostino d'Ippona» è sbagliata: Agostino scrisse le Confessioni e La città di Dio. «Anselmo d'Aosta» è sbagliata: Anselmo è noto per la prova ontologica."
+ },
+ {
+  "id_question": "518",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Filosofia",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "La filosofia moderna",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 5.7"
+  },
+  "text": "Chi disse «Penso, dunque sono»?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Kant"
+   },
+   {
+    "id": "b",
+    "text": "Locke"
+   },
+   {
+    "id": "c",
+    "text": "Cartesio"
+   },
+   {
+    "id": "d",
+    "text": "Spinoza"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "«Cogito ergo sum» (Penso, dunque sono) è la prima certezza che Cartesio raggiunge con il dubbio metodico, nel Discorso sul metodo (1637).",
+  "informal_explanation": "Posso dubitare di tutto, ma non del fatto che sto dubitando: quindi esisto.",
+  "question_response_explanation": "La risposta corretta è «Cartesio». Cartesio, nel Discorso sul metodo (1637). «Kant» è sbagliata: Kant è il filosofo della Critica della ragion pura. «Locke» è sbagliata: Locke è il padre dell'empirismo. «Spinoza» è sbagliata: Spinoza identifica Dio con la natura."
+ },
+ {
+  "id_question": "519",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Filosofia",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "La filosofia moderna",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 5.7"
+  },
+  "text": "Per Locke la mente alla nascita è:",
+  "option": [
+   {
+    "id": "a",
+    "text": "Una tabula rasa"
+   },
+   {
+    "id": "b",
+    "text": "Piena di idee innate"
+   },
+   {
+    "id": "c",
+    "text": "Un insieme di atomi"
+   },
+   {
+    "id": "d",
+    "text": "Uno specchio di Dio"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "Per John Locke, nel Saggio sull'intelletto umano (1690), la mente alla nascita è una tabula rasa: tutte le idee derivano dall'esperienza (sensazione e riflessione).",
+  "informal_explanation": "Nasciamo come un foglio bianco e lo riempiamo con ciò che viviamo.",
+  "question_response_explanation": "La risposta corretta è «Una tabula rasa». Un foglio bianco che si riempie con l'esperienza: empirismo. «Piena di idee innate» è sbagliata: le idee innate sono proprio ciò che Locke nega (le sosteneva Cartesio). «Un insieme di atomi» è sbagliata: gli atomi riguardano la materia, non la mente. «Uno specchio di Dio» è sbagliata: lo «specchio di Dio» non è una sua immagine."
+ },
+ {
+  "id_question": "520",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Filosofia",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Illuminismo e Kant",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 5.8"
+  },
+  "text": "Chi teorizzò la separazione dei poteri nello Spirito delle leggi?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Voltaire"
+   },
+   {
+    "id": "b",
+    "text": "Diderot"
+   },
+   {
+    "id": "c",
+    "text": "Rousseau"
+   },
+   {
+    "id": "d",
+    "text": "Montesquieu"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "Montesquieu, nello Spirito delle leggi (1748), teorizza la separazione dei poteri legislativo, esecutivo e giudiziario per evitare l'abuso del potere.",
+  "informal_explanation": "Se lo stesso fa le leggi, governa e giudica, è un tiranno: per questo i poteri vanno divisi.",
+  "question_response_explanation": "La risposta corretta è «Montesquieu». Montesquieu, 1748: legislativo, esecutivo, giudiziario. «Voltaire» è sbagliata: Voltaire si batte per la tolleranza religiosa. «Diderot» è sbagliata: Diderot cura l'Enciclopedia. «Rousseau» è sbagliata: Rousseau teorizza la volontà generale e il contratto sociale."
+ },
+ {
+  "id_question": "521",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Filosofia",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Illuminismo e Kant",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 5.8"
+  },
+  "text": "Con quale motto Kant riassume l'Illuminismo?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Panta rei"
+   },
+   {
+    "id": "b",
+    "text": "Sapere aude"
+   },
+   {
+    "id": "c",
+    "text": "Cogito ergo sum"
+   },
+   {
+    "id": "d",
+    "text": "Carpe diem"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "Nel saggio Risposta alla domanda: che cos'è l'Illuminismo? (1784) Kant indica come motto «Sapere aude!»: abbi il coraggio di servirti della tua intelligenza, uscendo dallo stato di minorità.",
+  "informal_explanation": "Illuminismo = pensare con la propria testa, senza farsi guidare da altri.",
+  "question_response_explanation": "La risposta corretta è «Sapere aude». «Abbi il coraggio di servirti della tua intelligenza». «Panta rei» è sbagliata: Panta rei è attribuito a Eraclito. «Cogito ergo sum» è sbagliata: Cogito ergo sum è di Cartesio. «Carpe diem» è sbagliata: Carpe diem è di Orazio: cogli l'attimo."
+ },
+ {
+  "id_question": "522",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Filosofia",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Illuminismo e Kant",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 5.8"
+  },
+  "text": "Chi scrisse Il contratto sociale (1762)?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Jean-Jacques Rousseau"
+   },
+   {
+    "id": "b",
+    "text": "Voltaire"
+   },
+   {
+    "id": "c",
+    "text": "Kant"
+   },
+   {
+    "id": "d",
+    "text": "Thomas Hobbes"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "Il contratto sociale (1762) di Jean-Jacques Rousseau fonda la legittimità del potere sulla volontà generale del popolo sovrano.",
+  "informal_explanation": "Per Rousseau il potere è giusto solo se viene dal popolo intero.",
+  "question_response_explanation": "La risposta corretta è «Jean-Jacques Rousseau». Rousseau. «Voltaire» è sbagliata: Voltaire scrisse il Candido e il Trattato sulla tolleranza. «Kant» è sbagliata: Kant scrisse le tre Critiche. «Thomas Hobbes» è sbagliata: Hobbes scrisse il Leviatano, che teorizza un contratto diverso, con un sovrano assoluto."
+ },
+ {
+  "id_question": "523",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Filosofia",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "L'Ottocento",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 5.9"
+  },
+  "text": "Con chi Karl Marx scrisse il Manifesto del partito comunista (1848)?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Lenin"
+   },
+   {
+    "id": "b",
+    "text": "Hegel"
+   },
+   {
+    "id": "c",
+    "text": "Feuerbach"
+   },
+   {
+    "id": "d",
+    "text": "Friedrich Engels"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "Il Manifesto del partito comunista (1848) fu scritto da Karl Marx e Friedrich Engels per la Lega dei comunisti.",
+  "informal_explanation": "Marx ed Engels lavorarono sempre in coppia: il Manifesto è firmato da entrambi.",
+  "question_response_explanation": "La risposta corretta è «Friedrich Engels». Marx ed Engels. «Lenin» è sbagliata: Lenin nacque nel 1870, dopo il Manifesto. «Hegel» è sbagliata: Hegel fu il maestro filosofico da cui Marx partì e da cui prese le distanze. «Feuerbach» è sbagliata: Feuerbach influenzò Marx, ma non scrisse con lui il Manifesto."
+ },
+ {
+  "id_question": "524",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Filosofia",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "L'Ottocento",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 5.9"
+  },
+  "text": "Quale filosofo annunciò la «morte di Dio» e parlò dell'oltreuomo?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Nietzsche"
+   },
+   {
+    "id": "b",
+    "text": "Kierkegaard"
+   },
+   {
+    "id": "c",
+    "text": "Hegel"
+   },
+   {
+    "id": "d",
+    "text": "Schopenhauer"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "Friedrich Nietzsche annuncia la «morte di Dio» (La gaia scienza) e propone l'oltreuomo (Übermensch) in Così parlò Zarathustra: l'uomo che crea nuovi valori.",
+  "informal_explanation": "Caduti i vecchi valori, per Nietzsche l'uomo deve superare sé stesso e inventarne di nuovi.",
+  "question_response_explanation": "La risposta corretta è «Nietzsche». Friedrich Nietzsche, Così parlò Zarathustra. «Kierkegaard» è sbagliata: Kierkegaard è il filosofo dell'esistenza e della scelta religiosa. «Hegel» è sbagliata: Hegel è il filosofo dello Spirito e della dialettica. «Schopenhauer» è sbagliata: Schopenhauer parla della volontà e del dolore."
+ },
+ {
+  "id_question": "525",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Filosofia",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il Novecento",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 5.10"
+  },
+  "text": "Secondo Popper, quando una teoria è scientifica?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Quando la accetta la maggioranza"
+   },
+   {
+    "id": "b",
+    "text": "Quando può essere smentita dai fatti"
+   },
+   {
+    "id": "c",
+    "text": "Quando è confermata da tutti"
+   },
+   {
+    "id": "d",
+    "text": "Quando è scritta in linguaggio matematico"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "Per Karl Popper una teoria è scientifica se è falsificabile: deve poter essere smentita da un esperimento o da un'osservazione. Le conferme non bastano mai a provarla definitivamente.",
+  "informal_explanation": "Una teoria che non può mai essere smentita, qualunque cosa accada, non è scienza.",
+  "question_response_explanation": "La risposta corretta è «Quando può essere smentita dai fatti». È il criterio di falsificabilità. «Quando la accetta la maggioranza» è sbagliata: la maggioranza non decide la verità scientifica. «Quando è confermata da tutti» è sbagliata: il consenso non rende scientifica una teoria. «Quando è scritta in linguaggio matematico» è sbagliata: la matematica aiuta, ma non è il criterio."
+ },
+ {
+  "id_question": "526",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Filosofia",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Paradossi e dilemmi della filosofia",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 5.11"
+  },
+  "text": "Quale problema pone la nave di Teseo?",
+  "option": [
+   {
+    "id": "a",
+    "text": "L'origine del mondo"
+   },
+   {
+    "id": "b",
+    "text": "La guerra di Troia"
+   },
+   {
+    "id": "c",
+    "text": "La velocità delle navi antiche"
+   },
+   {
+    "id": "d",
+    "text": "L'identità di una cosa che cambia nel tempo"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "La nave di Teseo (Plutarco) pone il problema dell'identità nel tempo: se tutte le parti di un oggetto vengono sostituite, è ancora lo stesso oggetto? E quale sarebbe l'originale se si ricostruisse una nave con le parti vecchie?",
+  "informal_explanation": "Anche il nostro corpo cambia continuamente le sue cellule: siamo ancora la stessa persona?",
+  "question_response_explanation": "La risposta corretta è «L'identità di una cosa che cambia nel tempo». È ancora la stessa nave dopo aver cambiato tutte le assi? «L'origine del mondo» è sbagliata: l'origine del mondo è un altro problema filosofico. «La guerra di Troia» è sbagliata: la guerra di Troia non è il tema. «La velocità delle navi antiche» è sbagliata: la velocità delle navi non c'entra."
+ },
+ {
+  "id_question": "527",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Filosofia",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Paradossi e dilemmi della filosofia",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 5.11"
+  },
+  "text": "Che cosa significa «sorite», il nome del paradosso del mucchio?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Mucchio"
+   },
+   {
+    "id": "b",
+    "text": "Sabbia"
+   },
+   {
+    "id": "c",
+    "text": "Dubbio"
+   },
+   {
+    "id": "d",
+    "text": "Granello"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "Il sorite (dal greco sōrós, «mucchio»), attribuito a Eubulide di Mileto, mostra che i concetti vaghi non hanno un confine preciso: nessun singolo granello trasforma un non-mucchio in un mucchio.",
+  "informal_explanation": "Quanti granelli servono per fare un mucchio? Non c'è un numero esatto: è il problema della vaghezza.",
+  "question_response_explanation": "La risposta corretta è «Mucchio». Dal greco sōrós, «mucchio». «Sabbia» è sbagliata: la sabbia è l'esempio, non il significato del nome. «Dubbio» è sbagliata: il dubbio è un'altra parola greca (aporia). «Granello» è sbagliata: il granello è l'unità che si aggiunge, non il mucchio."
+ },
+ {
+  "id_question": "528",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Filosofia",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Paradossi e dilemmi della filosofia",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 5.11"
+  },
+  "text": "Nel paradosso di Buridano, perché l'asino muore?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Viene abbandonato"
+   },
+   {
+    "id": "b",
+    "text": "Beve acqua avvelenata"
+   },
+   {
+    "id": "c",
+    "text": "Non riesce a scegliere tra acqua e fieno"
+   },
+   {
+    "id": "d",
+    "text": "Mangia troppo"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "L'asino di Buridano, posto a uguale distanza tra due mucchi di fieno identici (o tra acqua e fieno), non ha ragioni per preferire l'uno all'altro e muore indeciso: è un argomento sul libero arbitrio.",
+  "informal_explanation": "Se due scelte sono perfettamente uguali, la sola ragione non basta a decidere.",
+  "question_response_explanation": "La risposta corretta è «Non riesce a scegliere tra acqua e fieno». Le due scelte sono perfettamente equivalenti. «Viene abbandonato» è sbagliata: nessuno lo abbandona: è lui che non sceglie. «Beve acqua avvelenata» è sbagliata: l'acqua non è avvelenata. «Mangia troppo» è sbagliata: non mangia affatto: è proprio questo il problema."
+ },
+ {
+  "id_question": "529",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Filosofia",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Paradossi e dilemmi della filosofia",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 5.11"
+  },
+  "text": "Chi propose il dilemma del carrello nel 1967?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Philippa Foot"
+   },
+   {
+    "id": "b",
+    "text": "Hannah Arendt"
+   },
+   {
+    "id": "c",
+    "text": "Simone de Beauvoir"
+   },
+   {
+    "id": "d",
+    "text": "Karl Popper"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "Philippa Foot introdusse il dilemma del carrello nel 1967, in un saggio sull'aborto e la dottrina del doppio effetto; Judith Jarvis Thomson ne sviluppò le varianti.",
+  "informal_explanation": "Un esperimento mentale per chiedersi: è lo stesso uccidere e lasciar morire?",
+  "question_response_explanation": "La risposta corretta è «Philippa Foot». La filosofa britannica Philippa Foot. «Hannah Arendt» è sbagliata: Hannah Arendt scrisse La banalità del male. «Simone de Beauvoir» è sbagliata: Simone de Beauvoir scrisse Il secondo sesso. «Karl Popper» è sbagliata: Popper è l'autore del paradosso della tolleranza, non del carrello."
+ },
+ {
+  "id_question": "530",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Filosofia",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Paradossi e dilemmi della filosofia",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 5.11"
+  },
+  "text": "Secondo il paradosso della tolleranza di Popper, che cosa non si deve tollerare?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Le religioni"
+   },
+   {
+    "id": "b",
+    "text": "La critica"
+   },
+   {
+    "id": "c",
+    "text": "Le opinioni diverse"
+   },
+   {
+    "id": "d",
+    "text": "L'intolleranza che vuole distruggere la tolleranza"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "Nella Società aperta e i suoi nemici (1945) Popper osserva che una tolleranza illimitata porta alla scomparsa della tolleranza: bisogna difendersi da chi vuole distruggerla, anche con la legge se non basta la discussione.",
+  "informal_explanation": "Una società tollerante deve proteggersi da chi vuole abolire la tolleranza.",
+  "question_response_explanation": "La risposta corretta è «L'intolleranza che vuole distruggere la tolleranza». Karl Popper, La società aperta e i suoi nemici (1945). «Le religioni» è sbagliata: le religioni sono tutelate, non escluse. «La critica» è sbagliata: la critica è anzi il cuore della società aperta di Popper. «Le opinioni diverse» è sbagliata: le opinioni diverse sono esattamente ciò che la tolleranza protegge."
+ }
+]

@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-import '../news/private_news_page.dart';
+import '../news/requests_page.dart';
 
 class MessagesPage extends StatelessWidget {
   const MessagesPage({
@@ -11,6 +11,6 @@ class MessagesPage extends StatelessWidget {
   Widget build(
     BuildContext context,
   ) {
-    return const PrivateNewsPage();
+    return const RequestsPage();
   }
 }

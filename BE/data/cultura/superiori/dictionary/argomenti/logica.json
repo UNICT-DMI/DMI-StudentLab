@@ -1,0 +1,266 @@
+{
+  "schema": "studentlab.dictionary/1",
+  "metadata": {
+    "university": "StudentLab",
+    "department": "Cultura generale",
+    "department_code": "CULTURA",
+    "course": "Scuole superiori",
+    "course_code": "SUPERIORI",
+    "academic_year": "2025",
+    "subject": "Logica",
+    "source": "cultura/superiori/question/logica.json",
+    "generated_from": "spiegazioni delle domande (scripts/crea_voci_argomenti.py)"
+  },
+  "topics": [
+    {
+      "id": "che-cos-e-la-logica",
+      "title": "Che cos'è la logica",
+      "order": 1
+    },
+    {
+      "id": "i-connettivi-logici",
+      "title": "I connettivi logici",
+      "order": 2
+    },
+    {
+      "id": "tavole-di-verita",
+      "title": "Tavole di verità",
+      "order": 3
+    },
+    {
+      "id": "il-sillogismo",
+      "title": "Il sillogismo",
+      "order": 4
+    },
+    {
+      "id": "deduzione-induzione-e-abduzione",
+      "title": "Deduzione, induzione e abduzione",
+      "order": 5
+    },
+    {
+      "id": "le-fallacie",
+      "title": "Le fallacie",
+      "order": 6
+    },
+    {
+      "id": "quantificatori-e-insiemi",
+      "title": "Quantificatori e insiemi",
+      "order": 7
+    },
+    {
+      "id": "logica-e-computer",
+      "title": "Logica e computer",
+      "order": 8
+    },
+    {
+      "id": "indovinelli-logici",
+      "title": "Indovinelli logici",
+      "order": 9
+    },
+    {
+      "id": "i-grandi-logici",
+      "title": "I grandi logici",
+      "order": 10
+    },
+    {
+      "id": "paradossi-della-logica",
+      "title": "Paradossi della logica",
+      "order": 11
+    }
+  ],
+  "entries": [
+    {
+      "id": "argomento-che-cos-e-la-logica",
+      "term": "Che cos'è la logica",
+      "aliases": [],
+      "topic": "che-cos-e-la-logica",
+      "formal_definition": "Una proposizione è un enunciato dichiarativo a cui si può attribuire uno e un solo valore di verità, vero o falso. Ordini, domande ed esclamazioni non sono proposizioni.\n\nAristotele (IV sec. a.C.) fu il primo a studiare in modo sistematico le forme del ragionamento valido, nelle opere poi raccolte nell'Organon.\n\nIl principio di non contraddizione: ¬(A ∧ ¬A), cioè una proposizione e la sua negazione non possono essere vere insieme.",
+      "informal_definition": "Se puoi chiedere «è vero o falso?», è una proposizione: «Roma è in Italia» sì, «Chiudi la porta!» no.\n\nLe regole del ragionamento le ha scritte per primo Aristotele.\n\nNon può piovere e non piovere nello stesso posto nello stesso momento.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "1101",
+        "1102",
+        "1103"
+      ]
+    },
+    {
+      "id": "argomento-i-connettivi-logici",
+      "term": "I connettivi logici",
+      "aliases": [],
+      "topic": "i-connettivi-logici",
+      "formal_definition": "La congiunzione A ∧ B è vera se e solo se A e B sono entrambe vere; in tutti gli altri casi è falsa.\n\nL'implicazione materiale A → B è falsa solo quando l'antecedente A è vero e il conseguente B è falso; in tutti gli altri casi è vera.",
+      "informal_definition": "«Prendo il pane e il latte» è vero solo se li prendi tutti e due.\n\n«Se piove, prendo l'ombrello» è smentita solo se piove e non prendi l'ombrello.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "1104",
+        "1105"
+      ]
+    },
+    {
+      "id": "argomento-tavole-di-verita",
+      "term": "Tavole di verità",
+      "aliases": [],
+      "topic": "tavole-di-verita",
+      "formal_definition": "Ogni proposizione può essere vera o falsa, quindi con n proposizioni le combinazioni sono 2ⁿ: con 3 proposizioni 2³ = 8 righe.\n\nUna tautologia è una formula vera per ogni assegnazione di valori di verità alle sue variabili, come A ∨ ¬A (terzo escluso).",
+      "informal_definition": "Ogni nuova proposizione raddoppia i casi: 2, 4, 8.\n\n«Domani piove o non piove» è vera sempre, qualunque tempo faccia.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "1106",
+        "1107"
+      ]
+    },
+    {
+      "id": "argomento-il-sillogismo",
+      "term": "Il sillogismo",
+      "aliases": [],
+      "topic": "il-sillogismo",
+      "formal_definition": "Il sillogismo categorico è formato da una premessa maggiore, una premessa minore e una conclusione, legate da un termine medio che compare nelle premesse.\n\nLa validità dipende solo dalla forma: se le premesse fossero vere, la conclusione lo sarebbe. Un ragionamento valido con una premessa falsa non è fondato (sound).",
+      "informal_definition": "Due frasi di partenza e una conclusione.\n\nLa logica funziona, ma è partita da un'informazione sbagliata: i gatti non volano.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "1109",
+        "1110"
+      ]
+    },
+    {
+      "id": "argomento-deduzione-induzione-e-abduzione",
+      "term": "Deduzione, induzione e abduzione",
+      "aliases": [],
+      "topic": "deduzione-induzione-e-abduzione",
+      "formal_definition": "L'induzione generalizza da casi particolari osservati a una regola generale; la conclusione è probabile, non necessaria.\n\nLa scoperta dei cigni neri in Australia (fine Seicento) smentì la generalizzazione «tutti i cigni sono bianchi»: un solo controesempio basta a falsificare una legge induttiva.\n\nL'abduzione (Peirce) inferisce l'ipotesi che spiega meglio un fatto osservato: è plausibile, ma non certa, perché altre cause sono possibili.",
+      "informal_definition": "Ogni mattina sorge il Sole, quindi sorgerà anche domani: è induzione.\n\nMille cigni bianchi non provano la regola; un solo cigno nero la fa cadere.\n\nL'erba è bagnata: forse ha piovuto, ma potrebbero essere anche gli irrigatori.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "1111",
+        "1112",
+        "1130"
+      ]
+    },
+    {
+      "id": "argomento-le-fallacie",
+      "term": "Le fallacie",
+      "aliases": [],
+      "topic": "le-fallacie",
+      "formal_definition": "L'argumentum ad hominem attacca la persona che sostiene una tesi (carattere, interessi, provenienza) invece di discutere la tesi stessa.\n\nPost hoc ergo propter hoc: dedurre che A è causa di B solo perché B è avvenuto dopo A.",
+      "informal_definition": "«Non ascoltarlo, è un ignorante»: non dice perché ha torto, attacca chi parla.\n\nLa squadra ha vinto dopo la maglia rossa, non per la maglia rossa.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "1113",
+        "1115"
+      ]
+    },
+    {
+      "id": "argomento-quantificatori-e-insiemi",
+      "term": "Quantificatori e insiemi",
+      "aliases": [],
+      "topic": "quantificatori-e-insiemi",
+      "formal_definition": "La negazione di ∀x P(x) è ∃x ¬P(x): «non tutti i corvi sono neri» equivale a «esiste almeno un corvo non nero».\n\n∃ è il quantificatore esistenziale: ∃x P(x) significa «esiste almeno un x per cui vale P».",
+      "informal_definition": "Per smentire «tutti» basta trovarne uno che fa eccezione.\n\n∃ è una E rovesciata: «esiste».",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "1116",
+        "1117"
+      ]
+    },
+    {
+      "id": "argomento-logica-e-computer",
+      "term": "Logica e computer",
+      "aliases": [],
+      "topic": "logica-e-computer",
+      "formal_definition": "George Boole, nell'Analisi matematica della logica (1847) e nelle Leggi del pensiero (1854), trasforma la logica in un'algebra con i valori 0 e 1.\n\nLa porta AND restituisce 1 se e solo se tutti gli ingressi valgono 1: realizza la congiunzione.\n\nAlan Turing, nel 1936, definì la macchina di Turing, modello astratto di calcolo che può eseguire qualsiasi algoritmo: è il fondamento teorico dell'informatica.",
+      "informal_definition": "Boole riduce il vero e il falso a 1 e 0: la base dei computer.\n\nAND = «e»: serve che siano accesi entrambi.\n\nPrima ancora che esistessero i computer, Turing descrisse come dovrebbe funzionare una macchina che calcola.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "1118",
+        "1119",
+        "1120"
+      ]
+    },
+    {
+      "id": "argomento-indovinelli-logici",
+      "term": "Indovinelli logici",
+      "aliases": [],
+      "topic": "indovinelli-logici",
+      "formal_definition": "Se lo dicesse un cavaliere direbbe il falso, ma i cavalieri non mentono; se lo dicesse un furfante direbbe il vero, ma i furfanti mentono sempre. Nessuno dei due può pronunciare la frase.",
+      "informal_definition": "È una frase che si «morde la coda»: nessuno sull'isola può dirla senza contraddirsi.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "1121"
+      ]
+    },
+    {
+      "id": "argomento-i-grandi-logici",
+      "term": "I grandi logici",
+      "aliases": [],
+      "topic": "i-grandi-logici",
+      "formal_definition": "I Principia Mathematica (1910–1913) di Bertrand Russell e Alfred North Whitehead tentano di fondare tutta la matematica sulla logica.\n\nGottlob Frege, con l'Ideografia (Begriffsschrift, 1879), introdusse la logica dei predicati e i quantificatori moderni.",
+      "informal_definition": "Russell, dopo aver trovato il suo paradosso, provò a ricostruire la matematica con Whitehead.\n\nFrege inventò il linguaggio formale che usano ancora oggi i logici.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "1122",
+        "1123"
+      ]
+    },
+    {
+      "id": "argomento-paradossi-della-logica",
+      "term": "Paradossi della logica",
+      "aliases": [],
+      "topic": "paradossi-della-logica",
+      "formal_definition": "«Questa frase è falsa» è autoreferenziale: se è vera ciò che dice è il caso, quindi è falsa; se è falsa, ciò che dice non è il caso, quindi è vera.\n\nIl paradosso di Russell: l'insieme R degli insiemi che non contengono sé stessi; R ∈ R se e solo se R ∉ R. Il barbiere ne è la versione divulgativa.\n\nIl primo teorema di incompletezza (1931): in ogni sistema formale coerente in grado di esprimere l'aritmetica esistono enunciati veri che non sono dimostrabili nel sistema.\n\nEpimenide di Creta avrebbe detto «tutti i cretesi mentono»: una frase che, detta da un cretese, sembra contraddirsi; è considerata un antenato del paradosso del mentitore.\n\nIl ragionamento del condannato (escludere venerdì, poi giovedì, e così via) è scorretto: proprio perché crede che non accadrà, l'esecuzione arriva come sorpresa, e l'annuncio risulta vero.\n\nIl paradosso di Russell (1901) mostrò una contraddizione nella teoria «ingenua» degli insiemi di Cantor e Frege, portando a teorie assiomatiche come quella di Zermelo-Fraenkel.",
+      "informal_definition": "La frase parla di sé stessa e si contraddice in entrambi i casi.\n\nIl barbiere che rade chi non si rade da solo non sa se radersi: come l'insieme di Russell.\n\nQualunque insieme di regole tu scelga per la matematica, resteranno verità che quelle regole non riescono a dimostrare.\n\nUn cretese che dice che tutti i cretesi mentono: sta mentendo o no?\n\nIl condannato si convince di essere salvo con un ragionamento sbagliato, e la sorpresa arriva.\n\nL'idea che ogni proprietà definisca un insieme portava a una contraddizione: bisognava cambiare le regole degli insiemi.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "1124",
+        "1125",
+        "1126",
+        "1127",
+        "1128",
+        "1129"
+      ]
+    }
+  ]
+}

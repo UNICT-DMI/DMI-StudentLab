@@ -1,3 +1,4 @@
+from services.admin_permissions import staff_can
 import json
 
 from fastapi import (
@@ -152,7 +153,7 @@ def _require_question_manager(
     # materia sia stata inserita nel catalogo PostgreSQL. Il creator può
     # correggere solo un archivio già esistente; il docente resta vincolato
     # alla materia verificata nel catalogo.
-    if subject_record is None and (current_user.role or '').strip().lower() in {'admin', 'creator'}:
+    if subject_record is None and staff_can(current_user, 'domande'):
         if get_questions_for_management(department, course, subject):
             return None
 

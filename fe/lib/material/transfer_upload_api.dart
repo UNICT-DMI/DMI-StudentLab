@@ -139,7 +139,12 @@ class TransferUploadApi {
     }
     if (url.scheme != 'https') throw const UserFacingError('Destinazione del caricamento non valida.');
     final put = await http
-        .put(url, headers: {'Content-Type': mime, 'x-vercel-blob-access': 'private'}, body: bytes)
+        .put(url,
+            headers: {
+              'Content-Type': mime,
+              if (!url.host.endsWith('googleapis.com')) 'x-vercel-blob-access': 'private',
+            },
+            body: bytes)
         .timeout(const Duration(minutes: 10));
     if (put.statusCode < 200 || put.statusCode >= 300) {
       throw const UserFacingError('Caricamento interrotto. Controlla la connessione e riprova.');

@@ -1,0 +1,267 @@
+{
+  "schema": "studentlab.dictionary/1",
+  "metadata": {
+    "university": "StudentLab",
+    "department": "Cultura generale",
+    "department_code": "CULTURA",
+    "course": "Scuole superiori",
+    "course_code": "SUPERIORI",
+    "academic_year": "2025",
+    "subject": "Scienze",
+    "source": "cultura/superiori/question/scienze.json",
+    "generated_from": "spiegazioni delle domande (scripts/crea_voci_argomenti.py)"
+  },
+  "topics": [
+    {
+      "id": "il-metodo-scientifico-e-le-unita-di-misura",
+      "title": "Il metodo scientifico e le unità di misura",
+      "order": 1
+    },
+    {
+      "id": "la-materia-e-gli-stati-di-aggregazione",
+      "title": "La materia e gli stati di aggregazione",
+      "order": 2
+    },
+    {
+      "id": "elementi-composti-e-reazioni",
+      "title": "Elementi, composti e reazioni",
+      "order": 3
+    },
+    {
+      "id": "forze-e-movimento",
+      "title": "Forze e movimento",
+      "order": 4
+    },
+    {
+      "id": "l-energia",
+      "title": "L'energia",
+      "order": 5
+    },
+    {
+      "id": "elettricita-e-magnetismo",
+      "title": "Elettricità e magnetismo",
+      "order": 6
+    },
+    {
+      "id": "luce-e-suono",
+      "title": "Luce e suono",
+      "order": 7
+    },
+    {
+      "id": "il-sistema-solare",
+      "title": "Il sistema solare",
+      "order": 8
+    },
+    {
+      "id": "stelle-galassie-e-l-universo",
+      "title": "Stelle, galassie e l'universo",
+      "order": 9
+    },
+    {
+      "id": "la-terra-dentro-terremoti-e-vulcani",
+      "title": "La Terra dentro: terremoti e vulcani",
+      "order": 10
+    },
+    {
+      "id": "paradossi-delle-scienze",
+      "title": "Paradossi delle scienze",
+      "order": 11
+    }
+  ],
+  "entries": [
+    {
+      "id": "argomento-il-metodo-scientifico-e-le-unita-di-misura",
+      "term": "Il metodo scientifico e le unità di misura",
+      "aliases": [],
+      "topic": "il-metodo-scientifico-e-le-unita-di-misura",
+      "formal_definition": "Galileo Galilei (1564–1642) fondò il metodo sperimentale: osservazione, ipotesi, esperimento ripetibile e misurabile, verifica dei risultati espressi in linguaggio matematico.\n\nNel Sistema internazionale l'unità di base della massa è il chilogrammo (kg), dal 2019 definito tramite la costante di Planck.\n\nIl SI ha sette unità di base: metro (lunghezza), chilogrammo (massa), secondo (tempo), ampere (corrente), kelvin (temperatura), mole (quantità di sostanza), candela (intensità luminosa).",
+      "informal_definition": "Galileo non si fidava di ciò che «si era sempre detto»: provava, misurava e ripeteva gli esperimenti.\n\nIl grammo si usa tanto, ma l'unità «ufficiale» di base è il chilogrammo.\n\nSette grandezze fondamentali; tutte le altre unità si ottengono combinandole.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "301",
+        "302",
+        "303"
+      ]
+    },
+    {
+      "id": "argomento-la-materia-e-gli-stati-di-aggregazione",
+      "term": "La materia e gli stati di aggregazione",
+      "aliases": [],
+      "topic": "la-materia-e-gli-stati-di-aggregazione",
+      "formal_definition": "L'atomo ha un nucleo con protoni (carica positiva) e neutroni (neutri), circondato da elettroni con carica negativa.\n\nLa sublimazione è il passaggio diretto dallo stato solido a quello aeriforme senza passare dal liquido (per esempio il ghiaccio secco, la naftalina); il passaggio inverso è il brinamento.\n\nL'elemento chimico è determinato dal numero atomico Z, cioè dal numero di protoni nel nucleo; atomi dello stesso elemento con diverso numero di neutroni sono isotopi.",
+      "informal_definition": "Il «meno» dell'atomo sta negli elettroni, che girano intorno al nucleo.\n\nIl ghiaccio secco «fuma» senza fare pozzanghere: va direttamente da solido a gas.\n\nSei protoni? È carbonio, sempre. Cambiare i neutroni dà solo una «versione» diversa dello stesso elemento.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "304",
+        "305",
+        "306"
+      ]
+    },
+    {
+      "id": "argomento-elementi-composti-e-reazioni",
+      "term": "Elementi, composti e reazioni",
+      "aliases": [],
+      "topic": "elementi-composti-e-reazioni",
+      "formal_definition": "Il simbolo dell'oro è Au, dal latino aurum; molti simboli derivano dal nome latino dell'elemento.\n\nNel 1869 Dmitrij Mendeleev ordinò gli elementi per massa atomica e proprietà ricorrenti, lasciando caselle vuote per elementi non ancora scoperti, di cui previde le proprietà.\n\nL'aria secca è composta da circa 78% di azoto (N₂), 21% di ossigeno (O₂), 0,9% di argon e circa 0,04% di anidride carbonica.\n\nLa scala del pH va da 0 a 14: valori minori di 7 indicano soluzioni acide, 7 neutre, maggiori di 7 basiche. pH 3 (come il succo di limone o l'aceto) è acido.",
+      "informal_definition": "Au come «aurum», il nome latino dell'oro.\n\nMendeleev mise in fila gli elementi come in un calendario e capì che le proprietà si ripetono.\n\nRespiriamo soprattutto azoto: l'ossigeno è solo un quinto dell'aria.\n\nPiù il numero è basso, più la soluzione è acida: 3 è decisamente acido.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "307",
+        "308",
+        "309",
+        "310"
+      ]
+    },
+    {
+      "id": "argomento-forze-e-movimento",
+      "term": "Forze e movimento",
+      "aliases": [],
+      "topic": "forze-e-movimento",
+      "formal_definition": "La seconda legge della dinamica afferma che la forza risultante su un corpo è uguale al prodotto della sua massa per l'accelerazione: F = m · a.\n\nLa massa è una proprietà del corpo e non dipende dal luogo; il peso è la forza di gravità (P = m·g) e sulla Luna, dove g è circa un sesto, diminuisce.\n\nLa velocità della luce nel vuoto è c = 299.792,458 km/s, circa 300.000 km/s; è una costante fondamentale della fisica.",
+      "informal_definition": "Più spingi forte, più acceleri; più il corpo è pesante, più fai fatica ad accelerarlo.\n\nSulla Luna sei «leggero» perché pesi meno, ma sei fatto della stessa quantità di materia.\n\nLa luce fa circa sette giri e mezzo della Terra in un secondo.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "311",
+        "312",
+        "313"
+      ]
+    },
+    {
+      "id": "argomento-l-energia",
+      "term": "L'energia",
+      "aliases": [],
+      "topic": "l-energia",
+      "formal_definition": "Nel SI l'energia, il lavoro e il calore si misurano in joule (J); 1 J è il lavoro di una forza di 1 N per uno spostamento di 1 m.\n\nUna fonte è rinnovabile se si rigenera nei tempi umani: sole, vento, acqua, geotermia, biomasse. Le fonti fossili si sono formate in milioni di anni e si esauriscono.",
+      "informal_definition": "Joule per l'energia, watt per quanta energia usi al secondo.\n\nIl vento torna sempre; il petrolio, una volta bruciato, è finito.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "314",
+        "315"
+      ]
+    },
+    {
+      "id": "argomento-elettricita-e-magnetismo",
+      "term": "Elettricità e magnetismo",
+      "aliases": [],
+      "topic": "elettricita-e-magnetismo",
+      "formal_definition": "Alessandro Volta costruì nel 1799 la pila, dischi di zinco e rame separati da panno imbevuto di soluzione salina: il primo generatore di corrente continua. Il volt prende il suo nome.\n\nLa legge di Ohm lega tensione, resistenza e corrente: V = R·I, quindi I = V/R = 12 V / 6 Ω = 2 A.",
+      "informal_definition": "La pila è italiana: Volta impilò dischi di metallo e ottenne corrente elettrica.\n\nDividi i volt per gli ohm: 12 diviso 6 fa 2 ampere.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "316",
+        "317"
+      ]
+    },
+    {
+      "id": "argomento-luce-e-suono",
+      "term": "Luce e suono",
+      "aliases": [],
+      "topic": "luce-e-suono",
+      "formal_definition": "La luce solare è diffusa dalle molecole dell'aria con intensità inversamente proporzionale alla quarta potenza della lunghezza d'onda (diffusione di Rayleigh): le lunghezze d'onda corte, il blu, sono diffuse molto di più.\n\nIl suono è un'onda meccanica: si propaga facendo vibrare le particelle di un mezzo materiale (aria, acqua, solidi). Nel vuoto non ci sono particelle, quindi non si propaga.",
+      "informal_definition": "L'aria «sparpaglia» il blu in tutte le direzioni molto più del rosso, così da ovunque guardi vedi blu.\n\nIl suono è una spinta passata da molecola a molecola: senza molecole non c'è nessuno a passarla.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "318",
+        "319"
+      ]
+    },
+    {
+      "id": "argomento-il-sistema-solare",
+      "term": "Il sistema solare",
+      "aliases": [],
+      "topic": "il-sistema-solare",
+      "formal_definition": "Giove ha un diametro di circa 143.000 km, circa 11 volte quello terrestre, e una massa superiore a quella di tutti gli altri pianeti messi insieme.\n\nVenere ha un'atmosfera densissima di anidride carbonica che produce un effetto serra estremo: la temperatura superficiale è di circa 460 °C, più alta di quella di Mercurio.\n\nIl 20 luglio 1969, con la missione Apollo 11, Neil Armstrong fu il primo uomo a scendere sulla Luna, seguito da Buzz Aldrin; Michael Collins restò in orbita.",
+      "informal_definition": "Giove è il gigante del sistema solare: dentro ci starebbero più di mille Terre.\n\nVenere è una pentola con il coperchio: l'atmosfera trattiene il calore, così è più calda di Mercurio.\n\nPrimo sulla Luna: Armstrong. Primo nello spazio: Gagarin, nel 1961.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "320",
+        "321",
+        "322"
+      ]
+    },
+    {
+      "id": "argomento-stelle-galassie-e-l-universo",
+      "term": "Stelle, galassie e l'universo",
+      "aliases": [],
+      "topic": "stelle-galassie-e-l-universo",
+      "formal_definition": "L'anno luce è un'unità di lunghezza: la distanza percorsa dalla luce nel vuoto in un anno giuliano, circa 9,46 × 10¹² km.\n\nLe misure della radiazione cosmica di fondo e dell'espansione indicano che l'universo ha circa 13,8 miliardi di anni.",
+      "informal_definition": "Nonostante il nome, l'anno luce non misura il tempo ma la distanza.\n\nL'universo è circa tre volte più vecchio della Terra: 13,8 miliardi di anni contro 4,5.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "323",
+        "324"
+      ]
+    },
+    {
+      "id": "argomento-la-terra-dentro-terremoti-e-vulcani",
+      "term": "La Terra dentro: terremoti e vulcani",
+      "aliases": [],
+      "topic": "la-terra-dentro-terremoti-e-vulcani",
+      "formal_definition": "La scala Mercalli misura l'intensità di un terremoto in base agli effetti osservati su persone, edifici e ambiente (12 gradi); la magnitudo (Richter) misura l'energia liberata.",
+      "informal_definition": "Mercalli guarda ai danni, Richter all'energia.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "325"
+      ]
+    },
+    {
+      "id": "argomento-paradossi-delle-scienze",
+      "term": "Paradossi delle scienze",
+      "aliases": [],
+      "topic": "paradossi-delle-scienze",
+      "formal_definition": "Il paradosso di Fermi è il contrasto tra le stime che rendono probabile la vita intelligente nella galassia e l'assenza di qualsiasi prova o contatto. Fermi lo riassunse nel 1950 con «Dove sono tutti?».\n\nLe uova amniotiche esistevano centinaia di milioni di anni prima degli uccelli. Inoltre l'evoluzione procede per piccole mutazioni: il primo pollo nacque da un uovo deposto da un uccello quasi uguale, non ancora gallina.\n\nPiù cellule e una vita più lunga dovrebbero aumentare le probabilità di mutazioni tumorali; eppure l'incidenza dei tumori non cresce con le dimensioni delle specie. Gli elefanti, per esempio, hanno molte copie del gene oncosoppressore TP53.\n\nEnrico Fermi, premio Nobel 1938, pose la domanda a Los Alamos nel 1950 durante una conversazione con colleghi sulla vita extraterrestre.",
+      "informal_definition": "Se ci sono così tanti pianeti, perché nessuno ci ha mai fatto un saluto?\n\nDinosauri e rettili deponevano uova molto prima che esistessero galline: l'uovo viene prima.\n\nUna balena ha miliardi di cellule in più di un topo, ma non si ammala di più: ha difese migliori.\n\nIl paradosso porta il nome del grande fisico italiano Fermi.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "326",
+        "327",
+        "328",
+        "329"
+      ]
+    }
+  ]
+}

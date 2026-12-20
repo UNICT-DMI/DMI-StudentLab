@@ -1,0 +1,305 @@
+{
+ "schema": "studentlab.dictionary/1",
+ "metadata": {
+  "university": "StudentLab",
+  "department": "Cultura generale",
+  "department_code": "CULTURA",
+  "course": "Scuole superiori",
+  "course_code": "SUPERIORI",
+  "subject": "Matematica",
+  "academic_year": "2025",
+  "teachers": [],
+  "source": "cultura/superiori/question/matematica.json",
+  "generated_from": "glossario del libro «Cultura generale»"
+ },
+ "topics": [
+  {
+   "id": "libro-matematica-1",
+   "title": "Gli insiemi numerici"
+  },
+  {
+   "id": "libro-matematica-2",
+   "title": "Operazioni e potenze"
+  },
+  {
+   "id": "libro-matematica-3",
+   "title": "Frazioni e percentuali"
+  },
+  {
+   "id": "libro-matematica-4",
+   "title": "Algebra ed equazioni"
+  },
+  {
+   "id": "libro-matematica-5",
+   "title": "Geometria piana"
+  },
+  {
+   "id": "libro-matematica-6",
+   "title": "Geometria solida"
+  },
+  {
+   "id": "libro-matematica-7",
+   "title": "Il piano cartesiano e le funzioni"
+  },
+  {
+   "id": "libro-matematica-8",
+   "title": "Probabilità e statistica"
+  },
+  {
+   "id": "libro-matematica-9",
+   "title": "Storia della matematica"
+  },
+  {
+   "id": "libro-matematica-10",
+   "title": "Numeri famosi e infinito"
+  },
+  {
+   "id": "libro-matematica-11",
+   "title": "Paradossi della matematica"
+  }
+ ],
+ "entries": [
+  {
+   "id": "Numero irrazionale",
+   "term": "Numero irrazionale",
+   "aliases": [],
+   "topic": "libro-matematica-1",
+   "formal_definition": "Numero che non si può scrivere come frazione: √2, π.",
+   "informal_definition": "Un numero con infinite cifre dopo la virgola che non si ripetono mai, come π.",
+   "quiz_question_ids": [
+    "1001",
+    "1002",
+    "1003"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 1 Gli insiemi numerici"
+   }
+  },
+  {
+   "id": "Numero primo",
+   "term": "Numero primo",
+   "aliases": [],
+   "topic": "libro-matematica-1",
+   "formal_definition": "Numero maggiore di 1 divisibile solo per 1 e per se stesso.",
+   "informal_definition": "Un numero che si divide esattamente solo per 1 e per sé stesso: 2, 3, 5, 7, 11…",
+   "quiz_question_ids": [
+    "1001",
+    "1002",
+    "1003"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 1 Gli insiemi numerici"
+   }
+  },
+  {
+   "id": "Potenza",
+   "term": "Potenza",
+   "aliases": [],
+   "topic": "libro-matematica-2",
+   "formal_definition": "Prodotto di un numero per se stesso più volte: aⁿ.",
+   "informal_definition": "Moltiplicare un numero per sé stesso più volte: 2³ = 2 × 2 × 2.",
+   "quiz_question_ids": [
+    "1004",
+    "1005"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 2 Operazioni e potenze"
+   }
+  },
+  {
+   "id": "Percentuale",
+   "term": "Percentuale",
+   "aliases": [],
+   "topic": "libro-matematica-3",
+   "formal_definition": "Frazione con denominatore 100.",
+   "informal_definition": "Quanti su cento: il 20% vuol dire 20 ogni 100.",
+   "quiz_question_ids": [
+    "1006",
+    "1007"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 3 Frazioni e percentuali"
+   }
+  },
+  {
+   "id": "Equazione",
+   "term": "Equazione",
+   "aliases": [],
+   "topic": "libro-matematica-4",
+   "formal_definition": "Uguaglianza con un'incognita da trovare.",
+   "informal_definition": "Un'uguaglianza con un numero nascosto (la x) da scoprire.",
+   "quiz_question_ids": [
+    "1008",
+    "1009",
+    "1010"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 4 Algebra ed equazioni"
+   }
+  },
+  {
+   "id": "Discriminante",
+   "term": "Discriminante",
+   "aliases": [],
+   "topic": "libro-matematica-4",
+   "formal_definition": "Δ = b² − 4ac; dice quante soluzioni ha un'equazione di secondo grado.",
+   "informal_definition": "Il numero che, prima di risolvere, ti dice se l'equazione di secondo grado ha due, una o nessuna soluzione.",
+   "quiz_question_ids": [
+    "1008",
+    "1009",
+    "1010"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 4 Algebra ed equazioni"
+   }
+  },
+  {
+   "id": "Teorema di Pitagora",
+   "term": "Teorema di Pitagora",
+   "aliases": [],
+   "topic": "libro-matematica-5",
+   "formal_definition": "Nel triangolo rettangolo c² = a² + b².",
+   "informal_definition": "Nel triangolo rettangolo il quadrato costruito sul lato lungo vale quanto gli altri due insieme.",
+   "quiz_question_ids": [
+    "1011",
+    "1012",
+    "1013"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 5 Geometria piana"
+   }
+  },
+  {
+   "id": "Solidi platonici",
+   "term": "Solidi platonici",
+   "aliases": [],
+   "topic": "libro-matematica-6",
+   "formal_definition": "I cinque poliedri con facce regolari tutte uguali.",
+   "informal_definition": "I cinque solidi perfetti, con tutte le facce uguali: il dado è uno di questi.",
+   "quiz_question_ids": [
+    "1014",
+    "1015"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 6 Geometria solida"
+   }
+  },
+  {
+   "id": "Funzione",
+   "term": "Funzione",
+   "aliases": [],
+   "topic": "libro-matematica-7",
+   "formal_definition": "Legge che associa a ogni x un solo y.",
+   "informal_definition": "Una macchina che a ogni numero che metti dentro ne fa uscire uno solo.",
+   "quiz_question_ids": [
+    "1016",
+    "1017"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 7 Il piano cartesiano e le funzioni"
+   }
+  },
+  {
+   "id": "Mediana",
+   "term": "Mediana",
+   "aliases": [],
+   "topic": "libro-matematica-8",
+   "formal_definition": "Valore centrale di dati ordinati.",
+   "informal_definition": "Metti i dati in fila dal più piccolo al più grande: la mediana è quello in mezzo.",
+   "quiz_question_ids": [
+    "1018",
+    "1019"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 8 Probabilità e statistica"
+   }
+  },
+  {
+   "id": "Probabilità",
+   "term": "Probabilità",
+   "aliases": [],
+   "topic": "libro-matematica-8",
+   "formal_definition": "Casi favorevoli diviso casi possibili.",
+   "informal_definition": "Quante possibilità hai di vincere: i casi buoni diviso tutti i casi.",
+   "quiz_question_ids": [
+    "1018",
+    "1019"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 8 Probabilità e statistica"
+   }
+  },
+  {
+   "id": "Successione di Fibonacci",
+   "term": "Successione di Fibonacci",
+   "aliases": [],
+   "topic": "libro-matematica-10",
+   "formal_definition": "1, 1, 2, 3, 5, 8 …: ogni termine è la somma dei due precedenti.",
+   "informal_definition": "Ogni numero è la somma dei due prima: 1, 1, 2, 3, 5, 8, 13…",
+   "quiz_question_ids": [
+    "1022",
+    "1023",
+    "1024"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 10 Numeri famosi e infinito"
+   }
+  },
+  {
+   "id": "Numero aureo",
+   "term": "Numero aureo",
+   "aliases": [
+    "sezione aurea"
+   ],
+   "topic": "libro-matematica-10",
+   "formal_definition": "φ ≈ 1,618, legato alla successione di Fibonacci.",
+   "informal_definition": "Circa 1,618: la proporzione «perfetta» che ritorna in natura e in arte.",
+   "quiz_question_ids": [
+    "1022",
+    "1023",
+    "1024"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 10 Numeri famosi e infinito"
+   }
+  },
+  {
+   "id": "Serie",
+   "term": "Serie",
+   "aliases": [],
+   "topic": "libro-matematica-11",
+   "formal_definition": "Somma di infiniti termini, che può avere un valore finito.",
+   "informal_definition": "Sommare infiniti numeri sempre più piccoli può dare un risultato finito.",
+   "quiz_question_ids": [
+    "1025",
+    "1026",
+    "1027",
+    "1028",
+    "1029",
+    "1030"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 11 Paradossi della matematica"
+   }
+  },
+  {
+   "id": "Problema di Monty Hall",
+   "term": "Problema di Monty Hall",
+   "aliases": [],
+   "topic": "libro-matematica-11",
+   "formal_definition": "Gioco a tre porte in cui conviene cambiare scelta.",
+   "informal_definition": "Tre porte, una con il premio: dopo che il presentatore ne apre una vuota, cambiare porta ti conviene.",
+   "quiz_question_ids": [
+    "1025",
+    "1026",
+    "1027",
+    "1028",
+    "1029",
+    "1030"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 11 Paradossi della matematica"
+   }
+  }
+ ]
+}

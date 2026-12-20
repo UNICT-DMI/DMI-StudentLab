@@ -1,0 +1,299 @@
+{
+ "schema": "studentlab.dictionary/1",
+ "metadata": {
+  "university": "StudentLab",
+  "department": "Cultura generale",
+  "department_code": "CULTURA",
+  "course": "Scuole superiori",
+  "course_code": "SUPERIORI",
+  "subject": "Fisica",
+  "academic_year": "2025",
+  "teachers": [],
+  "source": "cultura/superiori/question/fisica.json",
+  "generated_from": "glossario del libro «Cultura generale»"
+ },
+ "topics": [
+  {
+   "id": "libro-fisica-1",
+   "title": "Grandezze e misure"
+  },
+  {
+   "id": "libro-fisica-2",
+   "title": "Il moto"
+  },
+  {
+   "id": "libro-fisica-3",
+   "title": "Le leggi di Newton"
+  },
+  {
+   "id": "libro-fisica-4",
+   "title": "La gravitazione"
+  },
+  {
+   "id": "libro-fisica-5",
+   "title": "Lavoro ed energia"
+  },
+  {
+   "id": "libro-fisica-6",
+   "title": "Calore e termodinamica"
+  },
+  {
+   "id": "libro-fisica-7",
+   "title": "Onde, suono e luce"
+  },
+  {
+   "id": "libro-fisica-8",
+   "title": "Elettricità e magnetismo"
+  },
+  {
+   "id": "libro-fisica-9",
+   "title": "La relatività"
+  },
+  {
+   "id": "libro-fisica-10",
+   "title": "Quanti e particelle"
+  },
+  {
+   "id": "libro-fisica-11",
+   "title": "Paradossi della fisica"
+  }
+ ],
+ "entries": [
+  {
+   "id": "Vettore",
+   "term": "Vettore",
+   "aliases": [],
+   "topic": "libro-fisica-1",
+   "formal_definition": "Grandezza con intensità, direzione e verso.",
+   "informal_definition": "Una freccia: dice quanto è grande una grandezza, in che direzione va e verso dove punta.",
+   "quiz_question_ids": [
+    "1201",
+    "1202",
+    "1203"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 1 Grandezze e misure"
+   }
+  },
+  {
+   "id": "Peso",
+   "term": "Peso",
+   "aliases": [],
+   "topic": "libro-fisica-1",
+   "formal_definition": "Forza con cui un corpo è attratto dalla gravità; si misura in newton.",
+   "informal_definition": "Quanto la gravità tira giù un corpo: sulla Luna pesi meno, ma la tua massa è la stessa.",
+   "quiz_question_ids": [
+    "1201",
+    "1202",
+    "1203"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 1 Grandezze e misure"
+   }
+  },
+  {
+   "id": "Accelerazione",
+   "term": "Accelerazione",
+   "aliases": [],
+   "topic": "libro-fisica-2",
+   "formal_definition": "Variazione della velocità nel tempo, in m/s².",
+   "informal_definition": "Quanto in fretta cambia la velocità: premere l'acceleratore o il freno.",
+   "quiz_question_ids": [
+    "1204",
+    "1205"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 2 Il moto"
+   }
+  },
+  {
+   "id": "Inerzia",
+   "term": "Inerzia",
+   "aliases": [],
+   "topic": "libro-fisica-3",
+   "formal_definition": "Tendenza di un corpo a mantenere il suo stato di quiete o di moto.",
+   "informal_definition": "Le cose vogliono continuare a fare quello che stanno facendo: per questo in frenata vai in avanti.",
+   "quiz_question_ids": [
+    "1206",
+    "1207",
+    "1208"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 3 Le leggi di Newton"
+   }
+  },
+  {
+   "id": "Gravitazione universale",
+   "term": "Gravitazione universale",
+   "aliases": [],
+   "topic": "libro-fisica-4",
+   "formal_definition": "Attrazione tra masse descritta da Newton.",
+   "informal_definition": "Tutte le masse si attirano tra loro: è la stessa forza che fa cadere la mela e muove la Luna.",
+   "quiz_question_ids": [
+    "1209"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 4 La gravitazione"
+   }
+  },
+  {
+   "id": "Energia cinetica",
+   "term": "Energia cinetica",
+   "aliases": [],
+   "topic": "libro-fisica-5",
+   "formal_definition": "Energia del movimento: ½ m v².",
+   "informal_definition": "L'energia che un corpo ha perché si muove: più è veloce, molta di più ne ha.",
+   "quiz_question_ids": [
+    "1210",
+    "1211"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 5 Lavoro ed energia"
+   }
+  },
+  {
+   "id": "Zero assoluto",
+   "term": "Zero assoluto",
+   "aliases": [],
+   "topic": "libro-fisica-6",
+   "formal_definition": "0 K = −273,15 °C, la temperatura più bassa possibile.",
+   "informal_definition": "Il freddo massimo possibile: sotto non si può scendere.",
+   "quiz_question_ids": [
+    "1212",
+    "1213",
+    "1230"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 6 Calore e termodinamica"
+   }
+  },
+  {
+   "id": "Entropia",
+   "term": "Entropia",
+   "aliases": [],
+   "topic": "libro-fisica-6",
+   "formal_definition": "Misura del disordine di un sistema.",
+   "informal_definition": "Quanto è «in disordine» un sistema: da solo tende sempre ad aumentare.",
+   "quiz_question_ids": [
+    "1212",
+    "1213",
+    "1230"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 6 Calore e termodinamica"
+   }
+  },
+  {
+   "id": "Effetto Doppler",
+   "term": "Effetto Doppler",
+   "aliases": [],
+   "topic": "libro-fisica-7",
+   "formal_definition": "Variazione della frequenza percepita quando la sorgente si muove.",
+   "informal_definition": "La sirena dell'ambulanza suona più acuta quando arriva e più grave quando si allontana.",
+   "quiz_question_ids": [
+    "1214",
+    "1215",
+    "1216"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 7 Onde, suono e luce"
+   }
+  },
+  {
+   "id": "Onda elettromagnetica",
+   "term": "Onda elettromagnetica",
+   "aliases": [],
+   "topic": "libro-fisica-8",
+   "formal_definition": "Onda di campi elettrici e magnetici: luce, radio, raggi X.",
+   "informal_definition": "Luce, onde radio e raggi X sono la stessa cosa: cambiano solo la lunghezza d'onda.",
+   "quiz_question_ids": [
+    "1217",
+    "1218",
+    "1219"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 8 Elettricità e magnetismo"
+   }
+  },
+  {
+   "id": "Dilatazione del tempo",
+   "term": "Dilatazione del tempo",
+   "aliases": [],
+   "topic": "libro-fisica-9",
+   "formal_definition": "Il tempo scorre più lentamente per chi si muove molto veloce.",
+   "informal_definition": "Se viaggi velocissimo, il tuo orologio va più piano di quello di chi è rimasto fermo.",
+   "quiz_question_ids": [
+    "1220",
+    "1221"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 9 La relatività"
+   }
+  },
+  {
+   "id": "Spaziotempo",
+   "term": "Spaziotempo",
+   "aliases": [],
+   "topic": "libro-fisica-9",
+   "formal_definition": "Spazio e tempo uniti nella relatività; la gravità lo curva.",
+   "informal_definition": "Spazio e tempo come un unico tessuto, che le masse incurvano: quella curvatura è la gravità.",
+   "quiz_question_ids": [
+    "1220",
+    "1221"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 9 La relatività"
+   }
+  },
+  {
+   "id": "Quanto",
+   "term": "Quanto",
+   "aliases": [],
+   "topic": "libro-fisica-10",
+   "formal_definition": "Pacchetto minimo di energia.",
+   "informal_definition": "L'energia arriva a «pacchetti», non in quantità qualsiasi.",
+   "quiz_question_ids": [
+    "1222",
+    "1223",
+    "1224"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 10 Quanti e particelle"
+   }
+  },
+  {
+   "id": "Principio di indeterminazione",
+   "term": "Principio di indeterminazione",
+   "aliases": [],
+   "topic": "libro-fisica-10",
+   "formal_definition": "Non si conoscono insieme con precisione posizione e velocità.",
+   "informal_definition": "Più sai con precisione dove si trova una particella, meno sai quanto va veloce.",
+   "quiz_question_ids": [
+    "1222",
+    "1223",
+    "1224"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 10 Quanti e particelle"
+   }
+  },
+  {
+   "id": "Sovrapposizione",
+   "term": "Sovrapposizione",
+   "aliases": [],
+   "topic": "libro-fisica-11",
+   "formal_definition": "Stato quantistico che combina più possibilità finché non si misura.",
+   "informal_definition": "Finché non la misuri, una particella è in più stati insieme.",
+   "quiz_question_ids": [
+    "1225",
+    "1226",
+    "1227",
+    "1228",
+    "1229"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 11 Paradossi della fisica"
+   }
+  }
+ ]
+}

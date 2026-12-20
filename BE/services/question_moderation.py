@@ -1,3 +1,4 @@
+from services.admin_permissions import staff_can
 from datetime import datetime, timezone
 from typing import Any
 
@@ -28,7 +29,7 @@ def utc_now():
 
 
 def _is_admin(user: User) -> bool:
-    return str(user.role or "").strip().lower() in ADMIN_ROLES
+    return staff_can(user, "domande")
 
 
 def _is_student(user: User) -> bool:
