@@ -1,5 +1,6 @@
 """Domande degli studenti: regole comuni (ruoli, etichette, serializzazione,
 contatori, allegati). Le route sono in routes/faq.py."""
+from services.admin_permissions import staff_can
 import hashlib
 import hmac
 import json
@@ -51,7 +52,7 @@ GUEST_FILES = {'.pdf', '.png', '.jpg', '.jpeg'}
 
 
 def is_admin(user: User | None) -> bool:
-    return user is not None and (user.role or '') in ADMIN_ROLES
+    return user is not None and staff_can(user, 'contenuti')
 
 
 def is_teacher_of(db: Session, user: User | None, subject_id: int | None) -> bool:
@@ -200,17 +201,11 @@ def check_file(name: str, content: bytes, guest: bool) -> tuple[str, str]:
 
 
 async def store_answer_file(content: bytes, extension: str, mime: str) -> str:
-    """Salva l'allegato su Blob privato. Non è scaricabile finché la risposta
-    non è approvata (vedi la route del file)."""
-    require_blob_storage()
+    """Salva l'allegato su Google Drive (cartella dei caricamenti › FAQ). Non è scaricabile
+    finché la risposta non è approvata (vedi la route del file)."""
+    from services.drive_uploads import upload_bytes
     stored = f'faq/answers/{uuid.uuid4().hex}{extension}'
-    async with AsyncBlobClient(token=settings.blob_read_write_token) as client:
-        try:
-            await client.put(stored, content, access='private', content_type=mime, add_random_suffix=False)
-        except TypeError:
-            # Versioni della libreria con meno parametri.
-            await client.put(stored, content, access='private')
-    return stored
+    return await upload_bytes(kind='faq_answer', pathname=stored, content=content, mime_type=mime)
 
 
 def notify(db: Session, user_id: int | None, title: str, message: str, actor_id: int | None = None):

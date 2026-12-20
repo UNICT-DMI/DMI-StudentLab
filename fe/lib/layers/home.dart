@@ -40,7 +40,9 @@ import 'package:fe/social/teacher/teacher_area_page.dart';
 
 
 import 'package:fe/widgets/studentlab_ui/studentlab_nav.dart';
+import 'package:fe/quiz/game/nav_class_emblem.dart';
 import 'package:fe/widgets/studentlab_ui/account_menu.dart';
+import 'package:fe/widgets/studentlab_ui/scene_backdrop.dart';
 
 import 'package:fe/social/widgets/social_user_profile_page.dart';
 
@@ -82,6 +84,7 @@ class _HomePageState extends State<HomePage> with WidgetsBindingObserver {
 
   bool _teacherAccess = false;
 
+  // ignore: unused_field
   int _unreadNotificationCount = 0;
 
   bool _navbarVisible = true;
@@ -94,6 +97,9 @@ class _HomePageState extends State<HomePage> with WidgetsBindingObserver {
   void initState() {
 
 super.initState();
+
+    // La scena sullo sfondo compare da qui in poi (non durante caricamento e accesso).
+    WidgetsBinding.instance.addPostFrameCallback((_) => StudentLabSceneSettings.show());
 
     WidgetsBinding.instance.addObserver(this);
 
@@ -1005,6 +1011,8 @@ super.dispose();
                     margin: const EdgeInsets.symmetric(horizontal: 10),
                     color: AppColors.pureWhite.withValues(alpha: 0.10),
                   ),
+                  const NavClassEmblem(),
+                  const SizedBox(width: 6),
                   SlAccountButton(
                     user: _currentUser!,
                     name: _displayName,

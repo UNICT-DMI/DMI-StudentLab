@@ -72,4 +72,11 @@ async def retry_drive_upload(request: Request):
                 failed += 1
     finally:
         db.close()
-    return {'copied': copied, 'pending_attempts_failed': failed}
+    # Stesso cron giornaliero (il piano Hobby ne ammette due): pulizia dei caricamenti mai confermati.
+    cleanup = {}
+    try:
+        from services.drive_uploads import cleanup_pending
+        cleanup = await cleanup_pending()
+    except Exception as exc:  # la pulizia non deve far fallire le copie
+        cleanup = {'error': type(exc).__name__}
+    return {'copied': copied, 'pending_attempts_failed': failed, 'uploads_cleanup': cleanup}

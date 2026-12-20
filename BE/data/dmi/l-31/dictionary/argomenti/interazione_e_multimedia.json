@@ -1,0 +1,691 @@
+{
+  "schema": "studentlab.dictionary/1",
+  "metadata": {
+    "university": "UNICT",
+    "department": "Dipartimento di Matematica e Informatica",
+    "department_code": "DMI",
+    "course": "L-31 Informatica",
+    "course_code": "L-31",
+    "academic_year": "2025/2026",
+    "subject": "Interazione e Multimedia",
+    "teachers": [
+      "Filippo Stanco - Dario Allegra"
+    ],
+    "source": "dmi/l-31/question/interazione_e_multimedia.json",
+    "generated_from": "spiegazioni delle domande (scripts/crea_voci_argomenti.py)"
+  },
+  "topics": [
+    {
+      "id": "compressione",
+      "title": "Compressione",
+      "order": 1
+    },
+    {
+      "id": "spazi-colore",
+      "title": "Spazi colore",
+      "order": 2
+    },
+    {
+      "id": "immagini",
+      "title": "Immagini",
+      "order": 3
+    },
+    {
+      "id": "istogrammi",
+      "title": "Istogrammi",
+      "order": 4
+    },
+    {
+      "id": "operatori",
+      "title": "Operatori",
+      "order": 5
+    },
+    {
+      "id": "lenti-sottili",
+      "title": "Lenti sottili",
+      "order": 6
+    },
+    {
+      "id": "entropia",
+      "title": "Entropia",
+      "order": 8
+    },
+    {
+      "id": "aliasing",
+      "title": "Aliasing",
+      "order": 9
+    },
+    {
+      "id": "trasformata-fourier",
+      "title": "Trasformata Fourier",
+      "order": 10
+    },
+    {
+      "id": "occhio-umano",
+      "title": "Occhio umano",
+      "order": 12
+    },
+    {
+      "id": "codifiche",
+      "title": "Codifiche",
+      "order": 14
+    },
+    {
+      "id": "illuminazione-e-riflettanza",
+      "title": "Illuminazione e riflettanza",
+      "order": 15
+    },
+    {
+      "id": "metriche",
+      "title": "Metriche",
+      "order": 16
+    },
+    {
+      "id": "campionamento",
+      "title": "Campionamento",
+      "order": 17
+    },
+    {
+      "id": "operatore",
+      "title": "Operatore",
+      "order": 18
+    },
+    {
+      "id": "spazio-colore",
+      "title": "Spazio colore",
+      "order": 19
+    },
+    {
+      "id": "trasformata-di-fourier",
+      "title": "Trasformata di Fourier",
+      "order": 20
+    },
+    {
+      "id": "fondamenti-dellelaborazione-delle-immagini",
+      "title": "Fondamenti dell’elaborazione delle immagini",
+      "order": 21
+    },
+    {
+      "id": "operazioni-su-immagini-interpolazione-e-metriche",
+      "title": "Operazioni su immagini, interpolazione e metriche",
+      "order": 22
+    },
+    {
+      "id": "acquisizione-delle-immagini-e-bayer-pattern",
+      "title": "Acquisizione delle immagini e Bayer pattern",
+      "order": 23
+    },
+    {
+      "id": "risoluzione",
+      "title": "Risoluzione",
+      "order": 24
+    },
+    {
+      "id": "occhio-umano-e-lente-sottile",
+      "title": "Occhio umano e lente sottile",
+      "order": 25
+    },
+    {
+      "id": "campionamento-quantizzazione-e-aliasing",
+      "title": "Campionamento, quantizzazione e aliasing",
+      "order": 26
+    },
+    {
+      "id": "colore-e-spazi-colore",
+      "title": "Colore e spazi colore",
+      "order": 27
+    },
+    {
+      "id": "istogrammi-e-operazioni-puntuali",
+      "title": "Istogrammi e operazioni puntuali",
+      "order": 28
+    },
+    {
+      "id": "operatori-locali-e-convoluzione",
+      "title": "Operatori locali e convoluzione",
+      "order": 29
+    },
+    {
+      "id": "bit-plane-e-codice-gray",
+      "title": "Bit-plane e codice Gray",
+      "order": 30
+    },
+    {
+      "id": "trasformata-di-fourier-e-filtraggio-in-frequenza",
+      "title": "Trasformata di Fourier e filtraggio in frequenza",
+      "order": 31
+    },
+    {
+      "id": "bayer-pattern",
+      "title": "Bayer pattern",
+      "order": 32
+    },
+    {
+      "id": "bit-plane",
+      "title": "Bit-plane",
+      "order": 33
+    }
+  ],
+  "entries": [
+    {
+      "id": "argomento-compressione",
+      "term": "Compressione",
+      "aliases": [],
+      "topic": "compressione",
+      "formal_definition": "Una codifica lossless è reversibile: la decompressione deve restituire esattamente i dati originari. Una codifica lossy ammette invece una perdita irreversibile di informazione per aumentare l'efficienza di compressione. Il confronto tra originale e ricostruzione può essere espresso mediante opportune metriche di errore o qualità.\n\nL'entropia di una sorgente discreta misura l'informazione media associata ai simboli prodotti ed è definita a partire dalle loro probabilità. La teoria della codifica di sorgente mette in relazione entropia, lunghezza media dei codici e ridondanza statistica. Eventuali dipendenze tra simboli consecutivi modificano il modello statistico della sorgente e devono essere considerate separatamente.\n\nLe immagini indicizzate rappresentano ciascun pixel mediante un indice che punta a una voce di una palette. Un riordinamento degli indici può essere usato come pre-elaborazione per rendere la sequenza degli indici più favorevole alle successive tecniche di codifica, senza cambiare i colori rappresentati dalla palette.\n\nJPEG è una pipeline di compressione per immagini che combina trasformazione dello spazio colore, eventuale riduzione della risoluzione delle componenti cromatiche, suddivisione in blocchi, trasformazione DCT, quantizzazione e codifica entropica. I diversi stadi hanno funzioni differenti: alcuni riorganizzano l'informazione, altri ne riducono la precisione e altri ancora ne rendono più efficiente la rappresentazione binaria.\n\nLa compressione dei dati studia tecniche per rappresentare la stessa informazione usando un numero minore di bit. Le tecniche senza perdita devono consentire la ricostruzione esatta dei dati, mentre quelle con perdita possono eliminare informazione ritenuta meno importante per ottenere rapporti di compressione maggiori. La qualità della ricostruzione può essere valutata confrontando il segnale ricostruito con quello originale.\n\nLa codifica di Huffman è una codifica entropica lossless a lunghezza variabile. Si costruisce a partire dalle frequenze o probabilità dei simboli, aggregando iterativamente i nodi meno probabili fino a ottenere un albero binario. Le parole di codice risultanti formano un codice prefisso, quindi possono essere decodificate senza separatori tra una parola e l'altra.\n\nLa Run-Length Encoding rappresenta sequenze consecutive dello stesso simbolo mediante una coppia composta dal valore e dalla lunghezza della ripetizione. È una tecnica lossless la cui efficacia dipende dalla presenza di sequenze ripetute sufficientemente lunghe.",
+      "informal_definition": "Con la compressione senza perdita puoi fare avanti e indietro e ritrovare esattamente l'originale. Con quella con perdita qualche dettaglio viene eliminato definitivamente, anche se spesso si cerca di farlo in modo poco percepibile.\n\nL'entropia misura quanto è imprevedibile una sorgente. Se certi simboli sono molto prevedibili c'è più struttura da sfruttare; se invece ogni simbolo è difficile da prevedere, servono mediamente più informazioni per descriverlo.\n\nIn un'immagine con palette il pixel non contiene direttamente il colore, ma un numero che lo cerca in una tabella. Cambiare l'ordine della tabella e aggiornare coerentemente gli indici può rendere i numeri più facili da comprimere.\n\nJPEG non è una singola operazione: è una catena di passaggi. Prima separa e organizza meglio l'informazione dell'immagine, poi trasforma i blocchi in coefficienti e infine li rappresenta con meno bit.\n\nComprimere significa cercare di occupare meno spazio. È un po' come preparare una valigia: in alcuni casi devi poter ritrovare tutto esattamente com'era, in altri accetti di rinunciare a qualche dettaglio pur di ridurre molto l'ingombro.\n\nHuffman costruisce un albero usando quanto spesso compaiono i simboli. In pratica non assegna a tutti la stessa quantità di bit: organizza i codici in modo da ridurre la lunghezza media del messaggio senza perdere informazione.\n\nInvece di scrivere molte volte lo stesso simbolo, RLE dice qualcosa come 'questo simbolo compare N volte di seguito'. Funziona bene quando i dati contengono lunghe zone ripetute.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        1,
+        3,
+        15,
+        28,
+        142,
+        143,
+        144
+      ]
+    },
+    {
+      "id": "argomento-spazi-colore",
+      "term": "Spazi colore",
+      "aliases": [],
+      "topic": "spazi-colore",
+      "formal_definition": "JPEG è una pipeline di compressione per immagini che combina trasformazione dello spazio colore, eventuale riduzione della risoluzione delle componenti cromatiche, suddivisione in blocchi, trasformazione DCT, quantizzazione e codifica entropica. I diversi stadi hanno funzioni differenti: alcuni riorganizzano l'informazione, altri ne riducono la precisione e altri ancora ne rendono più efficiente la rappresentazione binaria.\n\nUno spazio colore è un modello matematico che rappresenta i colori tramite coordinate. Spazi differenti possono essere progettati per dispositivi fisici, descrizione percettiva, colorimetria o elaborazione multimediale. La geometria, il significato dei canali e le trasformazioni tra spazi dipendono dal modello scelto.\n\nIl sistema CIE XYZ è uno spazio tristimolo colorimetrico di riferimento. Dalle componenti X, Y e Z si possono ottenere coordinate cromatiche normalizzate dividendo ciascuna componente per la somma X+Y+Z. La normalizzazione separa la descrizione della cromaticità dalla scala complessiva dello stimolo.\n\nHSV è un modello che descrive il colore attraverso tre dimensioni concettuali: una relativa alla tipologia cromatica, una alla purezza del colore e una alla sua intensità o brillantezza. La sua costruzione è orientata a una descrizione più intuitiva del colore rispetto alle sole componenti primarie fisiche.\n\nNegli spazi luminanza-crominanza l'informazione acromatica legata alla luminosità viene separata dalle componenti che descrivono le differenze cromatiche. Questa separazione consente di elaborare i diversi tipi di informazione con strategie distinte, sfruttando anche le caratteristiche della percezione visiva.\n\nLa retina contiene fotorecettori con proprietà differenti. I coni sono legati alla visione fototica, alla discriminazione cromatica e all'elevata acuità nella regione centrale; i bastoncelli sono più sensibili a bassi livelli di illuminazione e contribuiscono alla visione scotopica. La loro distribuzione sulla retina non è uniforme.\n\nNei sistemi basati su pigmenti o filtri, il colore nasce dall'assorbimento selettivo di porzioni dello spettro incidente. Le componenti cromatiche indicano quindi quanta luce viene sottratta in determinate bande e il comportamento è complementare rispetto ai modelli basati sulla somma di sorgenti luminose.\n\nLa sintesi additiva descrive il colore combinando contributi luminosi di tre componenti primarie. I valori delle componenti definiscono un punto in uno spazio tridimensionale e l'intensità risultante dipende dalla quantità di luce fornita da ciascun canale. È il principio tipico dei dispositivi che emettono luce.\n\nCIELAB è uno spazio colore progettato per essere più uniforme dal punto di vista percettivo. Una componente rappresenta la dimensione luminosa, mentre due assi cromatici opponenti descrivono variazioni di colore. Le coordinate vengono ricavate a partire da valori tristimolo mediante trasformazioni non lineari.",
+      "informal_definition": "JPEG non è una singola operazione: è una catena di passaggi. Prima separa e organizza meglio l'informazione dell'immagine, poi trasforma i blocchi in coefficienti e infine li rappresenta con meno bit.\n\nUno spazio colore è come un sistema di coordinate per trovare un colore. Cambiando sistema di coordinate, lo stesso colore può essere descritto con numeri e significati diversi.\n\nXYZ contiene informazioni sullo stimolo luminoso. Normalizzando i tre valori rispetto alla loro somma si passa a percentuali relative, utili per descrivere il colore indipendentemente da quanto è intenso.\n\nCon HSV puoi pensare al colore in modo simile a come lo descriveresti a parole: quale colore è, quanto è puro e quanto è chiaro o brillante.\n\nÈ come dividere un'immagine in 'quanto è chiara' e 'di che colore è'. Tenendo separate queste informazioni si possono trattare in modo diverso durante elaborazione, trasmissione o compressione.\n\nL'occhio ha sensori specializzati: alcuni lavorano meglio con luce abbondante e permettono di distinguere i colori, altri sono più utili quando c'è poca luce. Non sono distribuiti tutti nello stesso modo sulla retina.\n\nCon gli inchiostri non stai aggiungendo luce: ogni pigmento trattiene certe componenti della luce che lo colpisce. Sovrapponendo pigmenti, quindi, si sottrae progressivamente luce.\n\nPensa a tre fari colorati sovrapposti. Cambiando quanto è forte ciascun faro si ottengono colori diversi: qui i contributi luminosi si sommano invece di essere sottratti.\n\nL'idea di CIELAB è fare in modo che distanze numeriche simili corrispondano, per quanto possibile, a differenze di colore percepite simili dall'occhio.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        2,
+        5,
+        12,
+        21,
+        33,
+        42,
+        45,
+        68,
+        177
+      ]
+    },
+    {
+      "id": "argomento-immagini",
+      "term": "Immagini",
+      "aliases": [],
+      "topic": "immagini",
+      "formal_definition": "Le immagini raster sono descritte da una griglia discreta di pixel; le immagini basate su primitive geometriche descrivono invece forme, curve e contorni mediante parametri matematici. I due modelli reagiscono in modo differente a ingrandimenti, riduzioni e trasformazioni geometriche.",
+      "informal_definition": "Una foto raster è come un mosaico fatto di tanti quadratini. Un disegno costruito con linee, curve e forme è invece simile a un insieme di istruzioni geometriche che possono essere ricalcolate quando cambia la dimensione.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        4
+      ]
+    },
+    {
+      "id": "argomento-istogrammi",
+      "term": "Istogrammi",
+      "aliases": [],
+      "topic": "istogrammi",
+      "formal_definition": "L'istogramma di un'immagine associa a ciascun livello di intensità il numero di pixel che possiedono quel valore. Descrive quindi la distribuzione globale delle intensità, ma non conserva l'informazione sulla posizione spaziale dei pixel. Operazioni puntuali possono modificare l'istogramma applicando la stessa trasformazione a tutti i pixel.",
+      "informal_definition": "L'istogramma è come un conteggio: dice quanti pixel hanno ciascun livello di luminosità, ma non dice dove quei pixel si trovano nell'immagine.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        6
+      ]
+    },
+    {
+      "id": "argomento-operatori",
+      "term": "Operatori",
+      "aliases": [],
+      "topic": "operatori",
+      "formal_definition": "Un operatore locale calcola il valore di uscita a partire da un intorno del pixel considerato. I filtri locali possono essere lineari, quando l'uscita è una combinazione lineare dei campioni del vicinato, oppure non lineari, quando usano operazioni come ordinamento, minimo, massimo o mediana.\n\nLe trasformazioni logaritmiche e di potenza sono operatori puntuali non lineari utilizzati per rimappare il range delle intensità. La loro forma matematica controlla quanto vengono espanse o compresse diverse regioni della scala tonale.\n\nL'operatore negativo è una trasformazione puntuale che inverte l'ordine dei livelli rispetto al massimo rappresentabile. La trasformazione contiene un termine costante dipendente dal range dinamico e va quindi distinta dai filtri lineari omogenei della teoria dei sistemi.\n\nIl filtro mediano è un operatore locale non lineare che ordina i valori presenti in un vicinato e utilizza la statistica centrale dell'insieme ordinato. È particolarmente studiato in relazione al rumore impulsivo perché non calcola una media aritmetica dei campioni.\n\nGli operatori derivativi spaziali misurano variazioni dell'intensità. Filtri del primo ordine approssimano componenti del gradiente, mentre operatori del secondo ordine misurano variazioni della variazione. In regioni perfettamente uniformi le derivate ideali si annullano.",
+      "informal_definition": "Qui il pixel non viene deciso da solo: si guarda una piccola finestra attorno a lui. A seconda del filtro si può fare una media, scegliere un valore centrale ordinato o cercare variazioni tra vicini.\n\nQueste trasformazioni cambiano la luminosità in modo non uniforme: alcune zone della scala vengono allargate molto e altre meno, così da mettere in evidenza dettagli diversi.\n\nIl negativo tratta ogni pixel da solo e lo porta verso il lato opposto della scala delle intensità: valori bassi diventano alti e viceversa.\n\nImmagina di ordinare i valori dei pixel vicini dal più piccolo al più grande e di prendere quello che sta in mezzo. Un valore estremo isolato pesa quindi molto meno rispetto a una normale media.\n\nSe una zona ha sempre lo stesso valore non c'è alcun cambiamento da rilevare. Questi filtri diventano invece attivi dove l'immagine cambia rapidamente, per esempio vicino ai bordi.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        7,
+        25,
+        53,
+        57,
+        75
+      ]
+    },
+    {
+      "id": "argomento-lenti-sottili",
+      "term": "Lenti sottili",
+      "aliases": [],
+      "topic": "lenti-sottili",
+      "formal_definition": "Nel modello di lente sottile, distanza dell'oggetto u, distanza dell'immagine v e distanza focale f sono legate dalla relazione 1/u + 1/v = 1/f. Il fattore di magnificazione collega inoltre le dimensioni geometriche dell'immagine alle distanze dei piani. Il potere diottrico è definito come reciproco della focale espressa in metri.",
+      "informal_definition": "Per mettere a fuoco bisogna far combaciare posizione dell'oggetto, posizione del piano immagine e focale della lente. Conoscendone due o introducendo l'ingrandimento, le formule permettono di ricavare le altre grandezze.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        8
+      ]
+    },
+    {
+      "id": "argomento-entropia",
+      "term": "Entropia",
+      "aliases": [],
+      "topic": "entropia",
+      "formal_definition": "L'entropia di una sorgente discreta misura l'informazione media associata ai simboli prodotti ed è definita a partire dalle loro probabilità. La teoria della codifica di sorgente mette in relazione entropia, lunghezza media dei codici e ridondanza statistica. Eventuali dipendenze tra simboli consecutivi modificano il modello statistico della sorgente e devono essere considerate separatamente.",
+      "informal_definition": "L'entropia misura quanto è imprevedibile una sorgente. Se certi simboli sono molto prevedibili c'è più struttura da sfruttare; se invece ogni simbolo è difficile da prevedere, servono mediamente più informazioni per descriverlo.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        10
+      ]
+    },
+    {
+      "id": "argomento-aliasing",
+      "term": "Aliasing",
+      "aliases": [],
+      "topic": "aliasing",
+      "formal_definition": "Per un segnale limitato in banda, la frequenza di campionamento deve essere sufficientemente elevata rispetto alla massima frequenza presente per evitare sovrapposizioni spettrali. Quando la densità di campionamento è insufficiente, componenti diverse possono diventare indistinguibili nella rappresentazione discreta.\n\nIl moiré è un artefatto spaziale prodotto dall'interazione tra strutture periodiche della scena e la griglia discreta di campionamento. È una manifestazione visiva dell'aliasing e può generare pattern a frequenza apparente diversa da quella della struttura originale.",
+      "informal_definition": "Se prendi troppo pochi campioni di un dettaglio che cambia velocemente, il sistema può interpretarlo come qualcosa di diverso. È lo stesso principio per cui una ruota filmata può sembrare girare al contrario.\n\nQuando una trama molto fitta incontra la griglia dei pixel possono apparire grandi onde o bande che nella scena reale non esistono.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        13,
+        171
+      ]
+    },
+    {
+      "id": "argomento-trasformata-fourier",
+      "term": "Trasformata Fourier",
+      "aliases": [],
+      "topic": "trasformata-fourier",
+      "formal_definition": "La trasformata discreta di Fourier rappresenta un segnale discreto mediante coefficienti complessi associati a componenti di frequenza. Ogni coefficiente contiene informazione di ampiezza e fase; modulo, fase e potenza sono grandezze derivate ma distinte. Per immagini bidimensionali la trasformazione viene applicata nelle due dimensioni spaziali.",
+      "informal_definition": "Fourier cambia punto di vista: invece di descrivere l'immagine pixel per pixel, la descrive attraverso componenti che variano più lentamente o più rapidamente nello spazio.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        14
+      ]
+    },
+    {
+      "id": "argomento-occhio-umano",
+      "term": "Occhio umano",
+      "aliases": [],
+      "topic": "occhio-umano",
+      "formal_definition": "La retina contiene fotorecettori con proprietà differenti. I coni sono legati alla visione fototica, alla discriminazione cromatica e all'elevata acuità nella regione centrale; i bastoncelli sono più sensibili a bassi livelli di illuminazione e contribuiscono alla visione scotopica. La loro distribuzione sulla retina non è uniforme.",
+      "informal_definition": "L'occhio ha sensori specializzati: alcuni lavorano meglio con luce abbondante e permettono di distinguere i colori, altri sono più utili quando c'è poca luce. Non sono distribuiti tutti nello stesso modo sulla retina.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        18
+      ]
+    },
+    {
+      "id": "argomento-codifiche",
+      "term": "Codifiche",
+      "aliases": [],
+      "topic": "codifiche",
+      "formal_definition": "La compressione dei dati studia tecniche per rappresentare la stessa informazione usando un numero minore di bit. Le tecniche senza perdita devono consentire la ricostruzione esatta dei dati, mentre quelle con perdita possono eliminare informazione ritenuta meno importante per ottenere rapporti di compressione maggiori. La qualità della ricostruzione può essere valutata confrontando il segnale ricostruito con quello originale.\n\nLa codifica di Huffman è una codifica entropica lossless a lunghezza variabile. Si costruisce a partire dalle frequenze o probabilità dei simboli, aggregando iterativamente i nodi meno probabili fino a ottenere un albero binario. Le parole di codice risultanti formano un codice prefisso, quindi possono essere decodificate senza separatori tra una parola e l'altra.\n\nLa Run-Length Encoding rappresenta sequenze consecutive dello stesso simbolo mediante una coppia composta dal valore e dalla lunghezza della ripetizione. È una tecnica lossless la cui efficacia dipende dalla presenza di sequenze ripetute sufficientemente lunghe.\n\nLa codifica differenziale rappresenta una sequenza memorizzando un valore iniziale e, per gli elementi successivi, le differenze rispetto a valori precedenti. La ricostruzione procede quindi accumulando progressivamente le differenze.",
+      "informal_definition": "Comprimere significa cercare di occupare meno spazio. È un po' come preparare una valigia: in alcuni casi devi poter ritrovare tutto esattamente com'era, in altri accetti di rinunciare a qualche dettaglio pur di ridurre molto l'ingombro.\n\nHuffman costruisce un albero usando quanto spesso compaiono i simboli. In pratica non assegna a tutti la stessa quantità di bit: organizza i codici in modo da ridurre la lunghezza media del messaggio senza perdere informazione.\n\nInvece di scrivere molte volte lo stesso simbolo, RLE dice qualcosa come 'questo simbolo compare N volte di seguito'. Funziona bene quando i dati contengono lunghe zone ripetute.\n\nInvece di salvare ogni numero per intero, si salva quanto cambia rispetto al precedente. Conoscendo il punto di partenza, si può ricostruire passo dopo passo tutta la sequenza.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        26,
+        34,
+        39,
+        50
+      ]
+    },
+    {
+      "id": "argomento-illuminazione-e-riflettanza",
+      "term": "Illuminazione e riflettanza",
+      "aliases": [],
+      "topic": "illuminazione-e-riflettanza",
+      "formal_definition": "Un modello classico di formazione dell'immagine separa l'intensità osservata nel prodotto tra illuminazione incidente e riflettanza della superficie. L'illuminazione descrive quanta energia raggiunge il punto, mentre la riflettanza descrive la frazione di energia restituita verso il sistema di acquisizione.",
+      "informal_definition": "La luminosità che registri dipende sia da quanta luce arriva sull'oggetto sia da quanta di quella luce il materiale riesce a riflettere.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        38
+      ]
+    },
+    {
+      "id": "argomento-metriche",
+      "term": "Metriche",
+      "aliases": [],
+      "topic": "metriche",
+      "formal_definition": "L'MSE misura l'errore quadratico medio tra campioni corrispondenti di due immagini. Il PSNR è una misura logaritmica costruita a partire dal rapporto tra il massimo valore rappresentabile e l'errore quadratico medio. Le due grandezze sono quindi legate matematicamente ma hanno scale e interpretazioni diverse.",
+      "informal_definition": "MSE guarda quanto, in media, i pixel differiscono. PSNR trasforma quella quantità in una scala logaritmica confrontandola con il massimo livello disponibile: sono due modi collegati di valutare la distanza tra immagini.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        44
+      ]
+    },
+    {
+      "id": "argomento-campionamento",
+      "term": "Campionamento",
+      "aliases": [],
+      "topic": "campionamento",
+      "formal_definition": "Per un segnale limitato in banda, la frequenza di campionamento deve essere sufficientemente elevata rispetto alla massima frequenza presente per evitare sovrapposizioni spettrali. Quando la densità di campionamento è insufficiente, componenti diverse possono diventare indistinguibili nella rappresentazione discreta.\n\nLa digitalizzazione di un segnale comprende due discretizzazioni distinte. Il campionamento seleziona un insieme discreto di posizioni nel dominio spaziale o temporale; la quantizzazione associa le ampiezze misurate a un insieme finito di livelli. I due processi introducono limitazioni differenti.",
+      "informal_definition": "Se prendi troppo pochi campioni di un dettaglio che cambia velocemente, il sistema può interpretarlo come qualcosa di diverso. È lo stesso principio per cui una ruota filmata può sembrare girare al contrario.\n\nCampionare significa decidere 'dove' misurare; quantizzare significa decidere 'con quali valori numerici' rappresentare ciò che è stato misurato.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        52,
+        150
+      ]
+    },
+    {
+      "id": "argomento-operatore",
+      "term": "Operatore",
+      "aliases": [],
+      "topic": "operatore",
+      "formal_definition": "L'operatore negativo è una trasformazione puntuale che inverte l'ordine dei livelli rispetto al massimo rappresentabile. La trasformazione contiene un termine costante dipendente dal range dinamico e va quindi distinta dai filtri lineari omogenei della teoria dei sistemi.",
+      "informal_definition": "Il negativo tratta ogni pixel da solo e lo porta verso il lato opposto della scala delle intensità: valori bassi diventano alti e viceversa.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        62
+      ]
+    },
+    {
+      "id": "argomento-spazio-colore",
+      "term": "Spazio colore",
+      "aliases": [],
+      "topic": "spazio-colore",
+      "formal_definition": "CIELAB è uno spazio colore progettato per essere più uniforme dal punto di vista percettivo. Una componente rappresenta la dimensione luminosa, mentre due assi cromatici opponenti descrivono variazioni di colore. Le coordinate vengono ricavate a partire da valori tristimolo mediante trasformazioni non lineari.",
+      "informal_definition": "L'idea di CIELAB è fare in modo che distanze numeriche simili corrispondano, per quanto possibile, a differenze di colore percepite simili dall'occhio.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        80
+      ]
+    },
+    {
+      "id": "argomento-trasformata-di-fourier",
+      "term": "Trasformata di Fourier",
+      "aliases": [],
+      "topic": "trasformata-di-fourier",
+      "formal_definition": "La trasformata discreta di Fourier rappresenta un segnale discreto mediante coefficienti complessi associati a componenti di frequenza. Ogni coefficiente contiene informazione di ampiezza e fase; modulo, fase e potenza sono grandezze derivate ma distinte. Per immagini bidimensionali la trasformazione viene applicata nelle due dimensioni spaziali.",
+      "informal_definition": "Fourier cambia punto di vista: invece di descrivere l'immagine pixel per pixel, la descrive attraverso componenti che variano più lentamente o più rapidamente nello spazio.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        83
+      ]
+    },
+    {
+      "id": "argomento-fondamenti-dellelaborazione-delle-immagini",
+      "term": "Fondamenti dell’elaborazione delle immagini",
+      "aliases": [],
+      "topic": "fondamenti-dellelaborazione-delle-immagini",
+      "formal_definition": "Le immagini raster sono descritte da una griglia discreta di pixel; le immagini basate su primitive geometriche descrivono invece forme, curve e contorni mediante parametri matematici. I due modelli reagiscono in modo differente a ingrandimenti, riduzioni e trasformazioni geometriche.\n\nLa sintesi additiva descrive il colore combinando contributi luminosi di tre componenti primarie. I valori delle componenti definiscono un punto in uno spazio tridimensionale e l'intensità risultante dipende dalla quantità di luce fornita da ciascun canale. È il principio tipico dei dispositivi che emettono luce.\n\nLa retina contiene fotorecettori con proprietà differenti. I coni sono legati alla visione fototica, alla discriminazione cromatica e all'elevata acuità nella regione centrale; i bastoncelli sono più sensibili a bassi livelli di illuminazione e contribuiscono alla visione scotopica. La loro distribuzione sulla retina non è uniforme.",
+      "informal_definition": "Una foto raster è come un mosaico fatto di tanti quadratini. Un disegno costruito con linee, curve e forme è invece simile a un insieme di istruzioni geometriche che possono essere ricalcolate quando cambia la dimensione.\n\nPensa a tre fari colorati sovrapposti. Cambiando quanto è forte ciascun faro si ottengono colori diversi: qui i contributi luminosi si sommano invece di essere sottratti.\n\nL'occhio ha sensori specializzati: alcuni lavorano meglio con luce abbondante e permettono di distinguere i colori, altri sono più utili quando c'è poca luce. Non sono distribuiti tutti nello stesso modo sulla retina.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        87,
+        89,
+        91
+      ]
+    },
+    {
+      "id": "argomento-operazioni-su-immagini-interpolazione-e-metriche",
+      "term": "Operazioni su immagini, interpolazione e metriche",
+      "aliases": [],
+      "topic": "operazioni-su-immagini-interpolazione-e-metriche",
+      "formal_definition": "Le immagini raster possono essere trattate come matrici e confrontate o combinate elemento per elemento. Per gli operatori spaziali è inoltre importante definire il vicinato di un pixel: il 4-vicinato considera i campioni ortogonali, mentre l'8-vicinato include anche le diagonali.\n\nNella rappresentazione raster un'immagine è organizzata come una matrice bidimensionale di campioni. La dimensione della matrice determina il numero di pixel, mentre ciascun pixel può contenere una singola intensità o più componenti cromatiche. La struttura matriciale permette di applicare direttamente operazioni numeriche alle immagini.\n\nL'MSE misura l'errore quadratico medio tra campioni corrispondenti di due immagini. Il PSNR è una misura logaritmica costruita a partire dal rapporto tra il massimo valore rappresentabile e l'errore quadratico medio. Le due grandezze sono quindi legate matematicamente ma hanno scale e interpretazioni diverse.",
+      "informal_definition": "L'immagine è una griglia. Puoi lavorare sulla stessa casella di due griglie oppure guardare le caselle attorno a un pixel: solo sopra-sotto-destra-sinistra, oppure anche le quattro diagonali.\n\nPuoi immaginare una fotografia digitale come una grande tabella: ogni casella è un pixel e dentro quella casella sono memorizzati i numeri necessari a descriverne luminosità o colore.\n\nMSE guarda quanto, in media, i pixel differiscono. PSNR trasforma quella quantità in una scala logaritmica confrontandola con il massimo livello disponibile: sono due modi collegati di valutare la distanza tra immagini.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        92,
+        94,
+        95
+      ]
+    },
+    {
+      "id": "argomento-acquisizione-delle-immagini-e-bayer-pattern",
+      "term": "Acquisizione delle immagini e Bayer pattern",
+      "aliases": [],
+      "topic": "acquisizione-delle-immagini-e-bayer-pattern",
+      "formal_definition": "Nei sensori a singolo elemento fotosensibile per posizione, l'informazione cromatica viene separata mediante una matrice di filtri spettrali posta sopra i fotositi. Ogni posizione misura quindi soltanto una parte dell'informazione cromatica e la struttura spaziale del mosaico determina quali componenti sono disponibili nei diversi punti.\n\nLa catena di acquisizione digitale parte dai valori prodotti dal sensore e può successivamente includere ricostruzione cromatica, bilanciamento, correzioni tonali e compressione. I formati che conservano dati prossimi alla misura del sensore mantengono una maggiore quantità di informazione prima dello sviluppo fotografico.",
+      "informal_definition": "Ogni piccolo sensore vede soprattutto una componente di colore perché sopra di lui c'è un filtro. Il risultato grezzo è quindi un mosaico di misure parziali, non ancora una normale immagine a colori completa.\n\nPrima che una fotografia venga resa pronta da visualizzare, attraversa molti passaggi software. Conservare i dati molto vicini a quelli del sensore significa lasciare più decisioni di elaborazione a una fase successiva.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        97,
+        99
+      ]
+    },
+    {
+      "id": "argomento-risoluzione",
+      "term": "Risoluzione",
+      "aliases": [],
+      "topic": "risoluzione",
+      "formal_definition": "La risoluzione descrive la densità o il numero di campioni utilizzati per rappresentare o riprodurre un'immagine. Può essere espressa come dimensioni in pixel, numero complessivo di pixel oppure densità per unità fisica. Il significato operativo deve essere riferito al dispositivo di acquisizione, visualizzazione o stampa.\n\nLa digitalizzazione di un segnale comprende due discretizzazioni distinte. Il campionamento seleziona un insieme discreto di posizioni nel dominio spaziale o temporale; la quantizzazione associa le ampiezze misurate a un insieme finito di livelli. I due processi introducono limitazioni differenti.",
+      "informal_definition": "Dire soltanto 'alta risoluzione' non basta: bisogna capire se stiamo parlando di quanti pixel ha il file, di quanti ne cattura un sensore o di quanti punti vengono stampati in un pollice.\n\nCampionare significa decidere 'dove' misurare; quantizzare significa decidere 'con quali valori numerici' rappresentare ciò che è stato misurato.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        102,
+        162
+      ]
+    },
+    {
+      "id": "argomento-occhio-umano-e-lente-sottile",
+      "term": "Occhio umano e lente sottile",
+      "aliases": [],
+      "topic": "occhio-umano-e-lente-sottile",
+      "formal_definition": "La retina contiene fotorecettori con proprietà differenti. I coni sono legati alla visione fototica, alla discriminazione cromatica e all'elevata acuità nella regione centrale; i bastoncelli sono più sensibili a bassi livelli di illuminazione e contribuiscono alla visione scotopica. La loro distribuzione sulla retina non è uniforme.\n\nNel modello di lente sottile, distanza dell'oggetto u, distanza dell'immagine v e distanza focale f sono legate dalla relazione 1/u + 1/v = 1/f. Il fattore di magnificazione collega inoltre le dimensioni geometriche dell'immagine alle distanze dei piani. Il potere diottrico è definito come reciproco della focale espressa in metri.",
+      "informal_definition": "L'occhio ha sensori specializzati: alcuni lavorano meglio con luce abbondante e permettono di distinguere i colori, altri sono più utili quando c'è poca luce. Non sono distribuiti tutti nello stesso modo sulla retina.\n\nPer mettere a fuoco bisogna far combaciare posizione dell'oggetto, posizione del piano immagine e focale della lente. Conoscendone due o introducendo l'ingrandimento, le formule permettono di ricavare le altre grandezze.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        107,
+        109
+      ]
+    },
+    {
+      "id": "argomento-campionamento-quantizzazione-e-aliasing",
+      "term": "Campionamento, quantizzazione e aliasing",
+      "aliases": [],
+      "topic": "campionamento-quantizzazione-e-aliasing",
+      "formal_definition": "Per un segnale limitato in banda, la frequenza di campionamento deve essere sufficientemente elevata rispetto alla massima frequenza presente per evitare sovrapposizioni spettrali. Quando la densità di campionamento è insufficiente, componenti diverse possono diventare indistinguibili nella rappresentazione discreta.\n\nLa digitalizzazione di un segnale comprende due discretizzazioni distinte. Il campionamento seleziona un insieme discreto di posizioni nel dominio spaziale o temporale; la quantizzazione associa le ampiezze misurate a un insieme finito di livelli. I due processi introducono limitazioni differenti.",
+      "informal_definition": "Se prendi troppo pochi campioni di un dettaglio che cambia velocemente, il sistema può interpretarlo come qualcosa di diverso. È lo stesso principio per cui una ruota filmata può sembrare girare al contrario.\n\nCampionare significa decidere 'dove' misurare; quantizzare significa decidere 'con quali valori numerici' rappresentare ciò che è stato misurato.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        112,
+        114
+      ]
+    },
+    {
+      "id": "argomento-colore-e-spazi-colore",
+      "term": "Colore e spazi colore",
+      "aliases": [],
+      "topic": "colore-e-spazi-colore",
+      "formal_definition": "La sintesi additiva descrive il colore combinando contributi luminosi di tre componenti primarie. I valori delle componenti definiscono un punto in uno spazio tridimensionale e l'intensità risultante dipende dalla quantità di luce fornita da ciascun canale. È il principio tipico dei dispositivi che emettono luce.\n\nNei sistemi basati su pigmenti o filtri, il colore nasce dall'assorbimento selettivo di porzioni dello spettro incidente. Le componenti cromatiche indicano quindi quanta luce viene sottratta in determinate bande e il comportamento è complementare rispetto ai modelli basati sulla somma di sorgenti luminose.\n\nIl sistema CIE XYZ è uno spazio tristimolo colorimetrico di riferimento. Dalle componenti X, Y e Z si possono ottenere coordinate cromatiche normalizzate dividendo ciascuna componente per la somma X+Y+Z. La normalizzazione separa la descrizione della cromaticità dalla scala complessiva dello stimolo.\n\nHSV è un modello che descrive il colore attraverso tre dimensioni concettuali: una relativa alla tipologia cromatica, una alla purezza del colore e una alla sua intensità o brillantezza. La sua costruzione è orientata a una descrizione più intuitiva del colore rispetto alle sole componenti primarie fisiche.\n\nUno spazio colore è un modello matematico che rappresenta i colori tramite coordinate. Spazi differenti possono essere progettati per dispositivi fisici, descrizione percettiva, colorimetria o elaborazione multimediale. La geometria, il significato dei canali e le trasformazioni tra spazi dipendono dal modello scelto.",
+      "informal_definition": "Pensa a tre fari colorati sovrapposti. Cambiando quanto è forte ciascun faro si ottengono colori diversi: qui i contributi luminosi si sommano invece di essere sottratti.\n\nCon gli inchiostri non stai aggiungendo luce: ogni pigmento trattiene certe componenti della luce che lo colpisce. Sovrapponendo pigmenti, quindi, si sottrae progressivamente luce.\n\nXYZ contiene informazioni sullo stimolo luminoso. Normalizzando i tre valori rispetto alla loro somma si passa a percentuali relative, utili per descrivere il colore indipendentemente da quanto è intenso.\n\nCon HSV puoi pensare al colore in modo simile a come lo descriveresti a parole: quale colore è, quanto è puro e quanto è chiaro o brillante.\n\nUno spazio colore è come un sistema di coordinate per trovare un colore. Cambiando sistema di coordinate, lo stesso colore può essere descritto con numeri e significati diversi.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        117,
+        118,
+        119,
+        120,
+        121
+      ]
+    },
+    {
+      "id": "argomento-istogrammi-e-operazioni-puntuali",
+      "term": "Istogrammi e operazioni puntuali",
+      "aliases": [],
+      "topic": "istogrammi-e-operazioni-puntuali",
+      "formal_definition": "L'istogramma di un'immagine associa a ciascun livello di intensità il numero di pixel che possiedono quel valore. Descrive quindi la distribuzione globale delle intensità, ma non conserva l'informazione sulla posizione spaziale dei pixel. Operazioni puntuali possono modificare l'istogramma applicando la stessa trasformazione a tutti i pixel.\n\nUn operatore puntuale calcola il valore del pixel di uscita usando esclusivamente il valore del pixel nella stessa posizione dell'immagine di ingresso. La trasformazione può essere descritta come una funzione g=T(f) applicata indipendentemente a ogni pixel e può essere pre-calcolata quando il dominio dei valori è finito.\n\nLe trasformazioni di contrasto modificano la distribuzione dei livelli di intensità. Il contrast stretching espande un intervallo di valori su un range più ampio, mentre l'equalizzazione costruisce una trasformazione a partire dalla distribuzione cumulativa dell'istogramma. Sono operazioni globali sui livelli, non ricostruzioni di nuova informazione fisica.",
+      "informal_definition": "L'istogramma è come un conteggio: dice quanti pixel hanno ciascun livello di luminosità, ma non dice dove quei pixel si trovano nell'immagine.\n\nUn operatore puntuale guarda un pixel alla volta: prende il suo numero, applica una regola e produce il nuovo numero senza guardare i pixel vicini.\n\nSe un'immagine usa solo una piccola parte dei livelli disponibili, puoi 'allargare' quei valori per rendere più visibili le differenze. L'equalizzazione prova invece a redistribuire automaticamente i livelli usando l'istogramma.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        122,
+        125,
+        126
+      ]
+    },
+    {
+      "id": "argomento-operatori-locali-e-convoluzione",
+      "term": "Operatori locali e convoluzione",
+      "aliases": [],
+      "topic": "operatori-locali-e-convoluzione",
+      "formal_definition": "Il filtro mediano è un operatore locale non lineare che ordina i valori presenti in un vicinato e utilizza la statistica centrale dell'insieme ordinato. È particolarmente studiato in relazione al rumore impulsivo perché non calcola una media aritmetica dei campioni.\n\nUn operatore locale calcola il valore di uscita a partire da un intorno del pixel considerato. I filtri locali possono essere lineari, quando l'uscita è una combinazione lineare dei campioni del vicinato, oppure non lineari, quando usano operazioni come ordinamento, minimo, massimo o mediana.\n\nGli operatori derivativi spaziali misurano variazioni dell'intensità. Filtri del primo ordine approssimano componenti del gradiente, mentre operatori del secondo ordine misurano variazioni della variazione. In regioni perfettamente uniformi le derivate ideali si annullano.",
+      "informal_definition": "Immagina di ordinare i valori dei pixel vicini dal più piccolo al più grande e di prendere quello che sta in mezzo. Un valore estremo isolato pesa quindi molto meno rispetto a una normale media.\n\nQui il pixel non viene deciso da solo: si guarda una piccola finestra attorno a lui. A seconda del filtro si può fare una media, scegliere un valore centrale ordinato o cercare variazioni tra vicini.\n\nSe una zona ha sempre lo stesso valore non c'è alcun cambiamento da rilevare. Questi filtri diventano invece attivi dove l'immagine cambia rapidamente, per esempio vicino ai bordi.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        127,
+        128,
+        130
+      ]
+    },
+    {
+      "id": "argomento-bit-plane-e-codice-gray",
+      "term": "Bit-plane e codice Gray",
+      "aliases": [],
+      "topic": "bit-plane-e-codice-gray",
+      "formal_definition": "Un'immagine codificata con N bit per pixel può essere scomposta in N piani binari, uno per ciascuna posizione di bit. Ogni piano contribuisce al valore finale con un peso diverso. Il codice Gray è invece una rappresentazione degli interi progettata affinché configurazioni consecutive differiscano nel minor numero possibile di posizioni binarie.",
+      "informal_definition": "Un numero a più bit può essere visto come una pila di fogli trasparenti, uno per ogni bit. I fogli più significativi pesano di più. Il codice Gray riordina i codici per rendere più morbidi i passaggi tra valori consecutivi.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        132
+      ]
+    },
+    {
+      "id": "argomento-trasformata-di-fourier-e-filtraggio-in-frequenza",
+      "term": "Trasformata di Fourier e filtraggio in frequenza",
+      "aliases": [],
+      "topic": "trasformata-di-fourier-e-filtraggio-in-frequenza",
+      "formal_definition": "La trasformata discreta di Fourier rappresenta un segnale discreto mediante coefficienti complessi associati a componenti di frequenza. Ogni coefficiente contiene informazione di ampiezza e fase; modulo, fase e potenza sono grandezze derivate ma distinte. Per immagini bidimensionali la trasformazione viene applicata nelle due dimensioni spaziali.",
+      "informal_definition": "Fourier cambia punto di vista: invece di descrivere l'immagine pixel per pixel, la descrive attraverso componenti che variano più lentamente o più rapidamente nello spazio.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        137
+      ]
+    },
+    {
+      "id": "argomento-bayer-pattern",
+      "term": "Bayer pattern",
+      "aliases": [],
+      "topic": "bayer-pattern",
+      "formal_definition": "La ricostruzione cromatica da dati mosaico stima, per ogni posizione del sensore, le componenti non direttamente misurate utilizzando i campioni disponibili nelle posizioni vicine. Metodi diversi possono scegliere vicinati e pesi differenti, producendo compromessi diversi tra costo computazionale e qualità.\n\nNei sensori a singolo elemento fotosensibile per posizione, l'informazione cromatica viene separata mediante una matrice di filtri spettrali posta sopra i fotositi. Ogni posizione misura quindi soltanto una parte dell'informazione cromatica e la struttura spaziale del mosaico determina quali componenti sono disponibili nei diversi punti.",
+      "informal_definition": "Il sensore conosce solo una parte del colore in ogni punto. Per completare il pixel si guardano i campioni vicini e si stimano le componenti mancanti, un po' come riempire le caselle mancanti di una griglia usando ciò che c'è intorno.\n\nOgni piccolo sensore vede soprattutto una componente di colore perché sopra di lui c'è un filtro. Il risultato grezzo è quindi un mosaico di misure parziali, non ancora una normale immagine a colori completa.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        159,
+        161
+      ]
+    },
+    {
+      "id": "argomento-bit-plane",
+      "term": "Bit-plane",
+      "aliases": [],
+      "topic": "bit-plane",
+      "formal_definition": "Un'immagine codificata con N bit per pixel può essere scomposta in N piani binari, uno per ciascuna posizione di bit. Ogni piano contribuisce al valore finale con un peso diverso. Il codice Gray è invece una rappresentazione degli interi progettata affinché configurazioni consecutive differiscano nel minor numero possibile di posizioni binarie.",
+      "informal_definition": "Un numero a più bit può essere visto come una pila di fogli trasparenti, uno per ogni bit. I fogli più significativi pesano di più. Il codice Gray riordina i codici per rendere più morbidi i passaggi tra valori consecutivi.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        189
+      ]
+    }
+  ]
+}

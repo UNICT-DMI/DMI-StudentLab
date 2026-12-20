@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../../services/api_service.dart';
@@ -45,6 +46,13 @@ class _InstitutionalNewsPageState extends State<InstitutionalNewsPage> {
   String? _selectedSubjectName;
   int? _selectedSubjectId;
 
+  // Computer: «Tutti», «Docenti» (avvisi dei docenti) o «Ufficiali» (tutto il resto).
+  String _type = _typeAll;
+  // Numero di avvisi per corso, calcolato quando è scelto il dipartimento senza corso.
+  Map<String, int> _courseCounts = <String, int>{};
+  // Ultima visita alla pagina: gli avvisi più recenti hanno il pallino rosso.
+  DateTime? _lastVisit;
+
   SocialUser? get _currentUser => _session.currentUser;
   bool get _isGuest => _session.isGuest || !_session.isAuthenticated;
 
@@ -61,13 +69,6 @@ class _InstitutionalNewsPageState extends State<InstitutionalNewsPage> {
     final String role = _currentUser?.role.trim().toLowerCase() ?? '';
     return role == 'admin' || role == 'creator';
   }
-
-  bool get _hasFilters =>
-      _selectedUniversity != null ||
-      _selectedDepartment != null ||
-      _selectedCourse != null ||
-      _selectedTeacher != null ||
-      _selectedSubjectName != null;
 
   String _universityKey(String value) {
     final String text = value.trim().toLowerCase();
@@ -157,6 +158,7 @@ class _InstitutionalNewsPageState extends State<InstitutionalNewsPage> {
     _session.addListener(_onSessionChanged);
     _applyMyPath();
     _loadSources();
+    _loadLastVisit();
     _load();
   }
 
@@ -170,6 +172,7 @@ class _InstitutionalNewsPageState extends State<InstitutionalNewsPage> {
   void _onSessionChanged() {
     if (!mounted) return;
     setState(_applyMyPath);
+    _loadLastVisit();
     _load();
   }
 
@@ -278,7 +281,8 @@ class _InstitutionalNewsPageState extends State<InstitutionalNewsPage> {
         return false;
       }
     } else if (_selectedDepartment != null) {
-      return false; // Nessun feed ufficiale autonomo per il dipartimento.
+      // Dipartimento: gli avvisi del dipartimento e di tutti i suoi corsi.
+      if (noticeDepartment == null || _departmentKey(_selectedDepartment!) != noticeDepartment) return false;
     } else if (noticeCourse != null || noticeDepartment != null) {
       return false;
     }
@@ -296,7 +300,8 @@ class _InstitutionalNewsPageState extends State<InstitutionalNewsPage> {
           _matchesCourseOnly(news);
     }
     if (_selectedDepartment != null) {
-      return news.targetType == 'department' &&
+      // Dipartimento: news del dipartimento e di tutti i suoi corsi e materie.
+      return const {'department', 'course', 'subject'}.contains(news.targetType) &&
           _departmentKey(news.departmentCode.isNotEmpty ? news.departmentCode : news.department) ==
               _departmentKey(_selectedDepartment!);
     }
@@ -563,19 +568,6 @@ class _InstitutionalNewsPageState extends State<InstitutionalNewsPage> {
     await _load();
   }
 
-  void _resetFilters() {
-    _searchController.clear();
-    setState(() {
-      _selectedUniversity = null;
-      _selectedDepartment = null;
-      _selectedCourse = null;
-      _selectedTeacher = null;
-      _selectedSubjectName = null;
-      _selectedSubjectId = null;
-    });
-    _load();
-  }
-
   Future<void> _restoreMyPath() async {
     setState(_applyMyPath);
     await _load();
@@ -610,6 +602,168 @@ class _InstitutionalNewsPageState extends State<InstitutionalNewsPage> {
     }
   }
 
+  // ===== Ultima visita: pallino rosso sugli avvisi nuovi (data salvata sul dispositivo) =====
+
+  static const FlutterSecureStorage _storage = FlutterSecureStorage();
+
+  String get _visitKey => 'avvisi_ultima_visita_${_currentUser?.id ?? 'ospite'}';
+
+  Future<void> _loadLastVisit() async {
+    try {
+      final String key = _visitKey;
+      final DateTime? previous = DateTime.tryParse(await _storage.read(key: key) ?? '');
+      await _storage.write(key: key, value: DateTime.now().toIso8601String());
+      if (mounted) setState(() => _lastVisit = previous);
+    } catch (_) {
+      // Senza memoria del dispositivo non si mostrano i pallini.
+    }
+  }
+
+  bool _isNew(_Entry entry) {
+    final DateTime? last = _lastVisit;
+    if (last == null) return false;
+    final DmiExternalNotice? official = entry.official;
+    if (official != null) {
+      // Gli avvisi ufficiali hanno solo il giorno: nuovi se pubblicati dopo il giorno dell'ultima visita.
+      return official.publishedOn.isAfter(DateTime(last.year, last.month, last.day));
+    }
+    return entry.news!.createdAt.isAfter(last);
+  }
+
+  // ===== Elenco unico: avvisi ufficiali e avvisi StudentLab insieme, per data =====
+
+  List<_Entry> get _entries {
+    final List<_Entry> values = <_Entry>[
+      for (final DmiExternalNotice notice in _officialNotices) _Entry.official(notice),
+      for (final PublicNews news in _items) _Entry.news(news),
+    ];
+    values.sort((_Entry a, _Entry b) => b.date.compareTo(a.date));
+    return values;
+  }
+
+  /// Sul computer: «Docenti» = avvisi dei docenti, «Ufficiali» = tutto il resto.
+  List<_Entry> _visibleEntries(bool wide) {
+    final List<_Entry> all = _entries;
+    if (!wide || _type == _typeAll) return all;
+    return all.where((_Entry e) => _type == _typeTeachers ? e.isTeacher : !e.isTeacher).toList();
+  }
+
+  String _codeFor(_Entry entry) {
+    final DmiExternalNotice? official = entry.official;
+    final String course = official != null
+        ? (official.course ?? '')
+        : (entry.news!.courseCode.isNotEmpty ? entry.news!.courseCode : entry.news!.course);
+    if (course.trim().isNotEmpty) return _courseKey(course).toUpperCase();
+    final String department = official != null
+        ? (official.department ?? '')
+        : (entry.news!.departmentCode.isNotEmpty ? entry.news!.departmentCode : entry.news!.department);
+    if (department.trim().isNotEmpty) return _shortDepartment(department);
+    return '';
+  }
+
+  String _shortDepartment(String value) {
+    final String key = _departmentKey(value);
+    return key.length <= 8 ? key.toUpperCase() : value.trim();
+  }
+
+  String _timeLabel(_Entry entry) {
+    final DateTime now = DateTime.now();
+    final DateTime today = DateTime(now.year, now.month, now.day);
+    final DateTime date = entry.date;
+    final DateTime day = DateTime(date.year, date.month, date.day);
+    final int days = today.difference(day).inDays;
+    if (days <= 0) {
+      return entry.official != null
+          ? 'oggi'
+          : '${date.hour.toString().padLeft(2, '0')}:${date.minute.toString().padLeft(2, '0')}';
+    }
+    if (days == 1) return 'ieri';
+    if (days < 7) return const <String>['lun', 'mar', 'mer', 'gio', 'ven', 'sab', 'dom'][date.weekday - 1];
+    return '${date.day.toString().padLeft(2, '0')}/${date.month.toString().padLeft(2, '0')}'
+        '${date.year == now.year ? '' : '/${date.year}'}';
+  }
+
+  // ===== Filtri =====
+
+  void _clearFrom(int level) {
+    setState(() {
+      if (level <= 0) _selectedUniversity = null;
+      if (level <= 1) {
+        _selectedDepartment = null;
+        _courseCounts = <String, int>{};
+      }
+      if (level <= 2) _selectedCourse = null;
+      _selectedTeacher = null;
+      _selectedSubjectName = null;
+      _selectedSubjectId = null;
+    });
+    _load();
+  }
+
+  Future<void> _pickUniversity() => _selectStringFilter(
+        title: 'Seleziona ateneo',
+        values: _universities,
+        selected: _selectedUniversity,
+        onSelected: (String? value) => setState(() {
+          _selectedUniversity = value;
+          _selectedDepartment = null;
+          _selectedCourse = null;
+          _selectedTeacher = null;
+          _selectedSubjectName = null;
+          _selectedSubjectId = null;
+        }),
+      );
+
+  Future<void> _pickDepartment() => _selectStringFilter(
+        title: 'Seleziona dipartimento',
+        values: _departments,
+        selected: _selectedDepartment,
+        onSelected: (String? value) => setState(() {
+          _selectedDepartment = value;
+          _courseCounts = <String, int>{};
+          _selectedCourse = null;
+          _selectedTeacher = null;
+          _selectedSubjectName = null;
+          _selectedSubjectId = null;
+        }),
+      );
+
+  Future<void> _pickCourse() => _selectStringFilter(
+        title: 'Seleziona corso',
+        values: _courses,
+        selected: _selectedCourse,
+        onSelected: (String? value) => setState(() {
+          _selectedCourse = value;
+          _selectedTeacher = null;
+          _selectedSubjectName = null;
+          _selectedSubjectId = null;
+        }),
+      );
+
+  Future<void> _pickTeacher() => _selectStringFilter(
+        title: 'Seleziona docente',
+        values: _availableTeachers,
+        selected: _selectedTeacher,
+        onSelected: (String? value) => setState(() => _selectedTeacher = value),
+      );
+
+  Future<void> _selectCourseDirect(String? course) async {
+    setState(() {
+      _selectedCourse = course;
+      _selectedTeacher = null;
+      _selectedSubjectName = null;
+      _selectedSubjectId = null;
+    });
+    await _load();
+  }
+
+  Future<void> _selectTeacherDirect(String? teacher) async {
+    setState(() => _selectedTeacher = teacher);
+    await _load();
+  }
+
+  // ===== Pagina =====
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -632,45 +786,62 @@ class _InstitutionalNewsPageState extends State<InstitutionalNewsPage> {
             )
           : null,
       body: SafeArea(
-        child: Center(
-          child: ConstrainedBox(
-            constraints: const BoxConstraints(maxWidth: 1050),
-            child: RefreshIndicator(
+        child: LayoutBuilder(
+          builder: (BuildContext context, BoxConstraints constraints) {
+            final bool wide = constraints.maxWidth >= 900;
+            final Widget list = RefreshIndicator(
               onRefresh: _load,
               child: ListView(
                 physics: const AlwaysScrollableScrollPhysics(),
-                padding: const EdgeInsets.all(20),
+                padding: EdgeInsets.fromLTRB(wide ? 24 : 18, 18, wide ? 24 : 18, 90),
                 children: [
                   Text(
                     'Avvisi StudentLab',
                     style: TextStyle(
                       color: AppColors.pureWhite,
-                      fontSize: 25,
+                      fontSize: wide ? 24 : 22,
                       fontWeight: FontWeight.bold,
                     ),
                   ),
-                  const SizedBox(height: 6),
+                  const SizedBox(height: 4),
                   Text(
-                    'Comunicazioni pubbliche accademiche e istituzionali. Gli avvisi dei gruppi restano nei rispettivi gruppi.',
-                    style: TextStyle(
-                      color: AppColors.pureWhite.withValues(alpha: 0.52),
-                      fontSize: 12,
-                      height: 1.45,
-                    ),
+                    'Avvisi ufficiali dell’ateneo e dei docenti, e comunicazioni di StudentLab.',
+                    style: TextStyle(color: AppColors.white54, fontSize: 12, height: 1.4),
                   ),
-                  const SizedBox(height: 18),
-                  _buildSearchBar(),
-                  const SizedBox(height: 12),
-                  _buildFilters(),
-                  const SizedBox(height: 12),
-                  _buildResultsHeader(),
                   const SizedBox(height: 14),
-                  _buildContent(),
-                  const SizedBox(height: 80),
+                  if (!wide) ...[
+                    _buildSearchBar(),
+                    const SizedBox(height: 10),
+                    _buildPathChips(),
+                    const SizedBox(height: 6),
+                  ] else
+                    _buildCountLine(),
+                  ..._buildContent(wide),
                 ],
               ),
-            ),
-          ),
+            );
+            if (!wide) {
+              return Center(
+                child: ConstrainedBox(
+                  constraints: const BoxConstraints(maxWidth: 760),
+                  child: list,
+                ),
+              );
+            }
+            return Center(
+              child: ConstrainedBox(
+                constraints: const BoxConstraints(maxWidth: 1280),
+                child: Row(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    SizedBox(width: 300, child: _buildSidebar()),
+                    VerticalDivider(width: 1, color: AppColors.white10),
+                    Expanded(child: list),
+                  ],
+                ),
+              ),
+            );
+          },
         ),
       ),
     );
@@ -682,10 +853,8 @@ class _InstitutionalNewsPageState extends State<InstitutionalNewsPage> {
       onSubmitted: (_) => _load(),
       style: TextStyle(color: AppColors.pureWhite),
       decoration: InputDecoration(
-        hintText: 'Cerca autore, titolo, materia, corso...',
-        hintStyle: TextStyle(
-          color: AppColors.pureWhite.withValues(alpha: 0.35),
-        ),
+        hintText: 'Cerca titolo, docente, materia…',
+        hintStyle: TextStyle(color: AppColors.pureWhite.withValues(alpha: 0.35)),
         prefixIcon: Icon(Icons.search_rounded, color: AppColors.skyBlue),
         suffixIcon: _searchController.text.isEmpty
             ? null
@@ -707,184 +876,373 @@ class _InstitutionalNewsPageState extends State<InstitutionalNewsPage> {
     );
   }
 
-  Widget _buildFilters() {
-    return SingleChildScrollView(
-      scrollDirection: Axis.horizontal,
-      child: Row(
-        children: [
-          _FilterButton(
-            icon: Icons.account_balance_outlined,
-            label: _selectedUniversity ?? 'Ateneo',
-            active: _selectedUniversity != null,
-            onTap: () => _selectStringFilter(
-              title: 'Seleziona ateneo',
-              values: _universities,
-              selected: _selectedUniversity,
-              onSelected: (value) {
-                setState(() {
-                  _selectedUniversity = value;
-                  _selectedDepartment = null;
-                  _selectedCourse = null;
-                  _selectedTeacher = null;
-                  _selectedSubjectName = null;
-                  _selectedSubjectId = null;
-                });
-              },
-            ),
+  /// «Il mio percorso» e il percorso a briciole Ateneo › Dipartimento › Corso (✕ toglie quel livello).
+  Widget _buildPathChips() {
+    final Widget separator = Padding(
+      padding: const EdgeInsets.symmetric(horizontal: 2),
+      child: Icon(Icons.chevron_right_rounded, size: 18, color: AppColors.white38),
+    );
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        if (_currentUser != null) ...[
+          _Crumb(
+            icon: Icons.star_rounded,
+            label: 'Il mio percorso',
+            gold: true,
+            onTap: _restoreMyPath,
           ),
-          const SizedBox(width: 8),
-          _FilterButton(
-            icon: Icons.domain_outlined,
-            label: _selectedDepartment ?? 'Dipartimento',
-            active: _selectedDepartment != null,
-            onTap: () => _selectStringFilter(
-              title: 'Seleziona dipartimento',
-              values: _departments,
-              selected: _selectedDepartment,
-              onSelected: (value) {
-                setState(() {
-                  _selectedDepartment = value;
-                  _selectedCourse = null;
-                  _selectedTeacher = null;
-                  _selectedSubjectName = null;
-                  _selectedSubjectId = null;
-                });
-              },
+          const SizedBox(height: 8),
+        ],
+        Wrap(
+          crossAxisAlignment: WrapCrossAlignment.center,
+          runSpacing: 6,
+          children: [
+            _Crumb(
+              icon: Icons.account_balance_outlined,
+              label: _selectedUniversity ?? 'Ateneo',
+              active: _selectedUniversity != null,
+              onTap: _pickUniversity,
+              onClear: _selectedUniversity == null ? null : () => _clearFrom(0),
             ),
-          ),
-          const SizedBox(width: 8),
-          _FilterButton(
-            icon: Icons.school_outlined,
-            label: _selectedCourse ?? 'Corso',
-            active: _selectedCourse != null,
-            onTap: () => _selectStringFilter(
-              title: 'Seleziona corso',
-              values: _courses,
-              selected: _selectedCourse,
-              onSelected: (value) {
-                setState(() {
-                  _selectedCourse = value;
-                  _selectedTeacher = null;
-                  _selectedSubjectName = null;
-                  _selectedSubjectId = null;
-                });
-              },
+            separator,
+            _Crumb(
+              label: _selectedDepartment == null
+                  ? 'Dipartimento'
+                  : _shortDepartment(_selectedDepartment!),
+              active: _selectedDepartment != null,
+              onTap: _pickDepartment,
+              onClear: _selectedDepartment == null ? null : () => _clearFrom(1),
             ),
-          ),
-          if (_selectedCourse != null && _availableTeachers.isNotEmpty) ...[
-            const SizedBox(width: 8),
-            _FilterButton(
-              icon: Icons.person_search_outlined,
-              label: _selectedTeacher ?? 'Docente',
-              active: _selectedTeacher != null,
-              onTap: () => _selectStringFilter(
-                title: 'Seleziona docente',
-                values: _availableTeachers,
-                selected: _selectedTeacher,
-                onSelected: (value) => setState(() => _selectedTeacher = value),
+            separator,
+            _Crumb(
+              label: _selectedCourse ?? 'Tutti i corsi',
+              active: _selectedCourse != null,
+              onTap: _pickCourse,
+              onClear: _selectedCourse == null ? null : () => _clearFrom(2),
+            ),
+            if (_selectedCourse != null && _availableTeachers.isNotEmpty) ...[
+              const SizedBox(width: 8),
+              _Crumb(
+                icon: Icons.person_search_outlined,
+                label: _selectedTeacher ?? 'Docente',
+                active: _selectedTeacher != null,
+                onTap: _pickTeacher,
+                onClear: _selectedTeacher == null ? null : () => _selectTeacherDirect(null),
               ),
-            ),
+            ],
           ],
-          if (_currentUser != null) ...[
-            const SizedBox(width: 8),
-            _FilterButton(
-              icon: Icons.my_location_outlined,
-              label: 'Il mio percorso',
-              active: false,
-              onTap: _restoreMyPath,
+        ),
+      ],
+    );
+  }
+
+  /// Computer: colonna dei filtri con il numero di avvisi per voce.
+  Widget _buildSidebar() {
+    final List<_Entry> all = _entries;
+    final int teachers = all.where((_Entry e) => e.isTeacher).length;
+    final Map<String, int> perCourse = <String, int>{};
+    for (final _Entry entry in all) {
+      final String code = _codeFor(entry);
+      if (code.isNotEmpty) perCourse[code] = (perCourse[code] ?? 0) + 1;
+    }
+    if (_selectedDepartment != null && _selectedCourse == null) {
+      _courseCounts = perCourse;
+    }
+
+    return Container(
+      color: AppColors.eleganceSoftNight,
+      child: ListView(
+        padding: const EdgeInsets.fromLTRB(16, 18, 16, 30),
+        children: [
+          _buildSearchBar(),
+          const SizedBox(height: 12),
+          _buildPathChips(),
+          if (_selectedDepartment != null) ...[
+            const _SideHeading('CORSI'),
+            _SideOption(
+              label: 'Tutti i corsi',
+              count: _selectedCourse == null ? all.length : null,
+              selected: _selectedCourse == null,
+              onTap: () => _selectCourseDirect(null),
             ),
+            for (final String course in _courses)
+              _SideOption(
+                label: course,
+                count: _courseCounts[_courseKey(course).toUpperCase()],
+                selected: _selectedCourse != null && _courseKey(_selectedCourse!) == _courseKey(course),
+                onTap: () => _selectCourseDirect(course),
+              ),
           ],
-          if (_hasFilters || _searchController.text.isNotEmpty) ...[
-            const SizedBox(width: 8),
-            _FilterButton(
-              icon: Icons.restart_alt_rounded,
-              label: 'Reset',
-              active: false,
-              onTap: _resetFilters,
+          const _SideHeading('TIPO'),
+          _SideOption(
+            label: 'Tutti',
+            count: all.length,
+            selected: _type == _typeAll,
+            onTap: () => setState(() => _type = _typeAll),
+          ),
+          _SideOption(
+            label: 'Docenti',
+            count: teachers,
+            selected: _type == _typeTeachers,
+            onTap: () => setState(() => _type = _typeTeachers),
+          ),
+          _SideOption(
+            label: 'Ufficiali',
+            count: all.length - teachers,
+            selected: _type == _typeOfficial,
+            onTap: () => setState(() => _type = _typeOfficial),
+          ),
+          const _SideHeading('DOCENTE'),
+          if (_selectedCourse == null)
+            Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
+              child: Text('Scegli prima un corso',
+                  style: TextStyle(color: AppColors.white38, fontSize: 12.5)),
+            )
+          else if (_availableTeachers.isEmpty)
+            Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
+              child: Text('Nessun docente con avvisi',
+                  style: TextStyle(color: AppColors.white38, fontSize: 12.5)),
+            )
+          else ...[
+            _SideOption(
+              label: 'Tutti i docenti',
+              selected: _selectedTeacher == null,
+              onTap: () => _selectTeacherDirect(null),
             ),
+            for (final String teacher in _availableTeachers)
+              _SideOption(
+                label: teacher,
+                selected: _selectedTeacher != null && _teacherKey(_selectedTeacher!) == _teacherKey(teacher),
+                onTap: () => _selectTeacherDirect(teacher),
+              ),
           ],
         ],
       ),
     );
   }
 
-  Widget _buildResultsHeader() {
-    return Row(
-      children: [
-        Text(
-          '${_total + _officialNotices.length} ${_total + _officialNotices.length == 1 ? 'avviso' : 'avvisi'}',
-          style: TextStyle(
-            color: AppColors.pureWhite,
-            fontSize: 13,
-            fontWeight: FontWeight.w600,
-          ),
-        ),
-        const Spacer(),
-        Text(
-          _isGuest ? 'Lettura pubblica' : 'Feed pubblico',
-          style: TextStyle(color: AppColors.white38, fontSize: 10),
-        ),
-      ],
+  Widget _buildCountLine() {
+    if (_loading || _error != null) return const SizedBox(height: 4);
+    final List<_Entry> entries = _visibleEntries(true);
+    final int fresh = entries.where(_isNew).length;
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 4),
+      child: Text(
+        '${entries.length} ${entries.length == 1 ? 'avviso' : 'avvisi'}'
+        '${fresh > 0 ? ' · $fresh ${fresh == 1 ? 'nuovo' : 'nuovi'}' : ''}',
+        style: TextStyle(color: AppColors.white54, fontSize: 12.5),
+      ),
     );
   }
 
-  Widget _buildContent() {
+  List<Widget> _buildContent(bool wide) {
     if (_loading) {
-      return const Padding(
-        padding: EdgeInsets.symmetric(vertical: 70),
-        child: Center(child: CircularProgressIndicator()),
-      );
+      return const [
+        Padding(
+          padding: EdgeInsets.symmetric(vertical: 70),
+          child: Center(child: CircularProgressIndicator()),
+        ),
+      ];
     }
 
     if (_error != null) {
-      return _StateCard(
-        icon: Icons.error_outline_rounded,
-        title: 'Impossibile caricare gli avvisi',
-        message: _error!,
-        actionLabel: 'Riprova',
-        onAction: _load,
-      );
+      return [
+        _StateCard(
+          icon: Icons.error_outline_rounded,
+          title: 'Impossibile caricare gli avvisi',
+          message: _error!,
+          actionLabel: 'Riprova',
+          onAction: _load,
+        ),
+      ];
     }
 
-    if (_items.isEmpty && _officialNotices.isEmpty) {
-      return const _StateCard(
-        icon: Icons.newspaper_outlined,
-        title: 'Nessun avviso',
-        message: 'Non ci sono comunicazioni compatibili con i filtri selezionati.',
-      );
+    final List<_Entry> entries = _visibleEntries(wide);
+    if (entries.isEmpty) return [const SizedBox(height: 8), _buildEmpty(wide)];
+
+    final DateTime now = DateTime.now();
+    final DateTime today = DateTime(now.year, now.month, now.day);
+    final List<_Entry> pinned = entries.where((_Entry e) => e.pinned).toList()
+      ..sort((_Entry a, _Entry b) => b.pinnedAt!.compareTo(a.pinnedAt!));
+    final List<_Entry> rest = entries.where((_Entry e) => !e.pinned).toList();
+    final Map<String, List<_Entry>> groups = <String, List<_Entry>>{
+      'OGGI': <_Entry>[],
+      'QUESTA SETTIMANA': <_Entry>[],
+      'PRIMA': <_Entry>[],
+    };
+    for (final _Entry entry in rest) {
+      final DateTime day = DateTime(entry.date.year, entry.date.month, entry.date.day);
+      final int days = today.difference(day).inDays;
+      groups[days <= 0 ? 'OGGI' : days < 7 ? 'QUESTA SETTIMANA' : 'PRIMA']!.add(entry);
     }
 
-    return Column(
-      children: [
-        for (final DmiExternalNotice notice in _officialNotices)
+    return [
+      if (pinned.isNotEmpty) ...[
+        const SizedBox(height: 10),
+        _grid(pinned, wide),
+      ],
+      for (final MapEntry<String, List<_Entry>> group in groups.entries)
+        if (group.value.isNotEmpty) ...[
           Padding(
-            padding: const EdgeInsets.only(bottom: 12),
-            child: _DmiNoticeCard(notice: notice, onOpen: () {
-              Navigator.of(context).push(MaterialPageRoute<void>(
-                builder: (_) => _DmiNoticeDetailPage(notice: notice),
-              ));
-            }),
-          ),
-        for (final PublicNews news in _items)
-          Padding(
-            padding: const EdgeInsets.only(bottom: 12),
-            child: _PublicNewsCard(
-              news: news,
-              isGuest: _isGuest,
-              onOpen: () => _openDetail(news),
-              onDelete: news.canDelete ? () => _delete(news) : null,
-              onModerate: news.canModerate ? () => _moderate(news) : null,
-              onReport: news.canReport ? () => _report(news) : null,
-              onBlock: news.canBlockAuthor ? () => _block(news) : null,
+            padding: const EdgeInsets.fromLTRB(4, 16, 4, 8),
+            child: Text(
+              group.key,
+              style: TextStyle(
+                color: AppColors.white54,
+                fontSize: 11.5,
+                letterSpacing: 1.4,
+                fontWeight: FontWeight.w700,
+              ),
             ),
           ),
-        if (_items.length < _total)
-          OutlinedButton(
+          _grid(group.value, wide),
+        ],
+      if (_items.length < _total) ...[
+        const SizedBox(height: 6),
+        Center(
+          child: OutlinedButton(
             onPressed: _loadingMore ? null : _loadMore,
-            child: Text(_loadingMore ? 'Caricamento...' : 'Carica altri avvisi'),
+            child: Text(_loadingMore ? 'Caricamento…' : 'Carica altri avvisi'),
+          ),
+        ),
+      ],
+    ];
+  }
+
+  /// Telefono: una colonna. Computer: due colonne.
+  Widget _grid(List<_Entry> entries, bool wide) {
+    if (!wide) {
+      return Column(
+        children: [
+          for (final _Entry entry in entries)
+            Padding(padding: const EdgeInsets.only(bottom: 10), child: _tile(entry)),
+        ],
+      );
+    }
+    return LayoutBuilder(
+      builder: (BuildContext context, BoxConstraints constraints) {
+        final double width = (constraints.maxWidth - 12) / 2;
+        return Wrap(
+          spacing: 12,
+          runSpacing: 12,
+          children: [
+            for (final _Entry entry in entries) SizedBox(width: width, child: _tile(entry)),
+          ],
+        );
+      },
+    );
+  }
+
+  Widget _tile(_Entry entry) {
+    final PublicNews? news = entry.news;
+    final DmiExternalNotice? official = entry.official;
+    final bool canPin = !_isGuest && _isAdminPublisher;
+    final List<PopupMenuEntry<String>> menu = <PopupMenuEntry<String>>[
+      if (canPin)
+        PopupMenuItem<String>(
+          value: 'pin',
+          child: Text(entry.pinned ? 'Togli da «In evidenza»' : 'Metti in evidenza'),
+        ),
+      if (!_isGuest && news != null) ...[
+        if (news.canReport) const PopupMenuItem<String>(value: 'report', child: Text('Segnala')),
+        if (news.canBlockAuthor)
+          const PopupMenuItem<String>(value: 'block', child: Text('Blocca autore')),
+        if (news.canModerate)
+          const PopupMenuItem<String>(value: 'moderate', child: Text('Rimuovi come moderatore')),
+        if (news.canDelete)
+          PopupMenuItem<String>(
+            value: 'delete',
+            child: Text('Elimina', style: TextStyle(color: AppColors.redAccent)),
           ),
       ],
+    ];
+
+    return _NoticeTile(
+      kind: entry.kind,
+      code: _codeFor(entry),
+      pinned: entry.pinned,
+      isNew: _isNew(entry),
+      time: _timeLabel(entry),
+      title: official?.title ?? news!.title,
+      content: official?.content ?? news!.content,
+      meta: official != null
+          ? ((official.teacher ?? '').trim().isNotEmpty
+              ? official.teacher!.trim()
+              : 'Fonte: ${Uri.tryParse(official.originalUrl)?.host ?? official.sourceLabel}')
+          : '${news!.author.fullName} · ${news.author.roleLabel}',
+      menu: menu,
+      onMenu: (String value) {
+        if (value == 'pin') _togglePin(entry);
+        if (news == null) return;
+        if (value == 'report') _report(news);
+        if (value == 'block') _block(news);
+        if (value == 'moderate') _moderate(news);
+        if (value == 'delete') _delete(news);
+      },
+      onOpen: () {
+        if (official != null) {
+          Navigator.of(context).push(MaterialPageRoute<void>(
+            builder: (_) => _DmiNoticeDetailPage(notice: official),
+          ));
+        } else {
+          _openDetail(news!);
+        }
+      },
     );
+  }
+
+  /// Nessun avviso: invece di una pagina vuota propone il livello sopra.
+  Widget _buildEmpty(bool wide) {
+    if (wide && _type != _typeAll && _entries.isNotEmpty) {
+      return _StateCard(
+        icon: Icons.filter_alt_off_outlined,
+        title: 'Nessun avviso di questo tipo',
+        message: 'Con questi filtri ci sono solo avvisi di un altro tipo.',
+        actionLabel: 'Mostra tutti',
+        onAction: () => setState(() => _type = _typeAll),
+      );
+    }
+    String? label;
+    VoidCallback? action;
+    if (_selectedTeacher != null) {
+      label = 'Vedi tutti i docenti del corso';
+      action = () => _selectTeacherDirect(null);
+    } else if (_selectedCourse != null) {
+      label = _selectedDepartment != null
+          ? 'Vedi tutti i corsi di ${_shortDepartment(_selectedDepartment!)}'
+          : 'Togli il filtro del corso';
+      action = () => _clearFrom(2);
+    } else if (_selectedDepartment != null) {
+      label = 'Vedi gli avvisi dell’ateneo';
+      action = () => _clearFrom(1);
+    }
+    return _StateCard(
+      icon: Icons.newspaper_outlined,
+      title: 'Nessun avviso',
+      message: _searchController.text.trim().isNotEmpty
+          ? 'Nessun avviso contiene «${_searchController.text.trim()}».'
+          : 'Non ci sono avvisi per questa scelta.',
+      actionLabel: label,
+      onAction: action,
+    );
+  }
+
+  Future<void> _togglePin(_Entry entry) async {
+    final bool pinned = !entry.pinned;
+    try {
+      await _newsApi.setPinned(
+        id: entry.official?.id ?? entry.news!.id,
+        official: entry.official != null,
+        pinned: pinned,
+      );
+      await _load();
+      _showMessage(pinned ? 'Avviso messo in evidenza.' : 'Avviso tolto da «In evidenza».');
+    } catch (error) {
+      _showMessage(_friendlyError(error));
+    }
   }
 
   Future<void> _openDetail(PublicNews news) async {
@@ -1048,41 +1406,6 @@ class _InstitutionalNewsPageState extends State<InstitutionalNewsPage> {
 
 String _dmiDate(DateTime date) => '${date.day.toString().padLeft(2, '0')}/${date.month.toString().padLeft(2, '0')}/${date.year}';
 
-class _DmiNoticeCard extends StatelessWidget {
-  final DmiExternalNotice notice;
-  final VoidCallback onOpen;
-
-  const _DmiNoticeCard({required this.notice, required this.onOpen});
-
-  @override
-  Widget build(BuildContext context) {
-    return SizedBox(width: double.infinity, child: Card(
-      color: AppColors.eleganceMidnight,
-      child: InkWell(
-        onTap: onOpen,
-        borderRadius: BorderRadius.circular(12),
-        child: Padding(
-          padding: const EdgeInsets.all(16),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Text(notice.title, style: TextStyle(color: AppColors.pureWhite, fontSize: 16, fontWeight: FontWeight.bold)),
-              const SizedBox(height: 8),
-              Text(notice.sourceLabel, style: TextStyle(color: AppColors.materialSky)),
-              if (notice.teacher != null && notice.teacher!.trim().isNotEmpty)
-                Text(notice.teacher!, style: TextStyle(color: AppColors.white70)),
-              Text(_dmiDate(notice.publishedOn), style: TextStyle(color: AppColors.white54)),
-              const SizedBox(height: 10),
-              Text(notice.content, maxLines: 3, overflow: TextOverflow.ellipsis,
-                style: TextStyle(color: AppColors.white70)),
-            ],
-          ),
-        ),
-      ),
-    ));
-  }
-}
-
 class _DmiNoticeDetailPage extends StatelessWidget {
   final DmiExternalNotice notice;
 
@@ -1244,21 +1567,11 @@ class _PublicNewsCard extends StatelessWidget {
   final PublicNews news;
   final bool isGuest;
   final bool expanded;
-  final VoidCallback? onOpen;
-  final VoidCallback? onDelete;
-  final VoidCallback? onModerate;
-  final VoidCallback? onReport;
-  final VoidCallback? onBlock;
 
   const _PublicNewsCard({
     required this.news,
     required this.isGuest,
     this.expanded = false,
-    this.onOpen,
-    this.onDelete,
-    this.onModerate,
-    this.onReport,
-    this.onBlock,
   });
 
   @override
@@ -1323,40 +1636,6 @@ class _PublicNewsCard extends StatelessWidget {
                   ],
                 ),
               ),
-              if (!isGuest &&
-                  (onDelete != null ||
-                      onModerate != null ||
-                      onReport != null ||
-                      onBlock != null))
-                PopupMenuButton<String>(
-                  tooltip: 'Azioni',
-                  color: AppColors.eleganceDeepNavy,
-                  onSelected: (String value) {
-                    if (value == 'delete') onDelete?.call();
-                    if (value == 'moderate') onModerate?.call();
-                    if (value == 'report') onReport?.call();
-                    if (value == 'block') onBlock?.call();
-                  },
-                  itemBuilder: (_) => [
-                    if (onReport != null)
-                      const PopupMenuItem(value: 'report', child: Text('Segnala')),
-                    if (onBlock != null)
-                      const PopupMenuItem(value: 'block', child: Text('Blocca autore')),
-                    if (onModerate != null)
-                      const PopupMenuItem(
-                        value: 'moderate',
-                        child: Text('Rimuovi come moderatore'),
-                      ),
-                    if (onDelete != null)
-                      PopupMenuItem(
-                        value: 'delete',
-                        child: Text(
-                          'Elimina',
-                          style: TextStyle(color: AppColors.redAccent),
-                        ),
-                      ),
-                  ],
-                ),
             ],
           ),
           const SizedBox(height: 12),
@@ -1394,14 +1673,6 @@ class _PublicNewsCard extends StatelessWidget {
               height: 1.45,
             ),
           ),
-          if (!expanded && news.needsDedicatedPage && onOpen != null) ...[
-            const SizedBox(height: 8),
-            TextButton.icon(
-              onPressed: onOpen,
-              icon: const Icon(Icons.open_in_new_rounded, size: 16),
-              label: const Text('Apri avviso'),
-            ),
-          ],
         ],
       ),
     );
@@ -1422,42 +1693,6 @@ class _PublicNewsCard extends StatelessWidget {
         '${date.year} · '
         '${date.hour.toString().padLeft(2, '0')}:'
         '${date.minute.toString().padLeft(2, '0')}';
-  }
-}
-
-class _FilterButton extends StatelessWidget {
-  final IconData icon;
-  final String label;
-  final bool active;
-  final VoidCallback onTap;
-
-  const _FilterButton({
-    required this.icon,
-    required this.label,
-    required this.active,
-    required this.onTap,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    return OutlinedButton.icon(
-      onPressed: onTap,
-      icon: Icon(icon, size: 16),
-      label: ConstrainedBox(
-        constraints: const BoxConstraints(maxWidth: 180),
-        child: Text(label, overflow: TextOverflow.ellipsis),
-      ),
-      style: OutlinedButton.styleFrom(
-        foregroundColor: active ? AppColors.materialSky : AppColors.white60,
-        backgroundColor:
-            active ? AppColors.skyBlue.withValues(alpha: 0.10) : null,
-        side: BorderSide(
-          color: active
-              ? AppColors.skyBlue.withValues(alpha: 0.30)
-              : AppColors.skyBlue.withValues(alpha: 0.10),
-        ),
-      ),
-    );
   }
 }
 
@@ -1621,4 +1856,369 @@ class _ReportDraft {
     required this.reason,
     required this.description,
   });
+}
+
+// ===== Avvisi: elenco unico, schede e filtri =====
+
+const String _typeAll = 'tutti';
+const String _typeTeachers = 'docenti';
+const String _typeOfficial = 'ufficiali';
+
+enum _Kind { official, teacher, studentlab }
+
+/// Un avviso dell'elenco: ufficiale (preso dai siti dell'ateneo) oppure pubblicato su StudentLab.
+class _Entry {
+  final DmiExternalNotice? official;
+  final PublicNews? news;
+
+  const _Entry.official(DmiExternalNotice this.official) : news = null;
+  const _Entry.news(PublicNews this.news) : official = null;
+
+  DateTime get date => official?.publishedOn ?? news!.createdAt;
+  bool get pinned => official?.isPinned ?? news!.isPinned;
+  DateTime? get pinnedAt => official?.pinnedAt ?? news!.pinnedAt;
+  bool get isTeacher => official != null ? official!.isTeacher : news!.author.isVerifiedTeacher;
+
+  _Kind get kind {
+    if (isTeacher) return _Kind.teacher;
+    return official != null ? _Kind.official : _Kind.studentlab;
+  }
+}
+
+class _NoticeTile extends StatelessWidget {
+  final _Kind kind;
+  final String code;
+  final bool pinned;
+  final bool isNew;
+  final String time;
+  final String title;
+  final String content;
+  final String meta;
+  final List<PopupMenuEntry<String>> menu;
+  final ValueChanged<String> onMenu;
+  final VoidCallback onOpen;
+
+  const _NoticeTile({
+    required this.kind,
+    required this.code,
+    required this.pinned,
+    required this.isNew,
+    required this.time,
+    required this.title,
+    required this.content,
+    required this.meta,
+    required this.menu,
+    required this.onMenu,
+    required this.onOpen,
+  });
+
+  Color get _accent {
+    if (pinned) return AppColors.amber;
+    switch (kind) {
+      case _Kind.official:
+        return AppColors.blueAccent;
+      case _Kind.teacher:
+        return AppColors.teacherIndigo;
+      case _Kind.studentlab:
+        return AppColors.green;
+    }
+  }
+
+  String get _kindLabel {
+    switch (kind) {
+      case _Kind.official:
+        return 'Ufficiale';
+      case _Kind.teacher:
+        return 'Docente';
+      case _Kind.studentlab:
+        return 'StudentLab';
+    }
+  }
+
+  Color get _kindColor {
+    switch (kind) {
+      case _Kind.official:
+        return AppColors.blueAccent;
+      case _Kind.teacher:
+        return AppColors.teacherIndigo;
+      case _Kind.studentlab:
+        return AppColors.green;
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return ClipRRect(
+      borderRadius: BorderRadius.circular(16),
+      child: Container(
+        decoration: BoxDecoration(
+          color: AppColors.eleganceMidnight,
+          border: Border(left: BorderSide(color: _accent, width: 4)),
+        ),
+        child: Material(
+          type: MaterialType.transparency,
+          child: InkWell(
+            onTap: onOpen,
+            child: Padding(
+              padding: const EdgeInsets.fromLTRB(13, 11, 6, 12),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Row(
+                    children: [
+                      Expanded(
+                        child: Wrap(
+                          spacing: 6,
+                          runSpacing: 4,
+                          crossAxisAlignment: WrapCrossAlignment.center,
+                          children: [
+                            if (pinned) _Tag(label: '📌 In evidenza', color: AppColors.amber),
+                            _Tag(label: _kindLabel, color: _kindColor),
+                            if (code.isNotEmpty) _Tag(label: code, color: AppColors.white54),
+                          ],
+                        ),
+                      ),
+                      if (isNew)
+                        Container(
+                          width: 8,
+                          height: 8,
+                          margin: const EdgeInsets.only(left: 8, right: 4),
+                          decoration: BoxDecoration(color: AppColors.redAccent, shape: BoxShape.circle),
+                        )
+                      else
+                        Padding(
+                          padding: const EdgeInsets.only(left: 8, right: 4),
+                          child: Text(time, style: TextStyle(color: AppColors.white38, fontSize: 11)),
+                        ),
+                      if (menu.isNotEmpty)
+                        SizedBox(
+                          width: 30,
+                          height: 26,
+                          child: PopupMenuButton<String>(
+                            tooltip: 'Azioni',
+                            padding: EdgeInsets.zero,
+                            iconSize: 18,
+                            color: AppColors.eleganceDeepNavy,
+                            icon: Icon(Icons.more_vert_rounded, color: AppColors.white54),
+                            onSelected: onMenu,
+                            itemBuilder: (_) => menu,
+                          ),
+                        )
+                      else
+                        const SizedBox(width: 6),
+                    ],
+                  ),
+                  const SizedBox(height: 6),
+                  Padding(
+                    padding: const EdgeInsets.only(right: 8),
+                    child: Text(
+                      title,
+                      maxLines: 2,
+                      overflow: TextOverflow.ellipsis,
+                      style: TextStyle(
+                        color: AppColors.pureWhite,
+                        fontSize: 14.5,
+                        fontWeight: FontWeight.bold,
+                        height: 1.3,
+                      ),
+                    ),
+                  ),
+                  const SizedBox(height: 4),
+                  Padding(
+                    padding: const EdgeInsets.only(right: 8),
+                    child: Text(
+                      content,
+                      maxLines: 2,
+                      overflow: TextOverflow.ellipsis,
+                      style: TextStyle(color: AppColors.white70, fontSize: 12.5, height: 1.4),
+                    ),
+                  ),
+                  const SizedBox(height: 6),
+                  Text(
+                    meta,
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: TextStyle(color: AppColors.white54, fontSize: 11.5),
+                  ),
+                ],
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class _Tag extends StatelessWidget {
+  final String label;
+  final Color color;
+
+  const _Tag({required this.label, required this.color});
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 2),
+      decoration: BoxDecoration(
+        color: color.withValues(alpha: 0.14),
+        borderRadius: BorderRadius.circular(6),
+      ),
+      child: Text(
+        label,
+        style: TextStyle(color: color, fontSize: 10.5, fontWeight: FontWeight.w700),
+      ),
+    );
+  }
+}
+
+/// Un livello del percorso a briciole: tocca per scegliere, ✕ per togliere il filtro.
+class _Crumb extends StatelessWidget {
+  final IconData? icon;
+  final String label;
+  final bool active;
+  final bool gold;
+  final VoidCallback onTap;
+  final VoidCallback? onClear;
+
+  const _Crumb({
+    this.icon,
+    required this.label,
+    this.active = false,
+    this.gold = false,
+    required this.onTap,
+    this.onClear,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final Color foreground = gold
+        ? AppColors.amber
+        : active
+            ? AppColors.pureWhite
+            : AppColors.white60;
+    final Color background = gold
+        ? AppColors.amber.withValues(alpha: 0.12)
+        : active
+            ? AppColors.skyBlue.withValues(alpha: 0.22)
+            : AppColors.eleganceMidnight;
+    return Material(
+      color: background,
+      shape: StadiumBorder(
+        side: BorderSide(
+          color: gold
+              ? AppColors.amber.withValues(alpha: 0.35)
+              : AppColors.skyBlue.withValues(alpha: active ? 0.40 : 0.14),
+        ),
+      ),
+      child: InkWell(
+        customBorder: const StadiumBorder(),
+        onTap: onTap,
+        child: Padding(
+          padding: EdgeInsets.fromLTRB(11, 7, onClear == null ? 12 : 6, 7),
+          child: Row(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              if (icon != null) ...[
+                Icon(icon, size: 15, color: foreground),
+                const SizedBox(width: 6),
+              ],
+              ConstrainedBox(
+                constraints: const BoxConstraints(maxWidth: 190),
+                child: Text(
+                  label,
+                  overflow: TextOverflow.ellipsis,
+                  style: TextStyle(
+                    color: foreground,
+                    fontSize: 12.5,
+                    fontWeight: active || gold ? FontWeight.w600 : FontWeight.w500,
+                  ),
+                ),
+              ),
+              if (onClear != null) ...[
+                const SizedBox(width: 4),
+                InkWell(
+                  onTap: onClear,
+                  customBorder: const CircleBorder(),
+                  child: Padding(
+                    padding: const EdgeInsets.all(2),
+                    child: Icon(Icons.close_rounded, size: 15, color: foreground),
+                  ),
+                ),
+              ],
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class _SideHeading extends StatelessWidget {
+  final String text;
+
+  const _SideHeading(this.text);
+
+  @override
+  Widget build(BuildContext context) {
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(10, 18, 10, 6),
+      child: Text(
+        text,
+        style: TextStyle(
+          color: AppColors.white54,
+          fontSize: 11.5,
+          letterSpacing: 1.4,
+          fontWeight: FontWeight.w700,
+        ),
+      ),
+    );
+  }
+}
+
+class _SideOption extends StatelessWidget {
+  final String label;
+  final int? count;
+  final bool selected;
+  final VoidCallback onTap;
+
+  const _SideOption({
+    required this.label,
+    this.count,
+    required this.selected,
+    required this.onTap,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    return Material(
+      color: selected ? AppColors.skyBlue.withValues(alpha: 0.20) : Colors.transparent,
+      borderRadius: BorderRadius.circular(10),
+      child: InkWell(
+        borderRadius: BorderRadius.circular(10),
+        onTap: onTap,
+        child: Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 8),
+          child: Row(
+            children: [
+              Expanded(
+                child: Text(
+                  label,
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: TextStyle(
+                    color: selected ? AppColors.pureWhite : AppColors.white70,
+                    fontSize: 13,
+                    fontWeight: selected ? FontWeight.w600 : FontWeight.w400,
+                  ),
+                ),
+              ),
+              if (count != null)
+                Text('$count', style: TextStyle(color: AppColors.white54, fontSize: 12)),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
 }

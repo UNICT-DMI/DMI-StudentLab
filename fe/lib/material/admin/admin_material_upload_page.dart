@@ -14,13 +14,16 @@ import '../../widgets/studentlab_ui/studentlab_ui.dart';
 /// server, controllo duplicati, copia su Drive), poi viene pubblicato subito
 /// con posizione, destinatari e visibilità scelti qui.
 class AdminMaterialUploadPage extends StatefulWidget {
-  /// Materia già scelta (es. dal Catalogo Drive).
+  /// Materia già scelta (es. da Strutture esterne).
   final int? initialSubjectId;
+
+  /// Cartella già scelta dentro la materia (es. da Struttura Drive).
+  final List<String>? initialFolder;
 
   /// Richiesta degli studenti a StudentLab da chiudere con questo file.
   final Map<String, dynamic>? answerRequest;
 
-  const AdminMaterialUploadPage({super.key, this.initialSubjectId, this.answerRequest});
+  const AdminMaterialUploadPage({super.key, this.initialSubjectId, this.initialFolder, this.answerRequest});
 
   @override
   State<AdminMaterialUploadPage> createState() => _AdminMaterialUploadPageState();
@@ -65,6 +68,7 @@ class _AdminMaterialUploadPageState extends State<AdminMaterialUploadPage> {
       _subjectId = int.tryParse('${widget.answerRequest!['subject_id']}');
     }
     _subjectId ??= widget.initialSubjectId;
+    if (widget.initialFolder != null && widget.answerRequest == null) _folder = List<String>.of(widget.initialFolder!);
     _load();
   }
 
@@ -272,7 +276,7 @@ class _AdminMaterialUploadPageState extends State<AdminMaterialUploadPage> {
             audienceId: audienceId,
           );
         } catch (e) {
-          draftNote = _reason(e, 'Non è stato possibile metterlo in bozza: rendilo visibile dal Catalogo Drive.');
+          draftNote = _reason(e, 'Non è stato possibile metterlo in bozza: rendilo visibile da Strutture esterne.');
         }
       }
       if (!mounted) return;
@@ -413,7 +417,7 @@ class _AdminMaterialUploadPageState extends State<AdminMaterialUploadPage> {
       const SizedBox(height: 6),
       SlChoiceTile(
         title: 'Solo su Google Drive',
-        description: 'Caricato su Drive e registrato come nascosto: non arriva agli studenti finché non lo mostri dal Catalogo Drive',
+        description: 'Caricato su Drive e registrato come nascosto: non arriva agli studenti finché non lo mostri da Strutture esterne',
         selected: _destination == _Destination.driveOnly,
         onTap: () => setState(() => _destination = _Destination.driveOnly),
       ),
@@ -641,7 +645,7 @@ class _AdminMaterialUploadPageState extends State<AdminMaterialUploadPage> {
       const SizedBox(height: 8),
       Text(
         hidden
-            ? 'Resta nascosto agli studenti: lo mostri dal Catalogo Drive quando è pronto.'
+            ? 'Resta nascosto agli studenti: lo mostri da Strutture esterne quando è pronto.'
             : 'Arriva nelle Dispense di chi può vederlo alla prossima sincronizzazione.',
         style: SlText.muted(p),
       ),
@@ -684,7 +688,7 @@ class _AdminMaterialUploadPageState extends State<AdminMaterialUploadPage> {
           child: const Text('Aggiungi alla bozza del catalogo'),
         ),
         const SizedBox(height: 8),
-        Text('Con la bozza lo pubblichi insieme alle altre modifiche del Catalogo Drive.', style: SlText.muted(p)),
+        Text('Con la bozza lo pubblichi insieme alle altre modifiche di Strutture esterne.', style: SlText.muted(p)),
       ],
     ]);
   }
@@ -707,7 +711,7 @@ class _AdminMaterialUploadPageState extends State<AdminMaterialUploadPage> {
     final messages = <String>[
       if (drivePending) 'Resta nascosto finché la copia su Drive non termina; il sistema riprova da solo.',
       if (draftNote != null) draftNote,
-      if (draft && draftNote == null) 'Diventa visibile con “Pubblica struttura” nel Catalogo Drive.',
+      if (draft && draftNote == null) 'Diventa visibile con “Pubblica struttura” in Strutture esterne.',
       if (done['answered_request_id'] != null) 'La richiesta è stata chiusa e chi l’ha fatta riceve una notifica.',
     ];
     return Center(

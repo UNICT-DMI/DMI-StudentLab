@@ -9,6 +9,8 @@ class DmiExternalNotice {
   final String? department;
   final String? course;
   final DateTime publishedOn;
+  final String sourceKind;
+  final DateTime? pinnedAt;
 
   const DmiExternalNotice({
     required this.id,
@@ -21,6 +23,8 @@ class DmiExternalNotice {
     required this.department,
     required this.course,
     required this.publishedOn,
+    this.sourceKind = '',
+    this.pinnedAt,
   });
 
   factory DmiExternalNotice.fromJson(Map<String, dynamic> json) {
@@ -35,6 +39,8 @@ class DmiExternalNotice {
       department: json['department'] as String?,
       course: json['course'] as String?,
       publishedOn: DateTime.parse(json['published_on'] as String),
+      sourceKind: (json['source_kind'] as String? ?? '').trim().toLowerCase(),
+      pinnedAt: DateTime.tryParse('${json['pinned_at'] ?? ''}')?.toLocal(),
     );
   }
 
@@ -43,4 +49,8 @@ class DmiExternalNotice {
     if (course != null && course!.isNotEmpty) course!,
     university,
   ].join(' · ');
+
+  /// Avviso di un docente (pagina «avvisi docente» o con il nome del docente).
+  bool get isTeacher => sourceKind == 'docente' || (teacher ?? '').trim().isNotEmpty;
+  bool get isPinned => pinnedAt != null;
 }

@@ -1,0 +1,520 @@
+{
+  "schema": "studentlab.dictionary/1",
+  "metadata": {
+    "university": "UNICT",
+    "department": "Dipartimento di Matematica e Informatica",
+    "department_code": "DMI",
+    "course": "L-31 Informatica",
+    "course_code": "L-31",
+    "academic_year": "2025/2026",
+    "subject": "Sistemi Operativi",
+    "teachers": [
+      "Mario Di Raimondo",
+      "Mario Francesco Pavone"
+    ],
+    "source": "dmi/l-31/question/sistemi_operativi_quiz.json",
+    "generated_from": "spiegazioni delle domande (scripts/crea_voci_argomenti.py)"
+  },
+  "topics": [
+    {
+      "id": "fondamenti-dei-sistemi-operativi",
+      "title": "Fondamenti dei Sistemi Operativi",
+      "order": 1
+    },
+    {
+      "id": "interfacce-e-servizi-del-sistema",
+      "title": "Interfacce e Servizi del Sistema",
+      "order": 2
+    },
+    {
+      "id": "protezione-e-modalita-di-esecuzione",
+      "title": "Protezione e Modalità di Esecuzione",
+      "order": 3
+    },
+    {
+      "id": "system-call-trap-e-interrupt",
+      "title": "System Call, Trap e Interrupt",
+      "order": 4
+    },
+    {
+      "id": "scheduling-della-cpu",
+      "title": "Scheduling della CPU",
+      "order": 5
+    },
+    {
+      "id": "processi",
+      "title": "Processi",
+      "order": 6
+    },
+    {
+      "id": "stati-e-ciclo-di-vita-dei-processi",
+      "title": "Stati e Ciclo di Vita dei Processi",
+      "order": 7
+    },
+    {
+      "id": "utilizzo-e-vantaggi-dei-thread",
+      "title": "Utilizzo e Vantaggi dei Thread",
+      "order": 10
+    },
+    {
+      "id": "creazione-dei-processi-e-modello-fork-exec",
+      "title": "Creazione dei Processi e modello Fork-Exec",
+      "order": 11
+    },
+    {
+      "id": "copy-on-write-e-spazi-di-indirizzamento",
+      "title": "Copy-on-Write e Spazi di Indirizzamento",
+      "order": 12
+    },
+    {
+      "id": "concorrenza-e-cooperazione-tra-processi",
+      "title": "Concorrenza e Cooperazione tra Processi",
+      "order": 14
+    },
+    {
+      "id": "gestione-della-memoria",
+      "title": "Gestione della Memoria",
+      "order": 15
+    },
+    {
+      "id": "memoria-di-massa-e-file-system",
+      "title": "Memoria di Massa e File System",
+      "order": 16
+    },
+    {
+      "id": "processore-e-registri",
+      "title": "Processore e Registri",
+      "order": 17
+    },
+    {
+      "id": "evoluzione-storica-dei-sistemi-operativi",
+      "title": "Evoluzione Storica dei Sistemi Operativi",
+      "order": 19
+    },
+    {
+      "id": "sistemi-batch-e-mainframe",
+      "title": "Sistemi Batch e Mainframe",
+      "order": 20
+    },
+    {
+      "id": "unix-e-sistemi-unix-like",
+      "title": "UNIX e Sistemi UNIX-like",
+      "order": 21
+    },
+    {
+      "id": "gpu-e-calcolo-parallelo",
+      "title": "GPU e Calcolo Parallelo",
+      "order": 22
+    },
+    {
+      "id": "gerarchia-delle-memorie",
+      "title": "Gerarchia delle Memorie",
+      "order": 23
+    },
+    {
+      "id": "unita-di-misura-e-memorie-di-massa",
+      "title": "Unità di Misura e Memorie di Massa",
+      "order": 24
+    }
+  ],
+  "entries": [
+    {
+      "id": "argomento-fondamenti-dei-sistemi-operativi",
+      "term": "Fondamenti dei Sistemi Operativi",
+      "aliases": [],
+      "topic": "fondamenti-dei-sistemi-operativi",
+      "formal_definition": "Il Sistema Operativo coordina l'uso dell'hardware e fornisce ai programmi astrazioni e servizi che evitano l'accesso diretto ai dettagli fisici della macchina.\n\nLa macchina estesa nasconde molti dettagli hardware e offre oggetti più semplici, come file, processi e spazi di indirizzamento.\n\nIl Sistema Operativo decide come assegnare e proteggere risorse limitate tra processi e utenti, cercando efficienza e correttezza.\n\nIl file è un'astrazione: l'utente e i programmi operano su nomi e contenuti mentre il Sistema Operativo e il file system gestiscono la disposizione fisica dei dati.\n\nLa complessità di CPU, memoria, dispositivi e programmi richiede un componente che coordini risorse, protezione, esecuzione e interfacce.",
+      "informal_definition": "Il SO è lo strato che permette ai programmi di usare il computer senza dover controllare direttamente ogni componente.\n\nIl SO trasforma dettagli difficili dell'hardware in concetti più comodi da usare.\n\nQuando più programmi vogliono le stesse risorse, il SO decide chi le usa e in quale momento.\n\nTu lavori con un file; il SO si occupa di dove i suoi blocchi si trovano davvero sul disco.\n\nIl SO rende gestibile un sistema composto da tante parti che devono lavorare insieme.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "argomento-interfacce-e-servizi-del-sistema",
+      "term": "Interfacce e Servizi del Sistema",
+      "aliases": [],
+      "topic": "interfacce-e-servizi-del-sistema",
+      "formal_definition": "CLI e GUI sono modalità differenti di interazione con il sistema: una è principalmente testuale, l'altra visuale.\n\nL'accesso a un file è mediato dal kernel, che verifica identità e permessi prima di autorizzare l'operazione.\n\nLa mediazione del kernel protegge risorse condivise e impedisce a un singolo processo di eseguire operazioni pericolose senza controllo.\n\nIl Sistema Operativo espone servizi per processi, memoria, file, dispositivi e comunicazione mediante interfacce controllate.\n\nLe astrazioni e le API del Sistema Operativo separano gran parte della logica applicativa dalle caratteristiche specifiche dell'hardware.",
+      "informal_definition": "Una CLI si usa scrivendo comandi; una GUI tramite finestre, icone e altri elementi grafici.\n\nIl programma chiede al SO, e il SO controlla se quell'utente può davvero aprire il file.\n\nSe ogni programma comandasse direttamente l'hardware, un bug potrebbe danneggiare o bloccare tutto il sistema.\n\nCreare processi o aprire file sono operazioni che i programmi richiedono al SO.\n\nUn programma può chiedere di leggere un file senza sapere come funziona fisicamente quel particolare disco.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "id": "argomento-protezione-e-modalita-di-esecuzione",
+      "term": "Protezione e Modalità di Esecuzione",
+      "aliases": [],
+      "topic": "protezione-e-modalita-di-esecuzione",
+      "formal_definition": "Il Kernel Mode dispone dei privilegi necessari a eseguire istruzioni sensibili e ad accedere alle risorse protette del sistema.\n\nLa protezione hardware impedisce l'esecuzione non autorizzata di istruzioni privilegiate e segnala l'evento al kernel.\n\nIl Program Status Word raccoglie informazioni di stato della CPU, come codici di condizione e bit di controllo, che possono includere il livello di privilegio.\n\nLa separazione dei privilegi limita l'impatto di errori e comportamenti malevoli, impedendo accessi diretti alle risorse critiche.\n\nDopo il completamento del servizio, il controllo viene restituito al programma con il livello di privilegio appropriato allo User Mode.",
+      "informal_definition": "Nel Kernel Mode il sistema può fare operazioni che ai normali programmi sono vietate.\n\nIl programma non può semplicemente ignorare le regole: la CPU segnala il tentativo al SO.\n\nIl PSW è simile a un cruscotto: contiene indicatori sullo stato corrente della CPU.\n\nUn programma può fallire senza avere per questo il potere di modificare liberamente il kernel o l'hardware.\n\nIl programma entra nel kernel solo per il tempo necessario al servizio, poi torna alla modalità normale.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "id": "argomento-system-call-trap-e-interrupt",
+      "term": "System Call, Trap e Interrupt",
+      "aliases": [],
+      "topic": "system-call-trap-e-interrupt",
+      "formal_definition": "La system call è il meccanismo previsto per trasferire in modo controllato l'esecuzione al kernel e richiedere un servizio.\n\nUna trap o eccezione sincrona deriva dal flusso corrente di esecuzione; un interrupt hardware può essere generato da una periferica in un momento non determinato dall'istruzione corrente.\n\nLe periferiche usano gli interrupt per notificare alla CPU eventi che richiedono attenzione, come la disponibilità di nuovi dati.\n\nLa divisione per zero è rilevata durante l'esecuzione dell'istruzione che la provoca, quindi è un evento sincrono.\n\nCon gli interrupt la CPU può svolgere altro lavoro e reagire quando una periferica segnala che un evento è avvenuto.",
+      "informal_definition": "Il programma non si assegna i privilegi da solo: chiede al SO attraverso una system call.\n\nUna trap nasce da ciò che sta facendo il programma; un interrupt può arrivare dall'esterno, per esempio da una periferica.\n\nLa scheda di rete può interrompere la CPU per dire: è arrivato un pacchetto.\n\nL'errore nasce proprio dall'istruzione che la CPU sta tentando di eseguire.\n\nInvece di chiedere continuamente alla periferica se ha finito, la CPU può aspettare che sia la periferica ad avvisarla.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    {
+      "id": "argomento-scheduling-della-cpu",
+      "term": "Scheduling della CPU",
+      "aliases": [],
+      "topic": "scheduling-della-cpu",
+      "formal_definition": "Lo scheduler seleziona, tra le entità pronte, quella che riceverà il processore secondo la politica adottata.\n\nFirst Come First Served esegue i job in base all'ordine di arrivo, tipicamente senza preemption durante il burst assegnato.\n\nSJF seleziona il lavoro con la durata stimata più breve, riducendo in condizioni ideali il tempo medio di attesa.\n\nRound Robin usa una coda e un quanto temporale; alla scadenza del quanto un processo ancora eseguibile può essere preemptato e rimesso in coda.\n\nQuanti troppo piccoli causano cambi di contesto molto frequenti e quindi una frazione maggiore del tempo viene spesa in overhead.",
+      "informal_definition": "Se più processi sono pronti, lo scheduler decide a chi tocca la CPU.\n\nÈ come una fila: chi arriva prima viene servito prima.\n\nTra i lavori disponibili, passa prima quello che dovrebbe finire più velocemente.\n\nOgni processo riceve un piccolo turno; se non ha finito aspetta il giro successivo.\n\nSe cambi processo troppo spesso, la CPU perde molto tempo a salvare e ripristinare stati.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        21,
+        22,
+        23,
+        24,
+        25
+      ]
+    },
+    {
+      "id": "argomento-processi",
+      "term": "Processi",
+      "aliases": [],
+      "topic": "processi",
+      "formal_definition": "Un programma è una descrizione delle istruzioni; un processo comprende l'esecuzione di quel programma insieme a stato, memoria, registri e risorse.\n\nPer poter sospendere e riprendere un processo il sistema deve conservarne il contesto di esecuzione e le risorse associate.\n\nLo spazio di indirizzamento definisce la vista della memoria disponibile a un processo e viene normalmente isolato da quello degli altri processi.\n\nL'isolamento degli spazi di indirizzamento migliora sicurezza e stabilità, impedendo accessi diretti non autorizzati.\n\nL'avvio di un'applicazione da parte dell'utente è uno degli eventi classici che inducono il sistema a creare un processo.",
+      "informal_definition": "Il programma è la ricetta; il processo è una ricetta che in quel momento viene realmente eseguita.\n\nIl SO deve ricordare dove il processo era arrivato e con quali valori stava lavorando.\n\nÈ la bolla di memoria che il processo vede come propria.\n\nUn processo non dovrebbe poter entrare nella memoria di un altro come se fosse la propria.\n\nQuando apri un'app, il SO crea o avvia l'entità che eseguirà quel programma.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        26,
+        27,
+        28,
+        29,
+        30
+      ]
+    },
+    {
+      "id": "argomento-stati-e-ciclo-di-vita-dei-processi",
+      "term": "Stati e Ciclo di Vita dei Processi",
+      "aliases": [],
+      "topic": "stati-e-ciclo-di-vita-dei-processi",
+      "formal_definition": "Running indica che il processo è attualmente in esecuzione su un processore.\n\nReady indica che il processo possiede le condizioni logiche per procedere e attende soltanto la disponibilità del processore.\n\nUn processo Blocked attende una condizione esterna, come il completamento di I/O o la disponibilità di dati.\n\nSe viene preemptato per una decisione di scheduling senza attendere eventi, il processo resta eseguibile e torna nello stato Ready.\n\nQuando l'evento atteso si verifica, il processo diventa nuovamente eseguibile e viene inserito tra i processi Ready.",
+      "informal_definition": "Running significa che in quel momento il processo sta davvero usando la CPU.\n\nPotrebbe partire subito se lo scheduler gli desse la CPU.\n\nAnche se gli dessi la CPU, non potrebbe ancora continuare perché gli manca qualcosa.\n\nHa ancora tutto ciò che serve per lavorare, ma deve aspettare un nuovo turno.\n\nOra può lavorare di nuovo, ma deve comunque aspettare che lo scheduler gli dia la CPU.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        31,
+        32,
+        33,
+        34,
+        35
+      ]
+    },
+    {
+      "id": "argomento-utilizzo-e-vantaggi-dei-thread",
+      "term": "Utilizzo e Vantaggi dei Thread",
+      "aliases": [],
+      "topic": "utilizzo-e-vantaggi-dei-thread",
+      "formal_definition": "Separare il lavoro di riformattazione consente ad altri thread di gestire input e interfaccia senza attendere la fine del calcolo.\n\nCon più thread, l'attesa di un thread non impedisce necessariamente agli altri di proseguire con attività indipendenti.\n\nSu un sistema multi-core thread differenti possono essere eseguiti nello stesso intervallo di tempo su unità di elaborazione differenti.\n\nLa condivisione rende efficiente la comunicazione ma richiede sincronizzazione quando più thread accedono agli stessi dati modificabili.\n\nUn nuovo thread può riutilizzare spazio di indirizzamento e risorse del processo, richiedendo meno strutture separate.",
+      "informal_definition": "La riformattazione può lavorare dietro le quinte mentre continui a usare il programma.\n\nSe un thread aspetta il disco, un altro può occuparsi dell'interfaccia o di altri calcoli.\n\nCon più core, due thread possono davvero lavorare nello stesso momento.\n\nCondividere è comodo, ma due thread che modificano lo stesso dato senza coordinarsi possono creare risultati imprevedibili.\n\nIl thread entra in una casa già esistente invece di costruirne una nuova.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        46,
+        47,
+        48,
+        49,
+        50
+      ]
+    },
+    {
+      "id": "argomento-creazione-dei-processi-e-modello-fork-exec",
+      "term": "Creazione dei Processi e modello Fork-Exec",
+      "aliases": [],
+      "topic": "creazione-dei-processi-e-modello-fork-exec",
+      "formal_definition": "fork crea un nuovo processo con un contesto iniziale derivato dal padre, pur mantenendo identità e spazio di indirizzamento logicamente distinti.\n\nexec carica un nuovo programma nello spazio del processo che la invoca, sostituendo il codice e i dati della precedente immagine di programma.\n\nTra fork ed exec il figlio può modificare il proprio ambiente, ad esempio i descrittori di file, senza alterare il padre.\n\nPadre e figlio possiedono spazi di indirizzamento logicamente separati, anche quando l'implementazione usa Copy-on-Write.\n\nNel modello classico UNIX la creazione e la sostituzione dell'immagine sono operazioni separate; CreateProcess concentra più parametri della creazione in una singola API.",
+      "informal_definition": "fork crea un figlio che parte come copia logica del padre.\n\nIl processo resta, ma cambia il programma che sta eseguendo.\n\nIl figlio può sistemare input e output e poi trasformarsi nel programma richiesto.\n\nIl figlio può cambiare la sua copia senza modificare automaticamente quella del padre.\n\nUNIX fa prima fork e poi spesso exec; Windows configura il nuovo processo in modo più diretto.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        51,
+        52,
+        53,
+        54,
+        55
+      ]
+    },
+    {
+      "id": "argomento-copy-on-write-e-spazi-di-indirizzamento",
+      "term": "Copy-on-Write e Spazi di Indirizzamento",
+      "aliases": [],
+      "topic": "copy-on-write-e-spazi-di-indirizzamento",
+      "formal_definition": "Il Copy-on-Write consente di condividere inizialmente pagine fisiche in sola lettura e copiarle soltanto quando uno dei processi tenta di modificarle.\n\nLa scrittura su una pagina condivisa protetta provoca la copia della pagina e l'aggiornamento della mappatura per il processo che modifica.\n\nSe il figlio sostituisce presto la propria immagine con exec, copiare preventivamente tutte le pagine del padre sarebbe spesso lavoro inutile.\n\nLa stessa pagina fisica può essere referenziata da entrambi in modo protetto, ma la semantica resta quella di spazi di indirizzamento distinti.\n\nLe tabelle delle pagine e i bit di protezione permettono al sistema di rilevare una scrittura e creare una copia privata della pagina.",
+      "informal_definition": "Il sistema non fotocopia tutto subito: copia solo ciò che davvero viene cambiato.\n\nFinché tutti leggono si può condividere; quando qualcuno scrive, serve una copia privata.\n\nSe il figlio cambia subito programma, non avrebbe senso fotocopiare tutta la vecchia memoria.\n\nPossono usare la stessa pagina finché leggono, ma il sistema preserva l'indipendenza quando qualcuno scrive.\n\nLa memoria virtuale permette al SO di sapere quali pagine sono condivise e quando separarle.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        56,
+        57,
+        58,
+        59,
+        60
+      ]
+    },
+    {
+      "id": "argomento-concorrenza-e-cooperazione-tra-processi",
+      "term": "Concorrenza e Cooperazione tra Processi",
+      "aliases": [],
+      "topic": "concorrenza-e-cooperazione-tra-processi",
+      "formal_definition": "Il produttore genera elementi e li deposita in una struttura condivisa da cui il consumatore può prelevarli.\n\nIn un buffer limitato il produttore non può inserire nuovi elementi quando non esiste spazio disponibile e deve quindi sincronizzarsi con il consumatore.\n\nIl consumatore non può consumare un elemento che non esiste e deve attendere la produzione di nuovi dati.\n\nSu più core o CPU le due attività possono procedere realmente in parallelo quando non sono bloccate dalle dipendenze del buffer.\n\nQuando più entità modificano dati condivisi, l'ordine delle operazioni può influire sul risultato e deve quindi essere sincronizzato.",
+      "informal_definition": "Il produttore riempie il buffer con ciò che il consumatore dovrà elaborare.\n\nSe lo scaffale è pieno, chi produce deve aspettare che qualcuno tolga qualcosa.\n\nSe lo scaffale è vuoto, chi deve prelevare non ha ancora nulla da prendere.\n\nUno può produrre mentre l'altro consuma, invece di fare tutto in sequenza.\n\nDue persone che modificano lo stesso dato senza regole possono pestarsi i piedi.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        66,
+        67,
+        68,
+        69,
+        70
+      ]
+    },
+    {
+      "id": "argomento-gestione-della-memoria",
+      "term": "Gestione della Memoria",
+      "aliases": [],
+      "topic": "gestione-della-memoria",
+      "formal_definition": "Il multiplexing spaziale assegna regioni o viste di memoria differenti a processi diversi nello stesso intervallo di tempo.\n\nLa memoria virtuale separa gli indirizzi usati dal processo dalla loro collocazione fisica e permette protezione e gestione flessibile.\n\nLa protezione della memoria isola processi e kernel, limitando danni, violazioni di sicurezza e corruzione dei dati.\n\nL'hardware di memoria rileva l'accesso illegale e trasferisce il controllo al sistema operativo, che applica la policy prevista.\n\nLa memoria RAM richiede alimentazione per mantenere i dati e non è una memoria permanente.",
+      "informal_definition": "Più programmi condividono la memoria dividendola in spazi distinti.\n\nIl programma vede indirizzi propri; il SO decide dove quei dati si trovano davvero.\n\nUn programma non deve poter entrare liberamente nella memoria di un altro.\n\nSe il processo entra dove non può, il sistema lo ferma e segnala la violazione.\n\nQuando spegni il computer, i dati che erano solo in RAM scompaiono.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        71,
+        72,
+        73,
+        74,
+        75
+      ]
+    },
+    {
+      "id": "argomento-memoria-di-massa-e-file-system",
+      "term": "Memoria di Massa e File System",
+      "aliases": [],
+      "topic": "memoria-di-massa-e-file-system",
+      "formal_definition": "I permessi rappresentano regole di accesso associate a utenti, gruppi o identità e vengono verificati dal sistema.\n\nLe quote permettono al Sistema Operativo di controllare l'uso dello spazio di archiviazione da parte di utenti o gruppi.\n\nI tempi meccanici di seek e rotazione introducono latenze nell'ordine dei millisecondi, molto maggiori delle latenze della memoria elettronica.\n\nGli SSD usano memoria elettronica non volatile, evitando i ritardi meccanici tipici dei dischi magnetici.\n\nUna coda permette al sistema di coordinare richieste concorrenti verso risorse con capacità di servizio limitata.",
+      "informal_definition": "Il SO controlla chi può aprire, modificare o eseguire un file.\n\nÈ come assegnare a ogni utente una quantità massima di spazio nell'armadio comune.\n\nUn HDD deve spostare fisicamente parti meccaniche; la RAM no.\n\nL'SSD non deve aspettare che una testina si sposti sulla traccia giusta.\n\nÈ come una stampante: molti possono inviare lavori, ma il dispositivo li esegue secondo un ordine.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        76,
+        77,
+        78,
+        79,
+        80
+      ]
+    },
+    {
+      "id": "argomento-processore-e-registri",
+      "term": "Processore e Registri",
+      "aliases": [],
+      "topic": "processore-e-registri",
+      "formal_definition": "Il Program Counter guida il flusso di esecuzione indicando da dove prelevare la prossima istruzione.\n\nL'Instruction Register mantiene l'istruzione corrente durante le fasi di decodifica ed esecuzione.\n\nLo Stack Pointer identifica la zona corrente dello stack usata per chiamate di funzione, variabili locali e altri dati temporanei.\n\nI condition code descrivono risultati dell'ALU, come zero, carry, segno o overflow, e possono essere usati da istruzioni condizionali.\n\nI registri offrono accesso rapidissimo ai valori immediatamente necessari alle unità di esecuzione, pur avendo capacità molto ridotta.",
+      "informal_definition": "È il segnalibro che dice alla CPU quale istruzione viene dopo.\n\nMentre il PC indica cosa viene dopo, l'IR contiene il compito che la CPU sta trattando adesso.\n\nDice dove si trova la cima della pila del thread o processo.\n\nSono spie che descrivono il risultato dell'ultima operazione.\n\nLa CPU può usare i registri molto più rapidamente rispetto a memorie più lontane.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        81,
+        82,
+        83,
+        84,
+        85
+      ]
+    },
+    {
+      "id": "argomento-evoluzione-storica-dei-sistemi-operativi",
+      "term": "Evoluzione Storica dei Sistemi Operativi",
+      "aliases": [],
+      "topic": "evoluzione-storica-dei-sistemi-operativi",
+      "formal_definition": "I primi calcolatori erano programmati molto vicino all'hardware e non disponevano dei moderni servizi di Sistema Operativo.\n\nIl transistor rese i calcolatori più affidabili e pratici rispetto alle valvole, favorendo l'era dei mainframe e dei sistemi batch.\n\nI sistemi batch raggruppavano lavori e riducevano l'intervento manuale tra un job e il successivo, migliorando l'utilizzo delle costose macchine.\n\nCircuiti integrati, dischi e software più sofisticato permisero di tenere più programmi in memoria e condividere il tempo della CPU tra utenti.\n\nIl time-sharing assegna rapidamente intervalli di CPU a utenti e programmi diversi, offrendo una sensazione di utilizzo interattivo della macchina.",
+      "informal_definition": "All'inizio il programmatore gestiva quasi direttamente la macchina.\n\nCon i transistor i computer diventarono più affidabili e gestibili.\n\nInvece di fermare la macchina tra un lavoro e l'altro, i job venivano preparati ed eseguiti in sequenza.\n\nIl computer comincia a gestire più programmi e più utenti in modo molto più evoluto.\n\nPiù utenti possono lavorare sullo stesso mainframe quasi come se ciascuno avesse il computer per sé.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        91,
+        92,
+        93,
+        94,
+        95
+      ]
+    },
+    {
+      "id": "argomento-sistemi-batch-e-mainframe",
+      "term": "Sistemi Batch e Mainframe",
+      "aliases": [],
+      "topic": "sistemi-batch-e-mainframe",
+      "formal_definition": "L'IBM 1401 veniva impiegato per attività di input/output relativamente lente, liberando il sistema più costoso dal lavoro periferico.\n\nIl 7094 era la macchina di calcolo costosa che veniva mantenuta occupata elaborando batch predisposti su nastro.\n\nIl nastro separava la fase di acquisizione lenta dalle fasi di calcolo, permettendo al mainframe di leggere sequenze di dati già preparate.\n\nIl termine indica ironicamente il trasferimento di dati mediante trasporto manuale del supporto fisico.\n\nDelegando le operazioni lente di input/output a una macchina meno costosa, il mainframe poteva dedicare una quota maggiore del tempo ai calcoli.",
+      "informal_definition": "Il 1401 faceva il lavoro di preparazione e stampa, lasciando il calcolo pesante al mainframe.\n\nEra il cervello dedicato al calcolo, mentre altre macchine gestivano l'I/O lento.\n\nIl 1401 preparava i dati su nastro e il 7094 poteva concentrarsi sul calcolo.\n\nIn pratica qualcuno prendeva la bobina e la portava a piedi all'altra macchina.\n\nLa macchina più costosa veniva tenuta occupata con il lavoro per cui valeva davvero la pena usarla.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        96,
+        97,
+        98,
+        99,
+        100
+      ]
+    },
+    {
+      "id": "argomento-unix-e-sistemi-unix-like",
+      "term": "UNIX e Sistemi UNIX-like",
+      "aliases": [],
+      "topic": "unix-e-sistemi-unix-like",
+      "formal_definition": "Scrivere gran parte del sistema in un linguaggio di alto livello ridusse la dipendenza dall'assembly di una specifica macchina.\n\nPOSIX standardizza API e comportamenti per migliorare la portabilità del software tra sistemi di tipo UNIX.\n\nMINIX fu progettato da Andrew Tanenbaum come sistema piccolo e comprensibile per l'insegnamento dei Sistemi Operativi.\n\nTorvalds usava MINIX e ne fu influenzato, ma Linux venne sviluppato come kernel distinto con una propria implementazione.",
+      "informal_definition": "Con il C era molto più semplice portare UNIX su computer diversi.\n\nÈ un insieme di regole comuni che aiuta programmi e sistemi UNIX-like a parlare la stessa lingua.\n\nEra pensato soprattutto per studiare come funziona un sistema UNIX-like.\n\nMINIX fu una fonte di esperienza e confronto, ma Linux non è una semplice copia di MINIX.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        102,
+        103,
+        104,
+        105
+      ]
+    },
+    {
+      "id": "argomento-gpu-e-calcolo-parallelo",
+      "term": "GPU e Calcolo Parallelo",
+      "aliases": [],
+      "topic": "gpu-e-calcolo-parallelo",
+      "formal_definition": "Le GPU offrono throughput elevato quando molti elementi indipendenti possono essere elaborati con operazioni simili.\n\nGeneral-Purpose computing on GPU usa la potenza parallela delle GPU per simulazioni, elaborazione dati, AI e altri compiti non grafici.\n\nL'addestramento e l'inferenza di molti modelli richiedono grandi quantità di operazioni numeriche parallelizzabili, adatte all'architettura delle GPU.\n\nLa CPU gestisce controllo e logica generale, mentre la GPU accelera porzioni di lavoro adatte al parallelismo.",
+      "informal_definition": "Se devi fare lo stesso tipo di calcolo su milioni di dati, una GPU può distribuire il lavoro su moltissime unità.\n\nLa GPU non serve più solo a disegnare: può fare anche calcolo scientifico e numerico.\n\nLe moltiplicazioni di matrici possono essere divise in moltissimi calcoli eseguiti insieme.\n\nLa CPU dirige il lavoro e passa alla GPU i calcoli che questa può svolgere bene in parallelo.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        107,
+        108,
+        109,
+        110
+      ]
+    },
+    {
+      "id": "argomento-gerarchia-delle-memorie",
+      "term": "Gerarchia delle Memorie",
+      "aliases": [],
+      "topic": "gerarchia-delle-memorie",
+      "formal_definition": "La gerarchia bilancia velocità, capacità e costo: registri e cache sono rapidissimi ma piccoli, mentre le memorie di massa sono più lente ma capienti.\n\nLa cache sfrutta la località degli accessi per servire rapidamente dati che altrimenti richiederebbero accessi più lenti alla memoria principale.\n\nI registri sono integrati direttamente nel processore e offrono il livello di accesso più rapido della gerarchia tradizionale.\n\nLa L1 privilegia latenza minima ed è normalmente privata o fortemente associata al singolo core.\n\nLivelli differenti permettono di combinare cache piccole e velocissime con cache più grandi ma leggermente più lente.",
+      "informal_definition": "Più sei vicino alla CPU, più la memoria tende a essere veloce e piccola.\n\nÈ una zona molto veloce che tiene vicino alla CPU ciò che probabilmente servirà presto.\n\nI registri sono la memoria immediatamente a disposizione delle unità di esecuzione della CPU.\n\nÈ la cache più vicina al core: piccola ma rapidissima.\n\nNon puoi avere una cache enorme veloce come la L1 a costo ragionevole, quindi si usano più gradini.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        111,
+        112,
+        113,
+        114,
+        115
+      ]
+    },
+    {
+      "id": "argomento-unita-di-misura-e-memorie-di-massa",
+      "term": "Unità di Misura e Memorie di Massa",
+      "aliases": [],
+      "topic": "unita-di-misura-e-memorie-di-massa",
+      "formal_definition": "Il prefisso binario kibi indica 2^10 byte, cioè 1024 byte.\n\nIl prefisso kilo nel Sistema Internazionale indica 10^3, quindi 1000 byte.\n\n1 TB decimale equivale a 10^12 byte; esprimendo la stessa quantità in GiB, basati su 2^30 byte, il numero visualizzato è circa 931.\n\nCD, DVD e Blu-ray sono memorie di massa relativamente lente e non vengono usate come memoria di lavoro primaria della CPU.\n\nSeek time e rotational latency dominano molti accessi casuali perché richiedono movimenti fisici.",
+      "informal_definition": "KiB usa le potenze di due: 1024 byte.\n\nkB decimale significa mille byte.\n\nLo spazio non è scomparso: stai leggendo la stessa quantità con due unità diverse.\n\nSono supporti utili per conservare o distribuire dati, ma non sono veloci come RAM e cache.\n\nPrima di leggere, il disco deve portare la testina e il settore nella posizione giusta.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        116,
+        117,
+        118,
+        119,
+        120
+      ]
+    }
+  ]
+}

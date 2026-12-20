@@ -1,0 +1,247 @@
+{
+  "schema": "studentlab.dictionary/1",
+  "metadata": {
+    "university": "StudentLab",
+    "department": "Cultura generale",
+    "department_code": "CULTURA",
+    "course": "Scuole superiori",
+    "course_code": "SUPERIORI",
+    "academic_year": "2025",
+    "subject": "Cinema",
+    "source": "cultura/superiori/question/cinema.json",
+    "generated_from": "spiegazioni delle domande (scripts/crea_voci_argomenti.py)"
+  },
+  "topics": [
+    {
+      "id": "le-origini",
+      "title": "Le origini",
+      "order": 1
+    },
+    {
+      "id": "il-cinema-muto",
+      "title": "Il cinema muto",
+      "order": 2
+    },
+    {
+      "id": "il-sonoro-e-hollywood",
+      "title": "Il sonoro e Hollywood",
+      "order": 3
+    },
+    {
+      "id": "il-neorealismo",
+      "title": "Il neorealismo",
+      "order": 4
+    },
+    {
+      "id": "il-grande-cinema-italiano",
+      "title": "Il grande cinema italiano",
+      "order": 5
+    },
+    {
+      "id": "maestri-del-mondo",
+      "title": "Maestri del mondo",
+      "order": 6
+    },
+    {
+      "id": "blockbuster-e-animazione",
+      "title": "Blockbuster e animazione",
+      "order": 7
+    },
+    {
+      "id": "oscar-italiani-e-festival",
+      "title": "Oscar italiani e festival",
+      "order": 8
+    },
+    {
+      "id": "il-linguaggio-del-cinema",
+      "title": "Il linguaggio del cinema",
+      "order": 9
+    },
+    {
+      "id": "paradossi-e-dilemmi-al-cinema",
+      "title": "Paradossi e dilemmi al cinema",
+      "order": 10
+    }
+  ],
+  "entries": [
+    {
+      "id": "argomento-le-origini",
+      "term": "Le origini",
+      "aliases": [],
+      "topic": "le-origini",
+      "formal_definition": "Il 28 dicembre 1895, al Grand Café di Parigi, Auguste e Louis Lumière proiettano a pagamento i loro brevi film con il cinematografo, apparecchio che riprende e proietta: è la nascita convenzionale del cinema come spettacolo pubblico.\n\nViaggio nella Luna (1902) di Georges Méliès è uno dei primi film di fantascienza, celebre per l'immagine del razzo conficcato nell'occhio della Luna e per i trucchi di montaggio.",
+      "informal_definition": "Il cinema nasce quando per la prima volta si paga un biglietto per vedere un film su uno schermo: lo fanno i Lumière a Parigi.\n\nMéliès era un mago: usò il cinema per creare illusioni, come un viaggio sulla Luna.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "701",
+        "702"
+      ]
+    },
+    {
+      "id": "argomento-il-cinema-muto",
+      "term": "Il cinema muto",
+      "aliases": [],
+      "topic": "il-cinema-muto",
+      "formal_definition": "Charlot (in inglese The Tramp) è il vagabondo con bombetta, bastone e baffetti creato da Charlie Chaplin nel 1914 e protagonista di film come Il monello e Tempi moderni.\n\nLa corazzata Potëmkin (1925) di Sergej Ejzenštejn usa il montaggio per creare significato ed emozione; la sequenza della scalinata di Odessa è tra le più studiate della storia del cinema.\n\nMetropolis (1927) di Fritz Lang è un film di fantascienza espressionista che immagina una città futura divisa tra ricchi e operai.",
+      "informal_definition": "Il personaggio con bombetta e bastoncino si chiama in Italia Charlot.\n\nEjzenštejn monta le inquadrature come colpi di martello: la scalinata di Odessa ne è l'esempio.\n\nLa città del futuro con il robot-donna è di Fritz Lang.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "703",
+        "704",
+        "705"
+      ]
+    },
+    {
+      "id": "argomento-il-sonoro-e-hollywood",
+      "term": "Il sonoro e Hollywood",
+      "aliases": [],
+      "topic": "il-sonoro-e-hollywood",
+      "formal_definition": "Il cantante di jazz (1927), con Al Jolson, è il primo lungometraggio con dialoghi e canzoni sincronizzati: in pochi anni il cinema muto viene abbandonato.\n\nQuarto potere (Citizen Kane, 1941) fu diretto, co-sceneggiato e interpretato da Orson Welles, a 25 anni; è celebre per profondità di campo e racconto a flashback.\n\nLa prima cerimonia degli Academy Awards si tenne il 16 maggio 1929 a Hollywood, per i film del 1927–1928.",
+      "informal_definition": "Per la prima volta il pubblico sente parlare e cantare l'attore: il sonoro arriva nel 1927.\n\nWelles fece tutto da solo al suo primo film, e fece un capolavoro.\n\nGli Oscar nascono insieme al sonoro, alla fine degli anni Venti.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "706",
+        "707",
+        "708"
+      ]
+    },
+    {
+      "id": "argomento-il-neorealismo",
+      "term": "Il neorealismo",
+      "aliases": [],
+      "topic": "il-neorealismo",
+      "formal_definition": "Roma città aperta (1945) di Roberto Rossellini, girato tra le macerie di Roma, racconta la Resistenza e apre il neorealismo.\n\nLadri di biciclette (1948) di Vittorio De Sica, su sceneggiatura di Zavattini, racconta un padre che cerca la bicicletta rubata da cui dipende il suo lavoro.\n\nIl neorealismo racconta l'Italia del dopoguerra con riprese in esterni, attori spesso non professionisti e storie quotidiane di persone comuni.",
+      "informal_definition": "Il film che inaugura il neorealismo è di Rossellini, girato subito dopo la guerra.\n\nDe Sica, il regista di Sciuscià, firma anche Ladri di biciclette.\n\nNiente studi e divi: la strada vera e la gente vera.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "709",
+        "710",
+        "711"
+      ]
+    },
+    {
+      "id": "argomento-il-grande-cinema-italiano",
+      "term": "Il grande cinema italiano",
+      "aliases": [],
+      "topic": "il-grande-cinema-italiano",
+      "formal_definition": "La dolce vita (1960) di Federico Fellini, con Marcello Mastroianni e Anita Ekberg, vinse la Palma d'oro al Festival di Cannes.\n\nEnnio Morricone compose le colonne sonore della «trilogia del dollaro» e di C'era una volta il West di Sergio Leone; nel 2016 vinse l'Oscar per The Hateful Eight.\n\nIl Gattopardo (1963), dal romanzo di Tomasi di Lampedusa, fu diretto da Luchino Visconti con Burt Lancaster, Alain Delon e Claudia Cardinale; vinse la Palma d'oro.",
+      "informal_definition": "Il bagno nella Fontana di Trevi è del film che vinse Cannes nel 1960.\n\nIl fischio e la chitarra dei western di Leone sono di Morricone.\n\nIl gran ballo nella Sicilia del Risorgimento è di Visconti.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "712",
+        "713",
+        "714"
+      ]
+    },
+    {
+      "id": "argomento-maestri-del-mondo",
+      "term": "Maestri del mondo",
+      "aliases": [],
+      "topic": "maestri-del-mondo",
+      "formal_definition": "Psyco (1960) di Alfred Hitchcock è un classico del thriller, celebre per la scena della doccia.\n\n2001: Odissea nello spazio (1968) di Stanley Kubrick, scritto con Arthur C. Clarke, è un capolavoro della fantascienza, con il computer HAL 9000.\n\nI sette samurai (1954) di Akira Kurosawa racconta sette guerrieri ingaggiati da un villaggio per difendersi dai banditi; ispirò il western I magnifici sette.\n\nTruffaut e Godard sono tra i fondatori della Nouvelle Vague (fine anni Cinquanta): film girati con pochi mezzi, in esterni, liberi nelle regole del racconto.",
+      "informal_definition": "Il maestro della suspense, Hitchcock, firma Psyco.\n\nIl computer che si ribella agli astronauti è nel film di Kubrick.\n\nIl grande regista dei samurai è Kurosawa.\n\n«Nuova onda»: giovani critici francesi che si mettono a fare film in modo nuovo.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "715",
+        "716",
+        "717",
+        "718"
+      ]
+    },
+    {
+      "id": "argomento-blockbuster-e-animazione",
+      "term": "Blockbuster e animazione",
+      "aliases": [],
+      "topic": "blockbuster-e-animazione",
+      "formal_definition": "Titanic (1997) di James Cameron vinse 11 Oscar, record condiviso con Ben-Hur (1959) e Il Signore degli Anelli: Il ritorno del re (2003).\n\nToy Story (1995) della Pixar, diretto da John Lasseter, è il primo lungometraggio interamente realizzato in computer grafica.\n\nLo squalo (Jaws, 1975) di Steven Spielberg, uscito in centinaia di sale insieme, è considerato il primo «blockbuster» estivo.",
+      "informal_definition": "Titanic è tra i tre film più premiati di sempre: 11 statuette.\n\nWoody e Buzz sono i primi personaggi di un film tutto fatto al computer.\n\nLo squalo inventa il film-evento dell'estate: è di Spielberg.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "719",
+        "720",
+        "721"
+      ]
+    },
+    {
+      "id": "argomento-oscar-italiani-e-festival",
+      "term": "Oscar italiani e festival",
+      "aliases": [],
+      "topic": "oscar-italiani-e-festival",
+      "formal_definition": "La Mostra del cinema di Venezia, nata nel 1932, è il festival cinematografico più antico; il premio principale è il Leone d'oro, dal leone di San Marco.\n\nLa vita è bella (1997) di Roberto Benigni vinse tre Oscar nel 1999: miglior film straniero, miglior attore protagonista (Benigni) e miglior colonna sonora (Piovani).",
+      "informal_definition": "Venezia ha il leone di San Marco come simbolo: il premio è il Leone d'oro.\n\nIl padre che trasforma il lager in un gioco per il figlio: La vita è bella.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "722",
+        "723"
+      ]
+    },
+    {
+      "id": "argomento-il-linguaggio-del-cinema",
+      "term": "Il linguaggio del cinema",
+      "aliases": [],
+      "topic": "il-linguaggio-del-cinema",
+      "formal_definition": "Il primo piano è l'inquadratura che riprende il volto di una persona, dalle spalle in su; serve a mostrare emozioni.\n\nIl piano sequenza è una scena girata in un'unica inquadratura continua, senza stacchi di montaggio.",
+      "informal_definition": "La cinepresa si avvicina e vedi solo la faccia: è un primo piano.\n\nLa cinepresa non si ferma mai: tutta la scena in un solo «respiro».",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "724",
+        "725"
+      ]
+    },
+    {
+      "id": "argomento-paradossi-e-dilemmi-al-cinema",
+      "term": "Paradossi e dilemmi al cinema",
+      "aliases": [],
+      "topic": "paradossi-e-dilemmi-al-cinema",
+      "formal_definition": "In Ritorno al futuro (1985) Marty McFly, tornato nel 1955, interferisce con l'incontro dei genitori e rischia di cancellare la propria esistenza: è il paradosso del nonno.\n\nIn Interstellar (2014) di Christopher Nolan, sul pianeta vicino al buco nero Gargantua un'ora corrisponde a sette anni sulla Terra: è la dilatazione gravitazionale del tempo.\n\nIl paradosso di predestinazione (o anello causale) si ha quando chi viaggia nel tempo per cambiare il passato ne diventa la causa: in Terminator il soldato mandato a proteggere Sarah Connor diventa padre di John.\n\nNel Cavaliere oscuro (2008) il Joker dà ai passeggeri di due traghetti il detonatore della bomba sull'altro: ognuno può salvarsi distruggendo l'altro, come nel dilemma del prigioniero.",
+      "informal_definition": "Se i tuoi genitori non si innamorano, tu non nasci: Marty deve rimediare.\n\nVicino a un buco nero il tempo rallenta: un'ora lì sono anni sulla Terra.\n\nVai nel passato per evitare qualcosa e scopri di esserne tu la causa.\n\nDue gruppi, ognuno con il potere di salvarsi a spese dell'altro: è il dilemma del prigioniero.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "726",
+        "727",
+        "728",
+        "729"
+      ]
+    }
+  ]
+}

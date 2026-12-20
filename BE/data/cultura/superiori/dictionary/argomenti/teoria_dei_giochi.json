@@ -1,0 +1,266 @@
+{
+  "schema": "studentlab.dictionary/1",
+  "metadata": {
+    "university": "StudentLab",
+    "department": "Cultura generale",
+    "department_code": "CULTURA",
+    "course": "Scuole superiori",
+    "course_code": "SUPERIORI",
+    "academic_year": "2025",
+    "subject": "Teoria dei giochi",
+    "source": "cultura/superiori/question/teoria_dei_giochi.json",
+    "generated_from": "spiegazioni delle domande (scripts/crea_voci_argomenti.py)"
+  },
+  "topics": [
+    {
+      "id": "che-cos-e-la-teoria-dei-giochi",
+      "title": "Che cos'è la teoria dei giochi",
+      "order": 1
+    },
+    {
+      "id": "tipi-di-gioco",
+      "title": "Tipi di gioco",
+      "order": 2
+    },
+    {
+      "id": "strategie-dominanti",
+      "title": "Strategie dominanti",
+      "order": 3
+    },
+    {
+      "id": "l-equilibrio-di-nash",
+      "title": "L'equilibrio di Nash",
+      "order": 4
+    },
+    {
+      "id": "il-dilemma-del-prigioniero",
+      "title": "Il dilemma del prigioniero",
+      "order": 5
+    },
+    {
+      "id": "somma-zero-e-strategie-miste",
+      "title": "Somma zero e strategie miste",
+      "order": 6
+    },
+    {
+      "id": "coordinamento-e-conflitto",
+      "title": "Coordinamento e conflitto",
+      "order": 7
+    },
+    {
+      "id": "giochi-ripetuti-e-cooperazione",
+      "title": "Giochi ripetuti e cooperazione",
+      "order": 8
+    },
+    {
+      "id": "economia-mercati-e-aste",
+      "title": "Economia, mercati e aste",
+      "order": 9
+    },
+    {
+      "id": "psicologia-e-comportamento",
+      "title": "Psicologia e comportamento",
+      "order": 10
+    },
+    {
+      "id": "paradossi-e-dilemmi-della-teoria-dei-giochi",
+      "title": "Paradossi e dilemmi della teoria dei giochi",
+      "order": 11
+    }
+  ],
+  "entries": [
+    {
+      "id": "argomento-che-cos-e-la-teoria-dei-giochi",
+      "term": "Che cos'è la teoria dei giochi",
+      "aliases": [],
+      "topic": "che-cos-e-la-teoria-dei-giochi",
+      "formal_definition": "La teoria dei giochi è la teoria matematica delle decisioni interattive: studia situazioni in cui il risultato di ogni agente razionale dipende dalle proprie scelte e da quelle degli altri.\n\nTeoria dei giochi e comportamento economico (1944) di John von Neumann e Oskar Morgenstern fonda la disciplina e introduce la teoria dell'utilità attesa.\n\nIl payoff è la funzione che associa a ogni profilo di strategie il guadagno (o utilità) di ciascun giocatore.",
+      "informal_definition": "Non basta decidere bene da soli: bisogna prevedere cosa faranno gli altri, che fanno lo stesso con te.\n\nUn matematico e un economista insieme: il libro che fa nascere la teoria dei giochi.\n\nIl payoff è «quanto prendi» alla fine, per ogni combinazione di scelte.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "1301",
+        "1302",
+        "1303"
+      ]
+    },
+    {
+      "id": "argomento-tipi-di-gioco",
+      "term": "Tipi di gioco",
+      "aliases": [],
+      "topic": "tipi-di-gioco",
+      "formal_definition": "In un gioco a informazione imperfetta un giocatore, quando decide, non conosce tutte le mosse precedenti o lo stato del gioco: nel poker le carte degli altri restano coperte.\n\nL'induzione a ritroso (backward induction) risolve i giochi sequenziali a informazione perfetta partendo dai nodi finali e scegliendo a ogni passo la mossa migliore, risalendo fino all'inizio.\n\nI giochi sequenziali si rappresentano in forma estesa, con un albero: nodi per le decisioni, rami per le mosse, payoff alle foglie.",
+      "informal_definition": "A poker non vedi le carte degli avversari: devi indovinare.\n\nCome in un labirinto: parti dall'uscita e torni indietro fino all'ingresso.\n\nOgni bivio dell'albero è una scelta di un giocatore.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "1304",
+        "1305",
+        "1306"
+      ]
+    },
+    {
+      "id": "argomento-strategie-dominanti",
+      "term": "Strategie dominanti",
+      "aliases": [],
+      "topic": "strategie-dominanti",
+      "formal_definition": "Una strategia è (strettamente) dominante se dà un payoff maggiore di ogni altra strategia, qualunque sia la scelta degli altri giocatori.",
+      "informal_definition": "Conviene sempre, comunque si comportino gli altri.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "1307"
+      ]
+    },
+    {
+      "id": "argomento-l-equilibrio-di-nash",
+      "term": "L'equilibrio di Nash",
+      "aliases": [],
+      "topic": "l-equilibrio-di-nash",
+      "formal_definition": "John Nash ricevette il premio Nobel per l'economia nel 1994 con John Harsanyi e Reinhard Selten, per l'analisi degli equilibri nei giochi non cooperativi.\n\nA Beautiful Mind (2001) di Ron Howard, con Russell Crowe, racconta la vita di John Nash; vinse quattro Oscar, tra cui miglior film.",
+      "informal_definition": "La tesi di Nash è del 1950, il Nobel arrivò 44 anni dopo.\n\nLa storia del genio della matematica e della sua malattia è A Beautiful Mind.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "1309",
+        "1310"
+      ]
+    },
+    {
+      "id": "argomento-il-dilemma-del-prigioniero",
+      "term": "Il dilemma del prigioniero",
+      "aliases": [],
+      "topic": "il-dilemma-del-prigioniero",
+      "formal_definition": "Confessare è strategia strettamente dominante per entrambi; l'unico equilibrio di Nash è (Confessa, Confessa), anche se (Tace, Tace) darebbe a entrambi un risultato migliore.\n\nIl dilemma del prigioniero mostra che la razionalità individuale può portare a un esito Pareto-inefficiente: l'equilibrio è peggiore per tutti della cooperazione.\n\nIl gioco fu formulato da Merrill Flood e Melvin Dresher alla RAND nel 1950; Albert W. Tucker gli diede la storia dei prigionieri e il nome.",
+      "informal_definition": "Ognuno pensa «qualunque cosa faccia l'altro, mi conviene confessare»: così confessano tutti e due.\n\nFare il proprio interesse da soli può far stare peggio tutti.\n\nTucker, matematico di Princeton e professore di Nash, raccontò il gioco con i due prigionieri.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "1311",
+        "1312",
+        "1313"
+      ]
+    },
+    {
+      "id": "argomento-somma-zero-e-strategie-miste",
+      "term": "Somma zero e strategie miste",
+      "aliases": [],
+      "topic": "somma-zero-e-strategie-miste",
+      "formal_definition": "In un gioco a somma zero la somma dei payoff è zero per ogni esito: il guadagno di uno è esattamente la perdita dell'altro.\n\nCarta, forbice, sasso non ha equilibri in strategie pure; l'unico equilibrio è la strategia mista che sceglie ogni mossa con probabilità 1/3.\n\nIl rigore è un gioco a somma zero senza equilibrio in strategie pure: tiratore e portiere scelgono lato con probabilità tali da rendere l'altro indifferente; gli studi sui rigori reali lo confermano.",
+      "informal_definition": "La torta è fissa: se io ne prendo di più, tu ne prendi di meno.\n\nSe fai sempre la stessa mossa l'altro ti batte: devi essere imprevedibile.\n\nSe il tiratore calcia sempre a destra, il portiere lo impara: bisogna mescolare.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "1314",
+        "1315",
+        "1316"
+      ]
+    },
+    {
+      "id": "argomento-coordinamento-e-conflitto",
+      "term": "Coordinamento e conflitto",
+      "aliases": [],
+      "topic": "coordinamento-e-conflitto",
+      "formal_definition": "Nella caccia al cervo (da Rousseau) la cooperazione dà il risultato migliore, ma conviene solo se ci si fida dell'altro; cacciare la lepre da soli è più sicuro ma meno redditizio. Ci sono due equilibri.\n\nUn punto focale (Schelling) è un equilibrio che le persone scelgono spontaneamente senza comunicare, perché più evidente o «naturale» degli altri.\n\nNel gioco del pollo chi sterza perde la faccia, ma se nessuno sterza è il disastro: è il modello della deterrenza nucleare e delle crisi come quella di Cuba del 1962.",
+      "informal_definition": "Insieme si prende il cervo, ma se l'altro ti abbandona per una lepre resti a mani vuote.\n\nSenza parlarsi, molti sceglierebbero il Colosseo a mezzogiorno per incontrarsi a Roma.\n\nDue auto che si vengono incontro: chi cede perde, ma se nessuno cede è la catastrofe.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "1317",
+        "1318",
+        "1319"
+      ]
+    },
+    {
+      "id": "argomento-giochi-ripetuti-e-cooperazione",
+      "term": "Giochi ripetuti e cooperazione",
+      "aliases": [],
+      "topic": "giochi-ripetuti-e-cooperazione",
+      "formal_definition": "Nei tornei di Robert Axelrod (1980) vinse Tit for tat, proposta da Anatol Rapoport: coopera alla prima mossa, poi ripete la mossa precedente dell'avversario.\n\nNel dilemma ripetuto indefinitamente la minaccia di ritorsione futura rende conveniente la cooperazione («ombra del futuro»): il tradimento di oggi viene punito domani.",
+      "informal_definition": "La strategia più semplice di tutte, «pan per focaccia», batté programmi complicatissimi.\n\nSe devi rivedere la stessa persona, tradirla oggi ti costa caro domani.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "1320",
+        "1321"
+      ]
+    },
+    {
+      "id": "argomento-economia-mercati-e-aste",
+      "term": "Economia, mercati e aste",
+      "aliases": [],
+      "topic": "economia-mercati-e-aste",
+      "formal_definition": "Nell'asta di Vickrey (in busta chiusa al secondo prezzo) vince l'offerta più alta ma paga la seconda: offrire il proprio vero valore è strategia dominante.\n\nNelle aste a valore comune (per esempio un giacimento) le stime dei partecipanti sono rumorose: vince chi ha la stima più alta, che tende a essere superiore al valore reale.\n\nUn cartello fissa prezzi alti a vantaggio di tutte le imprese, ma ciascuna ha incentivo a ridurre di nascosto il prezzo per prendere clienti: è un dilemma del prigioniero.",
+      "informal_definition": "Visto che paghi l'offerta dell'altro, non ti conviene bluffare: scrivi quanto vale davvero per te.\n\nSe tutti stimano un barattolo di monete e vince chi offre di più, il vincitore è chi ha sbagliato più in eccesso.\n\nTutti d'accordo a tenere i prezzi alti, ma ognuno è tentato di fare lo sconto di nascosto.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "1322",
+        "1323",
+        "1324"
+      ]
+    },
+    {
+      "id": "argomento-psicologia-e-comportamento",
+      "term": "Psicologia e comportamento",
+      "aliases": [],
+      "topic": "psicologia-e-comportamento",
+      "formal_definition": "Nel gioco dell'ultimatum la teoria prevede di accettare qualsiasi offerta positiva; negli esperimenti le offerte molto basse vengono spesso rifiutate, per senso di equità.\n\nElinor Ostrom fu la prima donna a ricevere il Nobel per l'economia (2009) per gli studi sulla gestione dei beni comuni da parte delle comunità.\n\nIl free rider (scroccone) beneficia di un bene pubblico o comune senza sostenerne il costo: se lo fanno tutti, il bene non viene prodotto o si esaurisce.",
+      "informal_definition": "Molti preferiscono non prendere niente piuttosto che accettare una divisione ingiusta.\n\nOstrom mostrò che le comunità sanno gestire pascoli e pesca senza distruggerli.\n\nChi non paga il biglietto dell'autobus ma lo usa lo stesso è un free rider.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "1325",
+        "1326",
+        "1327"
+      ]
+    },
+    {
+      "id": "argomento-paradossi-e-dilemmi-della-teoria-dei-giochi",
+      "term": "Paradossi e dilemmi della teoria dei giochi",
+      "aliases": [],
+      "topic": "paradossi-e-dilemmi-della-teoria-dei-giochi",
+      "formal_definition": "Nel paradosso di Braess (1968), in una rete in cui ciascuno sceglie il percorso più veloce per sé, aggiungere un collegamento può portare a un equilibrio con tempi peggiori per tutti.\n\nNell'asta del dollaro (Shubik, 1971) pagano sia il primo sia il secondo offerente: per non perdere quanto già offerto ciascuno rilancia, e le offerte superano il valore del dollaro (escalation).",
+      "informal_definition": "Una strada nuova attira tutti sullo stesso percorso, e alla fine si va più piano.\n\nNessuno vuole aver speso per niente, così si continua a rilanciare oltre il buon senso.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "1328",
+        "1330"
+      ]
+    }
+  ]
+}

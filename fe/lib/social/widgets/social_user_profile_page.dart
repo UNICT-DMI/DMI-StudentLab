@@ -12,7 +12,12 @@ import '../message/contact_user_page.dart';
 
 import '../reviews/user_reviews_section.dart';
 
+import '../admin/academic_catalog_tools.dart' show catalogErrorText;
 import 'academic_paths_page.dart';
+import '../../quiz/game/game_badges_section.dart';
+import '../../quiz/game/medal_widgets.dart';
+import 'institutional_email_page.dart';
+import 'student_verification_reply_page.dart';
 import 'manage_profile_subjects_page.dart';
 
 import 'teacher_assignment_page.dart';
@@ -183,13 +188,25 @@ class _SocialUserProfilePageState extends State<SocialUserProfilePage> {
 
                       const SizedBox(height: 16),
 
-                      if (!_isOwnProfile) _buildActions(),
+                      if (!_isOwnProfile)
+                        _isAuthenticated
+                            ? Row(children: [
+                                Expanded(child: _buildActions()),
+                                const SizedBox(width: 10),
+                                Expanded(
+                                  child: ChallengeUserButton(
+                                      userId: _user.id,
+                                      userName: _user.name,
+                                      userRole: _user.type == SocialUserType.teacher ? 'teacher' : 'student')),
+                              ])
+                            : _buildActions(),
 
                       if (!_isOwnProfile) const SizedBox(height: 18),
 
                       _buildAbout(),
 
                       const SizedBox(height: 16),
+
 
                       _buildAcademicTitles(),
 
@@ -254,6 +271,32 @@ class _SocialUserProfilePageState extends State<SocialUserProfilePage> {
     );
   }
 
+  // Ateneo con dominio «studenti» (es. UNICT): email e codice, poi all'admin. Altrimenti: richiesta all'admin.
+  Future<void> _startStudentVerification() async {
+    setState(() => _requestingBadge = true);
+    try {
+      final Map<String, dynamic> me = await _apiService.getMyStudentVerification();
+      final List<String> domains =
+          (me['email_domains'] as List? ?? const <dynamic>[]).map((Object? d) => '$d').toList();
+      if (!mounted) return;
+      if (domains.isNotEmpty) {
+        final bool? done = await Navigator.of(context).push<bool>(MaterialPageRoute<bool>(
+          builder: (_) => InstitutionalEmailPage(domains: domains)));
+        if (done == true && mounted) setState(() => _user = _user.copyWith(studentVerificationStatus: 'pending'));
+      } else {
+        await _apiService.requestStudentVerification();
+        if (mounted) setState(() => _user = _user.copyWith(studentVerificationStatus: 'pending'));
+      }
+    } catch (error) {
+      if (mounted) {
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(content: Text(catalogErrorText(error, 'Non è stato possibile avviare la verifica.'))));
+      }
+    } finally {
+      if (mounted) setState(() => _requestingBadge = false);
+    }
+  }
+
   Widget _buildStudentVerificationActions() {
     final badgeStatus = _user.studentVerificationStatus;
     final tutorStatus = _user.institutionalTutorStatus;
@@ -268,22 +311,24 @@ class _SocialUserProfilePageState extends State<SocialUserProfilePage> {
           title: Text('Studente verificato', style: TextStyle(color: AppColors.pureWhite)),
           subtitle: Text(switch (badgeStatus) {
             'verified' => 'Profilo verificato dall’amministratore.',
-            'pending' => 'Nome, cognome ed email inviati: verifica in corso.',
-            _ => 'Invia nome, cognome ed email all’amministratore per richiedere il badge.',
+            'pending' => 'Richiesta inviata: verifica in corso.',
+            'info_requested' => 'L’amministratore ti ha chiesto alcune informazioni: tocca Rispondi.',
+            'answered' => 'Risposta inviata: verifica in corso.',
+            'rejected' => 'Verifica non approvata: puoi richiederla di nuovo.',
+            'closed' => 'Richiesta chiusa senza risposta: puoi richiederla di nuovo.',
+            _ => 'Verifica il tuo percorso.',
           }, style: TextStyle(color: AppColors.white70)),
-          trailing: badgeStatus == 'verified' || badgeStatus == 'pending' ? null
-              : TextButton(onPressed: _requestingBadge ? null : () async {
-                  setState(() => _requestingBadge = true);
-                  try {
-                    await _apiService.requestStudentVerification();
-                    if (mounted) setState(() => _user = _user.copyWith(studentVerificationStatus: 'pending'));
-                  } catch (error) {
-                    if (mounted) ScaffoldMessenger.of(context).showSnackBar(
-                      SnackBar(content: Text(error.toString())));
-                  } finally {
-                    if (mounted) setState(() => _requestingBadge = false);
+          trailing: badgeStatus == 'info_requested'
+              ? TextButton(onPressed: () async {
+                  final bool? sent = await Navigator.of(context).push<bool>(MaterialPageRoute<bool>(
+                    builder: (_) => const StudentVerificationReplyPage()));
+                  if (sent == true && mounted) {
+                    setState(() => _user = _user.copyWith(studentVerificationStatus: 'answered'));
                   }
-                }, child: const Text('Richiedi')),
+                }, child: const Text('Rispondi'))
+              : badgeStatus == 'verified' || badgeStatus == 'pending' || badgeStatus == 'answered' ? null
+              : TextButton(onPressed: _requestingBadge ? null : _startStudentVerification,
+                  child: const Text('Verifica')),
         ),
         Divider(color: AppColors.white38),
         ListTile(contentPadding: EdgeInsets.zero,
@@ -716,6 +761,8 @@ class _SocialUserProfilePageState extends State<SocialUserProfilePage> {
                       children: [
                         _RoleBadge(isTeacher: _isTeacher),
 
+                        if (_isAuthenticated) ProfileClassName(key: ValueKey<String>('cn${_user.id}'), userId: _user.id),
+
                         if (_isTeacher && _user.isVerifiedTeacher)
                           _StatusBadge(
                             label: 'Docente verificato',
@@ -840,6 +887,8 @@ class _SocialUserProfilePageState extends State<SocialUserProfilePage> {
               ),
             ],
           ],
+
+          if (_isAuthenticated) ProfileMedalStack(key: ValueKey<String>('md${_user.id}'), userId: _user.id),
         ],
       ),
     );

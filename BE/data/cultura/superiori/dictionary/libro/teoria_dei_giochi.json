@@ -1,0 +1,302 @@
+{
+ "schema": "studentlab.dictionary/1",
+ "metadata": {
+  "university": "StudentLab",
+  "department": "Cultura generale",
+  "department_code": "CULTURA",
+  "course": "Scuole superiori",
+  "course_code": "SUPERIORI",
+  "subject": "Teoria dei giochi",
+  "academic_year": "2025",
+  "teachers": [],
+  "source": "cultura/superiori/question/teoria_dei_giochi.json",
+  "generated_from": "glossario del libro «Cultura generale»"
+ },
+ "topics": [
+  {
+   "id": "libro-teoria_dei_giochi-1",
+   "title": "Che cos'è la teoria dei giochi"
+  },
+  {
+   "id": "libro-teoria_dei_giochi-2",
+   "title": "Tipi di gioco"
+  },
+  {
+   "id": "libro-teoria_dei_giochi-3",
+   "title": "Strategie dominanti"
+  },
+  {
+   "id": "libro-teoria_dei_giochi-4",
+   "title": "L'equilibrio di Nash"
+  },
+  {
+   "id": "libro-teoria_dei_giochi-5",
+   "title": "Il dilemma del prigioniero"
+  },
+  {
+   "id": "libro-teoria_dei_giochi-6",
+   "title": "Somma zero e strategie miste"
+  },
+  {
+   "id": "libro-teoria_dei_giochi-7",
+   "title": "Coordinamento e conflitto"
+  },
+  {
+   "id": "libro-teoria_dei_giochi-8",
+   "title": "Giochi ripetuti e cooperazione"
+  },
+  {
+   "id": "libro-teoria_dei_giochi-9",
+   "title": "Economia, mercati e aste"
+  },
+  {
+   "id": "libro-teoria_dei_giochi-10",
+   "title": "Psicologia e comportamento"
+  },
+  {
+   "id": "libro-teoria_dei_giochi-11",
+   "title": "Paradossi e dilemmi della teoria dei giochi"
+  }
+ ],
+ "entries": [
+  {
+   "id": "Payoff",
+   "term": "Payoff",
+   "aliases": [],
+   "topic": "libro-teoria_dei_giochi-1",
+   "formal_definition": "Risultato che un giocatore ottiene da una combinazione di scelte.",
+   "informal_definition": "Quello che ci guadagni (o perdi) alla fine, in base alle scelte di tutti.",
+   "quiz_question_ids": [
+    "1301",
+    "1302",
+    "1303"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 1 Che cos'è la teoria dei giochi"
+   }
+  },
+  {
+   "id": "Strategia",
+   "term": "Strategia",
+   "aliases": [],
+   "topic": "libro-teoria_dei_giochi-1",
+   "formal_definition": "Piano di scelte di un giocatore.",
+   "informal_definition": "Il piano di gioco: cosa fai in ogni situazione.",
+   "quiz_question_ids": [
+    "1301",
+    "1302",
+    "1303"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 1 Che cos'è la teoria dei giochi"
+   }
+  },
+  {
+   "id": "Induzione a ritroso",
+   "term": "Induzione a ritroso",
+   "aliases": [],
+   "topic": "libro-teoria_dei_giochi-2",
+   "formal_definition": "Risolvere un gioco sequenziale partendo dall'ultima mossa.",
+   "informal_definition": "Per decidere la prima mossa parti dalla fine e torni indietro.",
+   "quiz_question_ids": [
+    "1304",
+    "1305",
+    "1306"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 2 Tipi di gioco"
+   }
+  },
+  {
+   "id": "Strategia dominante",
+   "term": "Strategia dominante",
+   "aliases": [],
+   "topic": "libro-teoria_dei_giochi-3",
+   "formal_definition": "Strategia migliore qualunque cosa facciano gli altri.",
+   "informal_definition": "La mossa migliore per te qualunque cosa facciano gli altri.",
+   "quiz_question_ids": [
+    "1307"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 3 Strategie dominanti"
+   }
+  },
+  {
+   "id": "Equilibrio di Nash",
+   "term": "Equilibrio di Nash",
+   "aliases": [],
+   "topic": "libro-teoria_dei_giochi-4",
+   "formal_definition": "Combinazione di strategie in cui nessuno ha interesse a cambiare da solo.",
+   "informal_definition": "Una situazione in cui nessuno ha motivo di cambiare idea da solo.",
+   "quiz_question_ids": [
+    "1308",
+    "1309",
+    "1310"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 4 L'equilibrio di Nash"
+   }
+  },
+  {
+   "id": "Dilemma del prigioniero",
+   "term": "Dilemma del prigioniero",
+   "aliases": [],
+   "topic": "libro-teoria_dei_giochi-5",
+   "formal_definition": "Gioco in cui l'interesse di ciascuno porta a un risultato peggiore per tutti.",
+   "informal_definition": "Se ognuno sceglie il proprio interesse, finiscono peggio tutti: collaborare converrebbe, ma nessuno si fida.",
+   "quiz_question_ids": [
+    "1311",
+    "1312",
+    "1313"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 5 Il dilemma del prigioniero"
+   }
+  },
+  {
+   "id": "Gioco a somma zero",
+   "term": "Gioco a somma zero",
+   "aliases": [],
+   "topic": "libro-teoria_dei_giochi-6",
+   "formal_definition": "Gioco in cui ciò che uno vince l'altro perde.",
+   "informal_definition": "Quello che vinco io lo perdi tu, come a scacchi.",
+   "quiz_question_ids": [
+    "1314",
+    "1315",
+    "1316"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 6 Somma zero e strategie miste"
+   }
+  },
+  {
+   "id": "Strategia mista",
+   "term": "Strategia mista",
+   "aliases": [],
+   "topic": "libro-teoria_dei_giochi-6",
+   "formal_definition": "Scegliere tra le mosse a caso, con probabilità fissate.",
+   "informal_definition": "Cambiare mossa a caso per non essere prevedibile, come nei rigori.",
+   "quiz_question_ids": [
+    "1314",
+    "1315",
+    "1316"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 6 Somma zero e strategie miste"
+   }
+  },
+  {
+   "id": "Minimax",
+   "term": "Minimax",
+   "aliases": [],
+   "topic": "libro-teoria_dei_giochi-6",
+   "formal_definition": "Scegliere la strategia che rende minima la perdita massima.",
+   "informal_definition": "Scegli la mossa che ti fa perdere meno nel caso peggiore.",
+   "quiz_question_ids": [
+    "1314",
+    "1315",
+    "1316"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 6 Somma zero e strategie miste"
+   }
+  },
+  {
+   "id": "Punto focale",
+   "term": "Punto focale",
+   "aliases": [],
+   "topic": "libro-teoria_dei_giochi-7",
+   "formal_definition": "Soluzione che le persone scelgono spontaneamente senza accordarsi.",
+   "informal_definition": "La scelta che viene in mente a tutti senza mettersi d'accordo, come incontrarsi sotto l'orologio della stazione.",
+   "quiz_question_ids": [
+    "1317",
+    "1318",
+    "1319"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 7 Coordinamento e conflitto"
+   }
+  },
+  {
+   "id": "Tit for tat",
+   "term": "Tit for tat",
+   "aliases": [
+    "pan per focaccia"
+   ],
+   "topic": "libro-teoria_dei_giochi-8",
+   "formal_definition": "Coopera alla prima mossa, poi copia la mossa precedente dell'avversario.",
+   "informal_definition": "Occhio per occhio: all'inizio collabori, poi rifai quello che l'altro ha fatto a te.",
+   "quiz_question_ids": [
+    "1320",
+    "1321"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 8 Giochi ripetuti e cooperazione"
+   }
+  },
+  {
+   "id": "Asta di Vickrey",
+   "term": "Asta di Vickrey",
+   "aliases": [],
+   "topic": "libro-teoria_dei_giochi-9",
+   "formal_definition": "Asta in busta chiusa in cui il vincitore paga la seconda offerta.",
+   "informal_definition": "Offerte in busta chiusa: vince chi offre di più ma paga quanto il secondo.",
+   "quiz_question_ids": [
+    "1322",
+    "1323",
+    "1324"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 9 Economia, mercati e aste"
+   }
+  },
+  {
+   "id": "Tragedia dei beni comuni",
+   "term": "Tragedia dei beni comuni",
+   "aliases": [],
+   "topic": "libro-teoria_dei_giochi-10",
+   "formal_definition": "Sfruttamento eccessivo di una risorsa aperta a tutti.",
+   "informal_definition": "Quando una cosa è di tutti, ognuno ne prende troppo e alla fine si esaurisce.",
+   "quiz_question_ids": [
+    "1325",
+    "1326",
+    "1327"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 10 Psicologia e comportamento"
+   }
+  },
+  {
+   "id": "Free rider",
+   "term": "Free rider",
+   "aliases": [],
+   "topic": "libro-teoria_dei_giochi-10",
+   "formal_definition": "Chi approfitta di un bene comune senza contribuire.",
+   "informal_definition": "Chi si gode un servizio senza pagare la sua parte, come chi viaggia senza biglietto.",
+   "quiz_question_ids": [
+    "1325",
+    "1326",
+    "1327"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 10 Psicologia e comportamento"
+   }
+  },
+  {
+   "id": "Paradosso di Braess",
+   "term": "Paradosso di Braess",
+   "aliases": [],
+   "topic": "libro-teoria_dei_giochi-11",
+   "formal_definition": "Aggiungere una strada può peggiorare il traffico.",
+   "informal_definition": "Costruire una strada in più a volte fa aumentare il traffico invece di diminuirlo.",
+   "quiz_question_ids": [
+    "1328",
+    "1329",
+    "1330"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 11 Paradossi e dilemmi della teoria dei giochi"
+   }
+  }
+ ]
+}

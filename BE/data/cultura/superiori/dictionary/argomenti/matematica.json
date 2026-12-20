@@ -1,0 +1,267 @@
+{
+  "schema": "studentlab.dictionary/1",
+  "metadata": {
+    "university": "StudentLab",
+    "department": "Cultura generale",
+    "department_code": "CULTURA",
+    "course": "Scuole superiori",
+    "course_code": "SUPERIORI",
+    "academic_year": "2025",
+    "subject": "Matematica",
+    "source": "cultura/superiori/question/matematica.json",
+    "generated_from": "spiegazioni delle domande (scripts/crea_voci_argomenti.py)"
+  },
+  "topics": [
+    {
+      "id": "gli-insiemi-numerici",
+      "title": "Gli insiemi numerici",
+      "order": 1
+    },
+    {
+      "id": "operazioni-e-potenze",
+      "title": "Operazioni e potenze",
+      "order": 2
+    },
+    {
+      "id": "frazioni-e-percentuali",
+      "title": "Frazioni e percentuali",
+      "order": 3
+    },
+    {
+      "id": "algebra-ed-equazioni",
+      "title": "Algebra ed equazioni",
+      "order": 4
+    },
+    {
+      "id": "geometria-piana",
+      "title": "Geometria piana",
+      "order": 5
+    },
+    {
+      "id": "geometria-solida",
+      "title": "Geometria solida",
+      "order": 6
+    },
+    {
+      "id": "il-piano-cartesiano-e-le-funzioni",
+      "title": "Il piano cartesiano e le funzioni",
+      "order": 7
+    },
+    {
+      "id": "probabilita-e-statistica",
+      "title": "Probabilità e statistica",
+      "order": 8
+    },
+    {
+      "id": "storia-della-matematica",
+      "title": "Storia della matematica",
+      "order": 9
+    },
+    {
+      "id": "numeri-famosi-e-infinito",
+      "title": "Numeri famosi e infinito",
+      "order": 10
+    },
+    {
+      "id": "paradossi-della-matematica",
+      "title": "Paradossi della matematica",
+      "order": 11
+    }
+  ],
+  "entries": [
+    {
+      "id": "argomento-gli-insiemi-numerici",
+      "term": "Gli insiemi numerici",
+      "aliases": [],
+      "topic": "gli-insiemi-numerici",
+      "formal_definition": "Un numero reale è razionale se si può scrivere come p/q con p, q interi e q ≠ 0; altrimenti è irrazionale. Se √2 = p/q ridotta ai minimi termini, allora p² = 2q², quindi p e q sarebbero entrambi pari: contraddizione. Dunque √2 è irrazionale.\n\nUn numero primo è un naturale maggiore di 1 con esattamente due divisori, 1 e sé stesso. Ogni pari maggiore di 2 è divisibile per 2, quindi ha almeno tre divisori: 2 è l'unico primo pari.\n\nπ è definito come il rapporto costante tra la lunghezza di una circonferenza e il suo diametro, π = C/d ≈ 3,14159; è un numero irrazionale e trascendente.",
+      "informal_definition": "Le cifre di √2 dopo la virgola vanno avanti per sempre senza mai ripetersi: nessuna frazione può dare quel numero.\n\nTutti i pari si possono dividere per 2; il 2 si divide solo per 1 e per sé stesso.\n\nPrendi un filo lungo quanto il bordo di un cerchio: ci stanno poco più di tre diametri. Quel «poco più di tre» è π.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "1001",
+        "1002",
+        "1003"
+      ]
+    },
+    {
+      "id": "argomento-operazioni-e-potenze",
+      "term": "Operazioni e potenze",
+      "aliases": [],
+      "topic": "operazioni-e-potenze",
+      "formal_definition": "Per la convenzione sulla precedenza delle operazioni, moltiplicazioni e divisioni si eseguono prima di addizioni e sottrazioni: 3 + 4 × 2 = 3 + 8 = 11.\n\nPer a ≠ 0 si definisce a⁰ = 1, in modo che valga sempre aⁿ / aⁿ = aⁿ⁻ⁿ = a⁰ = 1.",
+      "informal_definition": "Prima la moltiplicazione, poi la somma.\n\nDividere un numero per sé stesso dà 1: per questo qualsiasi numero (tranne 0) alla zero vale 1.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "1004",
+        "1005"
+      ]
+    },
+    {
+      "id": "argomento-frazioni-e-percentuali",
+      "term": "Frazioni e percentuali",
+      "aliases": [],
+      "topic": "frazioni-e-percentuali",
+      "formal_definition": "Il p% di x è x · p/100: 50 · 20/100 = 10.\n\nLe variazioni percentuali si applicano in successione e si moltiplicano: 100 · 1,10 · 0,90 = 99. Il secondo 10% si calcola su 110, non su 100.",
+      "informal_definition": "Il 10% di 50 è 5, quindi il 20% è il doppio: 10.\n\nLo sconto del 10% si fa su 110 euro, cioè 11 euro: si scende a 99.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "1006",
+        "1007"
+      ]
+    },
+    {
+      "id": "argomento-algebra-ed-equazioni",
+      "term": "Algebra ed equazioni",
+      "aliases": [],
+      "topic": "algebra-ed-equazioni",
+      "formal_definition": "Si applicano i principi di equivalenza: sottraendo 3 a entrambi i membri 2x = 8, dividendo per 2 x = 4. Verifica: 2 · 4 + 3 = 11.\n\nLe soluzioni di ax² + bx + c = 0 sono x = (−b ± √Δ)/2a con Δ = b² − 4ac. Se Δ < 0 la radice quadrata di un numero negativo non è reale: nessuna soluzione reale.",
+      "informal_definition": "Togli 3 da entrambe le parti, poi dividi per 2: x = 4.\n\nIl discriminante negativo vuol dire che la parabola non tocca mai l'asse x.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "1008",
+        "1009"
+      ]
+    },
+    {
+      "id": "argomento-geometria-piana",
+      "term": "Geometria piana",
+      "aliases": [],
+      "topic": "geometria-piana",
+      "formal_definition": "Nella geometria euclidea la somma degli angoli interni di un triangolo è un angolo piatto, 180°; si dimostra con la parallela a un lato passante per il vertice opposto.\n\nPer il teorema di Pitagora c² = a² + b² = 9 + 16 = 25, quindi c = 5: la terna (3, 4, 5) è la terna pitagorica più semplice.\n\nL'area del cerchio di raggio r è A = π r²; la lunghezza della circonferenza è C = 2 π r.",
+      "informal_definition": "Strappa i tre angoli di un triangolo di carta e mettili vicini: formano una linea dritta, 180°.\n\n3 al quadrato più 4 al quadrato fa 25, e la radice di 25 è 5.\n\nArea: π per raggio per raggio. Bordo: 2 π r.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "1011",
+        "1012",
+        "1013"
+      ]
+    },
+    {
+      "id": "argomento-geometria-solida",
+      "term": "Geometria solida",
+      "aliases": [],
+      "topic": "geometria-solida",
+      "formal_definition": "I poliedri regolari convessi (solidi platonici) sono esattamente cinque: tetraedro, cubo, ottaedro, dodecaedro e icosaedro; lo dimostrò già Euclide negli Elementi.\n\nIl volume di un cubo di spigolo l è V = l³ = 3³ = 27.",
+      "informal_definition": "Con facce tutte uguali e regolari si possono costruire solo cinque solidi.\n\nUn cubo 3 × 3 × 3 è fatto di 27 cubetti.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "1014",
+        "1015"
+      ]
+    },
+    {
+      "id": "argomento-il-piano-cartesiano-e-le-funzioni",
+      "term": "Il piano cartesiano e le funzioni",
+      "aliases": [],
+      "topic": "il-piano-cartesiano-e-le-funzioni",
+      "formal_definition": "Nella retta y = mx + q, m è il coefficiente angolare (pendenza): indica di quanto varia y quando x aumenta di 1; q è l'ordinata all'origine.\n\ny = ax² con a ≠ 0 rappresenta una parabola con vertice nell'origine, rivolta verso l'alto se a > 0 e verso il basso se a < 0.",
+      "informal_definition": "m dice quanto è ripida la retta: più grande è, più sale in fretta.\n\nLa traiettoria di una palla lanciata ha la forma di una parabola, come il grafico di x².",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "1016",
+        "1017"
+      ]
+    },
+    {
+      "id": "argomento-probabilita-e-statistica",
+      "term": "Probabilità e statistica",
+      "aliases": [],
+      "topic": "probabilita-e-statistica",
+      "formal_definition": "La mediana è il valore centrale dei dati ordinati; con un numero pari di dati è la media dei due centrali: (3 + 3)/2 = 3.\n\nNella definizione classica la probabilità è il rapporto tra casi favorevoli e casi possibili, se equiprobabili: P(6) = 1/6.",
+      "informal_definition": "Metti i numeri in fila e prendi quello in mezzo: qui i due in mezzo sono 3 e 3.\n\nUn dado ha sei facce e una sola ha il 6: una possibilità su sei.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "1018",
+        "1019"
+      ]
+    },
+    {
+      "id": "argomento-storia-della-matematica",
+      "term": "Storia della matematica",
+      "aliases": [],
+      "topic": "storia-della-matematica",
+      "formal_definition": "Euclide (Elementi, libro IX) dimostra che i primi sono infiniti: dati primi p₁…pₙ, il numero p₁·…·pₙ + 1 non è divisibile da nessuno di essi, quindi esiste un primo non in elenco.\n\nLeonardo Fibonacci, nel Liber abaci (1202), diffuse in Europa le cifre indo-arabiche e il sistema posizionale con lo zero, imparati nel Nord Africa.",
+      "informal_definition": "Qualunque elenco di primi tu faccia, ne puoi costruire uno nuovo: non finiscono mai.\n\nPrima in Europa si usavano i numeri romani: Fibonacci portò le cifre che usiamo oggi.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "1020",
+        "1021"
+      ]
+    },
+    {
+      "id": "argomento-numeri-famosi-e-infinito",
+      "term": "Numeri famosi e infinito",
+      "aliases": [],
+      "topic": "numeri-famosi-e-infinito",
+      "formal_definition": "Nella successione di Fibonacci Fₙ = Fₙ₋₁ + Fₙ₋₂: dopo 5 e 8 viene 5 + 8 = 13.\n\nIl numero aureo è φ = (1 + √5)/2 ≈ 1,618, limite del rapporto tra due termini consecutivi della successione di Fibonacci.\n\nGeorg Cantor dimostrò con l'argomento diagonale (1891) che i numeri reali non sono numerabili: la loro cardinalità è strettamente maggiore di quella dei naturali.",
+      "informal_definition": "Ogni numero è la somma dei due precedenti: 5 + 8 = 13.\n\nDividi un numero di Fibonacci per il precedente (13/8, 21/13…): ti avvicini sempre a 1,618.\n\nCi sono infiniti numeri naturali, ma i numeri con la virgola sono un infinito ancora più grande.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "1022",
+        "1023",
+        "1024"
+      ]
+    },
+    {
+      "id": "argomento-paradossi-della-matematica",
+      "term": "Paradossi della matematica",
+      "aliases": [],
+      "topic": "paradossi-della-matematica",
+      "formal_definition": "Zenone di Elea, allievo di Parmenide, formulò paradossi sul movimento (Achille e la tartaruga, la freccia, la dicotomia) per sostenere che il moto è contraddittorio.\n\nLa serie geometrica di ragione ½ converge: Σ (½)ⁿ per n da 1 a ∞ = (½)/(1 − ½) = 1.\n\nLa probabilità che n persone abbiano compleanni tutti diversi è 365/365 · 364/365 · … · (365 − n + 1)/365; per n = 23 scende sotto il 50%, quindi una coincidenza ha probabilità superiore al 50%.\n\nLa scelta iniziale è giusta con probabilità 1/3; il conduttore, che sa dov'è l'auto, apre sempre una porta con la capra, quindi la probabilità 2/3 si concentra sulla porta rimasta: cambiando si vince con 2/3.\n\nCon infinite stanze tutte occupate, spostando l'ospite dalla stanza n alla n + 1 si libera la stanza 1: un insieme infinito può essere messo in corrispondenza biunivoca con una sua parte propria.\n\nIl paradosso di Simpson si ha quando un'associazione presente in ciascun sottogruppo si inverte aggregando i dati, a causa di una variabile nascosta con pesi diversi nei gruppi.",
+      "informal_definition": "Zenone voleva dimostrare che il movimento è un'illusione, con ragionamenti che sembrano perfetti.\n\nPrendi metà di una torta, poi metà del resto, e così via: non supererai mai la torta intera.\n\nNon conta che qualcuno sia nato nel tuo giorno, ma che due persone qualsiasi coincidano: con 23 persone ci sono già 253 coppie.\n\nSe cambi, vinci tutte le volte che all'inizio avevi sbagliato: e sbagli due volte su tre.\n\nCon l'infinito «pieno» non vuol dire «senza posto»: basta far spostare tutti di una stanza.\n\nUna cura può funzionare meglio sia negli uomini sia nelle donne, ma peggio sul totale se i gruppi hanno dimensioni diverse.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "1025",
+        "1026",
+        "1027",
+        "1028",
+        "1029",
+        "1030"
+      ]
+    }
+  ]
+}

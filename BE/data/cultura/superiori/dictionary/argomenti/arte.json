@@ -1,0 +1,267 @@
+{
+  "schema": "studentlab.dictionary/1",
+  "metadata": {
+    "university": "StudentLab",
+    "department": "Cultura generale",
+    "department_code": "CULTURA",
+    "course": "Scuole superiori",
+    "course_code": "SUPERIORI",
+    "academic_year": "2025",
+    "subject": "Arte",
+    "source": "cultura/superiori/question/arte.json",
+    "generated_from": "spiegazioni delle domande (scripts/crea_voci_argomenti.py)"
+  },
+  "topics": [
+    {
+      "id": "l-arte-antica",
+      "title": "L'arte antica",
+      "order": 1
+    },
+    {
+      "id": "l-arte-romana",
+      "title": "L'arte romana",
+      "order": 2
+    },
+    {
+      "id": "il-medioevo",
+      "title": "Il Medioevo",
+      "order": 3
+    },
+    {
+      "id": "il-quattrocento",
+      "title": "Il Quattrocento",
+      "order": 4
+    },
+    {
+      "id": "il-rinascimento-maturo",
+      "title": "Il Rinascimento maturo",
+      "order": 5
+    },
+    {
+      "id": "il-barocco",
+      "title": "Il Barocco",
+      "order": 6
+    },
+    {
+      "id": "neoclassicismo-e-romanticismo",
+      "title": "Neoclassicismo e Romanticismo",
+      "order": 7
+    },
+    {
+      "id": "impressionismo-e-oltre",
+      "title": "Impressionismo e oltre",
+      "order": 8
+    },
+    {
+      "id": "le-avanguardie-del-novecento",
+      "title": "Le avanguardie del Novecento",
+      "order": 9
+    },
+    {
+      "id": "tecniche-e-musei",
+      "title": "Tecniche e musei",
+      "order": 10
+    },
+    {
+      "id": "paradossi-nell-arte",
+      "title": "Paradossi nell'arte",
+      "order": 11
+    }
+  ],
+  "entries": [
+    {
+      "id": "argomento-l-arte-antica",
+      "term": "L'arte antica",
+      "aliases": [],
+      "topic": "l-arte-antica",
+      "formal_definition": "Gli ordini architettonici greci si distinguono soprattutto dal capitello: dorico semplice e senza base, ionico con volute a spirale, corinzio con foglie d'acanto.\n\nIl Partenone (447–432 a.C.), sull'Acropoli di Atene, era dedicato ad Atena Parthenos (vergine), protettrice della città; vi lavorarono Ictino, Callicrate e Fidia.\n\nPolicleto, nel Doriforo (V sec. a.C.), applicò il suo trattato Canone: un sistema di proporzioni ideali tra le parti del corpo, con la posizione del chiasmo.\n\nLa grotta di Lascaux, in Dordogna, contiene pitture rupestri del Paleolitico superiore (circa 17.000 anni fa) con tori, cavalli e cervi.",
+      "informal_definition": "Foglie = corinzio, riccioli = ionico, liscio = dorico.\n\nAtene porta il nome della sua dea, Atena: il tempio più importante è per lei.\n\nPolicleto crea la «ricetta» del corpo perfetto e la mostra con una statua: il Doriforo.\n\nLascaux è in Francia, Altamira in Spagna: due grandi «musei» della preistoria.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "601",
+        "602",
+        "603",
+        "604"
+      ]
+    },
+    {
+      "id": "argomento-l-arte-romana",
+      "term": "L'arte romana",
+      "aliases": [],
+      "topic": "l-arte-romana",
+      "formal_definition": "L'Anfiteatro Flavio, poi detto Colosseo, fu iniziato da Vespasiano e inaugurato nell'80 d.C. dal figlio Tito con cento giorni di giochi.\n\nL'oculo è l'apertura circolare di circa 9 m al vertice della cupola del Pantheon: è l'unica fonte di luce e alleggerisce la struttura.",
+      "informal_definition": "Il Colosseo è opera della dinastia dei Flavi: lo inaugura Tito.\n\nIl Pantheon ha un «occhio» aperto sul cielo: si chiama oculo.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "605",
+        "606"
+      ]
+    },
+    {
+      "id": "argomento-il-medioevo",
+      "term": "Il Medioevo",
+      "aliases": [],
+      "topic": "il-medioevo",
+      "formal_definition": "La basilica di San Vitale a Ravenna (VI secolo) conserva mosaici bizantini con l'imperatore Giustiniano e l'imperatrice Teodora con i loro cortei.\n\nIl gotico usa l'arco a sesto acuto (a punta), che scarica il peso più in verticale e permette edifici alti e slanciati con grandi vetrate.\n\nGiotto affrescò la Cappella degli Scrovegni a Padova verso il 1303–1305 con le storie di Gioacchino e Anna, della Vergine e di Cristo.",
+      "informal_definition": "Ravenna è la capitale dei mosaici: San Vitale ne è il gioiello.\n\nArco a punta = gotico: spinge lo sguardo verso il cielo.\n\nGiotto ha lavorato ad Assisi e a Firenze, ma la Cappella degli Scrovegni è a Padova.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "607",
+        "608",
+        "609"
+      ]
+    },
+    {
+      "id": "argomento-il-quattrocento",
+      "term": "Il Quattrocento",
+      "aliases": [],
+      "topic": "il-quattrocento",
+      "formal_definition": "Filippo Brunelleschi realizzò la cupola di Santa Maria del Fiore tra il 1420 e il 1436 senza centine, con una doppia calotta e mattoni a spina di pesce.\n\nLa Nascita di Venere (verso il 1485) di Sandro Botticelli, ispirata alla cultura neoplatonica medicea, è conservata agli Uffizi di Firenze.\n\nLa prospettiva lineare centrica, studiata da Brunelleschi e teorizzata da Alberti, fa convergere le linee in un punto di fuga; Masaccio la applica nella Trinità.",
+      "informal_definition": "Nessuno sapeva come coprire quell'enorme vuoto: ci riuscì Brunelleschi.\n\nLa dea che arriva sulla conchiglia è di Botticelli.\n\nLe rotaie che si avvicinano in lontananza: la prospettiva riproduce questo effetto sulla parete.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "610",
+        "611",
+        "612"
+      ]
+    },
+    {
+      "id": "argomento-il-rinascimento-maturo",
+      "term": "Il Rinascimento maturo",
+      "aliases": [],
+      "topic": "il-rinascimento-maturo",
+      "formal_definition": "La Gioconda (Monna Lisa) di Leonardo da Vinci è conservata al Louvre di Parigi; Leonardo la portò con sé in Francia, dove morì nel 1519.\n\nL'Ultima Cena (1495–1498) è dipinta da Leonardo sul muro del refettorio del convento di Santa Maria delle Grazie a Milano, con una tecnica sperimentale a secco.\n\nMichelangelo affrescò la volta della Cappella Sistina tra il 1508 e il 1512 per papa Giulio II, con storie della Genesi come la Creazione di Adamo; il Giudizio universale è del 1536–1541.\n\nLa Scuola di Atene (1509–1511), nella Stanza della Segnatura, rappresenta i filosofi antichi: al centro Platone, che indica il cielo, e Aristotele, che indica la terra.\n\nIl David originale (1501–1504) fu spostato nel 1873 da piazza della Signoria alla Galleria dell'Accademia; in piazza c'è una copia.",
+      "informal_definition": "La Gioconda è italiana, ma vive a Parigi: Leonardo la portò in Francia.\n\nLeonardo la dipinse per i frati domenicani di Milano, sul muro dove mangiavano.\n\nMichelangelo era scultore, ma dipinse da solo quell'immensa volta in quattro anni.\n\nPlatone punta in alto, al mondo delle idee; Aristotele verso il basso, alla realtà concreta.\n\nQuello in piazza è una copia: l'originale è al riparo, all'Accademia.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "613",
+        "614",
+        "615",
+        "616",
+        "617"
+      ]
+    },
+    {
+      "id": "argomento-il-barocco",
+      "term": "Il Barocco",
+      "aliases": [],
+      "topic": "il-barocco",
+      "formal_definition": "Caravaggio usa una luce radente che emerge dal buio (luminismo, chiaroscuro drammatico): nella Vocazione di san Matteo la luce segue il gesto di Cristo.\n\nGian Lorenzo Bernini progettò il colonnato di piazza San Pietro (1656–1667): due bracci curvi di 284 colonne, come braccia che accolgono i fedeli.",
+      "informal_definition": "In Caravaggio la luce entra come un faro in una stanza buia e indica chi conta.\n\nIl colonnato è un abbraccio di pietra: l'idea è di Bernini.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "618",
+        "619"
+      ]
+    },
+    {
+      "id": "argomento-neoclassicismo-e-romanticismo",
+      "term": "Neoclassicismo e Romanticismo",
+      "aliases": [],
+      "topic": "neoclassicismo-e-romanticismo",
+      "formal_definition": "Amore e Psiche (1788–1793), al Louvre, è un capolavoro di Antonio Canova, il maggiore scultore neoclassico: marmo levigato, grazia ed equilibrio.\n\nIl bacio di Francesco Hayez (1859, Pinacoteca di Brera) è un'icona del Romanticismo italiano, letto anche come allegoria dell'alleanza tra Italia e Francia nel Risorgimento.",
+      "informal_definition": "Due figure in un abbraccio perfetto e calmo: è la delicatezza di Canova.\n\nIl bacio «romantico» del 1859 è di Hayez; quello d'oro, del Novecento, è di Klimt.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "620",
+        "621"
+      ]
+    },
+    {
+      "id": "argomento-impressionismo-e-oltre",
+      "term": "Impressionismo e oltre",
+      "aliases": [],
+      "topic": "impressionismo-e-oltre",
+      "formal_definition": "Impressione, levar del sole (1872) di Claude Monet, esposto nel 1874, fu deriso da un critico che chiamò il gruppo «impressionisti»: il nome restò.\n\nLa Notte stellata (1889) di Vincent van Gogh, dipinta a Saint-Rémy-de-Provence, è conservata al MoMA di New York.",
+      "informal_definition": "Il nome del movimento nasce da una presa in giro del titolo del quadro di Monet.\n\nIl cielo che vortica con le stelle giganti è di van Gogh.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "622",
+        "623"
+      ]
+    },
+    {
+      "id": "argomento-le-avanguardie-del-novecento",
+      "term": "Le avanguardie del Novecento",
+      "aliases": [],
+      "topic": "le-avanguardie-del-novecento",
+      "formal_definition": "Il Futurismo, fondato da Filippo Tommaso Marinetti con il manifesto del 1909, esalta la velocità, la macchina, la città moderna e il dinamismo.",
+      "informal_definition": "Per i futuristi un'auto da corsa è più bella di una statua antica.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "624"
+      ]
+    },
+    {
+      "id": "argomento-tecniche-e-musei",
+      "term": "Tecniche e musei",
+      "aliases": [],
+      "topic": "tecniche-e-musei",
+      "formal_definition": "L'affresco si dipinge con pigmenti diluiti in acqua sull'intonaco ancora umido: asciugando, la calce fissa il colore nel muro (carbonatazione).",
+      "informal_definition": "Si dipinge «a fresco», cioè sul muro bagnato: così il colore diventa parte della parete.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "625"
+      ]
+    },
+    {
+      "id": "argomento-paradossi-nell-arte",
+      "term": "Paradossi nell'arte",
+      "aliases": [],
+      "topic": "paradossi-nell-arte",
+      "formal_definition": "Cascata (1961) di M. C. Escher è una litografia che rappresenta un circuito d'acqua impossibile, costruito sul triangolo di Penrose: l'acqua scende e torna in cima.\n\nIl tradimento delle immagini (1929) di René Magritte mostra una pipa con la scritta «Ceci n'est pas une pipe»: un'immagine non è l'oggetto che rappresenta.\n\nIl triangolo di Penrose è una figura impossibile: ogni angolo, preso da solo, è coerente, ma l'insieme non può esistere come solido nello spazio tridimensionale.\n\nFontana (1917) è un orinatoio di porcellana firmato «R. Mutt» da Marcel Duchamp: il ready-made afferma che è la scelta dell'artista a fare di un oggetto un'opera d'arte.",
+      "informal_definition": "L'acqua sembra sempre scendere, eppure torna all'inizio: è un trucco di Escher.\n\nNon puoi fumare quella pipa: è solo il disegno di una pipa.\n\nLo puoi disegnare, ma non costruire: l'occhio viene ingannato.\n\nDuchamp prende un oggetto qualunque, lo firma e lo espone: l'arte è un'idea, non solo un'abilità.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "626",
+        "627",
+        "628",
+        "629"
+      ]
+    }
+  ]
+}

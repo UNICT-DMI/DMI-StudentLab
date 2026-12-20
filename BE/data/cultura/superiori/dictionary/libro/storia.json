@@ -1,0 +1,347 @@
+{
+ "schema": "studentlab.dictionary/1",
+ "metadata": {
+  "university": "StudentLab",
+  "department": "Cultura generale",
+  "department_code": "CULTURA",
+  "course": "Scuole superiori",
+  "course_code": "SUPERIORI",
+  "subject": "Storia",
+  "academic_year": "2025",
+  "teachers": [],
+  "source": "cultura/superiori/question/storia.json",
+  "generated_from": "glossario del libro «Cultura generale»"
+ },
+ "topics": [
+  {
+   "id": "libro-storia-1",
+   "title": "Che cos'è la storia: fonti e periodi"
+  },
+  {
+   "id": "libro-storia-2",
+   "title": "Le prime civiltà: Mesopotamia ed Egitto"
+  },
+  {
+   "id": "libro-storia-3",
+   "title": "La Grecia antica"
+  },
+  {
+   "id": "libro-storia-4",
+   "title": "Roma: dalla monarchia all'impero"
+  },
+  {
+   "id": "libro-storia-5",
+   "title": "Il Medioevo"
+  },
+  {
+   "id": "libro-storia-6",
+   "title": "L'età moderna"
+  },
+  {
+   "id": "libro-storia-7",
+   "title": "L'età delle rivoluzioni"
+  },
+  {
+   "id": "libro-storia-8",
+   "title": "L'Unità d'Italia"
+  },
+  {
+   "id": "libro-storia-9",
+   "title": "Il Novecento: le guerre mondiali"
+  },
+  {
+   "id": "libro-storia-10",
+   "title": "Dal dopoguerra a oggi"
+  },
+  {
+   "id": "libro-storia-11",
+   "title": "Paradossi e dilemmi della storia"
+  }
+ ],
+ "entries": [
+  {
+   "id": "Fonte storica",
+   "term": "Fonte storica",
+   "aliases": [
+    "fonte"
+   ],
+   "topic": "libro-storia-1",
+   "formal_definition": "Qualsiasi traccia del passato (documento, oggetto, edificio, testimonianza) su cui lo storico basa la ricostruzione dei fatti.",
+   "informal_definition": "Qualunque cosa ci racconti il passato: un documento, un oggetto, un edificio.",
+   "quiz_question_ids": [
+    "101",
+    "102",
+    "103"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 1 Che cos'è la storia: fonti e periodi"
+   }
+  },
+  {
+   "id": "Preistoria",
+   "term": "Preistoria",
+   "aliases": [],
+   "topic": "libro-storia-1",
+   "formal_definition": "Il lungo periodo che precede l'invenzione della scrittura.",
+   "informal_definition": "Il tempo lunghissimo prima che l'uomo inventasse la scrittura.",
+   "quiz_question_ids": [
+    "101",
+    "102",
+    "103"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 1 Che cos'è la storia: fonti e periodi"
+   }
+  },
+  {
+   "id": "Cuneiforme",
+   "term": "Cuneiforme",
+   "aliases": [],
+   "topic": "libro-storia-2",
+   "formal_definition": "Scrittura mesopotamica fatta di segni a forma di cuneo incisi sull'argilla.",
+   "informal_definition": "La scrittura più antica: segni a forma di chiodo incisi sull'argilla in Mesopotamia.",
+   "quiz_question_ids": [
+    "104",
+    "105",
+    "106"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 2 Le prime civiltà: Mesopotamia ed Egitto"
+   }
+  },
+  {
+   "id": "Geroglifici",
+   "term": "Geroglifici",
+   "aliases": [
+    "geroglifico"
+   ],
+   "topic": "libro-storia-2",
+   "formal_definition": "Scrittura dell'antico Egitto fatta di segni-immagine; decifrata da Champollion nel 1822.",
+   "informal_definition": "La scrittura degli Egizi fatta di disegnini; Champollion riuscì a leggerla.",
+   "quiz_question_ids": [
+    "104",
+    "105",
+    "106"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 2 Le prime civiltà: Mesopotamia ed Egitto"
+   }
+  },
+  {
+   "id": "Polis",
+   "term": "Polis",
+   "aliases": [
+    "poleis"
+   ],
+   "topic": "libro-storia-3",
+   "formal_definition": "Città-stato dell'antica Grecia, indipendente e con proprie leggi.",
+   "informal_definition": "Le città greche, ognuna come un piccolo Stato indipendente.",
+   "quiz_question_ids": [
+    "107",
+    "108",
+    "109"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 3 La Grecia antica"
+   }
+  },
+  {
+   "id": "Democrazia",
+   "term": "Democrazia",
+   "aliases": [],
+   "topic": "libro-storia-3",
+   "formal_definition": "Forma di governo in cui il potere appartiene al popolo; nasce ad Atene con Clistene.",
+   "informal_definition": "Il governo in cui decide il popolo; nasce ad Atene.",
+   "quiz_question_ids": [
+    "107",
+    "108",
+    "109"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 3 La Grecia antica"
+   }
+  },
+  {
+   "id": "Ellenismo",
+   "term": "Ellenismo",
+   "aliases": [
+    "età ellenistica"
+   ],
+   "topic": "libro-storia-3",
+   "formal_definition": "Periodo dopo la morte di Alessandro Magno (323 a.C.) in cui la cultura greca si diffonde nel Mediterraneo orientale.",
+   "informal_definition": "Dopo Alessandro Magno la cultura greca si diffonde in tutto l'Oriente.",
+   "quiz_question_ids": [
+    "107",
+    "108",
+    "109"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 3 La Grecia antica"
+   }
+  },
+  {
+   "id": "Repubblica romana",
+   "term": "Repubblica romana",
+   "aliases": [],
+   "topic": "libro-storia-4",
+   "formal_definition": "Forma di governo di Roma dal 509 al 27 a.C., con consoli e Senato.",
+   "informal_definition": "Roma senza re: governano i consoli e il Senato, per quasi cinque secoli.",
+   "quiz_question_ids": [
+    "110",
+    "111",
+    "112",
+    "113"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 4 Roma: dalla monarchia all'impero"
+   }
+  },
+  {
+   "id": "Feudalesimo",
+   "term": "Feudalesimo",
+   "aliases": [
+    "feudo",
+    "vassallo"
+   ],
+   "topic": "libro-storia-5",
+   "formal_definition": "Sistema medievale in cui il sovrano concede terre ai vassalli in cambio di fedeltà e aiuto militare.",
+   "informal_definition": "Il re dà terre ai nobili e in cambio loro gli giurano fedeltà e combattono per lui.",
+   "quiz_question_ids": [
+    "114",
+    "115",
+    "116"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 5 Il Medioevo"
+   }
+  },
+  {
+   "id": "Comune",
+   "term": "Comune",
+   "aliases": [],
+   "topic": "libro-storia-5",
+   "formal_definition": "Città medievale che si governa da sola, nata soprattutto in Italia dopo l'anno Mille.",
+   "informal_definition": "Città medievali che si governano da sole, senza dipendere da un signore.",
+   "quiz_question_ids": [
+    "114",
+    "115",
+    "116"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 5 Il Medioevo"
+   }
+  },
+  {
+   "id": "Riforma protestante",
+   "term": "Riforma protestante",
+   "aliases": [
+    "Riforma"
+   ],
+   "topic": "libro-storia-6",
+   "formal_definition": "Movimento religioso avviato da Lutero nel 1517 che divide i cristiani d'Occidente.",
+   "informal_definition": "Lutero contesta la Chiesa di Roma e i cristiani d'Occidente si dividono.",
+   "quiz_question_ids": [
+    "117",
+    "118",
+    "119"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 6 L'età moderna"
+   }
+  },
+  {
+   "id": "Rinascimento",
+   "term": "Rinascimento",
+   "aliases": [],
+   "topic": "libro-storia-6",
+   "formal_definition": "Stagione culturale e artistica del Quattro e Cinquecento che riscopre i classici e mette l'uomo al centro.",
+   "informal_definition": "Il periodo di Leonardo e Michelangelo: si riscoprono gli antichi e l'uomo torna al centro.",
+   "quiz_question_ids": [
+    "117",
+    "118",
+    "119"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 6 L'età moderna"
+   }
+  },
+  {
+   "id": "Restaurazione",
+   "term": "Restaurazione",
+   "aliases": [],
+   "topic": "libro-storia-7",
+   "formal_definition": "Ritorno dei vecchi sovrani deciso dal Congresso di Vienna (1814–1815) dopo Napoleone.",
+   "informal_definition": "Dopo Napoleone tornano al potere i vecchi re, come se niente fosse successo.",
+   "quiz_question_ids": [
+    "120",
+    "121"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 7 L'età delle rivoluzioni"
+   }
+  },
+  {
+   "id": "Risorgimento",
+   "term": "Risorgimento",
+   "aliases": [],
+   "topic": "libro-storia-8",
+   "formal_definition": "Movimento politico e culturale che porta all'unità d'Italia nell'Ottocento.",
+   "informal_definition": "Il percorso dell'Ottocento che porta a fare dell'Italia un solo Paese.",
+   "quiz_question_ids": [
+    "122",
+    "123"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 8 L'Unità d'Italia"
+   }
+  },
+  {
+   "id": "Guerra fredda",
+   "term": "Guerra fredda",
+   "aliases": [],
+   "topic": "libro-storia-10",
+   "formal_definition": "Contrapposizione (1947–1991) tra Stati Uniti e Unione Sovietica senza uno scontro armato diretto.",
+   "informal_definition": "Stati Uniti e URSS si sfidano per decenni senza mai combattersi direttamente.",
+   "quiz_question_ids": [
+    "125"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 10 Dal dopoguerra a oggi"
+   }
+  },
+  {
+   "id": "Vittoria di Pirro",
+   "term": "Vittoria di Pirro",
+   "aliases": [],
+   "topic": "libro-storia-11",
+   "formal_definition": "Successo ottenuto a un prezzo così alto da essere quasi una sconfitta.",
+   "informal_definition": "Vincere, ma perdendo così tanto che è quasi come aver perso.",
+   "quiz_question_ids": [
+    "126",
+    "127",
+    "128",
+    "129"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 11 Paradossi e dilemmi della storia"
+   }
+  },
+  {
+   "id": "Dilemma della sicurezza",
+   "term": "Dilemma della sicurezza",
+   "aliases": [],
+   "topic": "libro-storia-11",
+   "formal_definition": "Armarsi per difendersi rende gli altri più insicuri e tutti si armano.",
+   "informal_definition": "Mi armo per stare tranquillo, ma così gli altri si spaventano e si armano anche loro.",
+   "quiz_question_ids": [
+    "126",
+    "127",
+    "128",
+    "129"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 11 Paradossi e dilemmi della storia"
+   }
+  }
+ ]
+}

@@ -1,0 +1,1104 @@
+[
+ {
+  "id_question": "601",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Arte",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "L'arte antica",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 6.1"
+  },
+  "text": "Quale capitello è decorato con foglie d'acanto?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Tuscanico"
+   },
+   {
+    "id": "b",
+    "text": "Corinzio"
+   },
+   {
+    "id": "c",
+    "text": "Ionico"
+   },
+   {
+    "id": "d",
+    "text": "Dorico"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "Gli ordini architettonici greci si distinguono soprattutto dal capitello: dorico semplice e senza base, ionico con volute a spirale, corinzio con foglie d'acanto.",
+  "informal_explanation": "Foglie = corinzio, riccioli = ionico, liscio = dorico.",
+  "question_response_explanation": "La risposta corretta è «Corinzio». Il capitello corinzio; lo ionico ha le volute, il dorico è semplice. «Tuscanico» è sbagliata: il tuscanico è una variante romana semplice del dorico. «Ionico» è sbagliata: lo ionico ha le volute, cioè due riccioli. «Dorico» è sbagliata: il dorico ha un capitello semplice, senza decorazioni vegetali."
+ },
+ {
+  "id_question": "602",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Arte",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "L'arte antica",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 6.1"
+  },
+  "text": "A quale dea era dedicato il Partenone di Atene?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Era"
+   },
+   {
+    "id": "b",
+    "text": "Afrodite"
+   },
+   {
+    "id": "c",
+    "text": "Atena"
+   },
+   {
+    "id": "d",
+    "text": "Artemide"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Il Partenone (447–432 a.C.), sull'Acropoli di Atene, era dedicato ad Atena Parthenos (vergine), protettrice della città; vi lavorarono Ictino, Callicrate e Fidia.",
+  "informal_explanation": "Atene porta il nome della sua dea, Atena: il tempio più importante è per lei.",
+  "question_response_explanation": "La risposta corretta è «Atena». Atena Parthenos, protettrice della città. «Era» è sbagliata: Era era la sposa di Zeus, non la patrona di Atene. «Afrodite» è sbagliata: Afrodite era la dea dell'amore. «Artemide» è sbagliata: Artemide era la dea della caccia."
+ },
+ {
+  "id_question": "603",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Arte",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "L'arte antica",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 6.1"
+  },
+  "text": "Quale scultore greco fissò il «canone» delle proporzioni con il Doriforo?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Policleto"
+   },
+   {
+    "id": "b",
+    "text": "Prassitele"
+   },
+   {
+    "id": "c",
+    "text": "Mirone"
+   },
+   {
+    "id": "d",
+    "text": "Fidia"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "Policleto, nel Doriforo (V sec. a.C.), applicò il suo trattato Canone: un sistema di proporzioni ideali tra le parti del corpo, con la posizione del chiasmo.",
+  "informal_explanation": "Policleto crea la «ricetta» del corpo perfetto e la mostra con una statua: il Doriforo.",
+  "question_response_explanation": "La risposta corretta è «Policleto». Policleto; il Discobolo è di Mirone. «Prassitele» è sbagliata: Prassitele è del IV secolo, con figure più morbide. «Mirone» è sbagliata: Mirone è l'autore del Discobolo. «Fidia» è sbagliata: Fidia diresse le sculture del Partenone."
+ },
+ {
+  "id_question": "604",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Arte",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "L'arte antica",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 6.1"
+  },
+  "text": "In quale grotta francese si trovano celebri pitture rupestri?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Altamira"
+   },
+   {
+    "id": "b",
+    "text": "Lascaux"
+   },
+   {
+    "id": "c",
+    "text": "Postumia"
+   },
+   {
+    "id": "d",
+    "text": "Frasassi"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "La grotta di Lascaux, in Dordogna, contiene pitture rupestri del Paleolitico superiore (circa 17.000 anni fa) con tori, cavalli e cervi.",
+  "informal_explanation": "Lascaux è in Francia, Altamira in Spagna: due grandi «musei» della preistoria.",
+  "question_response_explanation": "La risposta corretta è «Lascaux». Lascaux, circa 17.000 anni fa; Altamira è in Spagna. «Altamira» è sbagliata: Altamira è in Spagna, non in Francia. «Postumia» è sbagliata: Postumia è una grotta in Slovenia, famosa per le concrezioni, non per le pitture. «Frasassi» è sbagliata: Frasassi è una grotta nelle Marche, nota per stalattiti e stalagmiti."
+ },
+ {
+  "id_question": "605",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Arte",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "L'arte romana",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 6.2"
+  },
+  "text": "Sotto quale imperatore fu inaugurato il Colosseo nell'80 d.C.?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Tito"
+   },
+   {
+    "id": "b",
+    "text": "Adriano"
+   },
+   {
+    "id": "c",
+    "text": "Nerone"
+   },
+   {
+    "id": "d",
+    "text": "Augusto"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "L'Anfiteatro Flavio, poi detto Colosseo, fu iniziato da Vespasiano e inaugurato nell'80 d.C. dal figlio Tito con cento giorni di giochi.",
+  "informal_explanation": "Il Colosseo è opera della dinastia dei Flavi: lo inaugura Tito.",
+  "question_response_explanation": "La risposta corretta è «Tito». Il Colosseo, Anfiteatro Flavio, fu inaugurato sotto Tito. «Adriano» è sbagliata: Adriano regnò dopo e ricostruì il Pantheon. «Nerone» è sbagliata: Nerone fece costruire la Domus Aurea; il Colosseo sorse proprio sul suo lago. «Augusto» è sbagliata: Augusto morì nel 14 d.C., prima della costruzione."
+ },
+ {
+  "id_question": "606",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Arte",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "L'arte romana",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 6.2"
+  },
+  "text": "Come si chiama l'apertura al centro della cupola del Pantheon?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Lanterna"
+   },
+   {
+    "id": "b",
+    "text": "Rosone"
+   },
+   {
+    "id": "c",
+    "text": "Oculo"
+   },
+   {
+    "id": "d",
+    "text": "Abside"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "L'oculo è l'apertura circolare di circa 9 m al vertice della cupola del Pantheon: è l'unica fonte di luce e alleggerisce la struttura.",
+  "informal_explanation": "Il Pantheon ha un «occhio» aperto sul cielo: si chiama oculo.",
+  "question_response_explanation": "La risposta corretta è «Oculo». L'oculo lascia entrare la luce dall'alto. «Lanterna» è sbagliata: la lanterna è la struttura che chiude in alto una cupola, come a Firenze. «Rosone» è sbagliata: il rosone è la finestra circolare delle facciate delle chiese medievali. «Abside» è sbagliata: l'abside è la parte semicircolare in fondo a una chiesa."
+ },
+ {
+  "id_question": "607",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Arte",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il Medioevo",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 6.3"
+  },
+  "text": "In quale città si trovano i mosaici di San Vitale?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Venezia"
+   },
+   {
+    "id": "b",
+    "text": "Roma"
+   },
+   {
+    "id": "c",
+    "text": "Ravenna"
+   },
+   {
+    "id": "d",
+    "text": "Palermo"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "La basilica di San Vitale a Ravenna (VI secolo) conserva mosaici bizantini con l'imperatore Giustiniano e l'imperatrice Teodora con i loro cortei.",
+  "informal_explanation": "Ravenna è la capitale dei mosaici: San Vitale ne è il gioiello.",
+  "question_response_explanation": "La risposta corretta è «Ravenna». Ravenna, con Giustiniano e Teodora. «Venezia» è sbagliata: a Venezia i grandi mosaici sono quelli di San Marco. «Roma» è sbagliata: Roma ha molti mosaici, ma non quelli di San Vitale. «Palermo» è sbagliata: a Palermo ci sono i mosaici arabo-normanni della Cappella Palatina."
+ },
+ {
+  "id_question": "608",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Arte",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il Medioevo",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 6.3"
+  },
+  "text": "Quale arco è tipico dello stile gotico?",
+  "option": [
+   {
+    "id": "a",
+    "text": "A sesto acuto"
+   },
+   {
+    "id": "b",
+    "text": "Ribassato"
+   },
+   {
+    "id": "c",
+    "text": "Trionfale"
+   },
+   {
+    "id": "d",
+    "text": "A tutto sesto"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "Il gotico usa l'arco a sesto acuto (a punta), che scarica il peso più in verticale e permette edifici alti e slanciati con grandi vetrate.",
+  "informal_explanation": "Arco a punta = gotico: spinge lo sguardo verso il cielo.",
+  "question_response_explanation": "La risposta corretta è «A sesto acuto». L'arco a sesto acuto spinge l'edificio verso l'alto. «Ribassato» è sbagliata: l'arco ribassato è più schiacciato e non caratterizza il gotico. «Trionfale» è sbagliata: l'arco trionfale è un monumento celebrativo romano. «A tutto sesto» è sbagliata: l'arco a tutto sesto, semicircolare, è tipico di romani e romanico."
+ },
+ {
+  "id_question": "609",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Arte",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il Medioevo",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 6.3"
+  },
+  "text": "Dove si trova la Cappella degli Scrovegni affrescata da Giotto?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Siena"
+   },
+   {
+    "id": "b",
+    "text": "Firenze"
+   },
+   {
+    "id": "c",
+    "text": "Padova"
+   },
+   {
+    "id": "d",
+    "text": "Assisi"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Giotto affrescò la Cappella degli Scrovegni a Padova verso il 1303–1305 con le storie di Gioacchino e Anna, della Vergine e di Cristo.",
+  "informal_explanation": "Giotto ha lavorato ad Assisi e a Firenze, ma la Cappella degli Scrovegni è a Padova.",
+  "question_response_explanation": "La risposta corretta è «Padova». A Padova, inizio del Trecento. «Siena» è sbagliata: Siena è la città di Duccio e Simone Martini. «Firenze» è sbagliata: a Firenze Giotto progettò il campanile del Duomo. «Assisi» è sbagliata: ad Assisi gli sono attribuite le storie di san Francesco."
+ },
+ {
+  "id_question": "610",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Arte",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il Quattrocento",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 6.4"
+  },
+  "text": "Chi costruì la cupola di Santa Maria del Fiore a Firenze?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Brunelleschi"
+   },
+   {
+    "id": "b",
+    "text": "Michelangelo"
+   },
+   {
+    "id": "c",
+    "text": "Alberti"
+   },
+   {
+    "id": "d",
+    "text": "Bramante"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "Filippo Brunelleschi realizzò la cupola di Santa Maria del Fiore tra il 1420 e il 1436 senza centine, con una doppia calotta e mattoni a spina di pesce.",
+  "informal_explanation": "Nessuno sapeva come coprire quell'enorme vuoto: ci riuscì Brunelleschi.",
+  "question_response_explanation": "La risposta corretta è «Brunelleschi». Filippo Brunelleschi, 1420–1436. «Michelangelo» è sbagliata: Michelangelo progettò la cupola di San Pietro a Roma. «Alberti» è sbagliata: Alberti progettò la facciata di Santa Maria Novella. «Bramante» è sbagliata: Bramante progettò il primo San Pietro rinascimentale."
+ },
+ {
+  "id_question": "611",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Arte",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il Quattrocento",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 6.4"
+  },
+  "text": "Chi dipinse la Nascita di Venere?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Botticelli"
+   },
+   {
+    "id": "b",
+    "text": "Tiziano"
+   },
+   {
+    "id": "c",
+    "text": "Raffaello"
+   },
+   {
+    "id": "d",
+    "text": "Leonardo"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "La Nascita di Venere (verso il 1485) di Sandro Botticelli, ispirata alla cultura neoplatonica medicea, è conservata agli Uffizi di Firenze.",
+  "informal_explanation": "La dea che arriva sulla conchiglia è di Botticelli.",
+  "question_response_explanation": "La risposta corretta è «Botticelli». Sandro Botticelli; è agli Uffizi. «Tiziano» è sbagliata: Tiziano dipinse la Venere di Urbino, non la Nascita di Venere. «Raffaello» è sbagliata: Raffaello dipinse soprattutto Madonne e le Stanze Vaticane. «Leonardo» è sbagliata: Leonardo non ha dipinto questo soggetto."
+ },
+ {
+  "id_question": "612",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Arte",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il Quattrocento",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 6.4"
+  },
+  "text": "Quale scoperta permette nel Rinascimento di rappresentare lo spazio in modo realistico?",
+  "option": [
+   {
+    "id": "a",
+    "text": "La prospettiva lineare"
+   },
+   {
+    "id": "b",
+    "text": "Il mosaico"
+   },
+   {
+    "id": "c",
+    "text": "Il chiaroscuro"
+   },
+   {
+    "id": "d",
+    "text": "La pittura a olio"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "La prospettiva lineare centrica, studiata da Brunelleschi e teorizzata da Alberti, fa convergere le linee in un punto di fuga; Masaccio la applica nella Trinità.",
+  "informal_explanation": "Le rotaie che si avvicinano in lontananza: la prospettiva riproduce questo effetto sulla parete.",
+  "question_response_explanation": "La risposta corretta è «La prospettiva lineare». La prospettiva, studiata da Brunelleschi e applicata da Masaccio. «Il mosaico» è sbagliata: il mosaico è una tecnica antica e medievale. «Il chiaroscuro» è sbagliata: il chiaroscuro dà volume alle figure, non la profondità dello spazio. «La pittura a olio» è sbagliata: la pittura a olio migliora colori e dettagli, ma non costruisce lo spazio."
+ },
+ {
+  "id_question": "613",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Arte",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il Rinascimento maturo",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 6.5"
+  },
+  "text": "In quale museo si trova la Gioconda?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Musei Vaticani"
+   },
+   {
+    "id": "b",
+    "text": "Prado"
+   },
+   {
+    "id": "c",
+    "text": "Uffizi"
+   },
+   {
+    "id": "d",
+    "text": "Louvre"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "La Gioconda (Monna Lisa) di Leonardo da Vinci è conservata al Louvre di Parigi; Leonardo la portò con sé in Francia, dove morì nel 1519.",
+  "informal_explanation": "La Gioconda è italiana, ma vive a Parigi: Leonardo la portò in Francia.",
+  "question_response_explanation": "La risposta corretta è «Louvre». Al Louvre di Parigi. «Musei Vaticani» è sbagliata: ai Musei Vaticani non c'è la Gioconda. «Prado» è sbagliata: il Prado di Madrid ha una copia d'epoca, non l'originale. «Uffizi» è sbagliata: agli Uffizi ci sono altre opere di Leonardo, non la Gioconda."
+ },
+ {
+  "id_question": "614",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Arte",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il Rinascimento maturo",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 6.5"
+  },
+  "text": "Dove si trova l'Ultima Cena di Leonardo?",
+  "option": [
+   {
+    "id": "a",
+    "text": "In Santa Maria delle Grazie a Milano"
+   },
+   {
+    "id": "b",
+    "text": "Al Louvre"
+   },
+   {
+    "id": "c",
+    "text": "Agli Uffizi"
+   },
+   {
+    "id": "d",
+    "text": "Nella Cappella Sistina"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "L'Ultima Cena (1495–1498) è dipinta da Leonardo sul muro del refettorio del convento di Santa Maria delle Grazie a Milano, con una tecnica sperimentale a secco.",
+  "informal_explanation": "Leonardo la dipinse per i frati domenicani di Milano, sul muro dove mangiavano.",
+  "question_response_explanation": "La risposta corretta è «In Santa Maria delle Grazie a Milano». Sul muro del refettorio di Santa Maria delle Grazie. «Al Louvre» è sbagliata: al Louvre c'è la Gioconda. «Agli Uffizi» è sbagliata: agli Uffizi ci sono altre opere di Leonardo. «Nella Cappella Sistina» è sbagliata: nella Sistina ci sono gli affreschi di Michelangelo."
+ },
+ {
+  "id_question": "615",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Arte",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il Rinascimento maturo",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 6.5"
+  },
+  "text": "Chi dipinse la volta della Cappella Sistina?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Leonardo"
+   },
+   {
+    "id": "b",
+    "text": "Michelangelo"
+   },
+   {
+    "id": "c",
+    "text": "Raffaello"
+   },
+   {
+    "id": "d",
+    "text": "Perugino"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "Michelangelo affrescò la volta della Cappella Sistina tra il 1508 e il 1512 per papa Giulio II, con storie della Genesi come la Creazione di Adamo; il Giudizio universale è del 1536–1541.",
+  "informal_explanation": "Michelangelo era scultore, ma dipinse da solo quell'immensa volta in quattro anni.",
+  "question_response_explanation": "La risposta corretta è «Michelangelo». Michelangelo, tra il 1508 e il 1512. «Leonardo» è sbagliata: Leonardo non lavorò nella Sistina. «Raffaello» è sbagliata: Raffaello lavorava nello stesso periodo nelle Stanze Vaticane. «Perugino» è sbagliata: Perugino dipinse alcuni affreschi alle pareti, non la volta."
+ },
+ {
+  "id_question": "616",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Arte",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il Rinascimento maturo",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 6.5"
+  },
+  "text": "Quale opera di Raffaello mostra Platone e Aristotele al centro?",
+  "option": [
+   {
+    "id": "a",
+    "text": "La Trasfigurazione"
+   },
+   {
+    "id": "b",
+    "text": "Lo Sposalizio della Vergine"
+   },
+   {
+    "id": "c",
+    "text": "La Scuola di Atene"
+   },
+   {
+    "id": "d",
+    "text": "Il Parnaso"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "La Scuola di Atene (1509–1511), nella Stanza della Segnatura, rappresenta i filosofi antichi: al centro Platone, che indica il cielo, e Aristotele, che indica la terra.",
+  "informal_explanation": "Platone punta in alto, al mondo delle idee; Aristotele verso il basso, alla realtà concreta.",
+  "question_response_explanation": "La risposta corretta è «La Scuola di Atene». La Scuola di Atene, nelle Stanze Vaticane. «La Trasfigurazione» è sbagliata: la Trasfigurazione è l'ultima opera di Raffaello, con Cristo trasfigurato. «Lo Sposalizio della Vergine» è sbagliata: lo Sposalizio della Vergine raffigura il matrimonio di Maria. «Il Parnaso» è sbagliata: il Parnaso raffigura Apollo e i poeti."
+ },
+ {
+  "id_question": "617",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Arte",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il Rinascimento maturo",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 6.5"
+  },
+  "text": "In quale museo di Firenze si trova il David di Michelangelo?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Bargello"
+   },
+   {
+    "id": "b",
+    "text": "Uffizi"
+   },
+   {
+    "id": "c",
+    "text": "Galleria dell'Accademia"
+   },
+   {
+    "id": "d",
+    "text": "Palazzo Pitti"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Il David originale (1501–1504) fu spostato nel 1873 da piazza della Signoria alla Galleria dell'Accademia; in piazza c'è una copia.",
+  "informal_explanation": "Quello in piazza è una copia: l'originale è al riparo, all'Accademia.",
+  "question_response_explanation": "La risposta corretta è «Galleria dell'Accademia». L'originale è alla Galleria dell'Accademia; in piazza della Signoria c'è una copia. «Bargello» è sbagliata: il Bargello ospita il David di Donatello, non quello di Michelangelo. «Uffizi» è sbagliata: agli Uffizi ci sono soprattutto dipinti. «Palazzo Pitti» è sbagliata: Palazzo Pitti ospita gallerie di pittura e arredi."
+ },
+ {
+  "id_question": "618",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Arte",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il Barocco",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 6.6"
+  },
+  "text": "Quale pittore è celebre per i forti contrasti di luce e ombra, come nella Vocazione di san Matteo?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Tiziano"
+   },
+   {
+    "id": "b",
+    "text": "Bernini"
+   },
+   {
+    "id": "c",
+    "text": "Caravaggio"
+   },
+   {
+    "id": "d",
+    "text": "Canova"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Caravaggio usa una luce radente che emerge dal buio (luminismo, chiaroscuro drammatico): nella Vocazione di san Matteo la luce segue il gesto di Cristo.",
+  "informal_explanation": "In Caravaggio la luce entra come un faro in una stanza buia e indica chi conta.",
+  "question_response_explanation": "La risposta corretta è «Caravaggio». Caravaggio; l'opera è in San Luigi dei Francesi a Roma. «Tiziano» è sbagliata: Tiziano è il maestro del colore veneziano. «Bernini» è sbagliata: Bernini fu soprattutto scultore e architetto. «Canova» è sbagliata: Canova è uno scultore neoclassico."
+ },
+ {
+  "id_question": "619",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Arte",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il Barocco",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 6.6"
+  },
+  "text": "Chi progettò il colonnato di piazza San Pietro?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Borromini"
+   },
+   {
+    "id": "b",
+    "text": "Michelangelo"
+   },
+   {
+    "id": "c",
+    "text": "Bramante"
+   },
+   {
+    "id": "d",
+    "text": "Bernini"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "Gian Lorenzo Bernini progettò il colonnato di piazza San Pietro (1656–1667): due bracci curvi di 284 colonne, come braccia che accolgono i fedeli.",
+  "informal_explanation": "Il colonnato è un abbraccio di pietra: l'idea è di Bernini.",
+  "question_response_explanation": "La risposta corretta è «Bernini». Gian Lorenzo Bernini. «Borromini» è sbagliata: Borromini, rivale di Bernini, progettò San Carlo alle Quattro Fontane. «Michelangelo» è sbagliata: Michelangelo progettò la cupola di San Pietro. «Bramante» è sbagliata: Bramante progettò la prima basilica rinascimentale."
+ },
+ {
+  "id_question": "620",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Arte",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Neoclassicismo e Romanticismo",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 6.7"
+  },
+  "text": "Chi scolpì Amore e Psiche?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Michelangelo"
+   },
+   {
+    "id": "b",
+    "text": "Donatello"
+   },
+   {
+    "id": "c",
+    "text": "Gian Lorenzo Bernini"
+   },
+   {
+    "id": "d",
+    "text": "Antonio Canova"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "Amore e Psiche (1788–1793), al Louvre, è un capolavoro di Antonio Canova, il maggiore scultore neoclassico: marmo levigato, grazia ed equilibrio.",
+  "informal_explanation": "Due figure in un abbraccio perfetto e calmo: è la delicatezza di Canova.",
+  "question_response_explanation": "La risposta corretta è «Antonio Canova». Canova, grande scultore neoclassico. «Michelangelo» è sbagliata: Michelangelo è del Rinascimento. «Donatello» è sbagliata: Donatello è uno scultore del Quattrocento. «Gian Lorenzo Bernini» è sbagliata: Bernini scolpì Apollo e Dafne, in stile barocco."
+ },
+ {
+  "id_question": "621",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Arte",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Neoclassicismo e Romanticismo",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 6.7"
+  },
+  "text": "Chi dipinse Il bacio (1859)?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Eugène Delacroix"
+   },
+   {
+    "id": "b",
+    "text": "Gustav Klimt"
+   },
+   {
+    "id": "c",
+    "text": "Giovanni Fattori"
+   },
+   {
+    "id": "d",
+    "text": "Francesco Hayez"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "Il bacio di Francesco Hayez (1859, Pinacoteca di Brera) è un'icona del Romanticismo italiano, letto anche come allegoria dell'alleanza tra Italia e Francia nel Risorgimento.",
+  "informal_explanation": "Il bacio «romantico» del 1859 è di Hayez; quello d'oro, del Novecento, è di Klimt.",
+  "question_response_explanation": "La risposta corretta è «Francesco Hayez». Francesco Hayez; un Bacio famoso è anche di Klimt, ma del 1907–1908. «Eugène Delacroix» è sbagliata: Delacroix dipinse La Libertà che guida il popolo. «Gustav Klimt» è sbagliata: il Bacio di Klimt è del 1907–1908. «Giovanni Fattori» è sbagliata: Fattori è il pittore dei Macchiaioli."
+ },
+ {
+  "id_question": "622",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Arte",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Impressionismo e oltre",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 6.8"
+  },
+  "text": "Da quale quadro prende il nome l'Impressionismo?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Le ninfee"
+   },
+   {
+    "id": "b",
+    "text": "Colazione sull'erba"
+   },
+   {
+    "id": "c",
+    "text": "Impressione, levar del sole"
+   },
+   {
+    "id": "d",
+    "text": "La Grenouillère"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Impressione, levar del sole (1872) di Claude Monet, esposto nel 1874, fu deriso da un critico che chiamò il gruppo «impressionisti»: il nome restò.",
+  "informal_explanation": "Il nome del movimento nasce da una presa in giro del titolo del quadro di Monet.",
+  "question_response_explanation": "La risposta corretta è «Impressione, levar del sole». Il quadro di Claude Monet esposto nel 1874. «Le ninfee» è sbagliata: le Ninfee sono una serie tarda di Monet. «Colazione sull'erba» è sbagliata: la Colazione sull'erba è di Manet, del 1863. «La Grenouillère» è sbagliata: La Grenouillère è un soggetto dipinto da Monet e Renoir, ma non diede il nome al movimento."
+ },
+ {
+  "id_question": "623",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Arte",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Impressionismo e oltre",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 6.8"
+  },
+  "text": "Chi dipinse la Notte stellata (1889)?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Paul Cézanne"
+   },
+   {
+    "id": "b",
+    "text": "Claude Monet"
+   },
+   {
+    "id": "c",
+    "text": "Paul Gauguin"
+   },
+   {
+    "id": "d",
+    "text": "Vincent van Gogh"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "La Notte stellata (1889) di Vincent van Gogh, dipinta a Saint-Rémy-de-Provence, è conservata al MoMA di New York.",
+  "informal_explanation": "Il cielo che vortica con le stelle giganti è di van Gogh.",
+  "question_response_explanation": "La risposta corretta è «Vincent van Gogh». Van Gogh; oggi è al MoMA di New York. «Paul Cézanne» è sbagliata: Cézanne dipinse la montagna Sainte-Victoire. «Claude Monet» è sbagliata: Monet è il pittore delle ninfee e della luce impressionista. «Paul Gauguin» è sbagliata: Gauguin è legato a Tahiti."
+ },
+ {
+  "id_question": "624",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Arte",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Le avanguardie del Novecento",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 6.9"
+  },
+  "text": "Quale movimento esalta velocità, macchine e modernità?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Futurismo"
+   },
+   {
+    "id": "b",
+    "text": "Cubismo"
+   },
+   {
+    "id": "c",
+    "text": "Surrealismo"
+   },
+   {
+    "id": "d",
+    "text": "Dada"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "Il Futurismo, fondato da Filippo Tommaso Marinetti con il manifesto del 1909, esalta la velocità, la macchina, la città moderna e il dinamismo.",
+  "informal_explanation": "Per i futuristi un'auto da corsa è più bella di una statua antica.",
+  "question_response_explanation": "La risposta corretta è «Futurismo». Il Futurismo, con il manifesto di Marinetti del 1909. «Cubismo» è sbagliata: il Cubismo scompone le forme in volumi geometrici. «Surrealismo» è sbagliata: il Surrealismo esplora il sogno e l'inconscio. «Dada» è sbagliata: il Dada è provocazione e anti-arte."
+ },
+ {
+  "id_question": "625",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Arte",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Tecniche e musei",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 6.10"
+  },
+  "text": "Che cos'è un affresco?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Un mosaico di vetro"
+   },
+   {
+    "id": "b",
+    "text": "Una scultura in gesso"
+   },
+   {
+    "id": "c",
+    "text": "Colori stesi sull'intonaco ancora fresco"
+   },
+   {
+    "id": "d",
+    "text": "Un dipinto a olio su tela"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "L'affresco si dipinge con pigmenti diluiti in acqua sull'intonaco ancora umido: asciugando, la calce fissa il colore nel muro (carbonatazione).",
+  "informal_explanation": "Si dipinge «a fresco», cioè sul muro bagnato: così il colore diventa parte della parete.",
+  "question_response_explanation": "La risposta corretta è «Colori stesi sull'intonaco ancora fresco». Asciugando, il colore resta nel muro. «Un mosaico di vetro» è sbagliata: il mosaico si fa con tessere, non con colori stesi. «Una scultura in gesso» è sbagliata: una scultura in gesso non è una pittura. «Un dipinto a olio su tela» è sbagliata: l'olio su tela è un'altra tecnica."
+ },
+ {
+  "id_question": "626",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Arte",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Paradossi nell'arte",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 6.11"
+  },
+  "text": "Quale artista disegnò la Cascata in cui l'acqua torna in cima?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Pablo Picasso"
+   },
+   {
+    "id": "b",
+    "text": "M. C. Escher"
+   },
+   {
+    "id": "c",
+    "text": "Salvador Dalí"
+   },
+   {
+    "id": "d",
+    "text": "René Magritte"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "Cascata (1961) di M. C. Escher è una litografia che rappresenta un circuito d'acqua impossibile, costruito sul triangolo di Penrose: l'acqua scende e torna in cima.",
+  "informal_explanation": "L'acqua sembra sempre scendere, eppure torna all'inizio: è un trucco di Escher.",
+  "question_response_explanation": "La risposta corretta è «M. C. Escher». Escher, 1961. «Pablo Picasso» è sbagliata: Picasso è il fondatore del Cubismo. «Salvador Dalí» è sbagliata: Dalí è il pittore surrealista degli orologi molli. «René Magritte» è sbagliata: Magritte gioca con parole e immagini, ma non disegnò la Cascata."
+ },
+ {
+  "id_question": "627",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Arte",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Paradossi nell'arte",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 6.11"
+  },
+  "text": "Chi dipinse una pipa con la scritta «Questa non è una pipa»?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Giorgio de Chirico"
+   },
+   {
+    "id": "b",
+    "text": "Marcel Duchamp"
+   },
+   {
+    "id": "c",
+    "text": "René Magritte"
+   },
+   {
+    "id": "d",
+    "text": "Joan Miró"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Il tradimento delle immagini (1929) di René Magritte mostra una pipa con la scritta «Ceci n'est pas une pipe»: un'immagine non è l'oggetto che rappresenta.",
+  "informal_explanation": "Non puoi fumare quella pipa: è solo il disegno di una pipa.",
+  "question_response_explanation": "La risposta corretta è «René Magritte». Magritte, Il tradimento delle immagini (1929). «Giorgio de Chirico» è sbagliata: De Chirico è il pittore metafisico delle piazze vuote. «Marcel Duchamp» è sbagliata: Duchamp è noto per i ready-made. «Joan Miró» è sbagliata: Miró dipinse forme colorate e fantastiche."
+ },
+ {
+  "id_question": "628",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Arte",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Paradossi nell'arte",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 6.11"
+  },
+  "text": "Che cos'è il triangolo di Penrose?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Un quadro rinascimentale"
+   },
+   {
+    "id": "b",
+    "text": "Una scultura greca"
+   },
+   {
+    "id": "c",
+    "text": "Una figura impossibile"
+   },
+   {
+    "id": "d",
+    "text": "Un tipo di prospettiva"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Il triangolo di Penrose è una figura impossibile: ogni angolo, preso da solo, è coerente, ma l'insieme non può esistere come solido nello spazio tridimensionale.",
+  "informal_explanation": "Lo puoi disegnare, ma non costruire: l'occhio viene ingannato.",
+  "question_response_explanation": "La risposta corretta è «Una figura impossibile». Sembra un solido ma non può esistere nello spazio. «Un quadro rinascimentale» è sbagliata: è un disegno del Novecento, non un quadro rinascimentale. «Una scultura greca» è sbagliata: non è una scultura greca. «Un tipo di prospettiva» è sbagliata: non è un metodo di prospettiva, ma un'illusione che la sfrutta."
+ },
+ {
+  "id_question": "629",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Arte",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Paradossi nell'arte",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 6.11"
+  },
+  "text": "Come si chiama l'opera di Duchamp del 1917, un orinatoio firmato?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Fontana"
+   },
+   {
+    "id": "b",
+    "text": "Il grande vetro"
+   },
+   {
+    "id": "c",
+    "text": "Ruota di bicicletta"
+   },
+   {
+    "id": "d",
+    "text": "Nudo che scende le scale"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "Fontana (1917) è un orinatoio di porcellana firmato «R. Mutt» da Marcel Duchamp: il ready-made afferma che è la scelta dell'artista a fare di un oggetto un'opera d'arte.",
+  "informal_explanation": "Duchamp prende un oggetto qualunque, lo firma e lo espone: l'arte è un'idea, non solo un'abilità.",
+  "question_response_explanation": "La risposta corretta è «Fontana». Il ready-made più famoso. «Il grande vetro» è sbagliata: Il grande vetro è un'opera complessa su vetro. «Ruota di bicicletta» è sbagliata: Ruota di bicicletta (1913) è un altro ready-made di Duchamp, ma non è un orinatoio. «Nudo che scende le scale» è sbagliata: Nudo che scende le scale è un dipinto di Duchamp del 1912."
+ }
+]

@@ -455,6 +455,8 @@ class StudentLabProfileSearchCard extends StatelessWidget {
   }
 
   String _roleLabel() {
+    // Creator e amministratori visibili: «Staff StudentLab» (Admin → Sicurezza).
+    if (user.communityLabel.isNotEmpty) return user.communityLabel;
     switch (
       user.role
           .trim()

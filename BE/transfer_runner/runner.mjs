@@ -1,4 +1,5 @@
 import { get, del } from '@vercel/blob';
+// Il file d'appoggio ora è su Google Drive (cartella dei caricamenti › Trasferimenti); Blob resta solo per i trasferimenti avviati prima.
 import { Storage } from 'megajs';
 import { mkdtemp, rm } from 'node:fs/promises';
 import { createReadStream, createWriteStream } from 'node:fs';
@@ -43,8 +44,23 @@ async function megaCopy(job,file){
  if(verified.sha256!==job.sha256||verified.size!==job.size)throw Error('Copia MEGA non confermata.');
  return target.nodeId;
 }
+let driveClient;
+function driveAccount(){if(!driveClient)driveClient=new Drive(JSON.parse(env.STUDENTLAB_TRANSFER_DRIVE_JSON||'{}'));return driveClient;}
+async function source(job){
+ if(env.STUDENTLAB_TRANSFER_DRIVE_JSON){
+  const drive=driveAccount();const row=await drive.staged(job.pathname);
+  if(row){if(Number(row.size)!==job.size)throw Error('Dimensione errata.');return drive.download(row.id);}
+ }
+ if(!env.BLOB_READ_WRITE_TOKEN)throw Error('File d’appoggio non trovato.');
+ const blob=await get(job.pathname,{access:'private',token:env.BLOB_READ_WRITE_TOKEN});
+ if(!blob||blob.statusCode!==200||!blob.stream)throw Error('Blob non disponibile.');return blob.stream;
+}
+async function removeStaged(pathname){
+ if(env.STUDENTLAB_TRANSFER_DRIVE_JSON){const drive=driveAccount();const row=await drive.staged(pathname);if(row)await drive.remove(row.id);}
+ if(env.BLOB_READ_WRITE_TOKEN)await del(pathname,{token:env.BLOB_READ_WRITE_TOKEN});
+}
 async function driveCopy(job,file,hash){
- const drive=new Drive(JSON.parse(env.STUDENTLAB_TRANSFER_DRIVE_JSON||'{}'));await drive.verify();
+ const drive=driveAccount();await drive.verify();
  const parent=await drive.folder(job.path_segments),fingerprint=drive.fingerprint('temporary-blob',job.id,job.path_segments);
  const existing=await drive.existing(parent,job.filename,fingerprint,job.size);
  const row=existing||await drive.upload(file,{name:job.filename,size:job.size,mime_type:job.mime_type},parent,fingerprint,hash.sha256,hash.md5,()=>{});
@@ -58,12 +74,12 @@ async function api(path,body){
 }
 async function clean(){
  for(const j of await api('/runner/cleanup')){
-  try{checkedPath({...j,size:1,sha256:'0'.repeat(64),filename:'file',path_segments:[]});await del(j.pathname,{token:env.BLOB_READ_WRITE_TOKEN});await api(`/runner/${j.id}/cleaned`,{});}
+  try{checkedPath({...j,size:1,sha256:'0'.repeat(64),filename:'file',path_segments:[]});await removeStaged(j.pathname);await api(`/runner/${j.id}/cleaned`,{});}
   catch{console.log('Pulizia rinviata; nessun file della destinazione eliminato.');}
  }
 }
 export async function main(){
- if(!env.STUDENTLAB_TRANSFER_RUNNER_TOKEN||!env.BLOB_READ_WRITE_TOKEN)throw Error('Secret mancanti.');
+ if(!env.STUDENTLAB_TRANSFER_RUNNER_TOKEN||!(env.STUDENTLAB_TRANSFER_DRIVE_JSON||env.BLOB_READ_WRITE_TOKEN))throw Error('Secret mancanti.');
  await clean();const destinations=[];
  if(env.STUDENTLAB_TRANSFER_DRIVE_JSON)destinations.push('drive');if(env.STUDENTLAB_MEGA_SESSION_JSON)destinations.push('mega');
  if(!destinations.length)throw Error('Configura una destinazione.');
@@ -73,10 +89,9 @@ export async function main(){
   const directory=await mkdtemp(join(tmpdir(),'studentlab-transfer-'));
   try{
    checkedPath(job);const local=join(directory,'file');
-   const blob=await get(job.pathname,{access:'private',token:env.BLOB_READ_WRITE_TOKEN});
-   if(!blob||blob.statusCode!==200||!blob.stream)throw Error('Blob non disponibile.');
+   const stream=await source(job);
    let received=0;const limiter=new Transform({transform(chunk,_,cb){received+=chunk.length;cb(received>job.size?Error('Dimensione errata.'):null,chunk);}});
-   await pipeline(Readable.fromWeb(blob.stream),limiter,createWriteStream(local,{mode:0o600}));
+   await pipeline(Readable.fromWeb(stream),limiter,createWriteStream(local,{mode:0o600}));
    const hash=await digest(createReadStream(local));if(hash.sha256!==job.sha256||hash.size!==job.size)throw Error('Blob alterato o incompleto.');
    const result_id=job.destination==='mega'?await megaCopy(job,local):await driveCopy(job,local,hash);
    await api(`/runner/${job.id}/finish`,{lease_id:job.lease_id,success:true,result_id});

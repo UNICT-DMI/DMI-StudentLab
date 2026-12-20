@@ -93,6 +93,9 @@ class AppUpdateService {
         );
 
     if (maintenance) return info(AppUpdateStatus.maintenance);
+    // Nel sito non si chiede di aggiornare: la pagina è sempre l'ultima pubblicata, e una versione più nuova
+    // segnata dall'admin (per Play o per l'APK) non deve bloccare chi entra dal browser.
+    if (kIsWeb) return info(AppUpdateStatus.upToDate);
 
     final bool newerAvailable = _compareVersions(currentVersion, latestVersion) < 0;
     final bool belowMinimum = _compareVersions(currentVersion, minimumVersion) < 0;

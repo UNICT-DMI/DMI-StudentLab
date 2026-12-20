@@ -1,0 +1,333 @@
+{
+ "schema": "studentlab.dictionary/1",
+ "metadata": {
+  "university": "StudentLab",
+  "department": "Cultura generale",
+  "department_code": "CULTURA",
+  "course": "Scuole superiori",
+  "course_code": "SUPERIORI",
+  "subject": "Teatro",
+  "academic_year": "2025",
+  "teachers": [],
+  "source": "cultura/superiori/question/teatro.json",
+  "generated_from": "glossario del libro «Cultura generale»"
+ },
+ "topics": [
+  {
+   "id": "libro-teatro-1",
+   "title": "Il teatro greco"
+  },
+  {
+   "id": "libro-teatro-2",
+   "title": "Roma e il Medioevo"
+  },
+  {
+   "id": "libro-teatro-3",
+   "title": "La commedia dell'arte"
+  },
+  {
+   "id": "libro-teatro-4",
+   "title": "Shakespeare"
+  },
+  {
+   "id": "libro-teatro-5",
+   "title": "Il Seicento in Spagna e Francia"
+  },
+  {
+   "id": "libro-teatro-6",
+   "title": "Goldoni e il Settecento"
+  },
+  {
+   "id": "libro-teatro-7",
+   "title": "Il teatro moderno"
+  },
+  {
+   "id": "libro-teatro-8",
+   "title": "Pirandello e il Novecento"
+  },
+  {
+   "id": "libro-teatro-9",
+   "title": "Il teatro italiano del Novecento"
+  },
+  {
+   "id": "libro-teatro-10",
+   "title": "Le parole del teatro"
+  },
+  {
+   "id": "libro-teatro-11",
+   "title": "Paradossi e dilemmi del teatro"
+  }
+ ],
+ "entries": [
+  {
+   "id": "Tragedia",
+   "term": "Tragedia",
+   "aliases": [],
+   "topic": "libro-teatro-1",
+   "formal_definition": "Dramma con protagonisti nobili e finale doloroso.",
+   "informal_definition": "Una storia di personaggi importanti che finisce male.",
+   "quiz_question_ids": [
+    "801",
+    "802",
+    "803",
+    "804"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 1 Il teatro greco"
+   }
+  },
+  {
+   "id": "Coro",
+   "term": "Coro",
+   "aliases": [],
+   "topic": "libro-teatro-1",
+   "formal_definition": "Nel teatro greco, gruppo che canta e commenta l'azione.",
+   "informal_definition": "Nel teatro greco, il gruppo che canta e commenta quello che succede in scena.",
+   "quiz_question_ids": [
+    "801",
+    "802",
+    "803",
+    "804"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 1 Il teatro greco"
+   }
+  },
+  {
+   "id": "Skené",
+   "term": "Skené",
+   "aliases": [
+    "skene"
+   ],
+   "topic": "libro-teatro-1",
+   "formal_definition": "Nel teatro greco, l'edificio alle spalle degli attori.",
+   "informal_definition": "La costruzione dietro gli attori nel teatro greco: da qui viene la parola «scena».",
+   "quiz_question_ids": [
+    "801",
+    "802",
+    "803",
+    "804"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 1 Il teatro greco"
+   }
+  },
+  {
+   "id": "Sacra rappresentazione",
+   "term": "Sacra rappresentazione",
+   "aliases": [],
+   "topic": "libro-teatro-2",
+   "formal_definition": "Spettacolo medievale su temi religiosi.",
+   "informal_definition": "Spettacoli del Medioevo che raccontano storie della Bibbia e dei santi.",
+   "quiz_question_ids": [
+    "805",
+    "806"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 2 Roma e il Medioevo"
+   }
+  },
+  {
+   "id": "Canovaccio",
+   "term": "Canovaccio",
+   "aliases": [],
+   "topic": "libro-teatro-3",
+   "formal_definition": "Traccia della trama su cui improvvisavano gli attori della commedia dell'arte.",
+   "informal_definition": "Solo la traccia della storia: le battute gli attori le inventavano sul momento.",
+   "quiz_question_ids": [
+    "807",
+    "808",
+    "809"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 3 La commedia dell'arte"
+   }
+  },
+  {
+   "id": "Maschera",
+   "term": "Maschera",
+   "aliases": [],
+   "topic": "libro-teatro-3",
+   "formal_definition": "Personaggio fisso della commedia dell'arte, con costume e carattere riconoscibili.",
+   "informal_definition": "Personaggi sempre uguali e riconoscibili, come Arlecchino o Pantalone.",
+   "quiz_question_ids": [
+    "807",
+    "808",
+    "809"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 3 La commedia dell'arte"
+   }
+  },
+  {
+   "id": "Unità aristoteliche",
+   "term": "Unità aristoteliche",
+   "aliases": [],
+   "topic": "libro-teatro-5",
+   "formal_definition": "Regole di tempo, luogo e azione della tragedia classica.",
+   "informal_definition": "La tragedia classica dovrebbe svolgersi in un solo giorno, in un solo luogo, con una sola storia.",
+   "quiz_question_ids": [
+    "813",
+    "814",
+    "815"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 5 Il Seicento in Spagna e Francia"
+   }
+  },
+  {
+   "id": "Riforma goldoniana",
+   "term": "Riforma goldoniana",
+   "aliases": [],
+   "topic": "libro-teatro-6",
+   "formal_definition": "Passaggio dal canovaccio a commedie scritte con personaggi realistici.",
+   "informal_definition": "Goldoni sostituisce l'improvvisazione con commedie scritte e personaggi realistici.",
+   "quiz_question_ids": [
+    "816",
+    "817"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 6 Goldoni e il Settecento"
+   }
+  },
+  {
+   "id": "Metodo Stanislavskij",
+   "term": "Metodo Stanislavskij",
+   "aliases": [],
+   "topic": "libro-teatro-7",
+   "formal_definition": "Tecnica di recitazione basata sull'immedesimazione nel personaggio.",
+   "informal_definition": "L'attore si cala nei panni del personaggio fino a provarne le emozioni.",
+   "quiz_question_ids": [
+    "818",
+    "819"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 7 Il teatro moderno"
+   }
+  },
+  {
+   "id": "Teatro epico",
+   "term": "Teatro epico",
+   "aliases": [],
+   "topic": "libro-teatro-8",
+   "formal_definition": "Teatro di Brecht che fa ragionare lo spettatore invece di commuoverlo.",
+   "informal_definition": "Brecht vuole che lo spettatore pensi e giudichi, non che si commuova.",
+   "quiz_question_ids": [
+    "820",
+    "821",
+    "822"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 8 Pirandello e il Novecento"
+   }
+  },
+  {
+   "id": "Straniamento",
+   "term": "Straniamento",
+   "aliases": [],
+   "topic": "libro-teatro-8",
+   "formal_definition": "Effetto che distacca lo spettatore dalla storia per farlo riflettere.",
+   "informal_definition": "Un effetto che ti «stacca» dalla storia per ricordarti che è teatro e farti riflettere.",
+   "quiz_question_ids": [
+    "820",
+    "821",
+    "822"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 8 Pirandello e il Novecento"
+   }
+  },
+  {
+   "id": "Teatro dell'assurdo",
+   "term": "Teatro dell'assurdo",
+   "aliases": [],
+   "topic": "libro-teatro-8",
+   "formal_definition": "Teatro del Novecento sul vuoto e l'incomunicabilità: Beckett, Ionesco.",
+   "informal_definition": "Storie senza senso apparente che mostrano quanto è difficile capirsi, come Aspettando Godot.",
+   "quiz_question_ids": [
+    "820",
+    "821",
+    "822"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 8 Pirandello e il Novecento"
+   }
+  },
+  {
+   "id": "Proscenio",
+   "term": "Proscenio",
+   "aliases": [],
+   "topic": "libro-teatro-10",
+   "formal_definition": "Parte del palcoscenico più vicina al pubblico.",
+   "informal_definition": "La parte del palco più vicina al pubblico.",
+   "quiz_question_ids": [
+    "825"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 10 Le parole del teatro"
+   }
+  },
+  {
+   "id": "Quinte",
+   "term": "Quinte",
+   "aliases": [],
+   "topic": "libro-teatro-10",
+   "formal_definition": "Pannelli ai lati del palco da cui entrano ed escono gli attori.",
+   "informal_definition": "I pannelli ai lati del palco dove gli attori aspettano di entrare.",
+   "quiz_question_ids": [
+    "825"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 10 Le parole del teatro"
+   }
+  },
+  {
+   "id": "Drammaturgo",
+   "term": "Drammaturgo",
+   "aliases": [],
+   "topic": "libro-teatro-10",
+   "formal_definition": "Autore di testi teatrali.",
+   "informal_definition": "Chi scrive i testi per il teatro.",
+   "quiz_question_ids": [
+    "825"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 10 Le parole del teatro"
+   }
+  },
+  {
+   "id": "Paradosso dell'attore",
+   "term": "Paradosso dell'attore",
+   "aliases": [],
+   "topic": "libro-teatro-11",
+   "formal_definition": "Tesi di Diderot: il grande attore non prova le emozioni che recita.",
+   "informal_definition": "Secondo Diderot l'attore più bravo è quello che resta freddo mentre fa piangere il pubblico.",
+   "quiz_question_ids": [
+    "826",
+    "827",
+    "828",
+    "829"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 11 Paradossi e dilemmi del teatro"
+   }
+  },
+  {
+   "id": "Dilemma",
+   "term": "Dilemma",
+   "aliases": [],
+   "topic": "libro-teatro-11",
+   "formal_definition": "Scelta tra due alternative, entrambe difficili o dolorose.",
+   "informal_definition": "Devi scegliere tra due strade ed entrambe sono difficili.",
+   "quiz_question_ids": [
+    "826",
+    "827",
+    "828",
+    "829"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 11 Paradossi e dilemmi del teatro"
+   }
+  }
+ ]
+}

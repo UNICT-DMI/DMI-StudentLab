@@ -1,3 +1,4 @@
+from services.admin_permissions import staff_can
 from fastapi import APIRouter, Depends, HTTPException
 from sqlalchemy.orm import Session
 
@@ -192,7 +193,7 @@ def api_quiz_assignment_detail(
             )
 
         if (
-            current_user.role not in {"admin", "creator"}
+            not staff_can(current_user, "domande")
             and assignment.teacher_id != current_user.id
         ):
             allowed = can_user_access_quiz_assignment(

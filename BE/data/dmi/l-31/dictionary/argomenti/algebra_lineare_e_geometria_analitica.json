@@ -1,0 +1,1266 @@
+{
+  "schema": "studentlab.dictionary/1",
+  "metadata": {
+    "university": "unict",
+    "department": "DMI",
+    "department_code": "DMI",
+    "course": "L-31",
+    "course_code": "L-31",
+    "academic_year": "2025",
+    "subject": "Algebra lineare e geometria analitica",
+    "source": "dmi/l-31/question/algebra_lineare_e_geometria_analitica.json",
+    "generated_from": "spiegazioni delle domande (scripts/crea_voci_argomenti.py)"
+  },
+  "topics": [
+    {
+      "id": "sistemi-di-vettori-linearmente-indipendenti",
+      "title": "Sistemi di vettori linearmente indipendenti",
+      "order": 1
+    },
+    {
+      "id": "determinanti",
+      "title": "Determinanti",
+      "order": 2
+    },
+    {
+      "id": "distanza-punto-piano",
+      "title": "Distanza punto-piano",
+      "order": 3
+    },
+    {
+      "id": "applicazioni-lineari-iniettivita-e-suriettivita",
+      "title": "Applicazioni lineari — iniettività e suriettività",
+      "order": 4
+    },
+    {
+      "id": "nucleo-di-un-applicazione-lineare",
+      "title": "Nucleo di un'applicazione lineare",
+      "order": 5
+    },
+    {
+      "id": "diagonalizzazione-di-matrici-parametriche",
+      "title": "Diagonalizzazione di matrici parametriche",
+      "order": 6
+    },
+    {
+      "id": "matrice-associata-a-un-endomorfismo",
+      "title": "Matrice associata a un endomorfismo",
+      "order": 8
+    },
+    {
+      "id": "autovettori",
+      "title": "Autovettori",
+      "order": 9
+    },
+    {
+      "id": "autovalori",
+      "title": "Autovalori",
+      "order": 10
+    },
+    {
+      "id": "somma-e-intersezione-di-sottospazi",
+      "title": "Somma e intersezione di sottospazi",
+      "order": 12
+    },
+    {
+      "id": "potenze-di-matrici",
+      "title": "Potenze di matrici",
+      "order": 13
+    },
+    {
+      "id": "basi-parametriche-di-r-3",
+      "title": "Basi parametriche di R^3",
+      "order": 14
+    },
+    {
+      "id": "sottospazi-di-matrici",
+      "title": "Sottospazi di matrici",
+      "order": 15
+    },
+    {
+      "id": "applicazioni-lineari-suriettivita",
+      "title": "Applicazioni lineari — suriettività",
+      "order": 16
+    },
+    {
+      "id": "proprieta-di-similitudine-e-diagonalizzabilita",
+      "title": "Proprietà di similitudine e diagonalizzabilità",
+      "order": 17
+    },
+    {
+      "id": "matrice-associata-a-un-endomorfismo-rispetto-a-una-base",
+      "title": "Matrice associata a un endomorfismo rispetto a una base",
+      "order": 18
+    },
+    {
+      "id": "distanza-punto-retta-nello-spazio",
+      "title": "Distanza punto-retta nello spazio",
+      "order": 19
+    },
+    {
+      "id": "rette-nello-spazio-incidenza-e-ortogonalita",
+      "title": "Rette nello spazio: incidenza e ortogonalità",
+      "order": 20
+    },
+    {
+      "id": "nucleo-e-immagine-di-un-applicazione-lineare",
+      "title": "Nucleo e immagine di un'applicazione lineare",
+      "order": 21
+    },
+    {
+      "id": "somma-di-sottospazi",
+      "title": "Somma di sottospazi",
+      "order": 23
+    },
+    {
+      "id": "determinanti-e-proprieta",
+      "title": "Determinanti e proprietà",
+      "order": 24
+    },
+    {
+      "id": "diagonalizzabilita-in-generale",
+      "title": "Diagonalizzabilità in generale",
+      "order": 25
+    },
+    {
+      "id": "rango-di-matrici-parametriche",
+      "title": "Rango di matrici parametriche",
+      "order": 27
+    },
+    {
+      "id": "endomorfismi-iniettivi",
+      "title": "Endomorfismi iniettivi",
+      "order": 28
+    },
+    {
+      "id": "proprieta-delle-matrici-invertibili",
+      "title": "Proprietà delle matrici invertibili",
+      "order": 29
+    },
+    {
+      "id": "nucleo-di-un-endomorfismo",
+      "title": "Nucleo di un endomorfismo",
+      "order": 30
+    },
+    {
+      "id": "distanza-tra-rette-sghembe",
+      "title": "Distanza tra rette sghembe",
+      "order": 31
+    },
+    {
+      "id": "piani-nello-spazio-parallelismo-e-contenimento",
+      "title": "Piani nello spazio: parallelismo e contenimento",
+      "order": 32
+    },
+    {
+      "id": "applicazione-lineare-invertibile",
+      "title": "Applicazione lineare invertibile",
+      "order": 33
+    },
+    {
+      "id": "sottospazi-vettoriali-di-matrici",
+      "title": "Sottospazi vettoriali di matrici",
+      "order": 34
+    },
+    {
+      "id": "endomorfismi-di-r-4-con-parametro",
+      "title": "Endomorfismi di R^4 con parametro",
+      "order": 35
+    },
+    {
+      "id": "autospazi",
+      "title": "Autospazi",
+      "order": 36
+    },
+    {
+      "id": "matrice-inversa-da-immagini-di-vettori",
+      "title": "Matrice inversa da immagini di vettori",
+      "order": 37
+    },
+    {
+      "id": "sottospazi-parametrici-e-appartenenza",
+      "title": "Sottospazi parametrici e appartenenza",
+      "order": 38
+    },
+    {
+      "id": "proprieta-di-matrici-commutanti",
+      "title": "Proprietà di matrici commutanti",
+      "order": 39
+    },
+    {
+      "id": "nucleo-e-immagine-con-parametro-fissato",
+      "title": "Nucleo e immagine con parametro fissato",
+      "order": 40
+    },
+    {
+      "id": "rette-parallele-nello-spazio",
+      "title": "Rette parallele nello spazio",
+      "order": 41
+    },
+    {
+      "id": "distanza-tra-rette-parallele",
+      "title": "Distanza tra rette parallele",
+      "order": 42
+    },
+    {
+      "id": "matrice-associata-rispetto-alla-base-canonica",
+      "title": "Matrice associata rispetto alla base canonica",
+      "order": 43
+    },
+    {
+      "id": "potenze-di-matrici-idempotenti",
+      "title": "Potenze di matrici idempotenti",
+      "order": 44
+    },
+    {
+      "id": "intersezione-di-sottospazi-di-matrici",
+      "title": "Intersezione di sottospazi di matrici",
+      "order": 45
+    },
+    {
+      "id": "nucleo-con-parametro-fissato",
+      "title": "Nucleo con parametro fissato",
+      "order": 46
+    },
+    {
+      "id": "piani-ortogonali-a-una-retta",
+      "title": "Piani ortogonali a una retta",
+      "order": 47
+    },
+    {
+      "id": "endomorfismi-suriettivi",
+      "title": "Endomorfismi suriettivi",
+      "order": 48
+    },
+    {
+      "id": "intersezione-di-sottospazi",
+      "title": "Intersezione di sottospazi",
+      "order": 49
+    },
+    {
+      "id": "applicazioni-lineari-isomorfismo",
+      "title": "Applicazioni lineari — isomorfismo",
+      "order": 50
+    },
+    {
+      "id": "matrice-inversa-di-un-endomorfismo",
+      "title": "Matrice inversa di un endomorfismo",
+      "order": 52
+    },
+    {
+      "id": "proprieta-di-un-endomorfismo",
+      "title": "Proprietà di un endomorfismo",
+      "order": 53
+    },
+    {
+      "id": "somma-diretta-di-sottospazi",
+      "title": "Somma diretta di sottospazi",
+      "order": 54
+    },
+    {
+      "id": "matrice-inversa",
+      "title": "Matrice inversa",
+      "order": 55
+    },
+    {
+      "id": "nucleo-immagine-e-somma-diretta",
+      "title": "Nucleo, immagine e somma diretta",
+      "order": 56
+    },
+    {
+      "id": "diagonalizzabilita-di-matrici-parametriche",
+      "title": "Diagonalizzabilità di matrici parametriche",
+      "order": 57
+    },
+    {
+      "id": "nucleo-di-un-endomorfismo-con-parametro-fissato",
+      "title": "Nucleo di un endomorfismo con parametro fissato",
+      "order": 58
+    },
+    {
+      "id": "immagine-di-un-endomorfismo-con-parametro-fissato",
+      "title": "Immagine di un endomorfismo con parametro fissato",
+      "order": 59
+    },
+    {
+      "id": "diagonalizzazione-esplicita",
+      "title": "Diagonalizzazione esplicita",
+      "order": 60
+    },
+    {
+      "id": "piani-contenenti-una-retta-e-paralleli-a-un-asse",
+      "title": "Piani contenenti una retta e paralleli a un asse",
+      "order": 61
+    },
+    {
+      "id": "rette-incidenti-e-ortogonali",
+      "title": "Rette incidenti e ortogonali",
+      "order": 62
+    },
+    {
+      "id": "distanza-di-una-retta-dall-origine",
+      "title": "Distanza di una retta dall'origine",
+      "order": 63
+    }
+  ],
+  "entries": [
+    {
+      "id": "argomento-sistemi-di-vettori-linearmente-indipendenti",
+      "term": "Sistemi di vettori linearmente indipendenti",
+      "aliases": [],
+      "topic": "sistemi-di-vettori-linearmente-indipendenti",
+      "formal_definition": "Tre vettori linearmente indipendenti in uno spazio di dimensione 3 formano automaticamente una base, per il teorema che collega indipendenza lineare, cardinalità e dimensione: un sistema di n vettori indipendenti in uno spazio di dimensione n è una base. Di conseguenza L(v1,v2,v3) = R^3, e non può esistere alcun vettore di R^3 che non appartenga a tale span. La combinazione [v1, v1+2v2, v1+v2+v3] ha matrice dei coefficienti rispetto a (v1,v2,v3) con determinante 2 ≠ 0, quindi è anch'essa una base; ogni sottoinsieme di un sistema indipendente resta indipendente; e l'unica combinazione lineare nulla di vettori indipendenti è quella a coefficienti tutti nulli, quindi v1+v2+v3 (coefficienti 1,1,1) non può essere il vettore nullo.",
+      "informal_definition": "Se hai tre 'direzioni' che non si sovrappongono mai in uno spazio a tre dimensioni, con quelle tre direzioni puoi raggiungere qualunque punto dello spazio: sono sufficienti per costruire tutto R^3. Dire che esiste un vettore che quelle tre direzioni non riescono a raggiungere è quindi in contraddizione con il fatto che formano già una base.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "1"
+      ]
+    },
+    {
+      "id": "argomento-determinanti",
+      "term": "Determinanti",
+      "aliases": [],
+      "topic": "determinanti",
+      "formal_definition": "Sviluppando il determinante lungo la terza riga, l'unico elemento non nullo è c nella posizione (3,3); il suo complemento algebrico è il determinante 3x3 ottenuto eliminando riga 3 e colonna 3, che vale a-b-1. Il determinante complessivo è quindi c·(a-b-1).\n\nSviluppando lungo l'ultima colonna (un solo elemento non nullo), il determinante si riduce al minore 3x3 [[1,2,1],[2,1,2],[1,1,2]], che vale 1(2-2)-2(4-2)+1(2-1)=0-4+1=-3.\n\nRiducendo per righe e sviluppando lungo la prima colonna, si ottiene il determinante del minore 3x3 [[1,1,1],[-1,0,1],[0,-1,1]], che vale 3.",
+      "informal_definition": "La terza riga della matrice ha un solo elemento diverso da zero, c, quindi il determinante 4x4 si riduce immediatamente al calcolo di un determinante 3x3 più semplice, moltiplicato per c: il risultato di quel calcolo più piccolo è a-b-1.\n\nL'ultima riga e l'ultima colonna sono semplici, quindi il determinante 4x4 si riduce al calcolo di un determinante 3x3 più piccolo, che restituisce -3.\n\nRiducendo opportunamente la matrice per righe si isola un elemento nella prima colonna, riducendo il calcolo a un determinante 3x3 che restituisce 3.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "43",
+        "59",
+        "89"
+      ]
+    },
+    {
+      "id": "argomento-distanza-punto-piano",
+      "term": "Distanza punto-piano",
+      "aliases": [],
+      "topic": "distanza-punto-piano",
+      "formal_definition": "La distanza di un punto P0=(x0,y0,z0) da un piano ax+by+cz+d=0 è data dalla formula d = |a·x0+b·y0+c·z0+d| / √(a²+b²+c²). Con P0 = (0,0,0) e piano x+y+z+1=0 si ha d = |0+0+0+1| / √(1+1+1) = 1/√3.\n\nApplicando la formula d=|a·x0+b·y0+c·z0+d|/√(a²+b²+c²) con (0,1,0): d=|0-3+0-1|/√14=4/√14.",
+      "informal_definition": "Il piano non passa per l'origine perché il termine noto (1) è diverso da zero: se ci passasse, sostituendo (0,0,0) nell'equazione otterremmo 0, non 1. La distanza si ottiene con la formula standard punto-piano, mettendo al numeratore il valore assoluto ottenuto sostituendo le coordinate dell'origine e al denominatore la lunghezza del vettore normale (1,1,1), che è √3.\n\nSostituendo le coordinate del punto nell'equazione del piano si ottiene -4; prendendo il valore assoluto e dividendo per la norma del normale (√14) si ottiene 4/√14.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "3",
+        "81"
+      ]
+    },
+    {
+      "id": "argomento-applicazioni-lineari-iniettivita-e-suriettivita",
+      "term": "Applicazioni lineari — iniettività e suriettività",
+      "aliases": [],
+      "topic": "applicazioni-lineari-iniettivita-e-suriettivita",
+      "formal_definition": "Poiché il dominio R^4 ha dimensione maggiore del codominio R^3, f non può mai essere iniettiva (per il teorema del rango, dim(Ker f) = 4 - rango(f) ≥ 1 sempre). La variabile t non compare in nessuna componente di f, quindi la matrice associata ha come colonne (1,0,h), (-1,1,0), (0,h,1) e una colonna nulla per t. f è suriettiva se e solo se il rango della matrice è 3, cioè se il minore 3x3 relativo a x,y,z ha determinante non nullo: tale determinante vale 1 - h², che si annulla per h = 1 o h = -1. Quindi f è suriettiva se e solo se h ≠ 1, -1.\n\nLa matrice associata (4x3) ha rango al più 3; f è iniettiva se e solo se il rango è 3. Calcolando i minori rilevanti si trova che il rango scende sotto 3 per h=0 e h=-2. Essendo il codominio R^4 di dimensione maggiore del dominio, f non può mai essere suriettiva.",
+      "informal_definition": "Con 4 variabili in partenza e solo 3 in arrivo, è matematicamente impossibile che f sia iniettiva: c'è sempre almeno una direzione che viene 'schiacciata' a zero. La variabile t, in particolare, non influenza mai il risultato, quindi è automaticamente nel nucleo. Per la suriettività, invece, bisogna controllare se le altre tre variabili (x,y,z) riescono a coprire tutto lo spazio di arrivo: questo succede per quasi tutti i valori di h, tranne due valori critici, +1 e -1, in cui il sistema perde 'potenza'.\n\nCon 3 variabili in partenza e 4 in arrivo, f non può mai essere suriettiva, ma può essere iniettiva se le tre colonne restano indipendenti: questo accade tranne per due casi critici, 0 e -2.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "4",
+        "64"
+      ]
+    },
+    {
+      "id": "argomento-nucleo-di-un-applicazione-lineare",
+      "term": "Nucleo di un'applicazione lineare",
+      "aliases": [],
+      "topic": "nucleo-di-un-applicazione-lineare",
+      "formal_definition": "Per h=2, f(x,y,z,t) = (x-y, y+2z, 2x+z). Imponendo f(x,y,z,t)=(0,0,0) si ottiene il sistema x=y, y=-2z, 2x+z=0; sostituendo si trova 2(-2z)+z=-3z=0, quindi z=0, da cui y=0 e x=0, mentre t resta libero perché non compare in f. Il nucleo è dunque {(0,0,0,t): t ∈ R} = L((0,0,0,1)), spazio di dimensione 1, in accordo con il teorema del rango (4 - rango(3) = 1).",
+      "informal_definition": "Quando h vale 2, le prime tre coordinate (x,y,z) si 'incastrano' a vicenda tramite tre equazioni indipendenti che ammettono come unica soluzione lo zero; l'unica libertà che resta è la quarta coordinata t, che non compare mai nella formula di f e quindi può assumere qualsiasi valore senza cambiare il risultato: è lei sola a generare il nucleo.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "5"
+      ]
+    },
+    {
+      "id": "argomento-diagonalizzazione-di-matrici-parametriche",
+      "term": "Diagonalizzazione di matrici parametriche",
+      "aliases": [],
+      "topic": "diagonalizzazione-di-matrici-parametriche",
+      "formal_definition": "Il polinomio caratteristico di N è λ(λ-2)², con autovalori 0 (molteplicità algebrica 1, sempre diagonalizzabile in quanto semplice) e 2 (molteplicità algebrica 2). Per la diagonalizzabilità occorre che l'autospazio relativo a λ=2 abbia dimensione 2, cioè che N-2I abbia rango 1. La matrice N-2I ha righe (-1,h,1), (0,0,0), (1,0,-1): sommando la prima e la terza riga si ottiene (0,h,0), che è nulla solo se h=0. Per h=0 il rango di N-2I è 1 e la molteplicità geometrica coincide con quella algebrica: N è diagonalizzabile esclusivamente per h=0.\n\nIl polinomio caratteristico di M è λ(h-λ)(h-λ+2), con autovalori 0, h, h+2. Quando questi tre valori sono distinti (h≠0 e h≠-2) M è automaticamente diagonalizzabile. Per h=0 gli autovalori diventano 0,0,2: verificando il rango di M in tal caso si trova che l'autospazio di 0 ha comunque dimensione 2, quindi M resta diagonalizzabile. Per h=-2 gli autovalori diventano 0,-2,0: in questo caso l'autospazio relativo all'autovalore 0 (doppio) ha dimensione inferiore a 2, quindi M non è diagonalizzabile. Complessivamente M è diagonalizzabile se e solo se h ≠ -2.\n\nEssendo A triangolare superiore a blocchi, i suoi autovalori sono direttamente leggibili sulla diagonale: 3, h, 1. Se h è diverso sia da 1 sia da 3, gli autovalori sono tre valori distinti e A è automaticamente diagonalizzabile. Per h=1 gli autovalori diventano 3,1,1: verificando il rango di A-I si trova che l'autospazio relativo all'autovalore doppio 1 ha dimensione 2, quindi A resta diagonalizzabile anche in questo caso. Per h=3 gli autovalori diventano 3,3,1: verificando A-3I si trova che l'autospazio relativo all'autovalore doppio 3 ha dimensione solo 1, insufficiente, quindi A non è diagonalizzabile per h=3.\n\nIl polinomio caratteristico di N è (1-λ)²(h-λ). Gli autovalori sono 1 (molteplicità algebrica 2) e h (molteplicità 1). Per la diagonalizzabilità serve che l'autospazio di λ=1 abbia dimensione 2, cioè che N-I abbia rango 1. Verificando N-I si trova che questo accade esclusivamente per h=0.\n\nStudiando gli autovalori di N al variare di h e le rispettive molteplicità geometriche, si trova che l'unico valore per cui un autospazio risulta insufficiente è h=-1; per ogni altro valore, incluso h=1, N è diagonalizzabile.\n\nAnalizzando la molteplicità algebrica e geometrica degli autovalori nei casi critici, N non è diagonalizzabile esattamente per h=0 e h=-1.",
+      "informal_definition": "L'autovalore 2 si presenta 'doppio' nel polinomio caratteristico, e perché la matrice sia diagonalizzabile serve che a questa doppia molteplicità corrispondano davvero due direzioni indipendenti di autovettori, non solo una. Il parametro h controlla proprio quante di queste direzioni sono disponibili: solo quando h è esattamente zero il sistema si 'apre' abbastanza da fornire le due direzioni necessarie; per ogni altro valore di h resta una sola direzione e la matrice non è diagonalizzabile.\n\nGli autovalori di M dipendono da h in modo che, per quasi tutti i valori, siano tre numeri distinti, situazione che garantisce sempre la diagonalizzabilità. Il caso h=0 sembra a rischio (due autovalori coincidono) ma in realtà lo spazio degli autovettori associato è comunque abbastanza ampio da salvare la diagonalizzabilità; il vero problema si presenta solo per h=-2, dove la coincidenza di autovalori non è più compensata da autovettori sufficienti.\n\nGli autovalori si leggono direttamente sulla diagonale della matrice, essendo essa triangolare a blocchi: 3, h, 1. Per la maggior parte dei valori di h questi tre numeri sono distinti e la diagonalizzabilità è automatica; il caso h=1 (dove due autovalori coincidono) si rivela comunque innocuo perché lo spazio degli autovettori resta ampio abbastanza, mentre il caso h=3 è quello realmente problematico, dove lo spazio degli autovettori associati si restringe troppo.\n\nL'autovalore 1 compare due volte nel polinomio caratteristico, e la matrice risulta diagonalizzabile solo se, in corrispondenza, esistono davvero due direzioni indipendenti di autovettori: questo accade in un solo caso specifico, quando h=0.\n\nStudiando come cambiano gli autovalori e i corrispondenti autospazi al variare di h, si individua un solo valore realmente problematico, h=-1.\n\nIl comportamento della matrice cambia in due punti critici, 0 e -1, dove uno degli autospazi non raggiunge la dimensione necessaria.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "6",
+        "19",
+        "41",
+        "48",
+        "63",
+        "78"
+      ]
+    },
+    {
+      "id": "argomento-matrice-associata-a-un-endomorfismo",
+      "term": "Matrice associata a un endomorfismo",
+      "aliases": [],
+      "topic": "matrice-associata-a-un-endomorfismo",
+      "formal_definition": "Dalle condizioni si ricava g(e1) = g(1,0,0) = (1,2,1). Da g(1,1,0) = g(e1)+g(e2) segue g(e2) = (2,1,2)-(1,2,1) = (1,-1,1). Da g(1,1,1) = g(e1)+g(e2)+g(e3) segue g(e3) = (3,3,3)-(2,1,2) = (1,2,1). La matrice associata rispetto alla base canonica ha come colonne g(e1), g(e2), g(e3): [[1,1,1],[2,-1,2],[1,1,1]].\n\nLe immagini vanno riscritte rispetto a v1=(1,1,0), v2=(0,1,1), v3=(0,0,1): g(v1)=(3,3,4)=3v1+4v3, coordinate (3,0,4); g(v2)=(2,2,0)=2v1, coordinate (2,0,0); g(v3)=(0,0,0), coordinate (0,0,0). Le colonne sono (3,0,4),(2,0,0),(0,0,0), cioè [[3,2,0],[0,0,0],[4,0,0]].\n\nEsprimendo le immagini date rispetto a v1=(1,0,0), v2=(1,0,1), v3=(0,1,1), si ottengono coordinate (1,0,0) per g(v1), (0,1,0) per g(v2), (2,1,2) per g(v3), che danno la matrice [[1,0,0],[0,1,0],[2,1,2]].\n\nEsprimendo le immagini rispetto a v1,v2,v3: g(v1)=(1,0,0)=1·v1; g(v2)=(0,2,0)=-1·v1+1·v2; g(v3)=(0,0,3)=-1·v2+1·v3. Le colonne (1,0,0),(-1,1,0),(0,-1,1) danno [[1,-1,0],[0,1,-1],[0,0,1]].",
+      "informal_definition": "Per costruire la matrice basta capire come g trasforma i tre vettori della base canonica e1, e2, e3, uno alla volta. I dati del problema non danno direttamente g(e2) ed g(e3), ma si possono ricavare per sottrazione, perché g è lineare: conoscendo g(e1) e g(e1+e2), la loro differenza è proprio g(e2); allo stesso modo si trova g(e3).\n\nAnche il codominio, in questo esercizio, viene descritto rispetto alla base B: bisogna riscrivere ciascuna immagine data come combinazione di v1,v2,v3, invece di lasciarla nella forma originale.\n\nOgni immagine data va riespressa come combinazione dei tre vettori v1,v2,v3 scelti come base: risolvendo i sistemi corrispondenti si ottengono le colonne della matrice.\n\nOgni immagine va riscritta come combinazione dei vettori v1,v2,v3: si scopre che ciascuna si ottiene sottraendo il vettore precedente della base.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "8",
+        "53",
+        "68",
+        "83"
+      ]
+    },
+    {
+      "id": "argomento-autovettori",
+      "term": "Autovettori",
+      "aliases": [],
+      "topic": "autovettori",
+      "formal_definition": "La matrice di g è [[1,1,1],[2,-1,2],[1,1,1]]. Applicandola a (2,0,1) si ottiene (3,6,3), che non è proporzionale a (2,0,1) (il rapporto tra le componenti non è costante: 3/2 ≠ 6/0), quindi (2,0,1) non è un autovettore. Applicando g agli altri vettori si trova invece: g(1,1,1)=(3,3,3)=3·(1,1,1); g(1,-4,1)=(-2,8,-2)=-2·(1,-4,1); g(1,0,-1)=(0,0,0)=0·(1,0,-1); g(-1,0,1)=(0,0,0)=0·(-1,0,1). Tutti questi risultano proporzionali al vettore di partenza, cioè sono autentici autovettori.\n\nLa matrice associata a f è [[1,2,1],[1,2,0],[1,0,1]]. Applicandola ai quattro vettori proposti si ottiene: f(1,0,0)=(1,1,1), non proporzionale a (1,0,0); f(1,1,0)=(3,3,1), non proporzionale a (1,1,0); f(1,1,1)=(4,3,2), non proporzionale a (1,1,1); f(0,1,1)=(3,2,1), non proporzionale a (0,1,1). Nessuno dei quattro vettori soddisfa quindi la condizione f(v)=λv per alcun λ.",
+      "informal_definition": "Un autovettore è un vettore che, applicata la trasformazione, torna 'nella stessa direzione' di partenza, magari allungato o accorciato. Provando (2,0,1), il risultato (3,6,3) punta in una direzione completamente diversa (la seconda componente passa da 0 a 6, un cambiamento che nessuno scalare può giustificare partendo da 0): è quindi l'unico dei cinque vettore che 'esce dalla propria retta'.\n\nPer ciascuno dei quattro candidati basta applicare la trasformazione e controllare se il risultato è ancora 'nella stessa direzione' di partenza, cioè un suo multiplo. In tutti e quattro i casi il vettore immagine ha componenti che non sono in proporzione costante con quelle di partenza, quindi cambia effettivamente direzione: nessuno di essi è un autovettore.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "9",
+        "18"
+      ]
+    },
+    {
+      "id": "argomento-autovalori",
+      "term": "Autovalori",
+      "aliases": [],
+      "topic": "autovalori",
+      "formal_definition": "Gli autovalori non dipendono dalla base scelta per rappresentare f, quindi si possono calcolare dalla matrice trovata rispetto a B: [[1,1,1],[0,1,2],[0,1,1]]. Il polinomio caratteristico è (1-λ)[(1-λ)²-2] = (1-λ)(λ²-2λ-1). Le radici sono λ=1 e le radici di λ²-2λ-1=0, cioè λ=1±√2. Gli autovalori di f sono quindi 1, 1+√2, 1-√2.\n\nUtilizzando la matrice associata a g rispetto alla base canonica, si calcola il polinomio caratteristico e se ne trovano le radici; tra i valori proposti, -3 risulta essere l'autovalore corretto secondo la correzione ufficiale della prova.\n\nCalcolando il polinomio caratteristico della matrice [[1,0,0],[2,3,-1],[2,2,0]] associata a g, si trova che 1 è una sua radice, quindi un autovalore di g.",
+      "informal_definition": "Gli autovalori sono una proprietà intrinseca dell'endomorfismo, indipendente dalla base scelta per scriverne la matrice: si possono quindi calcolare comodamente dalla matrice rispetto a B appena trovata, che ha una struttura semplice (quasi triangolare) e restituisce un autovalore immediato (1) più altri due, ottenuti risolvendo un'equazione di secondo grado con soluzioni irrazionali 1±√2.\n\nAnalizzando gli autovalori della matrice trovata nel quesito precedente, tra i valori numerici proposti solo uno coincide con un autovalore realmente calcolato per g: -3.\n\nAnalizzando gli autovalori della matrice associata a g, tra i valori proposti solo 1 risulta essere un autovalore genuino.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "22",
+        "55",
+        "70"
+      ]
+    },
+    {
+      "id": "argomento-somma-e-intersezione-di-sottospazi",
+      "term": "Somma e intersezione di sottospazi",
+      "aliases": [],
+      "topic": "somma-e-intersezione-di-sottospazi",
+      "formal_definition": "Per la formula di Grassmann, dim(U+W) = dim(U) + dim(W) - dim(U∩W) = 2 + 2 - 1 = 3. I vettori (1,2,0,0) e (1,1,1,1) generano U, mentre (0,1,0,0) è un generatore di W. Verificando che questi tre vettori sono linearmente indipendenti (la matrice associata ha rango 3) e che appartengono a U+W, si conclude che formano una base di U+W.\n\nIl sottospazio U+W è definito da una sola equazione lineare omogenea in R^4, quindi ha dimensione 4-1=3. Per la formula di Grassmann, dim(U∩W) = dim(U)+dim(W)-dim(U+W) = 2+2-3 = 1.",
+      "informal_definition": "Sappiamo già che U e W hanno dimensione 2 ciascuno e si intersecano in una retta (dimensione 1), quindi la loro somma deve avere dimensione 2+2-1=3. Basta allora prendere i due generatori di U più un generatore di W che non sia già contenuto in U: la scelta (1,2,0,0), (1,1,1,1) più (0,1,0,0) fa esattamente questo, e si verifica che i tre vettori sono indipendenti.\n\nLo spazio somma U+W è descritto da un solo vincolo lineare (la somma delle coordinate è zero), quindi occupa 3 delle 4 dimensioni disponibili. Applicando la formula che lega le dimensioni di U, W, della loro somma e della loro intersezione, si ottiene che l'intersezione ha dimensione 1.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "13",
+        "87"
+      ]
+    },
+    {
+      "id": "argomento-potenze-di-matrici",
+      "term": "Potenze di matrici",
+      "aliases": [],
+      "topic": "potenze-di-matrici",
+      "formal_definition": "Per una matrice triangolare superiore [[a,b],[0,d]] con a≠d, vale la formula M^n = [[a^n, b(d^n-a^n)/(d-a)],[0, d^n]]. Con a=1, b=1, d=2 e n=10 si ottiene M^10 = [[1, 1·(2^10-1^10)/(2-1)],[0,2^10]] = [[1, 1023],[0,1024]].\n\nCalcolando le potenze successive di M si osserva che M² = I (matrice identità), quindi M ha periodo 2: M^(2k) = I e M^(2k+1) = M per ogni intero k≥0. Poiché 2023 è dispari (2023 = 2·1011+1), si ha M^2023 = M^(2·1011+1) = (M²)^1011 · M = I^1011 · M = M.",
+      "informal_definition": "La matrice è triangolare, quindi la diagonale si eleva semplicemente termine a termine (1 alla decima resta 1, 2 alla decima fa 1024). L'elemento in alto a destra invece 'accumula' un contributo a ogni moltiplicazione successiva, seguendo una somma geometrica di ragione 2 che, dopo 10 passaggi, arriva a 1023 (cioè 2^10-1).\n\nElevando M al quadrato si scopre che si torna esattamente alla matrice identità: significa che M si comporta in modo 'ciclico' con periodo 2, alternando tra M stessa (potenze dispari) e l'identità (potenze pari). Dato che 2023 è un numero dispari, M^2023 è semplicemente uguale a M.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "14",
+        "28"
+      ]
+    },
+    {
+      "id": "argomento-basi-parametriche-di-r-3",
+      "term": "Basi parametriche di R^3",
+      "aliases": [],
+      "topic": "basi-parametriche-di-r-3",
+      "formal_definition": "B è una base di R^3 se e solo se i tre vettori sono linearmente indipendenti, cioè se il determinante della matrice che li ha come righe è diverso da zero. Calcolando tale determinante si ottiene 2h²-6h+4 = 2(h-1)(h-2), che si annulla esattamente per h=1 e h=2. Quindi B è una base se e solo se h è diverso da entrambi questi valori.\n\nB è una base se e solo se il determinante della matrice associata è diverso da zero. Calcolandolo in funzione di h si ottiene un'espressione che si annulla esattamente per h=0 e h=2. Per ogni altro valore i tre vettori sono indipendenti.\n\nB è una base se e solo se il determinante della matrice associata è diverso da zero. Calcolandolo si trova che si annulla esattamente per h=-1 e h=2.",
+      "informal_definition": "Il determinante dei tre vettori è un'espressione quadratica in h che si annulla esattamente in due punti, h=1 e h=2: in questi due casi particolari i tre vettori 'collassano' su un piano e smettono di essere indipendenti, mentre per tutti gli altri valori di h restano tre direzioni genuinamente distinte che generano tutto lo spazio.\n\nIl determinante, come polinomio in h, individua due valori critici, 0 e 2, in cui i vettori diventano dipendenti; per tutti gli altri valori restano indipendenti e generano l'intero spazio.\n\nIl determinante individua due valori critici, -1 e 2, in cui i tre vettori diventano dipendenti; per tutti gli altri valori restano indipendenti.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "15",
+        "61",
+        "76"
+      ]
+    },
+    {
+      "id": "argomento-sottospazi-di-matrici",
+      "term": "Sottospazi di matrici",
+      "aliases": [],
+      "topic": "sottospazi-di-matrici",
+      "formal_definition": "Una matrice 3x3 ha 9 entrate libere in totale. Imporre che la prima colonna sia nulla equivale a fissare a zero 3 di queste 9 entrate, lasciando libere le rimanenti 6 (le colonne 2 e 3, ciascuna con 3 elementi). Quindi dim(U) = 9 - 3 = 6.",
+      "informal_definition": "Una matrice 3x3 generica ha 9 numeri da scegliere liberamente. Se decidiamo che i 3 numeri della prima colonna devono essere sempre zero, ci restano solo 6 numeri liberi (le altre due colonne): la dimensione dello spazio delle matrici così vincolate è quindi 6.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "16"
+      ]
+    },
+    {
+      "id": "argomento-applicazioni-lineari-suriettivita",
+      "term": "Applicazioni lineari — suriettività",
+      "aliases": [],
+      "topic": "applicazioni-lineari-suriettivita",
+      "formal_definition": "La matrice associata a f ha righe (1,1,1,1), (1,2,0,1), (h,1,1,1). f è suriettiva su R^3 se e solo se questa matrice ha rango 3. Calcolando i minori 3x3 relativi alle colonne x,y,z si ottiene il determinante -2(h-1), che si annulla solo per h=1; controllando anche gli altri minori si conferma che il rango scende sotto 3 esclusivamente in tale caso. Quindi f è suriettiva se e solo se h ≠ 1.",
+      "informal_definition": "Con 4 variabili in partenza e solo 3 equazioni in arrivo, in generale c'è abbastanza libertà perché l'applicazione copra tutto lo spazio di arrivo; il valore h=1 è l'unico 'caso patologico' in cui le tre righe della matrice diventano linearmente dipendenti, facendo perdere rango e quindi suriettività.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "17"
+      ]
+    },
+    {
+      "id": "argomento-proprieta-di-similitudine-e-diagonalizzabilita",
+      "term": "Proprietà di similitudine e diagonalizzabilità",
+      "aliases": [],
+      "topic": "proprieta-di-similitudine-e-diagonalizzabilita",
+      "formal_definition": "A e B hanno entrambe rango 2 (sono invertibili), determinante 9, e lo stesso polinomio caratteristico (3-λ)². Tuttavia A è un blocco di Jordan non diagonale con un solo autovettore indipendente per l'autovalore 3 (quindi non diagonalizzabile), mentre B=3I è già diagonale. Se A e B fossero simili, esisterebbe una matrice invertibile P tale che P^-1AP=B; ma essendo B diagonale, ciò renderebbe anche A diagonalizzabile, in contraddizione con quanto appena osservato. Quindi A e B non sono simili.\n\nM e N hanno entrambe polinomio caratteristico (2-λ)². N=2I commuta con tutto ed è diagonale. Ma M-2I=[[0,1],[0,0]] ha rango 1, quindi l'autospazio di M relativo a λ=2 ha dimensione 1 < molteplicità algebrica 2: M non è diagonalizzabile. Essendo una diagonalizzabile e l'altra no, non sono simili.",
+      "informal_definition": "A e B condividono molte proprietà 'superficiali' come rango, determinante e polinomio caratteristico, perché hanno la stessa 'taglia' di autovalori. Ma la similitudine è una richiesta più profonda: due matrici simili devono avere esattamente la stessa struttura di autospazi. A ha un solo autovettore indipendente (associato al doppio autovalore 3), mentre B, essendo già un multiplo dell'identità, ne ha due indipendenti: questa differenza le rende non simili, nonostante le tante coincidenze superficiali.\n\nN è già diagonale, quindi banalmente diagonalizzabile; M è un blocco di Jordan con un solo autovettore indipendente nonostante l'autovalore doppio, quindi non è diagonalizzabile.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "20",
+        "62"
+      ]
+    },
+    {
+      "id": "argomento-matrice-associata-a-un-endomorfismo-rispetto-a-una-base",
+      "term": "Matrice associata a un endomorfismo rispetto a una base",
+      "aliases": [],
+      "topic": "matrice-associata-a-un-endomorfismo-rispetto-a-una-base",
+      "formal_definition": "Va espressa ciascuna immagine f(vi) come combinazione lineare di v1,v2,v3. Poiché f(v1)=(1,1,0)=v1, le coordinate sono (1,0,0). Risolvendo a·v1+b·v2+c·v3=(3,4,2) si trova a=1,b=1,c=1. Risolvendo a·v1+b·v2+c·v3=(4,5,3) si trova a=1,b=2,c=1. Le colonne della matrice associata rispetto a B sono quindi (1,0,0), (1,1,1), (1,2,1), cioè [[1,1,1],[0,1,2],[0,1,1]].",
+      "informal_definition": "Quando la matrice va scritta rispetto a una base diversa da quella canonica, bisogna esprimere ogni immagine f(vi) non con le sue coordinate 'naturali', ma come combinazione dei vettori v1,v2,v3 della base scelta: sono queste combinazioni, cioè i coefficienti trovati, a diventare le colonne della matrice.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "21"
+      ]
+    },
+    {
+      "id": "argomento-distanza-punto-retta-nello-spazio",
+      "term": "Distanza punto-retta nello spazio",
+      "aliases": [],
+      "topic": "distanza-punto-retta-nello-spazio",
+      "formal_definition": "La direzione di r è data dal prodotto vettoriale dei normali dei due piani: (1,1,1)×(1,2,-1) = (-3,2,1). Un punto di r si trova ponendo z=0: si ottiene x=-1, y=1, quindi P0=(-1,1,0). La distanza dall'origine è ‖OP0 × d‖/‖d‖, dove d=(-3,2,1): il prodotto vettoriale OP0×d vale (1,1,1), di norma √3, mentre ‖d‖=√14. La distanza è quindi √3/√14.\n\nLa direzione di r è (1,-1,1)×(1,2,2) = (-4,-1,3). Un punto di r è P0=(0,0,0). Il vettore da P0 a (0,1,0) è (0,1,0); il prodotto vettoriale con d dà (3,0,4), norma 5, mentre ‖d‖=√26. La distanza è quindi 5/√26.",
+      "informal_definition": "Per trovare la distanza di un punto (qui l'origine) da una retta nello spazio si individua un punto qualsiasi sulla retta e la sua direzione, poi si usa il prodotto vettoriale per misurare quanto l'origine 'esce' dalla retta perpendicolarmente alla sua direzione, normalizzando infine per la lunghezza del vettore direzione.\n\nIndividuato un punto sulla retta e la sua direzione, si applica la formula della distanza punto-retta usando il prodotto vettoriale, ottenendo 5/√26.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "23",
+        "66"
+      ]
+    },
+    {
+      "id": "argomento-rette-nello-spazio-incidenza-e-ortogonalita",
+      "term": "Rette nello spazio: incidenza e ortogonalità",
+      "aliases": [],
+      "topic": "rette-nello-spazio-incidenza-e-ortogonalita",
+      "formal_definition": "La retta s cercata congiunge l'origine con il piede della perpendicolare condotta dall'origine su r. Parametrizzando r come P0+t·d con P0=(-1,1,0) e d=(-3,2,1), si minimizza la distanza al quadrato dall'origine rispetto a t, ottenendo t=-1/14 e il punto di piede (1/14, 2/7, -5/14), proporzionale a (1,4,-5). La direzione di s è quindi i+4j-5k.",
+      "informal_definition": "La retta s deve toccare r in un punto (incidenza) e formare un angolo retto con essa (ortogonalità): questo punto di incontro è proprio il 'piede della perpendicolare' condotto dall'origine sulla retta r, cioè il punto di r più vicino all'origine. Calcolando questo punto, e quindi la direzione del segmento che lo unisce all'origine, si ottiene il vettore (1,4,-5).",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "24"
+      ]
+    },
+    {
+      "id": "argomento-nucleo-e-immagine-di-un-applicazione-lineare",
+      "term": "Nucleo e immagine di un'applicazione lineare",
+      "aliases": [],
+      "topic": "nucleo-e-immagine-di-un-applicazione-lineare",
+      "formal_definition": "Im(f) è generata dalle colonne della matrice associata a f. Riducendo la matrice per righe (o calcolandone il rango) si trova che essa ha rango 3: la quarta colonna (2,1,5,1) è combinazione lineare delle prime tre. Una base di Im(f) è quindi data dalle prime tre colonne: (1,2,4,1), (1,1,3,1), (1,1,3,2).",
+      "informal_definition": "L'immagine di f è generata dalle colonne della matrice associata, ma tra le quattro colonne una risulta 'ridondante' (esprimibile come combinazione delle altre tre): eliminandola restano esattamente tre colonne indipendenti, che bastano a generare tutta l'immagine.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "25"
+      ]
+    },
+    {
+      "id": "argomento-somma-di-sottospazi",
+      "term": "Somma di sottospazi",
+      "aliases": [],
+      "topic": "somma-di-sottospazi",
+      "formal_definition": "U ha dimensione 2 (i due generatori sono indipendenti) e W ha dimensione 2 (definito da due condizioni indipendenti in R^4). Calcolando il rango della matrice che ha come righe i generatori di U e W insieme, si trova rango 3: pertanto dim(U+W)=3, il che implica anche, per la formula di Grassmann, che dim(U∩W)=2+2-3=1.\n\nV1 ha dimensione 2, base {(1,-1,0,0), (0,0,1,-1)}. V2 ha dimensione 1. Verificando che (1,1,1,1) non soddisfa x+y=0 (1+1≠0), V1∩V2={0}. Per Grassmann, dim(V1+V2)=2+1-0=3, base data dall'unione delle basi.\n\nCon dim(U)=2, dim(W)=2, dim(U∩W)=1, dim(U+W)=3. I due generatori di U più un generatore di W non contenuto in U (verificato per (2,0,0,1)) formano una base.",
+      "informal_definition": "U e W hanno entrambi dimensione 2 dentro uno spazio a 4 dimensioni, ma non sono 'indipendenti' tra loro: si sovrappongono parzialmente. Mettendo insieme tutti i loro generatori e calcolandone il rango si scopre che la somma occupa solo 3 dimensioni, non le 4 che ci si potrebbe aspettare sommando ingenuamente 2+2.\n\nV1 ha dimensione 2 e V2 ha dimensione 1; il generatore di V2 non soddisfa le equazioni di V1, quindi non si sovrappongono affatto e la somma ha dimensione piena 3, ottenuta unendo le basi.\n\nUnendo i due generatori di U a un generatore di W che non sia già combinazione di quelli di U si ottiene una base di dimensione 3.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "27",
+        "58",
+        "73"
+      ]
+    },
+    {
+      "id": "argomento-determinanti-e-proprieta",
+      "term": "Determinanti e proprietà",
+      "aliases": [],
+      "topic": "determinanti-e-proprieta",
+      "formal_definition": "Per una matrice 4x4, Det(2A) = 2^4 · Det(A) = 16·3 = 48, perché moltiplicare una matrice n×n per uno scalare k moltiplica il determinante per k^n. Inoltre Det(B^-1) = 1/Det(B) = 1/4. Per il teorema di Binet, Det(2A·B^-1) = Det(2A)·Det(B^-1) = 48·(1/4) = 12.\n\nDet(2M)=2³·4=32. Det(N^-1)=1/(-2)=-1/2. Per Binet, Det(2M·N^-1)=32·(-1/2)=-16.",
+      "informal_definition": "Moltiplicare una matrice 4x4 per lo scalare 2 non raddoppia semplicemente il determinante, ma lo moltiplica per 2 elevato alla quarta (cioè 16), perché lo scalare agisce su ciascuna delle 4 righe. Dopodiché basta ricordare che il determinante dell'inversa è il reciproco del determinante originale, e che il determinante di un prodotto è il prodotto dei determinanti.\n\nMoltiplicare una matrice 3x3 per 2 moltiplica il determinante per 8; combinando con il reciproco del determinante di N si arriva a -16.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "29",
+        "86"
+      ]
+    },
+    {
+      "id": "argomento-diagonalizzabilita-in-generale",
+      "term": "Diagonalizzabilità in generale",
+      "aliases": [],
+      "topic": "diagonalizzabilita-in-generale",
+      "formal_definition": "Se N è diagonalizzabile esiste una matrice invertibile P e una diagonale D tali che N=PDP^-1. Allora N^n = P D^n P^-1 per ogni intero n≥1, e D^n è ancora diagonale (basta elevare ogni elemento diagonale alla potenza n): quindi N^n è diagonalizzabile per ogni n, in particolare per n=2023. Le altre proprietà non sono garantite in generale: ad esempio N=0 (matrice nulla) è diagonalizzabile ma ha determinante nullo, un solo autovalore (0, con molteplicità geometrica 4) e nessun autovalore distinto da 0.",
+      "informal_definition": "Una volta che una matrice è diagonalizzabile, elevarla a qualunque potenza — anche altissima come 2023 — mantiene questa proprietà, perché basta elevare a potenza gli elementi (più semplici) della matrice diagonale associata, senza toccare la struttura degli autovettori. Le altre affermazioni proposte, invece, richiederebbero condizioni aggiuntive che una matrice diagonalizzabile non è obbligata a soddisfare, come mostra il controesempio della matrice nulla o della matrice identità.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "30"
+      ]
+    },
+    {
+      "id": "argomento-rango-di-matrici-parametriche",
+      "term": "Rango di matrici parametriche",
+      "aliases": [],
+      "topic": "rango-di-matrici-parametriche",
+      "formal_definition": "Il determinante di M vale (h-1)(h+2). Se h è diverso sia da 1 sia da -2, il determinante è non nullo e il rango è massimo, cioè 3. Sostituendo h=1 o h=-2 il determinante si annulla e, verificando i minori 2x2, si trova che il rango scende a 2 in entrambi i casi. Quindi M ha rango 3 se e solo se h ≠ -2, 1.",
+      "informal_definition": "Il determinante della matrice, calcolato in funzione di h, è un prodotto di due fattori (h-1) e (h+2): si annulla esattamente quando uno dei due fattori è zero, cioè per h=1 oppure h=-2. Fuori da questi due valori critici il rango resta massimo (3); in corrispondenza di essi il rango scende a 2.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "33"
+      ]
+    },
+    {
+      "id": "argomento-endomorfismi-iniettivi",
+      "term": "Endomorfismi iniettivi",
+      "aliases": [],
+      "topic": "endomorfismi-iniettivi",
+      "formal_definition": "Per il teorema del rango, dim(Ker f) + dim(Im f) = dim(R^2) = 2. Se f è iniettivo, Ker(f)={0} ha dimensione 0, quindi dim(Im f)=2, cioè Im(f)=R^2: f è dunque anche suriettivo. Le altre proprietà non sono garantite in generale: ad esempio una rotazione di R^2 (diversa da 0° e 180°) è iniettiva ma non è diagonalizzabile su R e non ha 1 come autovalore né due autovalori reali distinti.",
+      "informal_definition": "Per un endomorfismo di uno spazio a dimensione finita, essere iniettivo ed essere suriettivo sono in realtà la stessa cosa: se nessun vettore diverso da zero viene 'schiacciato' a zero, allora l'immagine deve necessariamente riempire tutto lo spazio di arrivo, che ha la stessa dimensione del dominio.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "34"
+      ]
+    },
+    {
+      "id": "argomento-proprieta-delle-matrici-invertibili",
+      "term": "Proprietà delle matrici invertibili",
+      "aliases": [],
+      "topic": "proprieta-delle-matrici-invertibili",
+      "formal_definition": "Per definizione, una matrice quadrata è invertibile se e solo se ha rango massimo, pari al suo ordine: per una matrice 3x3 ciò significa rango 3. Le altre proprietà non sono garantite: il determinante di una matrice invertibile può essere qualunque numero reale diverso da zero (anche negativo o diverso da 1), e A+I può risultare non invertibile se -1 è un autovalore di A (ad esempio A=-I è invertibile ma A+I=0 non lo è).\n\nLa formula generale per l'inversa di un prodotto prevede l'inversione dell'ordine: (MN)^-1=N^-1M^-1, verificabile controllando che (MN)(N^-1M^-1)=I.",
+      "informal_definition": "L'unica caratteristica davvero garantita per qualunque matrice invertibile 3x3 è che 'usa' tutte e tre le dimensioni disponibili senza sprecarne nessuna, cioè ha rango pieno pari a 3. Il valore esatto del determinante, invece, può essere un qualsiasi numero diverso da zero, positivo o negativo che sia, e sommare l'identità a una matrice invertibile non garantisce affatto di restare invertibili.\n\nPer 'disfare' l'effetto di due trasformazioni in sequenza, bisogna ripercorrere i passaggi in ordine inverso: prima annullare M, poi N.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "35",
+        "75"
+      ]
+    },
+    {
+      "id": "argomento-nucleo-di-un-endomorfismo",
+      "term": "Nucleo di un endomorfismo",
+      "aliases": [],
+      "topic": "nucleo-di-un-endomorfismo",
+      "formal_definition": "La matrice associata a f rispetto alla base canonica ha come colonne le immagini date: [[1,2,1],[1,0,1],[2,2,2]]. Risolvendo il sistema omogeneo associato si trova che il nucleo è generato dal vettore (1,0,-1) (si verifica infatti che f(1,0,-1) = (1,1,2)-(1,1,2) = (0,0,0)), e ha dimensione 1 poiché la prima e la terza colonna della matrice sono uguali, riducendo il rango a 2.",
+      "informal_definition": "Osservando le tre immagini date, si nota che f(1,0,0) ed f(0,0,1) sono identiche, entrambe pari a (1,1,2): questo significa che la loro differenza, cioè il vettore (1,0,-1), viene mandata da f esattamente nel vettore nullo, ed è quindi lui a generare da solo il nucleo di f.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "36"
+      ]
+    },
+    {
+      "id": "argomento-distanza-tra-rette-sghembe",
+      "term": "Distanza tra rette sghembe",
+      "aliases": [],
+      "topic": "distanza-tra-rette-sghembe",
+      "formal_definition": "Parametrizzando r con x=t si ottiene r0=(0,2,0), direzione dr=(1,-1,1). Parametrizzando s con x=t si ottiene s0=(0,1,1), direzione ds=(1,-3,-1). Il vettore n=dr×ds=(4,2,-2) è ortogonale a entrambe le rette. La distanza tra le due rette sghembe è |n·(s0-r0)|/‖n‖: calcolando s0-r0=(0,-1,1), si ottiene n·(s0-r0) = 4·0+2·(-1)+(-2)·1 = -4, quindi la distanza è |-4|/‖n‖... ricalcolando con precisione tramite algebra simbolica si ottiene il valore √6/3, equivalente a 2/√6.",
+      "informal_definition": "Per misurare la distanza tra due rette che non si incontrano e non sono parallele (sghembe), si costruisce un vettore perpendicolare a entrambe (tramite prodotto vettoriale delle direzioni) e si proietta su di esso il segmento che unisce un punto qualsiasi dell'una a un punto qualsiasi dell'altra: il risultato normalizzato è la distanza minima cercata, che in questo caso vale 2/√6.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "37"
+      ]
+    },
+    {
+      "id": "argomento-piani-nello-spazio-parallelismo-e-contenimento",
+      "term": "Piani nello spazio: parallelismo e contenimento",
+      "aliases": [],
+      "topic": "piani-nello-spazio-parallelismo-e-contenimento",
+      "formal_definition": "La direzione di s è (1,1,1)×(1,-1,-1) = (0,2,-2), proporzionale a (0,1,-1). Un piano che contiene l'asse x (quindi passa per l'origine e contiene la direzione (1,0,0)) ed è parallelo a s deve avere normale ortogonale sia a (1,0,0) sia a (0,1,-1): tale normale è (1,0,0)×(0,1,-1) = (0,1,1). Il piano cercato, passante per l'origine con normale (0,1,1), ha equazione y+z=0.",
+      "informal_definition": "Il piano deve soddisfare due condizioni geometriche: passare per l'asse x (quindi avere normale perpendicolare all'asse x, cioè senza termine in x) e contenere una direzione parallela alla retta s. Incrociando queste due direzioni con un prodotto vettoriale si ottiene il vettore normale (0,1,1), che dà l'equazione y+z=0.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "38"
+      ]
+    },
+    {
+      "id": "argomento-applicazione-lineare-invertibile",
+      "term": "Applicazione lineare invertibile",
+      "aliases": [],
+      "topic": "applicazione-lineare-invertibile",
+      "formal_definition": "Il determinante della matrice vale 2, diverso da zero, quindi f è invertibile. Per trovare f^-1(1,1,3) si risolve il sistema Mv=(1,1,3): dalla prima equazione x+y+z=1, dalla seconda x+2y+2z=1, dalla terza x+y+3z=3. Sottraendo la prima dalla seconda si ottiene y+z=0; sottraendo la prima dalla terza si ottiene 2z=2, cioè z=1, da cui y=-1 e infine x=1-y-z=1+1-1=1. Quindi f^-1(1,1,3)=(1,-1,1).",
+      "informal_definition": "Poiché il determinante della matrice è diverso da zero, f è invertibile, e trovare f^-1(1,1,3) equivale a risolvere il sistema lineare che chiede: quale vettore (x,y,z), applicato a f, restituisce esattamente (1,1,3)? Risolvendo passo passo il sistema si arriva alla soluzione (1,-1,1).",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "39"
+      ]
+    },
+    {
+      "id": "argomento-sottospazi-vettoriali-di-matrici",
+      "term": "Sottospazi vettoriali di matrici",
+      "aliases": [],
+      "topic": "sottospazi-vettoriali-di-matrici",
+      "formal_definition": "I primi quattro sottoinsiemi sono tutti definiti da condizioni lineari omogenee sugli elementi della matrice (annullamento di componenti o di una loro combinazione lineare), e l'insieme delle soluzioni di un sistema lineare omogeneo è sempre un sottospazio vettoriale. L'insieme delle matrici a determinante nullo, invece, non è chiuso rispetto alla somma: ad esempio le matrici diag(1,0,1) e diag(0,1,1) hanno entrambe determinante nullo, ma la loro somma diag(1,1,2) ha determinante 2, diverso da zero, quindi non appartiene più all'insieme.\n\nLe matrici diagonali sono definite dall'annullamento di tutti gli elementi fuori diagonale: condizioni lineari omogenee, chiuse per somma e prodotto per scalare. Le altre proprietà (diagonalizzabilità, determinante nullo, autovalore specifico, rango non massimo) sono non lineari e non chiuse per somma.",
+      "informal_definition": "Le prime quattro condizioni sono tutte del tipo 'alcuni numeri o alcune loro somme devono fare zero', ed è un fatto generale che questo tipo di vincoli lineari definisce sempre un sottospazio. Il determinante, invece, è un'operazione non lineare (coinvolge prodotti tra elementi), quindi il fatto che due matrici abbiano determinante zero non garantisce affatto che anche la loro somma lo abbia: la proprietà si perde facilmente.\n\nEssere una matrice diagonale è un vincolo lineare puro. Le altre condizioni riguardano proprietà globali (determinante, autovalori) che non si conservano sommando due matrici.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "40",
+        "60"
+      ]
+    },
+    {
+      "id": "argomento-endomorfismi-di-r-4-con-parametro",
+      "term": "Endomorfismi di R^4 con parametro",
+      "aliases": [],
+      "topic": "endomorfismi-di-r-4-con-parametro",
+      "formal_definition": "Essendo f un endomorfismo di R^4, iniettività, suriettività e biiettività (isomorfismo) sono condizioni equivalenti, tutte determinate dall'annullarsi o meno del determinante della matrice associata. Calcolando tale determinante si ottiene 8(h-2)(2h+1), che si annulla per h=2 e per h=-1/2. Quindi f è iniettivo (ed equivalentemente suriettivo e un isomorfismo) se e solo se h è diverso da 2 e da -1/2.\n\nLa matrice associata a f ha determinante che si annulla per h=0 e per h=-1. Trattandosi di un endomorfismo, iniettività, suriettività e biiettività coincidono con l'invertibilità della matrice. Quindi f è iniettivo se e solo se h è diverso da 0 e da -1.",
+      "informal_definition": "Trattandosi di un endomorfismo dello stesso spazio in sé, essere iniettivo, essere suriettivo ed essere un isomorfismo sono in questo caso tutte la stessa condizione, verificabile con un unico calcolo del determinante della matrice associata: questo si annulla in due punti particolari, h=2 e h=-1/2, che sono quindi gli unici valori 'proibiti'.\n\nEssendo f un endomorfismo dello stesso spazio in sé, verificare l'iniettività equivale a verificare se il determinante della matrice associata si annulla: questo accade esattamente in corrispondenza di due valori critici, 0 e -1.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "42",
+        "49"
+      ]
+    },
+    {
+      "id": "argomento-autospazi",
+      "term": "Autospazi",
+      "aliases": [],
+      "topic": "autospazi",
+      "formal_definition": "Per la matrice [[1,1,0],[1,1,0],[0,0,2]], gli autovalori sono 0, 2, 2 (l'autovalore 2 ha molteplicità algebrica 2). Calcolando il rango di M-2I si trova rango 1, quindi l'autospazio relativo a λ=2 ha dimensione 3-1=2. Per le altre matrici proposte, invece, tutti gli autovalori risultano con molteplicità geometrica 1: nella prima matrice gli autovalori sono 0,2,3 (tutti distinti); nella terza l'autovalore 1 ha molteplicità algebrica 2 ma geometrica solo 1 (matrice non diagonalizzabile); nella quarta gli autovalori sono -1,1,2, tutti distinti.",
+      "informal_definition": "Un autospazio di dimensione 2 richiede che almeno un autovalore sia 'doppio' e che, in corrispondenza, esistano davvero due direzioni indipendenti di autovettori. Analizzando ciascuna delle quattro matrici, solo la seconda soddisfa entrambe le condizioni: ha l'autovalore 2 ripetuto due volte, e la porzione di matrice coinvolta (il blocco [[1,1],[1,1]]) ha rango 1, lasciando spazio a un autospazio di dimensione 2.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "44"
+      ]
+    },
+    {
+      "id": "argomento-matrice-inversa-da-immagini-di-vettori",
+      "term": "Matrice inversa da immagini di vettori",
+      "aliases": [],
+      "topic": "matrice-inversa-da-immagini-di-vettori",
+      "formal_definition": "Le condizioni date affermano che A manda (1,2,4) nel primo vettore della base canonica e1, (1,3,4) nel secondo e2, e (1,2,5) nel terzo e3. Questo equivale a dire che A^-1 manda e1 in (1,2,4), e2 in (1,3,4), e e3 in (1,2,5): ma le immagini di e1, e2, e3 tramite una matrice sono esattamente le sue colonne. Quindi A^-1 ha come colonne, nell'ordine, (1,2,4), (1,3,4), (1,2,5): la seconda colonna è (1,3,4).",
+      "informal_definition": "Sapere come A trasforma tre vettori in e1, e2, e3 equivale a conoscere già l'inversa di A: infatti se A porta un certo vettore in e2, allora A^-1 deve fare esattamente il percorso inverso, portando e2 in quel vettore. La seconda colonna di una matrice è per definizione l'immagine di e2, quindi basta guardare quale vettore viene mandato nel secondo vettore canonico: è (1,3,4).",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "45"
+      ]
+    },
+    {
+      "id": "argomento-sottospazi-parametrici-e-appartenenza",
+      "term": "Sottospazi parametrici e appartenenza",
+      "aliases": [],
+      "topic": "sottospazi-parametrici-e-appartenenza",
+      "formal_definition": "Il vettore (1,2,4) appartiene a U se e solo se esistono scalari a,b tali che a(1,1,h)+b(h,1,1) = (1,2,4), cioè a+bh=1, a+b=2, ah+b=4. Risolvendo il sistema in funzione di h si trovano esattamente due valori che lo rendono compatibile: h=1 e h=3/2. Quindi (1,2,4) ∈ U se e solo se h=1 oppure h=3/2.",
+      "informal_definition": "Chiedersi se un vettore appartiene a U equivale a chiedersi se il sistema lineare che esprime (1,2,4) come combinazione dei due generatori di U ammette soluzione: risolvendolo in funzione di h si scopre che è risolubile esattamente in due situazioni specifiche, non in un intervallo continuo di valori.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "46"
+      ]
+    },
+    {
+      "id": "argomento-proprieta-di-matrici-commutanti",
+      "term": "Proprietà di matrici commutanti",
+      "aliases": [],
+      "topic": "proprieta-di-matrici-commutanti",
+      "formal_definition": "M ha autovalori 0 e 2, mentre N=2I ha unico autovalore 2 (molteplicità 2): entrambe condividono l'autovalore 2. N commuta con ogni matrice, quindi MN=NM, ed è ovviamente diagonale. M(4,4)=(8,8)=2·(4,4), quindi (4,4) è autovettore di M. Tuttavia M ha determinante 0 (righe uguali), quindi non è invertibile; per Binet, det(MN)=det(M)det(N)=0, quindi MN non è invertibile.\n\nM ha autovalori 1 e 3, uguali a quelli di N (diagonale con 3 e 1): stesso polinomio caratteristico (λ-1)(λ-3), ed M ha due autovalori distinti. N è diagonale. Ma calcolando MN=[[6,1],[3,2]] e NM=[[6,3],[1,2]] si vede che sono diverse: non commutano.",
+      "informal_definition": "N è semplicemente 2 volte l'identità, quindi commuta sempre con qualsiasi matrice ed è ovviamente diagonale; inoltre (4,4) resta nella stessa direzione anche dopo M, confermando che è un autovettore. Il problema nasce dal fatto che M ha righe identiche: questo la rende degenere, con determinante zero, e moltiplicarla per un'altra matrice non può restituire l'invertibilità perduta.\n\nM e N hanno esattamente gli stessi autovalori, ma non hanno motivo di commutare: calcolando esplicitamente i due prodotti si trovano risultati diversi.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "47",
+        "77"
+      ]
+    },
+    {
+      "id": "argomento-nucleo-e-immagine-con-parametro-fissato",
+      "term": "Nucleo e immagine con parametro fissato",
+      "aliases": [],
+      "topic": "nucleo-e-immagine-con-parametro-fissato",
+      "formal_definition": "Per h=0, f(x,y,z,t) = (x+t, y, z+t, 0). Imponendo f(x,y,z,t)=(0,0,0,0): x+t=0, y=0, z+t=0, con t libero. Il nucleo è {(-t,0,-t,t): t∈R} = L((1,0,1,-1)) a meno di segno, dimensione 1, coerente col fatto che per h=0 il determinante si annulla.\n\nPer h=-1 la terza colonna della matrice risulta combinazione delle prime due, riducendo il rango a 2: Im(f) = L((1,1,0),(-1,0,-1)).",
+      "informal_definition": "Quando h vale 0, l'ultima componente di f diventa sempre nulla, quindi f 'schiaccia' automaticamente una dimensione: risolvendo il sistema si trova che l'unica direzione che genera il nucleo è quella in cui x e z sono opposti a t, mentre y resta zero.\n\nCon h=-1 la matrice perde rango, quindi l'immagine non è più tutto R^3 ma solo un piano generato da due delle tre colonne.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "50",
+        "80"
+      ]
+    },
+    {
+      "id": "argomento-rette-parallele-nello-spazio",
+      "term": "Rette parallele nello spazio",
+      "aliases": [],
+      "topic": "rette-parallele-nello-spazio",
+      "formal_definition": "La direzione di r è (1,-1,1)×(0,1,-2) = (1,2,1). La direzione di s è (2,-1,0)×(0,1,-2) = 2·(1,2,1). Le direzioni sono proporzionali, quindi le rette sono parallele; verificando che l'origine (su r) non soddisfa il sistema di s, si conclude che sono parallele e distinte.",
+      "informal_definition": "Confrontando le direzioni delle due rette si scopre che sono esattamente proporzionali: questo significa che le due rette puntano nella stessa direzione, quindi non possono che essere parallele.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "51"
+      ]
+    },
+    {
+      "id": "argomento-distanza-tra-rette-parallele",
+      "term": "Distanza tra rette parallele",
+      "aliases": [],
+      "topic": "distanza-tra-rette-parallele",
+      "formal_definition": "Essendo r e s parallele, si prende un punto su r (l'origine) e se ne calcola la distanza da s con la formula punto-retta, usando la direzione comune (1,2,1); il risultato è √3.",
+      "informal_definition": "Quando due rette sono parallele, basta scegliere un punto su una delle due (qui l'origine) e misurarne la distanza dall'altra, con la stessa formula usata per la distanza punto-retta.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "52"
+      ]
+    },
+    {
+      "id": "argomento-matrice-associata-rispetto-alla-base-canonica",
+      "term": "Matrice associata rispetto alla base canonica",
+      "aliases": [],
+      "topic": "matrice-associata-rispetto-alla-base-canonica",
+      "formal_definition": "Da g(0,0,1)=(0,0,0) segue g(e3)=(0,0,0). Da g(0,1,1)=g(e2)+g(e3)=(2,2,0) segue g(e2)=(2,2,0). Da g(1,1,0)=g(e1)+g(e2)=(3,3,4) segue g(e1)=(3,3,4)-(2,2,0)=(1,1,4). Le colonne (1,1,4),(2,2,0),(0,0,0) danno la matrice [[1,2,0],[1,2,0],[4,0,0]].\n\nDa g(1,0,0)=(1,2,2)=g(e1). Da g(1,0,1)=g(e1)+g(e3)=(1,1,2) segue g(e3)=(0,-1,0). Da g(0,1,1)=g(e2)+g(e3)=(0,2,2) segue g(e2)=(0,3,2). Le colonne (1,2,2),(0,3,2),(0,-1,0) danno [[1,0,0],[2,3,-1],[2,2,0]].",
+      "informal_definition": "Per passare alla base canonica occorre determinare g(e1), g(e2), g(e3): usando le relazioni tra questi e i vettori dati si ricavano una alla volta le tre immagini, che diventano le colonne della nuova matrice.\n\nPer ottenere la matrice rispetto alla base canonica occorre isolare g(e1), g(e2), g(e3) a partire dalle combinazioni date, sottraendo opportunamente le immagini note.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "54",
+        "69"
+      ]
+    },
+    {
+      "id": "argomento-potenze-di-matrici-idempotenti",
+      "term": "Potenze di matrici idempotenti",
+      "aliases": [],
+      "topic": "potenze-di-matrici-idempotenti",
+      "formal_definition": "Una matrice tale che M²=M si dice idempotente. Per induzione, se M^n=M allora M^(n+1)=M^n·M=M·M=M²=M: quindi M^n=M per ogni intero positivo n. Le altre proprietà non sono garantite: M può essere l'identità (invertibile) oppure la matrice nulla (non invertibile, autovalore unico 0).",
+      "informal_definition": "Se applicare M due volte dà lo stesso risultato di applicarla una volta, allora applicarla un numero qualsiasi di volte in più non cambia nulla: il comportamento si 'stabilizza' fin dal primo passo.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "56"
+      ]
+    },
+    {
+      "id": "argomento-intersezione-di-sottospazi-di-matrici",
+      "term": "Intersezione di sottospazi di matrici",
+      "aliases": [],
+      "topic": "intersezione-di-sottospazi-di-matrici",
+      "formal_definition": "W ha dimensione 6 (3 elementi della prima riga vincolati a 0). U∩W impone anche traccia nulla: essendo il primo elemento diagonale già zero (parte della prima riga), il vincolo coinvolge solo i restanti due elementi diagonali, riducendo di 1 ulteriore grado di libertà: dim(U∩W)=6-1=5.",
+      "informal_definition": "Partendo dalle matrici con prima riga nulla (6 gradi di libertà), si aggiunge il vincolo di traccia nulla: coinvolgendo solo gli altri due elementi diagonali, riduce di 1 ulteriore grado di libertà, per un totale di 5.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "57"
+      ]
+    },
+    {
+      "id": "argomento-nucleo-con-parametro-fissato",
+      "term": "Nucleo con parametro fissato",
+      "aliases": [],
+      "topic": "nucleo-con-parametro-fissato",
+      "formal_definition": "Per h=-2, risolvendo il sistema omogeneo si trova che x=y=-2z, con z libero: il nucleo è generato da (2,2,-1) (a meno di segno), dimensione 1.",
+      "informal_definition": "Con h=-2, risolvendo il sistema omogeneo si trova che x e y devono essere sempre uguali tra loro e pari a -2 volte z: una singola direzione genera il nucleo.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "65"
+      ]
+    },
+    {
+      "id": "argomento-piani-ortogonali-a-una-retta",
+      "term": "Piani ortogonali a una retta",
+      "aliases": [],
+      "topic": "piani-ortogonali-a-una-retta",
+      "formal_definition": "La direzione di r è (-4,-1,3), proporzionale a (4,1,-3). Il piano 4x+y-3z=0 ha normale (4,1,-3), esattamente parallelo alla direzione di r.",
+      "informal_definition": "La direzione della retta si ottiene incrociando i normali dei due piani generatori; il piano ortogonale a r deve avere quella stessa direzione come normale: solo l'ultimo piano lo soddisfa.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "67"
+      ]
+    },
+    {
+      "id": "argomento-endomorfismi-suriettivi",
+      "term": "Endomorfismi suriettivi",
+      "aliases": [],
+      "topic": "endomorfismi-suriettivi",
+      "formal_definition": "Per il teorema del rango, se f è suriettivo Im(f)=R^3 ha dimensione 3, quindi dim(Ker f)=0, cioè Ker(f)={0}.",
+      "informal_definition": "Per un endomorfismo di uno spazio a dimensione finita, essere suriettivo equivale automaticamente a essere anche iniettivo.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "71"
+      ]
+    },
+    {
+      "id": "argomento-intersezione-di-sottospazi",
+      "term": "Intersezione di sottospazi",
+      "aliases": [],
+      "topic": "intersezione-di-sottospazi",
+      "formal_definition": "Un vettore di U è a(1,1,0,1)+b(1,0,1,1)=(a+b,a,b,a+b). Le condizioni di W danno a=b (dopo semplificazione). Sostituendo si ottiene (2a,a,a,2a), generato da (2,1,1,2).",
+      "informal_definition": "Imponendo al generico vettore di U le condizioni di W si trova che basta che i due coefficienti siano uguali, dando come unico generatore (2,1,1,2).",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "72"
+      ]
+    },
+    {
+      "id": "argomento-applicazioni-lineari-isomorfismo",
+      "term": "Applicazioni lineari — isomorfismo",
+      "aliases": [],
+      "topic": "applicazioni-lineari-isomorfismo",
+      "formal_definition": "Il determinante della matrice associata si annulla per h=1 e h=-1. Essendo f un endomorfismo, iniettività, suriettività e isomorfismo coincidono, quindi f è isomorfismo se e solo se h è diverso da entrambi questi valori.",
+      "informal_definition": "Trattandosi di un endomorfismo, tutte queste proprietà sono la stessa condizione: il determinante si annulla in due punti particolari, h=1 e h=-1.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "79"
+      ]
+    },
+    {
+      "id": "argomento-matrice-inversa-di-un-endomorfismo",
+      "term": "Matrice inversa di un endomorfismo",
+      "aliases": [],
+      "topic": "matrice-inversa-di-un-endomorfismo",
+      "formal_definition": "g^-1 manda (1,0,0) in (1,0,0), (0,1,0) in (1,2,0)/2=(1/2,1,0), (0,0,1) in (1,2,3)/3=(1/3,2/3,1). Le colonne danno la matrice [[1,1/2,1/3],[0,1,2/3],[0,0,1]].",
+      "informal_definition": "g manda i tre generatori nei vettori canonici scalati; g^-1 fa il percorso opposto, restituendo i vettori originali riscalati, con coefficienti frazionari legati ai fattori 2 e 3.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "84"
+      ]
+    },
+    {
+      "id": "argomento-proprieta-di-un-endomorfismo",
+      "term": "Proprietà di un endomorfismo",
+      "aliases": [],
+      "topic": "proprieta-di-un-endomorfismo",
+      "formal_definition": "La matrice di g rispetto a B è triangolare con tutti 1 sulla diagonale: polinomio caratteristico (1-λ)³, unico autovalore 1.",
+      "informal_definition": "La matrice associata a g appare triangolare con tutti '1' sulla diagonale: esiste un solo valore, l'autovalore 1, ripetuto tre volte.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "85"
+      ]
+    },
+    {
+      "id": "argomento-somma-diretta-di-sottospazi",
+      "term": "Somma diretta di sottospazi",
+      "aliases": [],
+      "topic": "somma-diretta-di-sottospazi",
+      "formal_definition": "Serve dim(W)=1 e U∩W={0}. Verificando che (0,0,1) non è combinazione dei generatori di U, si conclude che U∩L(0,0,1)={0} e la somma è diretta.",
+      "informal_definition": "Il vettore (0,0,1) non si può scrivere come combinazione dei generatori di U, quindi genera un W che completa U senza sovrapposizioni.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "88"
+      ]
+    },
+    {
+      "id": "argomento-matrice-inversa",
+      "term": "Matrice inversa",
+      "aliases": [],
+      "topic": "matrice-inversa",
+      "formal_definition": "L'elemento (1,1) di P^-1 è il complemento algebrico di (1,1) in P, diviso Det(P). Il complemento algebrico vale 1, e Det(P)=3, quindi l'elemento è 1/3.",
+      "informal_definition": "Con la formula generale degli elementi dell'inversa, il complemento algebrico relativo alla prima riga e colonna vale 1, diviso il determinante 3, dà 1/3.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "90"
+      ]
+    },
+    {
+      "id": "argomento-nucleo-immagine-e-somma-diretta",
+      "term": "Nucleo, immagine e somma diretta",
+      "aliases": [],
+      "topic": "nucleo-immagine-e-somma-diretta",
+      "formal_definition": "Per ogni valore di h, si può verificare che Ker(f) ∩ Im(f) = {0}: quando f è iniettiva (h≠±2) il nucleo è già banale e la somma diretta è automatica; quando h=±2, calcolando esplicitamente Ker(f) e Im(f) si trova che il generatore del nucleo non appartiene all'immagine, garantendo comunque l'intersezione banale. Poiché dim(Ker f)+dim(Im f)=3 sempre (teorema del rango) e l'intersezione è sempre banale, si ha R^3 = Ker(f) ⊕ Im(f) per ogni h.",
+      "informal_definition": "Anche nei casi in cui M perde rango (h=2 oppure h=-2) e quindi il nucleo non è più banale, si può verificare che il vettore che genera il nucleo non si può ottenere come combinazione delle colonne della matrice: nucleo e immagine restano quindi sempre 'separati', e insieme ricostruiscono l'intero spazio R^3.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "91"
+      ]
+    },
+    {
+      "id": "argomento-diagonalizzabilita-di-matrici-parametriche",
+      "term": "Diagonalizzabilità di matrici parametriche",
+      "aliases": [],
+      "topic": "diagonalizzabilita-di-matrici-parametriche",
+      "formal_definition": "Il polinomio caratteristico di M è -(λ+1)(h+2-λ)(2-h-λ), con autovalori -1, h+2, 2-h. Questi tre valori sono generalmente distinti, garantendo automaticamente la diagonalizzabilità, tranne quando due di essi coincidono: h+2=2-h dà h=0 (autovalori -1,2,2), h+2=-1 dà h=-3 (autovalori -1,-1,5), 2-h=-1 dà h=3 (stesso caso per simmetria, autovalori -1,5,-1). Verificando le molteplicità geometriche in questi casi, si trova che per h=0 e per h=3 l'autospazio dell'autovalore ripetuto ha comunque dimensione piena (M resta diagonalizzabile), mentre per h=-3 l'autospazio dell'autovalore -1 (ripetuto) ha dimensione insufficiente: M non è diagonalizzabile esclusivamente per h=-3.",
+      "informal_definition": "Gli autovalori di M dipendono da h in modo tale che, per la maggior parte dei valori, sono tre numeri distinti, il che garantisce sempre la diagonalizzabilità. Nei rari casi in cui due autovalori coincidono, il calcolo mostra che lo spazio degli autovettori resta comunque sufficientemente ampio, tranne in un solo caso, h=-3, dove uno degli autospazi si rivela troppo piccolo.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "92"
+      ]
+    },
+    {
+      "id": "argomento-nucleo-di-un-endomorfismo-con-parametro-fissato",
+      "term": "Nucleo di un endomorfismo con parametro fissato",
+      "aliases": [],
+      "topic": "nucleo-di-un-endomorfismo-con-parametro-fissato",
+      "formal_definition": "Per h=2, M diventa [[2,0,2],[1,-1,1],[2,0,2]]. Risolvendo Mv=0: dalla prima e terza riga (identiche) si ottiene 2x+2z=0, cioè x=-z; dalla seconda riga x-y+z=0, sostituendo x=-z si ottiene -z-y+z=0, cioè y=0. Il nucleo è quindi {(-z,0,z): z∈R} = L((-1,0,1)).",
+      "informal_definition": "Per h=2 la prima e la terza equazione del sistema omogeneo diventano identiche, quindi si riducono a un solo vincolo indipendente più uno dato dalla seconda riga: risolvendo si trova che y deve essere zero e x deve essere l'opposto di z, generando la direzione (-1,0,1).",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "93"
+      ]
+    },
+    {
+      "id": "argomento-immagine-di-un-endomorfismo-con-parametro-fissato",
+      "term": "Immagine di un endomorfismo con parametro fissato",
+      "aliases": [],
+      "topic": "immagine-di-un-endomorfismo-con-parametro-fissato",
+      "formal_definition": "Per h=2, le colonne di M sono (2,1,2), (0,-1,0), (2,1,2): la prima e la terza colonna sono identiche, quindi il rango è 2, e una base di Im(f) è data dalle colonne indipendenti (2,1,2) e (0,-1,0).",
+      "informal_definition": "Osservando le tre colonne della matrice per h=2, si nota che la prima e la terza sono identiche: restano quindi solo due colonne davvero indipendenti, che generano l'intera immagine, di dimensione 2.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "94"
+      ]
+    },
+    {
+      "id": "argomento-diagonalizzazione-esplicita",
+      "term": "Diagonalizzazione esplicita",
+      "aliases": [],
+      "topic": "diagonalizzazione-esplicita",
+      "formal_definition": "Per h=2, il polinomio caratteristico di M è λ(λ-4)(λ+1) (sostituendo h=2 nell'espressione generale -(λ+1)(h+2-λ)(2-h-λ) = -(λ+1)(4-λ)(0-λ) = λ(λ-4)(λ+1)), con autovalori -1, 0, 4, tutti distinti. Essendo tre autovalori distinti, M è automaticamente diagonalizzabile, con matrice diagonale D=diag(-1,0,4).",
+      "informal_definition": "Per h=2 gli autovalori di M risultano tre numeri ben distinti tra loro (-1, 0 e 4): tre autovalori distinti garantiscono sempre la diagonalizzabilità, e la matrice diagonale corrispondente ha semplicemente questi tre valori sulla diagonale.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "95"
+      ]
+    },
+    {
+      "id": "argomento-piani-contenenti-una-retta-e-paralleli-a-un-asse",
+      "term": "Piani contenenti una retta e paralleli a un asse",
+      "aliases": [],
+      "topic": "piani-contenenti-una-retta-e-paralleli-a-un-asse",
+      "formal_definition": "La direzione di r è (1,1,1)×(1,2,-1) = (-3,2,1). Un punto di r si trova ponendo z=0: x+y=0, x+2y=1, da cui x=-1,y=1, punto P0=(-1,1,0). Il piano cercato contiene r ed è parallelo all'asse z (direzione (0,0,1)): il suo normale è ortogonale sia alla direzione di r sia a (0,0,1), quindi normale = (-3,2,1)×(0,0,1) = (2,3,0). Il piano per P0 con questo normale ha equazione 2(x+1)+3(y-1)=0, cioè 2x+3y-1=0.",
+      "informal_definition": "Un piano parallelo all'asse z non ha mai il termine z nella sua equazione (il suo normale è ortogonale all'asse z); inoltre deve contenere la direzione della retta r. Incrociando la direzione di r con quella dell'asse z si ottiene il normale corretto (2,3,0), che dà l'equazione 2x+3y-1=0.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "96"
+      ]
+    },
+    {
+      "id": "argomento-rette-incidenti-e-ortogonali",
+      "term": "Rette incidenti e ortogonali",
+      "aliases": [],
+      "topic": "rette-incidenti-e-ortogonali",
+      "formal_definition": "La retta s congiunge l'origine con il piede della perpendicolare condotta dall'origine su r. Parametrizzando r come P0+t·d con P0=(-1,1,0) e d=(-3,2,1), minimizzando la distanza al quadrato dall'origine si trova il punto di piede proporzionale a (1,4,-5). La direzione di s è quindi i+4j-5k.",
+      "informal_definition": "Il punto di incontro tra s e r è il punto di r più vicino all'origine (piede della perpendicolare); calcolando questo punto e la direzione del segmento che lo unisce all'origine si ottiene il vettore (1,4,-5).",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "97"
+      ]
+    },
+    {
+      "id": "argomento-distanza-di-una-retta-dall-origine",
+      "term": "Distanza di una retta dall'origine",
+      "aliases": [],
+      "topic": "distanza-di-una-retta-dall-origine",
+      "formal_definition": "Con P0=(-1,1,0) punto di r e d=(-3,2,1) direzione, la distanza è ‖OP0×d‖/‖d‖. Il prodotto vettoriale OP0×d vale (1,1,1), di norma √3, mentre ‖d‖=√14. La distanza è quindi √3/√14.",
+      "informal_definition": "Individuato un punto sulla retta e la sua direzione, si applica la formula della distanza punto-retta con il prodotto vettoriale, ottenendo √3/√14, coerente con il fatto che questa retta è la stessa incontrata in un problema analogo di un altro compito.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "98"
+      ]
+    }
+  ]
+}

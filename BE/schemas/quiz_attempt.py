@@ -104,6 +104,8 @@ class QuizAttemptResponse(BaseModel):
 
 class QuizAttemptDetailResponse(QuizAttemptResponse):
     answers: list[QuizAttemptAnswerResponse] = Field(default_factory=list)
+    # Punti guadagnati alla consegna (solo modalità «Quiz»): total, base, speed_bonus, weight…
+    points: dict | None = None
 
 
 class QuizAttemptHistoryResponse(BaseModel):

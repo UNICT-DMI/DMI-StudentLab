@@ -1,0 +1,268 @@
+{
+  "schema": "studentlab.dictionary/1",
+  "metadata": {
+    "university": "StudentLab",
+    "department": "Cultura generale",
+    "department_code": "CULTURA",
+    "course": "Scuole superiori",
+    "course_code": "SUPERIORI",
+    "academic_year": "2025",
+    "subject": "Fisica",
+    "source": "cultura/superiori/question/fisica.json",
+    "generated_from": "spiegazioni delle domande (scripts/crea_voci_argomenti.py)"
+  },
+  "topics": [
+    {
+      "id": "grandezze-e-misure",
+      "title": "Grandezze e misure",
+      "order": 1
+    },
+    {
+      "id": "il-moto",
+      "title": "Il moto",
+      "order": 2
+    },
+    {
+      "id": "le-leggi-di-newton",
+      "title": "Le leggi di Newton",
+      "order": 3
+    },
+    {
+      "id": "la-gravitazione",
+      "title": "La gravitazione",
+      "order": 4
+    },
+    {
+      "id": "lavoro-ed-energia",
+      "title": "Lavoro ed energia",
+      "order": 5
+    },
+    {
+      "id": "calore-e-termodinamica",
+      "title": "Calore e termodinamica",
+      "order": 6
+    },
+    {
+      "id": "onde-suono-e-luce",
+      "title": "Onde, suono e luce",
+      "order": 7
+    },
+    {
+      "id": "elettricita-e-magnetismo",
+      "title": "Elettricità e magnetismo",
+      "order": 8
+    },
+    {
+      "id": "la-relativita",
+      "title": "La relatività",
+      "order": 9
+    },
+    {
+      "id": "quanti-e-particelle",
+      "title": "Quanti e particelle",
+      "order": 10
+    },
+    {
+      "id": "paradossi-della-fisica",
+      "title": "Paradossi della fisica",
+      "order": 11
+    }
+  ],
+  "entries": [
+    {
+      "id": "argomento-grandezze-e-misure",
+      "term": "Grandezze e misure",
+      "aliases": [],
+      "topic": "grandezze-e-misure",
+      "formal_definition": "Nel SI la massa è una grandezza fondamentale con unità il kilogrammo (kg); il newton (N = kg·m/s²) è un'unità derivata per le forze, quindi anche per il peso.\n\nUna grandezza vettoriale è definita da intensità, direzione e verso; la velocità lo è, mentre massa, temperatura e tempo sono scalari, definiti da un solo numero.\n\nIl peso è P = m·g; sulla Luna g ≈ 1,62 m/s², circa un sesto del valore terrestre (9,81 m/s²), quindi il peso è circa un sesto, mentre la massa non cambia.",
+      "informal_definition": "La massa è quanta materia c'è e si misura in kg; il peso è una forza e si misura in newton.\n\nDire «60 km/h» non basta: serve sapere anche verso dove. Per questo la velocità è un vettore.\n\nSulla Luna salti sei volte più in alto perché pesi un sesto.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "1201",
+        "1202",
+        "1203"
+      ]
+    },
+    {
+      "id": "argomento-il-moto",
+      "term": "Il moto",
+      "aliases": [],
+      "topic": "il-moto",
+      "formal_definition": "L'accelerazione di gravità alla superficie terrestre vale in media g ≈ 9,81 m/s²: un corpo in caduta libera aumenta la sua velocità di circa 9,81 m/s ogni secondo.\n\nIn assenza di resistenza dell'aria tutti i corpi cadono con la stessa accelerazione, indipendentemente dalla massa (Galileo); David Scott lo mostrò sulla Luna con l'Apollo 15 nel 1971.",
+      "informal_definition": "Ogni secondo di caduta, la velocità cresce di quasi 10 metri al secondo.\n\nSulla Terra la piuma rallenta per l'aria; senza aria martello e piuma arrivano insieme.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "1204",
+        "1205"
+      ]
+    },
+    {
+      "id": "argomento-le-leggi-di-newton",
+      "term": "Le leggi di Newton",
+      "aliases": [],
+      "topic": "le-leggi-di-newton",
+      "formal_definition": "Il secondo principio della dinamica: la forza risultante è uguale alla massa per l'accelerazione, F = m·a.\n\nI Philosophiae Naturalis Principia Mathematica di Newton furono pubblicati nel 1687, con le tre leggi della dinamica e la gravitazione universale.\n\nIl terzo principio (azione e reazione): il fucile spinge il proiettile in avanti e il proiettile spinge il fucile indietro con una forza uguale e contraria.",
+      "informal_definition": "Più spingi forte, più acceleri; più il corpo è pesante, meno accelera.\n\nI Principia, il libro che fonda la fisica classica, escono nel 1687.\n\nSe spingi qualcosa, quella cosa spinge te: il proiettile va avanti e il fucile indietro.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "1206",
+        "1207",
+        "1208"
+      ]
+    },
+    {
+      "id": "argomento-la-gravitazione",
+      "term": "La gravitazione",
+      "aliases": [],
+      "topic": "la-gravitazione",
+      "formal_definition": "Giovanni Keplero, con le sue tre leggi (1609–1619), stabilì che i pianeti percorrono orbite ellittiche con il Sole in un fuoco.",
+      "informal_definition": "Copernico mise il Sole al centro con orbite circolari; Keplero capì che erano ellissi.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "1209"
+      ]
+    },
+    {
+      "id": "argomento-lavoro-ed-energia",
+      "term": "Lavoro ed energia",
+      "aliases": [],
+      "topic": "lavoro-ed-energia",
+      "formal_definition": "Nel SI l'energia si misura in joule (J = N·m); il watt (J/s) misura la potenza.\n\nL'energia cinetica di un corpo di massa m e velocità v è Eₖ = ½ m v².",
+      "informal_definition": "Joule: quanta energia. Watt: quanta energia al secondo.\n\nRaddoppiare la velocità quadruplica l'energia: per questo gli incidenti veloci sono così gravi.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "1210",
+        "1211"
+      ]
+    },
+    {
+      "id": "argomento-calore-e-termodinamica",
+      "term": "Calore e termodinamica",
+      "aliases": [],
+      "topic": "calore-e-termodinamica",
+      "formal_definition": "Lo zero assoluto, 0 K, corrisponde a −273,15 °C: è la temperatura minima, in cui l'energia di agitazione termica è minima.\n\nIl secondo principio della termodinamica: il calore fluisce spontaneamente dal corpo più caldo al più freddo; in un sistema isolato l'entropia non diminuisce.\n\nNel SI l'unità della temperatura termodinamica è il kelvin (K); il grado Celsius è un'unità derivata con lo stesso passo, spostata di 273,15.",
+      "informal_definition": "Più freddo di così non si può: −273,15 gradi.\n\nUn caffè caldo si raffredda nella stanza, mai il contrario da solo.\n\nIn fisica la temperatura «ufficiale» parte dallo zero assoluto: il kelvin.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "1212",
+        "1213",
+        "1230"
+      ]
+    },
+    {
+      "id": "argomento-onde-suono-e-luce",
+      "term": "Onde, suono e luce",
+      "aliases": [],
+      "topic": "onde-suono-e-luce",
+      "formal_definition": "La luce viaggia a circa 300 000 km/s, il suono nell'aria a circa 343 m/s: il lampo arriva quasi subito, il tuono circa 3 secondi per ogni chilometro.\n\nL'effetto Doppler è la variazione della frequenza percepita quando sorgente e ascoltatore si muovono l'una rispetto all'altro: in avvicinamento la frequenza aumenta.\n\nIl suono è un'onda meccanica: ha bisogno di un mezzo materiale le cui particelle vibrino; nel vuoto non si propaga.",
+      "informal_definition": "Conta i secondi tra lampo e tuono e dividi per 3: sai a quanti km è il temporale.\n\nLa sirena fa «iiii» mentre arriva e «uuuu» mentre si allontana.\n\nNello spazio un'esplosione non si sentirebbe.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "1214",
+        "1215",
+        "1216"
+      ]
+    },
+    {
+      "id": "argomento-elettricita-e-magnetismo",
+      "term": "Elettricità e magnetismo",
+      "aliases": [],
+      "topic": "elettricita-e-magnetismo",
+      "formal_definition": "Michael Faraday scoprì nel 1831 l'induzione elettromagnetica: un campo magnetico variabile genera una corrente elettrica; è il principio di dinamo e alternatori.\n\nLa legge di Ohm: V = R · I, la tensione ai capi di un conduttore è proporzionale alla corrente, con costante la resistenza.\n\nGuglielmo Marconi ricevette il Nobel per la fisica nel 1909, con Karl Ferdinand Braun, per lo sviluppo della telegrafia senza fili.",
+      "informal_definition": "Muovi un magnete dentro una bobina e nasce corrente: lo scoprì Faraday.\n\nPiù resistenza, meno corrente passa con la stessa tensione.\n\nMarconi trasmise segnali radio attraverso l'Atlantico: Nobel nel 1909.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "1217",
+        "1218",
+        "1219"
+      ]
+    },
+    {
+      "id": "argomento-la-relativita",
+      "term": "La relatività",
+      "aliases": [],
+      "topic": "la-relativita",
+      "formal_definition": "Nel 1905, l'«anno mirabile», Einstein pubblicò la relatività ristretta, l'effetto fotoelettrico e il moto browniano; la relatività generale è del 1915.\n\nIl Nobel per la fisica del 1921 fu assegnato a Einstein «per la scoperta della legge dell'effetto fotoelettrico», non per la relatività, allora ancora discussa.",
+      "informal_definition": "Prima la ristretta (1905), poi la generale (1915).\n\nIl Nobel non premiò la teoria più famosa, ma la spiegazione della luce che strappa elettroni ai metalli.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "1220",
+        "1221"
+      ]
+    },
+    {
+      "id": "argomento-quanti-e-particelle",
+      "term": "Quanti e particelle",
+      "aliases": [],
+      "topic": "quanti-e-particelle",
+      "formal_definition": "Max Planck, nel 1900, per spiegare la radiazione del corpo nero ipotizzò che l'energia fosse scambiata in quanti E = h·ν: è l'inizio della fisica quantistica.\n\nIl principio di indeterminazione di Heisenberg (1927): Δx · Δp ≥ ħ/2, non si possono conoscere con precisione arbitraria posizione e quantità di moto di una particella.\n\nIl bosone di Higgs fu osservato al CERN di Ginevra nel 2012 dagli esperimenti ATLAS e CMS dell'LHC; Higgs ed Englert ricevettero il Nobel nel 2013.",
+      "informal_definition": "Planck capì che l'energia arriva a «pacchetti», non in modo continuo.\n\nPiù sai dove si trova una particella, meno sai quanto va veloce, e viceversa.\n\nL'acceleratore più grande del mondo, al CERN, trovò la particella prevista cinquant'anni prima.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "1222",
+        "1223",
+        "1224"
+      ]
+    },
+    {
+      "id": "argomento-paradossi-della-fisica",
+      "term": "Paradossi della fisica",
+      "aliases": [],
+      "topic": "paradossi-della-fisica",
+      "formal_definition": "Per la relatività ristretta il tempo proprio di chi viaggia ad alta velocità scorre più lentamente (dilatazione del tempo); la situazione non è simmetrica perché solo il viaggiatore accelera e inverte la rotta.\n\nSchrödinger (1935) immaginò il gatto in una sovrapposizione «vivo e morto» per criticare l'applicazione dell'interpretazione di Copenaghen agli oggetti macroscopici.\n\nIl cielo notturno è buio perché l'universo ha un'età finita (la luce delle stelle più lontane non ci ha ancora raggiunti) e perché l'espansione sposta la luce verso il rosso, indebolendola.\n\nIl demone di Maxwell (1867) ridurrebbe l'entropia separando molecole veloci e lente senza lavoro, violando il secondo principio; la soluzione è che acquisire e cancellare informazione costa energia (principio di Landauer).\n\nIl paradosso del nonno: impedendo la nascita di un proprio antenato si renderebbe impossibile la propria esistenza, e quindi il viaggio stesso; mostra le contraddizioni dei viaggi nel passato.",
+      "informal_definition": "Per chi corre quasi alla velocità della luce gli orologi vanno più piano: torna più giovane.\n\nSchrödinger voleva dire: guardate che assurdità viene fuori se applico le regole degli atomi a un gatto.\n\nLe stelle non sono infinite e non sono lì da sempre: per questo il buio vince.\n\nIl demone sembra creare ordine gratis, ma anche lui deve spendere energia per sapere quali molecole far passare.\n\nSe tu impedisci la tua nascita, chi è partito per il passato?",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "1225",
+        "1226",
+        "1227",
+        "1228",
+        "1229"
+      ]
+    }
+  ]
+}

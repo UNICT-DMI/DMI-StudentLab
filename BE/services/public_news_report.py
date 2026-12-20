@@ -1,3 +1,4 @@
+from services.admin_permissions import staff_can
 from datetime import datetime, timezone
 
 from sqlalchemy.orm import Session
@@ -96,7 +97,7 @@ def moderate_public_news_report(
     reviewer: User,
     data: PublicNewsReportModerationRequest,
 ):
-    if reviewer.role not in {"admin", "creator"} or not reviewer.is_active:
+    if not staff_can(reviewer, "moderazione") or not reviewer.is_active:
         raise PermissionError("Permessi insufficienti.")
 
     report = (

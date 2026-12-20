@@ -1,3 +1,4 @@
+from services.admin_permissions import staff_can
 from datetime import datetime, timezone
 
 from sqlalchemy import or_
@@ -130,7 +131,7 @@ def _admin_snapshot(db: Session, data: PublicNewsCreate):
 def create_public_news(db: Session, actor: User, data: PublicNewsCreate):
     _require_active_actor(actor)
 
-    if actor.role in {"admin", "creator"}:
+    if staff_can(actor, "notizie"):
         snapshot = _admin_snapshot(db, data)
     elif actor.role == "teacher":
         if data.target_type != "subject" or data.subject_id is None:
@@ -223,7 +224,8 @@ def get_public_news_feed(
             query = query.filter(matches(PublicNews.department, PublicNews.department_code,
                                          department, 'department'))
     elif department:
-        query = query.filter(PublicNews.target_type == 'department',
+        # Dipartimento: le news rivolte al dipartimento e quelle di tutti i suoi corsi e materie.
+        query = query.filter(PublicNews.target_type.in_(('department', 'course', 'subject')),
             matches(PublicNews.department, PublicNews.department_code, department, 'department'))
     else:
         query = query.filter(PublicNews.target_type.in_(('all', 'university')))
@@ -257,7 +259,8 @@ def get_public_news_feed(
     total = query.count()
     items = (
         query
-        .order_by(PublicNews.created_at.desc())
+        # Prima gli avvisi in evidenza, poi i più recenti.
+        .order_by(PublicNews.pinned_at.is_(None), PublicNews.pinned_at.desc(), PublicNews.created_at.desc())
         .offset(safe_offset)
         .limit(safe_limit)
         .all()
@@ -269,13 +272,13 @@ def get_public_news_feed(
 def can_delete_public_news(news: PublicNews, actor: User):
     if news.status != "active":
         return False
-    return news.author_user_id == actor.id or actor.role in {"admin", "creator"}
+    return news.author_user_id == actor.id or staff_can(actor, "notizie")
 
 
 def can_moderate_public_news(news: PublicNews, actor: User):
     return (
         news.status == "active"
-        and actor.role in {"admin", "creator"}
+        and staff_can(actor, "moderazione")
         and news.author_user_id != actor.id
     )
 
@@ -305,7 +308,7 @@ def moderate_public_news(db: Session, news: PublicNews, actor: User, reason: str
     if news.status != "active":
         raise ValueError("La news non è più disponibile.")
 
-    if actor.role not in {"admin", "creator"}:
+    if not staff_can(actor, "notizie"):
         raise PermissionError("Permessi insufficienti.")
 
     normalized_reason = reason.strip()

@@ -15,6 +15,7 @@ from fastapi import (
     Depends,
     FastAPI,
     HTTPException,
+    Request,
 )
 
 from fastapi.middleware.cors import (
@@ -248,6 +249,7 @@ from services.auth import (
     get_email_verification_expires_in,
     hash_password,
     resend_email_verification,
+    verify_password,
     verify_user_email,
 )
 
@@ -738,21 +740,29 @@ async def root():
 )
 def api_shuffle_filter(
     request: QuizFilterRequest,
+    current_user: User | None = Depends(get_optional_current_user),
 ):
+    # Domande scelte una per una (Ripasso) solo per chi ha l'accesso: un ospite riceve domande a caso.
+    question_ids = request.question_ids if current_user is not None else None
     selected_arguments = (
         []
-        if request.all_arguments or request.question_ids
+        if request.all_arguments or question_ids
         else request.arguments
     )
 
-    return shuffle_filter(
+    questions = shuffle_filter(
         department=request.department,
         course=request.course,
         subject=request.subject,
         selected_arguments=selected_arguments,
         number_of_questions=request.number_of_questions,
-        question_ids=request.question_ids,
+        question_ids=question_ids,
     )
+    # Mai le soluzioni all'app prima di rispondere: arrivano da /validate_answer, una volta per domanda.
+    from services.answer_guard import issue_session, public_question
+    token = issue_session([str(q.get("id_question")) for q in questions if isinstance(q, dict)],
+                          request.department, request.course, request.subject)
+    return [{**public_question(q), "quiz_session": token} for q in questions if isinstance(q, dict)]
 
 
 @app.post(
@@ -760,14 +770,37 @@ def api_shuffle_filter(
 )
 def api_validate_answer(
     request: AnswerRequest,
+    http_request: Request,
+    current_user: User | None = Depends(get_optional_current_user),
+    db: Session = Depends(get_db),
 ):
-    result = validate_answer(
-        id_question=request.id_question,
-        id_choice=request.id_choice,
-        department=request.department,
-        course=request.course,
-        subject=request.subject,
-    )
+    # Ogni domanda si verifica una volta sola: vale la prima risposta (services/answer_guard.py).
+    from services import answer_guard as guard
+
+    def check(choice: str):
+        return validate_answer(
+            id_question=request.id_question,
+            id_choice=choice,
+            department=request.department,
+            course=request.course,
+            subject=request.subject,
+        )
+
+    try:
+        if current_user is not None:
+            attempt = guard.find_practice_attempt(db, current_user, request.department, request.course,
+                                                  request.subject, request.id_question)
+            if attempt is None:
+                raise PermissionError("Avvia il quiz dall'app per verificare le risposte.")
+            scope = f"a:{attempt.id}"
+        else:
+            scope = guard.guest_scope(db, request.quiz_session, request.department, request.course,
+                                      request.subject, request.id_question,
+                                      http_request.client.host if http_request.client else "")
+    except PermissionError as exc:
+        raise HTTPException(status_code=403, detail=str(exc))
+
+    result = check(request.id_choice)
 
     if result is None:
         raise HTTPException(
@@ -775,7 +808,58 @@ def api_validate_answer(
             detail="Domanda o risposta non valida.",
         )
 
+    if scope is not None:
+        locked = guard.lock_answer(db, scope, request.id_question, request.id_choice,
+                                   request.response_time_seconds)
+        if locked and locked != request.id_choice:
+            result = check(locked) or result
+
     return result
+
+
+from pydantic import BaseModel as _BookBase, Field as _BookField
+
+
+class BookRequest(_BookBase):
+    id_question: str = _BookField(min_length=1, max_length=100)
+    department: str = _BookField(min_length=1, max_length=100)
+    course: str = _BookField(min_length=1, max_length=100)
+    subject: str = _BookField(min_length=1, max_length=255)
+    quiz_session: str | None = _BookField(default=None, max_length=4000)
+
+
+@app.post(
+    "/question_explanation",
+)
+def api_question_explanation(
+    request: BookRequest,
+):
+    """Il libro del quiz da ospite: spiegazioni di una domanda della sessione (gli ospiti non prendono punti)."""
+    from services.answer_guard import read_session
+    from services.quiz_service import find_question
+    data = read_session(request.quiz_session)
+    same = data is not None and (
+        data.get("d") == request.department.strip().lower()
+        and data.get("c") == request.course.strip().lower()
+        and data.get("s") == request.subject.strip().lower()
+        and str(request.id_question) in {str(q) for q in data.get("q", [])}
+    )
+    if not same:
+        raise HTTPException(status_code=403, detail="Questa domanda non fa parte del quiz.")
+    question = find_question(
+        id_question=request.id_question,
+        department=request.department,
+        course=request.course,
+        subject=request.subject,
+    )
+    if question is None:
+        raise HTTPException(status_code=404, detail="Domanda non trovata.")
+    return {
+        "question_id": str(request.id_question),
+        "formal_explanation": question.get("formal_explanation") or question.get("explanation") or "",
+        "informal_explanation": question.get("informal_explanation") or "",
+        "counts_for_points": False,
+    }
 
 
 @app.post(
@@ -1069,7 +1153,10 @@ def api_users(
     ),
     current_user: User | None = Depends(get_optional_current_user),
 ):
-    users = get_available_users(db)
+    # Chi ha fatto l'accesso vede tutti gli studenti e docenti attivi; i visitatori solo i «Disponibili».
+    users = get_available_users(db, include_unavailable=current_user is not None)
+    from services.community_visibility import add_labels
+    add_labels(db, users)
     if current_user is None:
         return users
     from services.user_block import get_mutually_restricted_user_ids
@@ -1095,6 +1182,7 @@ def api_user(
     user = get_available_user_by_id(
         db,
         user_id,
+        include_unavailable=current_user is not None,
     )
 
     if user is None:
@@ -1103,6 +1191,8 @@ def api_user(
             detail="Utente non trovato.",
         )
 
+    from services.community_visibility import add_labels
+    add_labels(db, [user])
     return user
 
 
@@ -3283,6 +3373,49 @@ async def api_remove_group_material(
     }
 
 
+def _registration_code_response(db: Session, user) -> RegistrationResponse:
+    """Manda il codice di verifica dell'email e risponde con l'id della registrazione."""
+    try:
+        expires_in = (
+            begin_email_verification(
+                db,
+                user=user,
+                secret_key=(
+                    settings.secret_key
+                ),
+            )
+        )
+
+    except ValueError as exception:
+        raise HTTPException(
+            status_code=400,
+            detail=str(
+                exception,
+            ),
+        )
+
+    except RuntimeError:
+        raise HTTPException(
+            status_code=503,
+            detail="Non è stato possibile inviare il codice di verifica. Riprova.",
+        )
+
+    if not user.email_verification_id:
+        raise HTTPException(
+            status_code=500,
+            detail="Impossibile completare la verifica dell'email.",
+        )
+
+    return RegistrationResponse(
+        registration_id=(
+            user.email_verification_id
+        ),
+        email=user.email,
+        email_verification_required=True,
+        expires_in=expires_in,
+    )
+
+
 @app.post(
     "/register",
     response_model=RegistrationResponse,
@@ -3334,6 +3467,24 @@ def api_register(
     )
 
     if existing_user is not None:
+        if (
+            existing_user.email_verified_at is None
+            and existing_user.is_active
+            and verify_password(request.password, existing_user.password_hash)
+        ):
+            # Registrazione rimasta a metà: il primo invio è arrivato al server ma la risposta no (server lento o
+            # appena acceso, connessione caduta). Stessa email e stessa password: si riprende con un codice nuovo.
+            # Con una password diversa non si tocca niente, così nessuno può cambiare la password di un account
+            # in attesa di verifica che non è suo.
+            return _registration_code_response(db, existing_user)
+        if existing_user.email_verified_at is None:
+            raise HTTPException(
+                status_code=409,
+                detail=(
+                    "Hai già iniziato la registrazione con questa email: accedi con la password che avevi scelto "
+                    "per completare la verifica, oppure usa «Password dimenticata?»."
+                ),
+            )
         raise HTTPException(
             status_code=409,
             detail="Email già registrata.",
@@ -3602,45 +3753,7 @@ def api_register(
         db.rollback()
         raise
 
-    try:
-        expires_in = (
-            begin_email_verification(
-                db,
-                user=user,
-                secret_key=(
-                    settings.secret_key
-                ),
-            )
-        )
-
-    except ValueError as exception:
-        raise HTTPException(
-            status_code=400,
-            detail=str(
-                exception,
-            ),
-        )
-
-    except RuntimeError:
-        raise HTTPException(
-            status_code=503,
-            detail="Non è stato possibile inviare il codice di verifica. Riprova.",
-        )
-
-    if not user.email_verification_id:
-        raise HTTPException(
-            status_code=500,
-            detail="Impossibile completare la verifica dell'email.",
-        )
-
-    return RegistrationResponse(
-        registration_id=(
-            user.email_verification_id
-        ),
-        email=user.email,
-        email_verification_required=True,
-        expires_in=expires_in,
-    )
+    return _registration_code_response(db, user)
 
 
 @app.post(
@@ -4984,6 +5097,14 @@ app.include_router(student_temporary_transfers_router)
 from routes.admin_catalog_structure import public_catalog_router  # noqa: E402
 app.include_router(public_catalog_router)
 
+# Struttura del catalogo ad albero (pulsante «Struttura Drive»).
+from routes.admin_catalog_tree import router as admin_catalog_tree_router  # noqa: E402
+app.include_router(admin_catalog_tree_router)
+
+# File degli utenti su Google Drive al posto di Blob (api/blob-upload.ts inoltra qui).
+from routes.drive_uploads import router as drive_uploads_router  # noqa: E402
+app.include_router(drive_uploads_router)
+
 # Promozione a docente: richiesta dello studente dal profilo, decisione dell'admin.
 from routes.teacher_promotion import router as teacher_promotion_router  # noqa: E402
 app.include_router(teacher_promotion_router)
@@ -4999,7 +5120,53 @@ app.include_router(user_engagement_router)
 # Aggiornamenti dell'app (Admin Panel → Aggiornamenti dell'app).
 from routes.admin_app_config import router as admin_app_config_router  # noqa: E402
 app.include_router(admin_app_config_router)
+from routes.admin_permissions import router as admin_permissions_router  # noqa: E402
+app.include_router(admin_permissions_router)
+from routes.app_scene import router as app_scene_router  # noqa: E402
+app.include_router(app_scene_router)
 
 # Moduli «Contattaci» e «Segnala un contenuto» del sito: arrivano per email a StudentLab.
 from routes.site_contact import router as site_contact_router  # noqa: E402
 app.include_router(site_contact_router)
+
+# Verifica percorsi e corsi aggiunti al catalogo: strumenti dell'admin (associa, correggi, passi facoltativi).
+from routes.academic_catalog_setup import router as academic_catalog_setup_router  # noqa: E402
+app.include_router(academic_catalog_setup_router)
+
+# Blocchi tra utenti visti dagli admin (chi, quando, perché) e sblocco per conto dell'utente.
+from routes.admin_user_blocks import router as admin_user_blocks_router  # noqa: E402
+app.include_router(admin_user_blocks_router)
+
+# Avvisi «In evidenza»: un amministratore fissa in alto un avviso.
+from routes.news_pins import router as news_pins_router  # noqa: E402
+app.include_router(news_pins_router)
+
+# Admin → Sicurezza → Visibilità nella community.
+from routes.admin_community_visibility import router as admin_community_visibility_router  # noqa: E402
+app.include_router(admin_community_visibility_router)
+
+# Admin → Catalogo → Domini email degli atenei.
+from routes.admin_email_domains import router as admin_email_domains_router  # noqa: E402
+app.include_router(admin_email_domains_router)
+
+# Admin → Utenti → Modifica account (motivo obbligatorio e registro delle modifiche).
+from routes.admin_account_edit import router as admin_account_edit_router  # noqa: E402
+app.include_router(admin_account_edit_router)
+
+# Esercitazioni: punteggio, classifica e peso delle materie (CFU).
+from routes.game import router as game_router  # noqa: E402
+app.include_router(game_router)
+
+# Sfide con avversario offline, badge e Richieste (le conversazioni nate da «Contatta»).
+from routes.game_challenges import router as game_challenges_router  # noqa: E402
+from routes.game_challenge_modes import router as game_challenge_modes_router  # noqa: E402
+from routes.contact_threads import router as contact_threads_router  # noqa: E402
+app.include_router(game_challenges_router)
+app.include_router(game_challenge_modes_router)
+from routes.game_guest_challenges import router as game_guest_challenges_router  # noqa: E402
+app.include_router(game_guest_challenges_router)
+app.include_router(contact_threads_router)
+
+# Medaglie per argomento (profilo e Catalogo → Medaglie).
+from routes.game_medals import router as game_medals_router  # noqa: E402
+app.include_router(game_medals_router)

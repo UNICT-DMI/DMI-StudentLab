@@ -1,0 +1,305 @@
+{
+ "schema": "studentlab.dictionary/1",
+ "metadata": {
+  "university": "StudentLab",
+  "department": "Cultura generale",
+  "department_code": "CULTURA",
+  "course": "Scuole superiori",
+  "course_code": "SUPERIORI",
+  "subject": "Logica",
+  "academic_year": "2025",
+  "teachers": [],
+  "source": "cultura/superiori/question/logica.json",
+  "generated_from": "glossario del libro «Cultura generale»"
+ },
+ "topics": [
+  {
+   "id": "libro-logica-1",
+   "title": "Che cos'è la logica"
+  },
+  {
+   "id": "libro-logica-2",
+   "title": "I connettivi logici"
+  },
+  {
+   "id": "libro-logica-3",
+   "title": "Tavole di verità"
+  },
+  {
+   "id": "libro-logica-4",
+   "title": "Il sillogismo"
+  },
+  {
+   "id": "libro-logica-5",
+   "title": "Deduzione, induzione e abduzione"
+  },
+  {
+   "id": "libro-logica-6",
+   "title": "Le fallacie"
+  },
+  {
+   "id": "libro-logica-7",
+   "title": "Quantificatori e insiemi"
+  },
+  {
+   "id": "libro-logica-8",
+   "title": "Logica e computer"
+  },
+  {
+   "id": "libro-logica-9",
+   "title": "Indovinelli logici"
+  },
+  {
+   "id": "libro-logica-10",
+   "title": "I grandi logici"
+  },
+  {
+   "id": "libro-logica-11",
+   "title": "Paradossi della logica"
+  }
+ ],
+ "entries": [
+  {
+   "id": "Proposizione",
+   "term": "Proposizione",
+   "aliases": [],
+   "topic": "libro-logica-1",
+   "formal_definition": "Frase che può essere solo vera o falsa.",
+   "informal_definition": "Una frase di cui puoi dire se è vera o falsa: «piove» sì, «chiudi la porta» no.",
+   "quiz_question_ids": [
+    "1101",
+    "1102",
+    "1103"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 1 Che cos'è la logica"
+   }
+  },
+  {
+   "id": "Principio di non contraddizione",
+   "term": "Principio di non contraddizione",
+   "aliases": [],
+   "topic": "libro-logica-1",
+   "formal_definition": "Una proposizione non può essere vera e falsa insieme.",
+   "informal_definition": "Una cosa non può essere vera e falsa nello stesso momento.",
+   "quiz_question_ids": [
+    "1101",
+    "1102",
+    "1103"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 1 Che cos'è la logica"
+   }
+  },
+  {
+   "id": "Connettivo",
+   "term": "Connettivo",
+   "aliases": [],
+   "topic": "libro-logica-2",
+   "formal_definition": "Parola che lega proposizioni: non, e, o, se … allora.",
+   "informal_definition": "Le parole che uniscono le frasi: non, e, o, se… allora.",
+   "quiz_question_ids": [
+    "1104",
+    "1105"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 2 I connettivi logici"
+   }
+  },
+  {
+   "id": "Implicazione",
+   "term": "Implicazione",
+   "aliases": [],
+   "topic": "libro-logica-2",
+   "formal_definition": "«Se A allora B»: falsa solo se A è vera e B falsa.",
+   "informal_definition": "«Se piove, prendo l'ombrello» è sbagliata solo se piove e non lo prendo.",
+   "quiz_question_ids": [
+    "1104",
+    "1105"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 2 I connettivi logici"
+   }
+  },
+  {
+   "id": "Tavola di verità",
+   "term": "Tavola di verità",
+   "aliases": [],
+   "topic": "libro-logica-3",
+   "formal_definition": "Tabella con tutti i casi di vero e falso.",
+   "informal_definition": "Una tabella che prova tutti i casi di vero e falso per vedere il risultato.",
+   "quiz_question_ids": [
+    "1106",
+    "1107",
+    "1108"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 3 Tavole di verità"
+   }
+  },
+  {
+   "id": "Tautologia",
+   "term": "Tautologia",
+   "aliases": [],
+   "topic": "libro-logica-3",
+   "formal_definition": "Formula sempre vera.",
+   "informal_definition": "Una frase sempre vera, qualunque cosa succeda: «piove o non piove».",
+   "quiz_question_ids": [
+    "1106",
+    "1107",
+    "1108"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 3 Tavole di verità"
+   }
+  },
+  {
+   "id": "Sillogismo",
+   "term": "Sillogismo",
+   "aliases": [],
+   "topic": "libro-logica-4",
+   "formal_definition": "Ragionamento con due premesse e una conclusione.",
+   "informal_definition": "Due premesse e una conclusione che ne segue: se entrambe le premesse sono vere, lo è anche la conclusione.",
+   "quiz_question_ids": [
+    "1109",
+    "1110"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 4 Il sillogismo"
+   }
+  },
+  {
+   "id": "Deduzione",
+   "term": "Deduzione",
+   "aliases": [],
+   "topic": "libro-logica-5",
+   "formal_definition": "Ragionamento dal generale al particolare, con conclusione certa.",
+   "informal_definition": "Da una regola generale ricavi un caso preciso, con certezza.",
+   "quiz_question_ids": [
+    "1111",
+    "1112",
+    "1130"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 5 Deduzione, induzione e abduzione"
+   }
+  },
+  {
+   "id": "Induzione",
+   "term": "Induzione",
+   "aliases": [],
+   "topic": "libro-logica-5",
+   "formal_definition": "Ragionamento dai casi a una regola generale, con conclusione probabile.",
+   "informal_definition": "Da tanti casi ricavi una regola generale, che però potrebbe essere smentita.",
+   "quiz_question_ids": [
+    "1111",
+    "1112",
+    "1130"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 5 Deduzione, induzione e abduzione"
+   }
+  },
+  {
+   "id": "Fallacia",
+   "term": "Fallacia",
+   "aliases": [],
+   "topic": "libro-logica-6",
+   "formal_definition": "Ragionamento sbagliato che sembra corretto.",
+   "informal_definition": "Un ragionamento che sembra filare ma è sbagliato.",
+   "quiz_question_ids": [
+    "1113",
+    "1114",
+    "1115"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 6 Le fallacie"
+   }
+  },
+  {
+   "id": "Quantificatore",
+   "term": "Quantificatore",
+   "aliases": [],
+   "topic": "libro-logica-7",
+   "formal_definition": "∀ (per ogni) ed ∃ (esiste).",
+   "informal_definition": "I simboli per dire «per tutti» (∀) ed «esiste almeno uno» (∃).",
+   "quiz_question_ids": [
+    "1116",
+    "1117"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 7 Quantificatori e insiemi"
+   }
+  },
+  {
+   "id": "Algebra di Boole",
+   "term": "Algebra di Boole",
+   "aliases": [],
+   "topic": "libro-logica-8",
+   "formal_definition": "Algebra della logica con i valori 0 e 1.",
+   "informal_definition": "Fare i conti con solo 0 e 1, cioè falso e vero: è la base dei computer.",
+   "quiz_question_ids": [
+    "1118",
+    "1119",
+    "1120"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 8 Logica e computer"
+   }
+  },
+  {
+   "id": "Porta logica",
+   "term": "Porta logica",
+   "aliases": [],
+   "topic": "libro-logica-8",
+   "formal_definition": "Circuito che realizza un connettivo: AND, OR, NOT.",
+   "informal_definition": "Il circuito elettronico che fa AND, OR o NOT sui bit.",
+   "quiz_question_ids": [
+    "1118",
+    "1119",
+    "1120"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 8 Logica e computer"
+   }
+  },
+  {
+   "id": "Paradosso",
+   "term": "Paradosso",
+   "aliases": [],
+   "topic": "libro-logica-11",
+   "formal_definition": "Ragionamento che da premesse accettabili porta a una conclusione contraddittoria o inaccettabile.",
+   "informal_definition": "Un ragionamento che sembra corretto ma porta a una conclusione assurda.",
+   "quiz_question_ids": [
+    "1124",
+    "1125",
+    "1126",
+    "1127",
+    "1128",
+    "1129"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 11 Paradossi della logica"
+   }
+  },
+  {
+   "id": "Teoremi di incompletezza",
+   "term": "Teoremi di incompletezza",
+   "aliases": [],
+   "topic": "libro-logica-11",
+   "formal_definition": "Risultati di Gödel: esistono verità indimostrabili in un sistema.",
+   "informal_definition": "Gödel ha dimostrato che in matematica ci sono cose vere che non si possono dimostrare.",
+   "quiz_question_ids": [
+    "1124",
+    "1125",
+    "1126",
+    "1127",
+    "1128",
+    "1129"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 11 Paradossi della logica"
+   }
+  }
+ ]
+}

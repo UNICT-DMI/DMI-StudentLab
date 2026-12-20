@@ -1,0 +1,247 @@
+{
+  "schema": "studentlab.dictionary/1",
+  "metadata": {
+    "university": "StudentLab",
+    "department": "Cultura generale",
+    "department_code": "CULTURA",
+    "course": "Scuole superiori",
+    "course_code": "SUPERIORI",
+    "academic_year": "2025",
+    "subject": "Geografia",
+    "source": "cultura/superiori/question/geografia.json",
+    "generated_from": "spiegazioni delle domande (scripts/crea_voci_argomenti.py)"
+  },
+  "topics": [
+    {
+      "id": "la-terra-forma-e-movimenti",
+      "title": "La Terra: forma e movimenti",
+      "order": 1
+    },
+    {
+      "id": "orientarsi-latitudine-longitudine-e-fusi-orari",
+      "title": "Orientarsi: latitudine, longitudine e fusi orari",
+      "order": 2
+    },
+    {
+      "id": "le-carte-geografiche",
+      "title": "Le carte geografiche",
+      "order": 3
+    },
+    {
+      "id": "continenti-e-oceani",
+      "title": "Continenti e oceani",
+      "order": 4
+    },
+    {
+      "id": "montagne-fiumi-laghi-e-deserti",
+      "title": "Montagne, fiumi, laghi e deserti",
+      "order": 5
+    },
+    {
+      "id": "climi-e-ambienti",
+      "title": "Climi e ambienti",
+      "order": 6
+    },
+    {
+      "id": "l-italia",
+      "title": "L'Italia",
+      "order": 7
+    },
+    {
+      "id": "l-europa-e-l-unione-europea",
+      "title": "L'Europa e l'Unione europea",
+      "order": 8
+    },
+    {
+      "id": "capitali-e-primati",
+      "title": "Capitali e primati",
+      "order": 9
+    },
+    {
+      "id": "paradossi-della-geografia",
+      "title": "Paradossi della geografia",
+      "order": 10
+    }
+  ],
+  "entries": [
+    {
+      "id": "argomento-la-terra-forma-e-movimenti",
+      "term": "La Terra: forma e movimenti",
+      "aliases": [],
+      "topic": "la-terra-forma-e-movimenti",
+      "formal_definition": "L'asse terrestre è inclinato di circa 23,5° rispetto alla perpendicolare al piano dell'orbita. Durante la rivoluzione ciascun emisfero riceve i raggi solari ora più perpendicolari, ora più obliqui: cambiano l'energia ricevuta e la durata del giorno, e si alternano le stagioni.\n\nLa rivoluzione intorno al Sole dura circa 365 giorni, 5 ore e 49 minuti. Le ore in più si accumulano e ogni quattro anni si aggiunge il 29 febbraio (anno bisestile).\n\nLa rotazione è il movimento della Terra intorno al proprio asse, da ovest verso est, in circa 24 ore: produce l'alternarsi del dì e della notte.\n\nAl solstizio d'estate (20–21 giugno) il Sole è perpendicolare al tropico del Cancro: nell'emisfero nord il dì è il più lungo dell'anno.",
+      "informal_definition": "È come una torcia: se la punti dritta su un muro scalda di più che se la punti di sbieco. L'inclinazione della Terra fa arrivare il Sole «dritto» ora su un emisfero, ora sull'altro.\n\nUn anno è un po' più di 365 giorni: quel «pezzetto» ogni quattro anni fa un giorno intero.\n\nLa Terra gira come una trottola su sé stessa: è la rotazione, e fa giorno e notte.\n\nA fine giugno il Sole sta più alto nel cielo e tramonta più tardi: è il giorno più lungo.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "201",
+        "202",
+        "203",
+        "204"
+      ]
+    },
+    {
+      "id": "argomento-orientarsi-latitudine-longitudine-e-fusi-orari",
+      "term": "Orientarsi: latitudine, longitudine e fusi orari",
+      "aliases": [],
+      "topic": "orientarsi-latitudine-longitudine-e-fusi-orari",
+      "formal_definition": "La longitudine è la distanza angolare di un punto dal meridiano fondamentale di Greenwich (0°), misurata verso est o verso ovest fino a 180°.\n\nLa Terra ruota di 360° in 24 ore, quindi 15° ogni ora: la superficie è divisa in 24 fusi orari teorici di 15° di longitudine ciascuno.\n\nIl tropico del Capricorno è il parallelo a circa 23,4° di latitudine sud: è il punto più a sud in cui il Sole può trovarsi allo zenit, al solstizio di dicembre.",
+      "informal_definition": "Per dire quanto sei a est o a ovest serve una linea di partenza: per accordo internazionale è il meridiano che passa per Greenwich, a Londra.\n\nOgni ora la Terra gira di 15 gradi: un fuso per ogni ora del giorno, cioè 24 fusi.\n\nDue tropici, uno per emisfero: Cancro a nord, Capricorno a sud.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "205",
+        "206",
+        "207"
+      ]
+    },
+    {
+      "id": "argomento-le-carte-geografiche",
+      "term": "Le carte geografiche",
+      "aliases": [],
+      "topic": "le-carte-geografiche",
+      "formal_definition": "Scala 1:25.000 significa che 1 unità sulla carta vale 25.000 unità reali: 1 cm = 25.000 cm = 250 m.\n\nLa proiezione di Mercatore è conforme (conserva gli angoli, utile per la navigazione), ma allunga i paralleli man mano che ci si allontana dall'equatore: le aree vicino ai poli risultano molto ingrandite.\n\nL'ago magnetizzato della bussola si allinea al campo magnetico terrestre e punta verso il polo nord magnetico, che non coincide con quello geografico (la differenza è la declinazione magnetica).",
+      "informal_definition": "Basta togliere due zeri per passare dai centimetri ai metri: 25.000 cm sono 250 m.\n\nPer tenere giuste le rotte la carta «stira» le zone vicino ai poli: la Groenlandia sembra enorme.\n\nLa bussola è un piccolo magnete: segue il magnetismo della Terra, non le stelle.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "208",
+        "209",
+        "210"
+      ]
+    },
+    {
+      "id": "argomento-continenti-e-oceani",
+      "term": "Continenti e oceani",
+      "aliases": [],
+      "topic": "continenti-e-oceani",
+      "formal_definition": "L'Asia ha circa 44 milioni di km² (circa il 30% delle terre emerse) e oltre 4,7 miliardi di abitanti, più della metà della popolazione mondiale.\n\nIl Pacifico copre circa 165 milioni di km², più di tutte le terre emerse insieme, e contiene la Fossa delle Marianne, il punto più profondo dei mari (oltre 10.900 m).\n\nLe terre emerse coprono circa il 29% della superficie terrestre; il restante 71% circa è occupato da oceani e mari.",
+      "informal_definition": "L'Asia batte tutti due volte: è la più grande ed è dove vive più di metà dell'umanità (Cina e India).\n\nIl Pacifico è così grande che ci entrerebbero tutti i continenti; ed è anche il più profondo.\n\nLa Terra vista dallo spazio è soprattutto blu: tre parti su dieci sono terra.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "211",
+        "212",
+        "213"
+      ]
+    },
+    {
+      "id": "argomento-montagne-fiumi-laghi-e-deserti",
+      "term": "Montagne, fiumi, laghi e deserti",
+      "aliases": [],
+      "topic": "montagne-fiumi-laghi-e-deserti",
+      "formal_definition": "L'Everest (8.849 m, misura del 2020) è la vetta più alta della Terra e si trova nella catena dell'Himalaya, al confine tra Nepal e Cina (Tibet).\n\nIl lago Baikal, in Siberia, raggiunge circa 1.640 m di profondità; è anche il più antico (circa 25 milioni di anni) e contiene circa un quinto dell'acqua dolce liquida superficiale del pianeta.\n\nUn deserto si definisce per la scarsità di precipitazioni (meno di circa 250 mm l'anno). L'Antartide riceve pochissime precipitazioni nell'interno: è il deserto più grande del mondo, anche se freddo.",
+      "informal_definition": "Tutte le montagne sopra gli 8.000 m sono in Asia, tra Himalaya e Karakorum: l'Everest è la più alta.\n\nIl Baikal è una specie di «fossa» piena d'acqua dolce: profondissimo e antichissimo.\n\nDeserto non vuol dire caldo e sabbia: vuol dire che piove o nevica pochissimo. In Antartide succede proprio questo.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "214",
+        "215",
+        "216"
+      ]
+    },
+    {
+      "id": "argomento-climi-e-ambienti",
+      "term": "Climi e ambienti",
+      "aliases": [],
+      "topic": "climi-e-ambienti",
+      "formal_definition": "Il tempo meteorologico è lo stato dell'atmosfera in un luogo in un dato momento; il clima è la media dei fenomeni atmosferici nell'arco di almeno 30 anni.\n\nIl clima equatoriale ha temperature alte e costanti e piogge abbondanti in tutti i mesi: l'ambiente tipico è la foresta pluviale (per esempio Amazzonia, Congo).",
+      "informal_definition": "Il tempo è com'è oggi fuori dalla finestra; il clima è com'è di solito in quel posto.\n\nCaldo e pioggia ogni giorno: è il clima perfetto per una foresta fittissima.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "217",
+        "218"
+      ]
+    },
+    {
+      "id": "argomento-l-italia",
+      "term": "L'Italia",
+      "aliases": [],
+      "topic": "l-italia",
+      "formal_definition": "La Costituzione (art. 116) riconosce cinque regioni a statuto speciale: Sicilia, Sardegna, Valle d'Aosta, Trentino-Alto Adige e Friuli-Venezia Giulia.\n\nIl Po, lungo 652 km, nasce dal Monviso e sfocia con un delta nel mare Adriatico: è il fiume più lungo d'Italia e attraversa la Pianura Padana.\n\nIl lago di Garda, con circa 370 km², è il lago più esteso d'Italia; si trova tra Lombardia, Veneto e Trentino.",
+      "informal_definition": "Sono le due isole maggiori e tre regioni di confine con minoranze linguistiche: in tutto cinque.\n\nIl Po attraversa quasi tutto il nord Italia: è il fiume più lungo.\n\nGarda batte Maggiore e Como per estensione.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "219",
+        "220",
+        "221"
+      ]
+    },
+    {
+      "id": "argomento-l-europa-e-l-unione-europea",
+      "term": "L'Europa e l'Unione europea",
+      "aliases": [],
+      "topic": "l-europa-e-l-unione-europea",
+      "formal_definition": "Per convenzione il confine tra Europa e Asia segue i monti Urali, il fiume Ural, il Mar Caspio e la catena del Caucaso.\n\nIl Parlamento europeo ha sede ufficiale a Strasburgo, dove si tengono le sessioni plenarie; parte dei lavori si svolge a Bruxelles e il segretariato è a Lussemburgo.",
+      "informal_definition": "Gli Urali sono la lunga catena che taglia la Russia da nord a sud: lì finisce l'Europa.\n\nBruxelles è la «capitale» dell'Unione, ma le grandi sedute del Parlamento si fanno a Strasburgo.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "222",
+        "223"
+      ]
+    },
+    {
+      "id": "argomento-capitali-e-primati",
+      "term": "Capitali e primati",
+      "aliases": [],
+      "topic": "capitali-e-primati",
+      "formal_definition": "La capitale dell'Australia è Canberra, città costruita apposta e inaugurata nel 1913, a metà strada tra le rivali Sydney e Melbourne.\n\nLa capitale del Canada è Ottawa, nell'Ontario, scelta dalla regina Vittoria nel 1857.",
+      "informal_definition": "Sydney e Melbourne litigavano per il titolo, così ne hanno costruita una nuova in mezzo: Canberra.\n\nCome per l'Australia, la città più famosa non è la capitale: in Canada è Ottawa.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "224",
+        "225"
+      ]
+    },
+    {
+      "id": "argomento-paradossi-della-geografia",
+      "term": "Paradossi della geografia",
+      "aliases": [],
+      "topic": "paradossi-della-geografia",
+      "formal_definition": "Una costa è una linea frastagliata a ogni scala (si comporta come un frattale): con un righello più corto si seguono insenature più piccole e la lunghezza misurata cresce, senza un valore limite preciso.\n\nBenoît Mandelbrot pubblicò nel 1967 su Science l'articolo sulla lunghezza della costa britannica, partendo dai dati di Lewis Fry Richardson; fu il punto di partenza della geometria frattale.\n\nLa proiezione di Mercatore ingrandisce le aree in proporzione alla distanza dall'equatore: la Groenlandia (circa 2,2 milioni di km²) appare grande come l'Africa (circa 30 milioni di km²).\n\nIl paradosso dell'abbondanza (resource curse) indica che Paesi ricchi di risorse naturali tendono ad avere crescita più bassa, istituzioni più deboli e più conflitti di Paesi poveri di risorse.",
+      "informal_definition": "Se cammini lungo la costa con passi da un metro misuri molto di più che con passi da un chilometro, perché giri intorno a ogni scoglio.\n\nMandelbrot è il matematico dei frattali: la costa della Gran Bretagna è il suo esempio più famoso.\n\nPiù una terra è vicina al polo, più la carta la gonfia: la Groenlandia ne è la vittima più famosa.\n\nAvere petrolio o diamanti sembra una fortuna, ma spesso porta corruzione e guerre invece che benessere.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "226",
+        "227",
+        "228",
+        "229"
+      ]
+    }
+  ]
+}

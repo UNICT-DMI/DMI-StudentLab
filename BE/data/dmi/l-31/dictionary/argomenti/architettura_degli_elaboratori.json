@@ -1,0 +1,814 @@
+{
+  "schema": "studentlab.dictionary/1",
+  "metadata": {
+    "university": "Università di Catania",
+    "department": "Dipartimento di Matematica e Informatica",
+    "department_code": "DMI",
+    "course": "L-31 - Scienze e tecnologie informatiche",
+    "course_code": "L-31",
+    "academic_year": "attuale",
+    "subject": "Architettura degli Elaboratori",
+    "teachers": [
+      "Massimo Orazio Spata"
+    ],
+    "source": "dmi/l-31/question/architettura_degli_elaboratori.json",
+    "generated_from": "spiegazioni delle domande (scripts/crea_voci_argomenti.py)"
+  },
+  "topics": [
+    {
+      "id": "algebra-booleana",
+      "title": "Algebra booleana",
+      "order": 1
+    },
+    {
+      "id": "aritmetica-binaria",
+      "title": "Aritmetica binaria",
+      "order": 2
+    },
+    {
+      "id": "risc-e-cisc",
+      "title": "RISC e CISC",
+      "order": 3
+    },
+    {
+      "id": "bus-e-memoria",
+      "title": "Bus e memoria",
+      "order": 4
+    },
+    {
+      "id": "circuiti-aritmetici",
+      "title": "Circuiti aritmetici",
+      "order": 5
+    },
+    {
+      "id": "processori-superscalari",
+      "title": "Processori superscalari",
+      "order": 6
+    },
+    {
+      "id": "complemento-a-due",
+      "title": "Complemento a due",
+      "order": 7
+    },
+    {
+      "id": "pipeline",
+      "title": "Pipeline",
+      "order": 8
+    },
+    {
+      "id": "logica-digitale",
+      "title": "Logica digitale",
+      "order": 9
+    },
+    {
+      "id": "branch-prediction",
+      "title": "Branch prediction",
+      "order": 10
+    },
+    {
+      "id": "ciclo-del-processore",
+      "title": "Ciclo del processore",
+      "order": 11
+    },
+    {
+      "id": "memoria",
+      "title": "Memoria",
+      "order": 12
+    },
+    {
+      "id": "cache",
+      "title": "Cache",
+      "order": 13
+    },
+    {
+      "id": "processore",
+      "title": "Processore",
+      "order": 14
+    },
+    {
+      "id": "registri-speciali",
+      "title": "Registri speciali",
+      "order": 15
+    },
+    {
+      "id": "calcolabilita",
+      "title": "Calcolabilità",
+      "order": 16
+    },
+    {
+      "id": "sistemi-di-numerazione",
+      "title": "Sistemi di numerazione",
+      "order": 17
+    },
+    {
+      "id": "indirizzamento",
+      "title": "Indirizzamento",
+      "order": 18
+    },
+    {
+      "id": "unita-di-controllo",
+      "title": "Unità di controllo",
+      "order": 19
+    },
+    {
+      "id": "virgola-mobile",
+      "title": "Virgola mobile",
+      "order": 20
+    },
+    {
+      "id": "bus-e-periferiche",
+      "title": "Bus e periferiche",
+      "order": 21
+    },
+    {
+      "id": "bus",
+      "title": "Bus",
+      "order": 22
+    },
+    {
+      "id": "tecnologia-cmos",
+      "title": "Tecnologia CMOS",
+      "order": 23
+    },
+    {
+      "id": "traduzione-e-linking",
+      "title": "Traduzione e linking",
+      "order": 24
+    },
+    {
+      "id": "mappe-di-karnaugh",
+      "title": "Mappe di Karnaugh",
+      "order": 25
+    },
+    {
+      "id": "i-o-e-dma",
+      "title": "I/O e DMA",
+      "order": 26
+    },
+    {
+      "id": "i-o",
+      "title": "I/O",
+      "order": 27
+    },
+    {
+      "id": "macchina-di-turing",
+      "title": "Macchina di Turing",
+      "order": 28
+    },
+    {
+      "id": "prestazioni-della-pipeline",
+      "title": "Prestazioni della pipeline",
+      "order": 30
+    },
+    {
+      "id": "memorie",
+      "title": "Memorie",
+      "order": 31
+    },
+    {
+      "id": "linguaggio-assembly",
+      "title": "Linguaggio assembly",
+      "order": 32
+    },
+    {
+      "id": "prefetch",
+      "title": "Prefetch",
+      "order": 33
+    },
+    {
+      "id": "sottoprogrammi-e-stack",
+      "title": "Sottoprogrammi e stack",
+      "order": 34
+    },
+    {
+      "id": "stack",
+      "title": "Stack",
+      "order": 35
+    },
+    {
+      "id": "rtn-e-datapath",
+      "title": "RTN e datapath",
+      "order": 36
+    },
+    {
+      "id": "controllo-microprogrammato",
+      "title": "Controllo microprogrammato",
+      "order": 37
+    }
+  ],
+  "entries": [
+    {
+      "id": "argomento-algebra-booleana",
+      "term": "Algebra booleana",
+      "aliases": [],
+      "topic": "algebra-booleana",
+      "formal_definition": "Un mintermine identifica una singola combinazione degli ingressi associata al valore 1 della funzione nella forma canonica SOP.\n\nUna condizione don't care può essere trattata come 0 oppure 1 durante la minimizzazione, scegliendo il valore più conveniente.\n\nNAND e NOR sono funzionalmente complete: usando solo una delle due tipologie è possibile costruire qualsiasi funzione booleana.\n\nXOR vale 1 quando gli ingressi sono diversi, quindi in SOP è x̄1x2 + x1x̄2.\n\nRaccogliendo x̄1x̄2 si ottiene x̄1x̄2(x̄3+x3)=x̄1x̄2.",
+      "informal_definition": "Ogni mintermine corrisponde a una riga della tabella di verità in cui la funzione vale 1.\n\nÈ un caso in cui l'uscita non interessa e quindi può essere sfruttato per semplificare il circuito.\n\nCon sole NAND oppure sole NOR puoi costruire tutte le altre porte logiche.\n\nXOR vale 1 nei casi 01 e 10.\n\nI due termini differiscono soltanto per x3, che quindi può essere eliminato.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "7",
+        "10",
+        "46",
+        "60",
+        "75"
+      ]
+    },
+    {
+      "id": "argomento-aritmetica-binaria",
+      "term": "Aritmetica binaria",
+      "aliases": [],
+      "topic": "aritmetica-binaria",
+      "formal_definition": "Nel procedimento indicato si complementano entrambi gli operandi in modo da ricondurre il moltiplicatore al caso positivo preservando il prodotto.\n\nLa divisione con ripristino utilizza tipicamente due registri a scorrimento A e Q e un circuito aritmetico a n+1 bit.",
+      "informal_definition": "Si trasformano entrambi i valori così da lavorare con un moltiplicatore positivo.\n\nA contiene il resto parziale, Q il quoziente e il circuito aritmetico esegue sottrazioni e ripristini.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "21",
+        "74"
+      ]
+    },
+    {
+      "id": "argomento-risc-e-cisc",
+      "term": "RISC e CISC",
+      "aliases": [],
+      "topic": "risc-e-cisc",
+      "formal_definition": "La lunghezza e la complessità variabile delle istruzioni CISC rendono meno regolare la suddivisione in stadi tipica di una pipeline RISC.\n\nNel modello presentato, la complessità e la lunghezza delle istruzioni CISC possono aumentare il costo di prelievo e decodifica e creare un collo di bottiglia.\n\nRISC è l'acronimo di Reduced Instruction Set Computer.",
+      "informal_definition": "Le istruzioni CISC possono avere dimensioni e strutture differenti, quindi sono più difficili da inserire in una pipeline regolare.\n\nLe istruzioni più complesse richiedono più lavoro per essere lette e decodificate.\n\nIndica un'architettura basata su istruzioni relativamente semplici e regolari.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "11",
+        "17",
+        "27"
+      ]
+    },
+    {
+      "id": "argomento-bus-e-memoria",
+      "term": "Bus e memoria",
+      "aliases": [],
+      "topic": "bus-e-memoria",
+      "formal_definition": "Con 20 linee di indirizzo si possono rappresentare 2^20 indirizzi; con memoria byte-addressable ciò corrisponde a 1 MiB, comunemente indicato come 1 MB.",
+      "informal_definition": "Con 20 bit puoi rappresentare 2^20 indirizzi, cioè circa un milione di byte.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "4"
+      ]
+    },
+    {
+      "id": "argomento-circuiti-aritmetici",
+      "term": "Circuiti aritmetici",
+      "aliases": [],
+      "topic": "circuiti-aritmetici",
+      "formal_definition": "Un full adder riceve due bit e un carry-in e produce un bit di somma e un carry-out.\n\nNel modello della domanda il carry deve propagarsi attraverso otto stadi consecutivi, quindi il ritardo del riporto finale è 8r.\n\nCollegando il carry-out di ciascun full adder al carry-in del successivo si realizza un ripple carry adder a n bit.\n\nNel carry lookahead Gi indica la generazione di un riporto e Pi la sua propagazione attraverso lo stadio.",
+      "informal_definition": "Somma due bit tenendo conto anche del riporto proveniente dallo stadio precedente.\n\nIl riporto attraversa uno dopo l'altro tutti gli otto full adder.\n\nOgni stadio somma un bit e passa il proprio riporto allo stadio successivo.\n\nGi indica se il bit genera un carry; Pi se lascia propagare quello precedente.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "5",
+        "18",
+        "35",
+        "50"
+      ]
+    },
+    {
+      "id": "argomento-processori-superscalari",
+      "term": "Processori superscalari",
+      "aliases": [],
+      "topic": "processori-superscalari",
+      "formal_definition": "Il reorder buffer consente l'esecuzione fuori ordine mantenendo il completamento architetturale delle istruzioni nell'ordine corretto.",
+      "informal_definition": "Le istruzioni possono essere eseguite fuori ordine, ma devono sembrare completate nell'ordine previsto dal programma.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "6"
+      ]
+    },
+    {
+      "id": "argomento-complemento-a-due",
+      "term": "Complemento a due",
+      "aliases": [],
+      "topic": "complemento-a-due",
+      "formal_definition": "Nella somma in complemento a due l'overflow si verifica quando due operandi con lo stesso segno producono un risultato con segno opposto.\n\nIl complemento a due rappresenta interi con segno e permette di riutilizzare sostanzialmente lo stesso circuito per somma e sottrazione.\n\n13 su 8 bit è 00001101; invertendo si ottiene 11110010 e aggiungendo 1 si ottiene 11110011.\n\nSu 4 bit 5 = 0101 e -3 = 1101; la somma è 0010, cioè 2, e non c'è overflow perché gli addendi hanno segno opposto.",
+      "informal_definition": "Se sommi due positivi e ottieni un negativo, oppure due negativi e ottieni un positivo, hai superato il range disponibile.\n\nÈ il modo standard usato dall'hardware per rappresentare numeri positivi e negativi.\n\nScrivi +13, inverti tutti i bit e aggiungi uno.\n\n5 più -3 fa 2 e, avendo segni diversi, non c'è overflow nella somma.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "8",
+        "14",
+        "29",
+        "57"
+      ]
+    },
+    {
+      "id": "argomento-pipeline",
+      "term": "Pipeline",
+      "aliases": [],
+      "topic": "pipeline",
+      "formal_definition": "In una pipeline ideale a 5 stadi la prima istruzione termina al ciclo 5; dal ciclo 5 al ciclo 9 terminano complessivamente cinque istruzioni.\n\nLa codifica complessa e la lunghezza variabile delle istruzioni CISC rendono più difficile una pipeline regolare; molte CPU moderne le decodificano in micro-operazioni interne.\n\nIl forwarding inoltra direttamente un risultato prodotto nella pipeline all'istruzione dipendente senza attendere la scrittura nel banco registri.\n\nIl pipelining suddivide l'elaborazione in stadi sovrapposti, in modo analogo a una catena di montaggio.\n\nNel delayed branch, se il compilatore non riesce a riempire utilmente il delay slot può inserirvi una NOP.\n\nLa pipeline RISC classica comprende Instruction Fetch, Instruction Decode, Execute, Memory Access e Write Back.\n\nLa seconda istruzione presenta una dipendenza RAW su R2 e necessita del risultato prodotto dalla ADD prima che sia stato necessariamente scritto nel banco registri.",
+      "informal_definition": "Dopo aver riempito la pipeline, esce un'istruzione completata a ogni ciclo.\n\nLe istruzioni CISC vengono spesso trasformate internamente in operazioni più semplici prima di essere eseguite.\n\nIl risultato viene passato direttamente a chi ne ha bisogno.\n\nMentre una istruzione viene eseguita, un'altra può essere decodificata e un'altra ancora prelevata.\n\nSe non c'è nulla di utile da eseguire, viene inserita un'istruzione che non fa niente.\n\nPrima prelevi e decodifichi l'istruzione, poi la esegui, accedi eventualmente alla memoria e scrivi il risultato.\n\nLa SUBTRACT ha bisogno del nuovo valore di R2 prodotto dalla ADD immediatamente precedente.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "9",
+        "30",
+        "42",
+        "45",
+        "47",
+        "52",
+        "72"
+      ]
+    },
+    {
+      "id": "argomento-logica-digitale",
+      "term": "Logica digitale",
+      "aliases": [],
+      "topic": "logica-digitale",
+      "formal_definition": "Con un enable attivo alto, quando l'abilitazione è disattivata l'uscita viene posta in alta impedenza e risulta logicamente scollegata dal bus.\n\nIl fan-in è il numero di ingressi della porta, mentre il fan-out indica quanti ingressi logici l'uscita può pilotare correttamente.",
+      "informal_definition": "Quando l'enable è spento, la porta si comporta come se fosse scollegata.\n\nFan-in indica quanti segnali entrano; fan-out quanti ingressi possono essere pilotati dall'uscita.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "12",
+        "61"
+      ]
+    },
+    {
+      "id": "argomento-branch-prediction",
+      "term": "Branch prediction",
+      "aliases": [],
+      "topic": "branch-prediction",
+      "formal_definition": "La predizione dinamica usa informazioni raccolte durante l'esecuzione, come lo storico degli esiti dei branch.",
+      "informal_definition": "Il processore osserva cosa è successo alle esecuzioni precedenti del salto e usa questa informazione per prevedere quella successiva.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "13"
+      ]
+    },
+    {
+      "id": "argomento-ciclo-del-processore",
+      "term": "Ciclo del processore",
+      "aliases": [],
+      "topic": "ciclo-del-processore",
+      "formal_definition": "Nel modello semplificato il ciclo segue l'ordine Fetch, Decode, Execute e Store.",
+      "informal_definition": "Prima prendi l'istruzione, poi la interpreti, la esegui e infine salvi il risultato.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "15"
+      ]
+    },
+    {
+      "id": "argomento-memoria",
+      "term": "Memoria",
+      "aliases": [],
+      "topic": "memoria",
+      "formal_definition": "La memoria centrale conserva dati e istruzioni che il processore utilizza durante l'esecuzione.\n\nMFC significa Memory Function Complete e segnala al controllo che l'operazione di memoria richiesta è terminata.",
+      "informal_definition": "È lo spazio di lavoro principale in cui la CPU trova programmi e dati.\n\nLa memoria comunica alla CPU che ha terminato e che può proseguire.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "16",
+        "23"
+      ]
+    },
+    {
+      "id": "argomento-cache",
+      "term": "Cache",
+      "aliases": [],
+      "topic": "cache",
+      "formal_definition": "In caso di cache miss il dato viene recuperato da un livello inferiore della gerarchia di memoria e la linea corrispondente viene caricata in cache.\n\nNel modello didattico indicato, L1 è la più vicina al processore, seguita da L2 e poi L3.",
+      "informal_definition": "La CPU non trova il dato nella cache e deve cercarlo più lontano.\n\nL1 è la cache più vicina e veloce, poi vengono L2 e L3.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "19",
+        "44"
+      ]
+    },
+    {
+      "id": "argomento-processore",
+      "term": "Processore",
+      "aliases": [],
+      "topic": "processore",
+      "formal_definition": "L'hard disk è una memoria secondaria esterna alla CPU, mentre gli altri elementi appartengono al datapath o alla logica del processore.",
+      "informal_definition": "ALU e registri sono dentro la CPU; l'hard disk è una periferica di memorizzazione.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "20"
+      ]
+    },
+    {
+      "id": "argomento-registri-speciali",
+      "term": "Registri speciali",
+      "aliases": [],
+      "topic": "registri-speciali",
+      "formal_definition": "Il Program Counter contiene l'indirizzo dell'istruzione successiva da prelevare o eseguire.",
+      "informal_definition": "È il registro che indica alla CPU dove si trova la prossima istruzione.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "22"
+      ]
+    },
+    {
+      "id": "argomento-calcolabilita",
+      "term": "Calcolabilità",
+      "aliases": [],
+      "topic": "calcolabilita",
+      "formal_definition": "Il problema della fermata chiede di stabilire se un programma terminerà oppure continuerà indefinitamente su un determinato input.\n\nNel contesto della domanda, l'algoritmo viene formalizzato tramite una macchina di Turing oppure un programma per una macchina di Von Neumann.\n\nLa tesi di Church-Turing identifica le funzioni effettivamente calcolabili mediante algoritmo con quelle calcolabili da una macchina di Turing.\n\nLe funzioni parziali possono essere non definite per alcuni input e modellano quindi anche computazioni che non terminano.",
+      "informal_definition": "La domanda è: questo programma prima o poi finisce oppure gira per sempre?\n\nUn algoritmo può essere rappresentato attraverso modelli formali di calcolo.\n\nSe qualcosa può essere calcolato effettivamente da un algoritmo, può essere calcolato anche da una macchina di Turing.\n\nSe un programma gira per sempre non restituisce un risultato, e una funzione parziale permette di rappresentare anche questo caso.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "24",
+        "38",
+        "39",
+        "76"
+      ]
+    },
+    {
+      "id": "argomento-sistemi-di-numerazione",
+      "term": "Sistemi di numerazione",
+      "aliases": [],
+      "topic": "sistemi-di-numerazione",
+      "formal_definition": "In una rappresentazione posizionale ogni cifra è pesata da una potenza della base determinata dalla posizione occupata.\n\n45 = 32 + 8 + 4 + 1, quindi in binario è 101101.",
+      "informal_definition": "La stessa cifra può valere quantità diverse in base alla posizione in cui si trova.\n\n45 è composto dalle potenze 32, 8, 4 e 1.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "25",
+        "40"
+      ]
+    },
+    {
+      "id": "argomento-indirizzamento",
+      "term": "Indirizzamento",
+      "aliases": [],
+      "topic": "indirizzamento",
+      "formal_definition": "Nell'indirizzamento indiretto da registro il registro contiene l'indirizzo della locazione di memoria che contiene l'operando.\n\nL'indirizzo effettivo viene calcolato sommando lo spiazzamento costante al contenuto del registro base.",
+      "informal_definition": "Il registro non contiene il dato finale, ma l'indirizzo in cui andare a cercarlo.\n\nPrendi l'indirizzo base nel registro e aggiungi l'offset.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "26",
+        "51"
+      ]
+    },
+    {
+      "id": "argomento-unita-di-controllo",
+      "term": "Unità di controllo",
+      "aliases": [],
+      "topic": "unita-di-controllo",
+      "formal_definition": "Il controllo cablato genera i segnali tramite logica hardware, mentre quello microprogrammato esegue microistruzioni memorizzate in una memoria di controllo.",
+      "informal_definition": "Nel controllo cablato il comportamento è costruito nei circuiti; in quello microprogrammato è descritto da un piccolo programma interno.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "28"
+      ]
+    },
+    {
+      "id": "argomento-virgola-mobile",
+      "term": "Virgola mobile",
+      "aliases": [],
+      "topic": "virgola-mobile",
+      "formal_definition": "IEEE 754 single precision usa 1 bit di segno, 8 bit di esponente e 23 bit di frazione.\n\nPrima di sommare o sottrarre le mantisse occorre allineare gli esponenti spostando a destra la mantissa associata all'esponente minore.",
+      "informal_definition": "I 32 bit sono suddivisi in 1 + 8 + 23.\n\nPrima devi portare i due numeri alla stessa scala.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "31",
+        "36"
+      ]
+    },
+    {
+      "id": "argomento-bus-e-periferiche",
+      "term": "Bus e periferiche",
+      "aliases": [],
+      "topic": "bus-e-periferiche",
+      "formal_definition": "PCI supporta meccanismi di configurazione automatica delle periferiche, riducendo la necessità di impostazioni manuali tramite jumper.",
+      "informal_definition": "Le periferiche possono essere riconosciute e configurate automaticamente.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "32"
+      ]
+    },
+    {
+      "id": "argomento-bus",
+      "term": "Bus",
+      "aliases": [],
+      "topic": "bus",
+      "formal_definition": "64 linee trasferiscono 64 bit in parallelo, equivalenti a 8 byte.\n\nIl bus di sistema comprende Address Bus, Data Bus e Control Bus.\n\nL'ampiezza dell'Address Bus determina il numero di indirizzi rappresentabili; quella del Data Bus determina quanti bit possono essere trasferiti simultaneamente.",
+      "informal_definition": "Basta dividere 64 bit per 8 bit per byte.\n\nUn bus porta gli indirizzi, uno i dati e uno i segnali di controllo.\n\nPiù bit nell'ABus significano più memoria indirizzabile; più bit nel DBus significano più dati trasferiti insieme.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "33",
+        "73",
+        "78"
+      ]
+    },
+    {
+      "id": "argomento-tecnologia-cmos",
+      "term": "Tecnologia CMOS",
+      "aliases": [],
+      "topic": "tecnologia-cmos",
+      "formal_definition": "Nella logica CMOS ideale non esiste un percorso continuo tra alimentazione e massa negli stati statici, quindi il consumo statico è molto ridotto.\n\nUna AND realizzata come NAND seguita da NOT richiede 4 + 2 = 6 transistori.\n\nNei circuiti digitali i transistori sono impiegati principalmente come interruttori controllati tra stati di conduzione e interdizione.\n\nNel modello NMOS di pull-down, un gate alto abilita la conduzione e la sorgente è collegata a massa.",
+      "informal_definition": "Quando il circuito non sta commutando, consuma pochissima corrente.\n\nSommi il costo della NAND e quello dell'inverter.\n\nSono microscopici interruttori con cui si costruiscono le porte logiche.\n\nGate alto significa transistor acceso verso massa.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "34",
+        "49",
+        "66",
+        "69"
+      ]
+    },
+    {
+      "id": "argomento-traduzione-e-linking",
+      "term": "Traduzione e linking",
+      "aliases": [],
+      "topic": "traduzione-e-linking",
+      "formal_definition": "L'assemblatore traduce il codice assembly in oggetto; il linker combina moduli oggetto e risolve i simboli esterni.\n\nIl loader trasferisce il programma eseguibile in memoria centrale e ne prepara l'avvio.",
+      "informal_definition": "L'assembler traduce un modulo, il linker mette insieme i vari pezzi del programma.\n\nPrende il programma dal disco, lo mette in RAM e lo fa partire.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "37",
+        "71"
+      ]
+    },
+    {
+      "id": "argomento-mappe-di-karnaugh",
+      "term": "Mappe di Karnaugh",
+      "aliases": [],
+      "topic": "mappe-di-karnaugh",
+      "formal_definition": "I minitermini 1, 3, 5 e 7 sono esattamente quelli in cui x3 vale 1, quindi la forma minima è f = x3.\n\nLe mappe di Karnaugh usano un ordinamento Gray, quindi celle adiacenti differiscono per una sola variabile.",
+      "informal_definition": "In tutte le combinazioni indicate l'ultimo bit è sempre 1.\n\nPassando a una casella vicina cambia un solo bit.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "41",
+        "58"
+      ]
+    },
+    {
+      "id": "argomento-i-o-e-dma",
+      "term": "I/O e DMA",
+      "aliases": [],
+      "topic": "i-o-e-dma",
+      "formal_definition": "Il DMA consente trasferimenti diretti tra periferiche e memoria principale senza coinvolgere la CPU in ogni singolo trasferimento.",
+      "informal_definition": "La CPU delega il trasferimento e può occuparsi di altro.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "43"
+      ]
+    },
+    {
+      "id": "argomento-i-o",
+      "term": "I/O",
+      "aliases": [],
+      "topic": "i-o",
+      "formal_definition": "Una porta di I/O è un indirizzo o un intervallo di indirizzi tramite cui il processore comunica con una periferica.",
+      "informal_definition": "È come un indirizzo attraverso cui la CPU comunica con un dispositivo.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "48"
+      ]
+    },
+    {
+      "id": "argomento-macchina-di-turing",
+      "term": "Macchina di Turing",
+      "aliases": [],
+      "topic": "macchina-di-turing",
+      "formal_definition": "Una macchina di Turing è composta essenzialmente da nastro, testina di lettura/scrittura e unità di controllo finita.\n\nUna macchina di Turing universale può simulare il comportamento di qualsiasi altra macchina di Turing a partire dalla sua descrizione e dall'input.",
+      "informal_definition": "Ha un nastro su cui leggere e scrivere, una testina che si muove e delle regole che decidono cosa fare.\n\nÈ una macchina generale capace di comportarsi come qualsiasi altra macchina di Turing.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "53",
+        "70"
+      ]
+    },
+    {
+      "id": "argomento-prestazioni-della-pipeline",
+      "term": "Prestazioni della pipeline",
+      "aliases": [],
+      "topic": "prestazioni-della-pipeline",
+      "formal_definition": "Nella formula proposta S rappresenta il numero medio di cicli per istruzione nel caso base, prima delle penalità aggiuntive.",
+      "informal_definition": "È il costo medio normale di un'istruzione prima di aggiungere i ritardi dovuti ai problemi della pipeline.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "55"
+      ]
+    },
+    {
+      "id": "argomento-memorie",
+      "term": "Memorie",
+      "aliases": [],
+      "topic": "memorie",
+      "formal_definition": "Il firmware di avvio deve essere disponibile anche dopo lo spegnimento; per questo viene memorizzato in memoria non volatile.\n\nLa SRAM usa celle bistabili ed è veloce e costosa; la DRAM usa condensatori, richiede refresh ed è più densa ed economica.",
+      "informal_definition": "Il BIOS deve essere ancora presente quando riaccendi il computer.\n\nSRAM è veloce e costosa, DRAM è più economica ma deve essere periodicamente rinfrescata.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "56",
+        "64"
+      ]
+    },
+    {
+      "id": "argomento-linguaggio-assembly",
+      "term": "Linguaggio assembly",
+      "aliases": [],
+      "topic": "linguaggio-assembly",
+      "formal_definition": "Il linguaggio macchina codifica direttamente le istruzioni in bit, mentre l'assembly usa mnemonici e simboli tradotti poi in codice macchina.",
+      "informal_definition": "La CPU legge bit, mentre il programmatore può usare nomi simbolici come ADD, LOAD e STORE.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "59"
+      ]
+    },
+    {
+      "id": "argomento-prefetch",
+      "term": "Prefetch",
+      "aliases": [],
+      "topic": "prefetch",
+      "formal_definition": "La coda di prefetch conserva in anticipo byte o istruzioni successive sfruttando la località sequenziale e riducendo i tempi di attesa.",
+      "informal_definition": "Il processore legge in anticipo ciò che probabilmente servirà subito dopo.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "62"
+      ]
+    },
+    {
+      "id": "argomento-sottoprogrammi-e-stack",
+      "term": "Sottoprogrammi e stack",
+      "aliases": [],
+      "topic": "sottoprogrammi-e-stack",
+      "formal_definition": "Una nuova CALL sovrascrive il registro di collegamento con un nuovo indirizzo di ritorno, quindi quello precedente deve essere salvato nelle chiamate annidate.",
+      "informal_definition": "Ogni funzione deve ricordare dove tornare; se tutte usano lo stesso registro bisogna salvare il valore precedente.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "65"
+      ]
+    },
+    {
+      "id": "argomento-stack",
+      "term": "Stack",
+      "aliases": [],
+      "topic": "stack",
+      "formal_definition": "Con uno stack che cresce verso indirizzi inferiori, si decrementa prima SP e poi si memorizza il registro nella nuova cima dello stack.",
+      "informal_definition": "Prima fai spazio sullo stack e poi ci scrivi il valore.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "67"
+      ]
+    },
+    {
+      "id": "argomento-rtn-e-datapath",
+      "term": "RTN e datapath",
+      "aliases": [],
+      "topic": "rtn-e-datapath",
+      "formal_definition": "Una LOAD richiede fetch e incremento del PC, decodifica e lettura del registro base, calcolo dell'indirizzo effettivo, accesso in memoria e scrittura nel registro destinazione.",
+      "informal_definition": "Prima leggi l'istruzione, poi calcoli R7+X, leggi il dato in memoria e lo metti in R5.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "68"
+      ]
+    },
+    {
+      "id": "argomento-controllo-microprogrammato",
+      "term": "Controllo microprogrammato",
+      "aliases": [],
+      "topic": "controllo-microprogrammato",
+      "formal_definition": "Dopo la decodifica dell'istruzione macchina, il generatore di indirizzi seleziona l'inizio della microroutine associata all'opcode e lo carica nel μPC.",
+      "informal_definition": "Ogni istruzione macchina fa partire la propria sequenza di microistruzioni.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "77"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,632 @@
+[
+  {
+    "id_question": "1",
+    "estimed_time": "45",
+    "metadata": {
+      "university": "Università degli Studi di Catania",
+      "argoment": "Associazione e mappe genetiche",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Quando due geni si dicono associati (in linkage)?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "Quando uno dei due è dominante sull'altro"
+      },
+      {
+        "id": "b",
+        "text": "Quando si trovano sullo stesso cromosoma e tendono a essere ereditati insieme"
+      },
+      {
+        "id": "c",
+        "text": "Quando si trovano su cromosomi diversi"
+      },
+      {
+        "id": "d",
+        "text": "Quando codificano la stessa proteina"
+      }
+    ],
+    "id_correct": "b",
+    "formal_explanation": "Due loci sono associati quando giacciono sullo stesso cromosoma a distanza tale che la frequenza di ricombinazione tra loro è inferiore al 50%: le combinazioni alleliche parentali vengono trasmesse ai gameti con frequenza maggiore di quelle ricombinanti.",
+    "informal_explanation": "Sono «compagni di viaggio» sullo stesso cromosoma: di solito finiscono insieme nello stesso gamete, e solo un crossing-over li separa.",
+    "question_response_explanation": {
+      "a": "«Quando uno dei due è dominante sull'altro» è sbagliata: la dominanza riguarda due alleli dello stesso gene, non il rapporto tra due geni diversi.",
+      "b": "La risposta corretta è «Quando si trovano sullo stesso cromosoma e tendono a essere ereditati insieme». Stando vicini sullo stesso cromosoma, passano insieme nei gameti più spesso di quanto previsto dall'assortimento indipendente.",
+      "c": "«Quando si trovano su cromosomi diversi» è sbagliata: geni su cromosomi diversi si assortiscono in modo indipendente: è il caso opposto all'associazione.",
+      "d": "«Quando codificano la stessa proteina» è sbagliata: l'associazione riguarda la posizione dei geni sul cromosoma, non il loro prodotto."
+    },
+    "difficulty": 1,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "2",
+    "estimed_time": "45",
+    "metadata": {
+      "university": "Università degli Studi di Catania",
+      "argoment": "Associazione e mappe genetiche",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "In un reincrocio AaBb × aabb con geni indipendenti, in che rapporto sono attese le quattro classi fenotipiche dei figli?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "1:2:1"
+      },
+      {
+        "id": "b",
+        "text": "1:1:1:1"
+      },
+      {
+        "id": "c",
+        "text": "3:1"
+      },
+      {
+        "id": "d",
+        "text": "9:3:3:1"
+      }
+    ],
+    "id_correct": "b",
+    "formal_explanation": "Per la seconda legge di Mendel un diibrido AaBb con loci indipendenti forma i gameti AB, Ab, aB, ab con frequenza 1/4 ciascuno; incrociato con aabb, ogni gamete determina direttamente un fenotipo, quindi le classi della progenie stanno in rapporto 1:1:1:1.",
+    "informal_explanation": "Se i geni sono indipendenti, le quattro combinazioni escono tutte con la stessa probabilità: un quarto ciascuna.",
+    "question_response_explanation": {
+      "a": "«1:2:1» è sbagliata: è il rapporto genotipico di un incrocio monoibrido Aa × Aa.",
+      "b": "La risposta corretta è «1:1:1:1». Il diibrido produce quattro tipi di gameti con uguale probabilità (AB, Ab, aB, ab) e l'omozigote recessivo non altera le classi.",
+      "c": "«3:1» è sbagliata: è il rapporto di un incrocio tra due monoibridi per un solo carattere.",
+      "d": "«9:3:3:1» è sbagliata: è il rapporto dell'incrocio tra due diibridi (F2), non del reincrocio."
+    },
+    "difficulty": 1,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "3",
+    "estimed_time": "40",
+    "metadata": {
+      "university": "Università degli Studi di Catania",
+      "argoment": "Associazione e mappe genetiche",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Qual è il valore massimo della frequenza di ricombinazione che si può osservare tra due geni?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "100%"
+      },
+      {
+        "id": "b",
+        "text": "50%"
+      },
+      {
+        "id": "c",
+        "text": "75%"
+      },
+      {
+        "id": "d",
+        "text": "25%"
+      }
+    ],
+    "id_correct": "b",
+    "formal_explanation": "Ogni crossing-over coinvolge due dei quattro cromatidi di una tetrade; con scambi multipli e casuali la proporzione attesa di prodotti ricombinanti tende al 50%, che coincide con l'assortimento indipendente. Per questo una frequenza di ricombinazione del 50% non distingue geni lontani sullo stesso cromosoma da geni su cromosomi diversi.",
+    "informal_explanation": "Il tetto è il 50%: più di così non si sale, e a quel punto i geni si comportano come se fossero indipendenti.",
+    "question_response_explanation": {
+      "a": "«100%» è sbagliata: significherebbe che nessun gamete conserva la combinazione parentale, cosa impossibile.",
+      "b": "La risposta corretta è «50%». Anche con molti crossing-over tra due loci lontani, in media metà dei gameti risulta ricombinante: lo stesso valore dell'assortimento indipendente.",
+      "c": "«75%» è sbagliata: più del 50% di ricombinanti non si osserva mai: le classi parentali non possono diventare la minoranza.",
+      "d": "«25%» è sbagliata: è un valore possibile per geni associati, ma non il massimo."
+    },
+    "difficulty": 1,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "4",
+    "estimed_time": "45",
+    "metadata": {
+      "university": "Università degli Studi di Catania",
+      "argoment": "Associazione e mappe genetiche",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Quando avviene il crossing-over che produce i gameti ricombinanti?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "Nella metafase I, tra cromosomi non omologhi"
+      },
+      {
+        "id": "b",
+        "text": "Durante la mitosi"
+      },
+      {
+        "id": "c",
+        "text": "Nella profase I della meiosi, tra cromatidi non fratelli di cromosomi omologhi"
+      },
+      {
+        "id": "d",
+        "text": "Nell'anafase II, tra cromatidi fratelli"
+      }
+    ],
+    "id_correct": "c",
+    "formal_explanation": "Il crossing-over avviene nella profase I della meiosi (pachitene), quando i cromosomi omologhi sono appaiati a formare i bivalenti; lo scambio reciproco tra cromatidi non fratelli, visibile come chiasma, genera combinazioni alleliche nuove.",
+    "informal_explanation": "Succede all'inizio della meiosi, quando i due omologhi si «abbracciano» e si scambiano pezzi.",
+    "question_response_explanation": {
+      "a": "«Nella metafase I, tra cromosomi non omologhi» è sbagliata: lo scambio avviene tra omologhi e prima della metafase I; tra non omologhi si parlerebbe di traslocazione.",
+      "b": "«Durante la mitosi» è sbagliata: la ricombinazione che si studia nelle mappe genetiche è meiotica.",
+      "c": "La risposta corretta è «Nella profase I della meiosi, tra cromatidi non fratelli di cromosomi omologhi». Gli omologhi appaiati (sinapsi) si scambiano segmenti nel pachitene della profase I.",
+      "d": "«Nell'anafase II, tra cromatidi fratelli» è sbagliata: nell'anafase II i cromatidi si separano; uno scambio tra cromatidi fratelli, identici, non produrrebbe nuove combinazioni."
+    },
+    "difficulty": 1,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "5",
+    "estimed_time": "60",
+    "metadata": {
+      "university": "Università degli Studi di Catania",
+      "argoment": "Associazione e mappe genetiche",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Perché, per studiare l'associazione, si incrocia il diibrido con un omozigote recessivo (reincrocio)?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "Perché gli alleli recessivi sono sempre associati tra loro"
+      },
+      {
+        "id": "b",
+        "text": "Perché l'omozigote recessivo non fa crossing-over"
+      },
+      {
+        "id": "c",
+        "text": "Perché i gameti dell'omozigote portano solo alleli recessivi, quindi il fenotipo dei figli mostra direttamente i gameti del diibrido"
+      },
+      {
+        "id": "d",
+        "text": "Perché così si ottiene sempre un rapporto 9:3:3:1"
+      }
+    ],
+    "id_correct": "c",
+    "formal_explanation": "Nel reincrocio (testcross) il genitore aabb produce solo gameti ab, che non mascherano nulla: il fenotipo di ciascun figlio rivela il genotipo del gamete fornito dal diibrido. La frequenza delle classi ricombinanti è quindi direttamente la frequenza di gameti ricombinanti.",
+    "informal_explanation": "L'omozigote recessivo è un «foglio bianco»: quello che vedi nei figli è tutto merito dell'altro genitore.",
+    "question_response_explanation": {
+      "a": "«Perché gli alleli recessivi sono sempre associati tra loro» è sbagliata: l'essere recessivi non c'entra con la posizione dei geni sul cromosoma.",
+      "b": "«Perché l'omozigote recessivo non fa crossing-over» è sbagliata: anche l'omozigote ricombina, ma i suoi gameti sono tutti uguali (ab), quindi non si vede.",
+      "c": "La risposta corretta è «Perché i gameti dell'omozigote portano solo alleli recessivi, quindi il fenotipo dei figli mostra direttamente i gameti del diibrido». Ogni classe fenotipica corrisponde a un tipo di gamete del diibrido: si contano i ricombinanti senza calcoli aggiuntivi.",
+      "d": "«Perché così si ottiene sempre un rapporto 9:3:3:1» è sbagliata: il 9:3:3:1 è dell'incrocio tra diibridi, e con geni associati non si ottiene neanche lì."
+    },
+    "difficulty": 2,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "6",
+    "estimed_time": "90",
+    "metadata": {
+      "university": "Università degli Studi di Catania",
+      "argoment": "Associazione e mappe genetiche",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "In Drosophila un reincrocio dà 1000 figli: 420 e 410 nelle due classi parentali, 85 e 85 nelle due classi ricombinanti. Qual è la distanza tra i due geni?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "83 cM"
+      },
+      {
+        "id": "b",
+        "text": "17 cM"
+      },
+      {
+        "id": "c",
+        "text": "34 cM"
+      },
+      {
+        "id": "d",
+        "text": "8,5 cM"
+      }
+    ],
+    "id_correct": "b",
+    "formal_explanation": "Frequenza di ricombinazione = (ricombinanti / totale) × 100 = (85 + 85)/1000 × 100 = 17%. Poiché 1 cM corrisponde all'1% di ricombinazione, la distanza è 17 cM.",
+    "informal_explanation": "Conta le due classi «rare», dividi per il totale e hai la percentuale: quella è già la distanza in centimorgan.",
+    "question_response_explanation": {
+      "a": "«83 cM» è sbagliata: è la percentuale dei parentali, non dei ricombinanti.",
+      "b": "La risposta corretta è «17 cM». Ricombinanti 85 + 85 = 170; 170/1000 = 17% = 17 cM.",
+      "c": "«34 cM» è sbagliata: si sono contate due volte le classi ricombinanti.",
+      "d": "«8,5 cM» è sbagliata: si è contata una sola classe ricombinante: vanno sommate entrambe."
+    },
+    "difficulty": 2,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "7",
+    "estimed_time": "75",
+    "metadata": {
+      "university": "Università degli Studi di Catania",
+      "argoment": "Associazione e mappe genetiche",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Un reincrocio dà: AB 45, ab 43, Ab 6, aB 6. Com'erano disposti gli alleli nel genitore diibrido?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "In trans (Ab/aB)"
+      },
+      {
+        "id": "b",
+        "text": "Non si può stabilire dai dati"
+      },
+      {
+        "id": "c",
+        "text": "In cis (AB/ab)"
+      },
+      {
+        "id": "d",
+        "text": "Su cromosomi diversi"
+      }
+    ],
+    "id_correct": "c",
+    "formal_explanation": "Nel reincrocio le classi più frequenti corrispondono ai cromosomi parentali del diibrido. Qui sono AB e ab, quindi il genotipo è AB/ab (fase di accoppiamento o cis). La frequenza di ricombinazione è (6 + 6)/100 = 12%.",
+    "informal_explanation": "Guarda chi vince: le due classi più grandi ti dicono come erano messi gli alleli nel genitore.",
+    "question_response_explanation": {
+      "a": "«In trans (Ab/aB)» è sbagliata: in trans le classi più numerose sarebbero Ab e aB, che qui sono le più rare.",
+      "b": "«Non si può stabilire dai dati» è sbagliata: le classi più numerose indicano sempre la combinazione parentale.",
+      "c": "La risposta corretta è «In cis (AB/ab)». Le classi più numerose, AB e ab, sono le parentali: il diibrido portava A e B sullo stesso cromosoma.",
+      "d": "«Su cromosomi diversi» è sbagliata: con geni indipendenti le quattro classi sarebbero circa uguali."
+    },
+    "difficulty": 2,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "8",
+    "estimed_time": "90",
+    "metadata": {
+      "university": "Università degli Studi di Catania",
+      "argoment": "Associazione e mappe genetiche",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Due geni distano 20 cM. Un diibrido AB/ab viene reincrociato con ab/ab e nascono 500 figli. Quanti figli Ab ti aspetti?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "50"
+      },
+      {
+        "id": "b",
+        "text": "200"
+      },
+      {
+        "id": "c",
+        "text": "100"
+      },
+      {
+        "id": "d",
+        "text": "25"
+      }
+    ],
+    "id_correct": "a",
+    "formal_explanation": "Con 20 cM la frequenza attesa di gameti ricombinanti è 0,20. Su 500 figli i ricombinanti attesi sono 100, ripartiti in modo reciproco tra le due classi Ab e aB: 50 figli Ab.",
+    "informal_explanation": "Prima calcoli tutti i ricombinanti (20% di 500 = 100), poi li dividi in due classi uguali.",
+    "question_response_explanation": {
+      "a": "La risposta corretta è «50». Il 20% di 500 è 100 ricombinanti, divisi in parti uguali tra Ab e aB: 50 ciascuna.",
+      "b": "«200» è sbagliata: corrisponde a una ricombinazione del 40%.",
+      "c": "«100» è sbagliata: sono tutti i ricombinanti, che però si dividono in due classi.",
+      "d": "«25» è sbagliata: si è diviso due volte per due."
+    },
+    "difficulty": 2,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "9",
+    "estimed_time": "75",
+    "metadata": {
+      "university": "Università degli Studi di Catania",
+      "argoment": "Associazione e mappe genetiche",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Distanze misurate: A–B = 12 cM, B–C = 7 cM, A–C = 19 cM. Qual è l'ordine dei geni?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "A – B – C"
+      },
+      {
+        "id": "b",
+        "text": "B – A – C"
+      },
+      {
+        "id": "c",
+        "text": "C – A – B"
+      },
+      {
+        "id": "d",
+        "text": "A – C – B"
+      }
+    ],
+    "id_correct": "a",
+    "formal_explanation": "Le distanze di mappa sono additive per intervalli piccoli: il gene posto al centro è quello per cui la somma delle due distanze parziali dà la distanza tra gli estremi. 12 + 7 = 19 identifica B come gene centrale.",
+    "informal_explanation": "La coppia più lontana sta agli estremi; quello che manca va in mezzo.",
+    "question_response_explanation": {
+      "a": "La risposta corretta è «A – B – C». 12 + 7 = 19: la distanza tra gli estremi è la somma delle altre due, quindi B sta al centro.",
+      "b": "«B – A – C» è sbagliata: con A al centro, B–C dovrebbe valere 31 cM.",
+      "c": "«C – A – B» è sbagliata: anche qui A sarebbe al centro e B–C sarebbe la distanza maggiore.",
+      "d": "«A – C – B» è sbagliata: con C al centro, A–B dovrebbe essere la distanza maggiore (A–C + C–B)."
+    },
+    "difficulty": 2,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "10",
+    "estimed_time": "75",
+    "metadata": {
+      "university": "Università degli Studi di Catania",
+      "argoment": "Associazione e mappe genetiche",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Per geni molto distanti, la distanza calcolata dai ricombinanti risulta più piccola di quella reale. Perché?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "Perché i doppi crossing-over riportano gli alleli nella combinazione parentale e non vengono contati"
+      },
+      {
+        "id": "b",
+        "text": "Perché la frequenza di ricombinazione supera il 50%"
+      },
+      {
+        "id": "c",
+        "text": "Perché gli alleli dominanti nascondono i ricombinanti"
+      },
+      {
+        "id": "d",
+        "text": "Perché i geni lontani non subiscono crossing-over"
+      }
+    ],
+    "id_correct": "a",
+    "formal_explanation": "Tra loci distanti possono avvenire due o più crossing-over nello stesso intervallo; un numero pari di scambi restituisce la combinazione parentale dei marcatori esterni. La frequenza di ricombinazione osservata sottostima quindi il numero reale di crossing-over e la distanza, che si recupera con incroci a tre punti o funzioni di mappa.",
+    "informal_explanation": "Due scambi uno dopo l'altro rimettono le cose com'erano: tu non li vedi, ma sono successi.",
+    "question_response_explanation": {
+      "a": "La risposta corretta è «Perché i doppi crossing-over riportano gli alleli nella combinazione parentale e non vengono contati». Due scambi tra i loci si annullano a vicenda nei marcatori esterni: quei crossing-over restano invisibili.",
+      "b": "«Perché la frequenza di ricombinazione supera il 50%» è sbagliata: non lo supera mai: è proprio questo tetto a nascondere gli scambi multipli.",
+      "c": "«Perché gli alleli dominanti nascondono i ricombinanti» è sbagliata: nel reincrocio ogni gamete del diibrido si vede nel fenotipo, dominanza o no.",
+      "d": "«Perché i geni lontani non subiscono crossing-over» è sbagliata: è il contrario: più sono lontani, più crossing-over avvengono."
+    },
+    "difficulty": 3,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "11",
+    "estimed_time": "75",
+    "metadata": {
+      "university": "Università degli Studi di Catania",
+      "argoment": "Associazione e mappe genetiche",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Uno studente incrocia AaBb × AaBb, ottiene 200 figli e calcola la frequenza di ricombinazione contando le due classi meno numerose. Qual è l'errore?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "Il conteggio diretto dei ricombinanti vale per il reincrocio con l'omozigote recessivo, non per un incrocio tra due diibridi"
+      },
+      {
+        "id": "b",
+        "text": "Non c'è nessun errore"
+      },
+      {
+        "id": "c",
+        "text": "Doveva contare le classi più numerose"
+      },
+      {
+        "id": "d",
+        "text": "Doveva dividere per 100 invece che per 200"
+      }
+    ],
+    "id_correct": "a",
+    "formal_explanation": "In un incrocio AaBb × AaBb ogni figlio riceve un gamete da ciascun diibrido e la dominanza maschera parte dei genotipi: le classi fenotipiche derivano da combinazioni di due gameti. La frequenza di ricombinazione si stima con metodi diversi (per esempio dalla classe doppio recessiva), non sommando le due classi minori come nel reincrocio.",
+    "informal_explanation": "Contare le classi rare funziona solo se l'altro genitore è «trasparente» (aabb). Con due diibridi i conti cambiano.",
+    "question_response_explanation": {
+      "a": "La risposta corretta è «Il conteggio diretto dei ricombinanti vale per il reincrocio con l'omozigote recessivo, non per un incrocio tra due diibridi». Con due diibridi i fenotipi non corrispondono uno a uno ai gameti, quindi le classi minori non sono i ricombinanti.",
+      "b": "«Non c'è nessun errore» è sbagliata: il metodo è valido solo nel reincrocio.",
+      "c": "«Doveva contare le classi più numerose» è sbagliata: le classi più numerose sono le parentali, non le ricombinanti.",
+      "d": "«Doveva dividere per 100 invece che per 200» è sbagliata: si divide sempre per il totale dei figli."
+    },
+    "difficulty": 3,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "12",
+    "estimed_time": "60",
+    "metadata": {
+      "university": "Università degli Studi di Catania",
+      "argoment": "Associazione e mappe genetiche",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Un reincrocio AaBb × aabb dà 98, 102, 101 e 99 figli nelle quattro classi. Che cosa concludi?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "Il diibrido era in trans"
+      },
+      {
+        "id": "b",
+        "text": "La distanza è 1 cM"
+      },
+      {
+        "id": "c",
+        "text": "I geni sono strettamente associati"
+      },
+      {
+        "id": "d",
+        "text": "I geni si assortiscono in modo indipendente (o distano 50 cM o più)"
+      }
+    ],
+    "id_correct": "d",
+    "formal_explanation": "Con un rapporto vicino a 1:1:1:1 la frequenza di ricombinazione è circa il 50%: i loci sono su cromosomi diversi oppure così distanti sullo stesso cromosoma da comportarsi come indipendenti.",
+    "informal_explanation": "Quattro gruppi quasi uguali = nessun legame visibile tra i due geni.",
+    "question_response_explanation": {
+      "a": "«Il diibrido era in trans» è sbagliata: senza classi più numerose non si può parlare di fase cis o trans.",
+      "b": "«La distanza è 1 cM» è sbagliata: 1 cM darebbe circa l'1% di ricombinanti.",
+      "c": "«I geni sono strettamente associati» è sbagliata: con geni associati due classi (le parentali) sarebbero molto più numerose.",
+      "d": "La risposta corretta è «I geni si assortiscono in modo indipendente (o distano 50 cM o più)». Le classi sono circa uguali: 50% di ricombinanti."
+    },
+    "difficulty": 2,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "13",
+    "estimed_time": "45",
+    "metadata": {
+      "university": "Università degli Studi di Catania",
+      "argoment": "Associazione e mappe genetiche",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "A che cosa corrisponde un centimorgan (cM)?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "A esattamente 1000 coppie di basi"
+      },
+      {
+        "id": "b",
+        "text": "All'1% di prodotti meiotici ricombinanti"
+      },
+      {
+        "id": "c",
+        "text": "A un crossing-over per cromosoma"
+      },
+      {
+        "id": "d",
+        "text": "All'1% di figli con fenotipo dominante"
+      }
+    ],
+    "id_correct": "b",
+    "formal_explanation": "Un'unità di mappa (1 cM) è la distanza tra due loci per cui l'1% dei prodotti meiotici è ricombinante. È una distanza genetica, non fisica: la corrispondenza con le paia di basi dipende dalla frequenza locale di ricombinazione.",
+    "informal_explanation": "1 cM = 1 gamete ricombinante su 100. È un metro «genetico», non un righello in basi.",
+    "question_response_explanation": {
+      "a": "«A esattamente 1000 coppie di basi» è sbagliata: il rapporto tra cM e basi varia tra specie e lungo il cromosoma.",
+      "b": "La risposta corretta è «All'1% di prodotti meiotici ricombinanti». È la definizione dell'unità di mappa, proposta da Sturtevant e intitolata a Morgan.",
+      "c": "«A un crossing-over per cromosoma» è sbagliata: un crossing-over per meiosi nell'intervallo corrisponde a 50 cM.",
+      "d": "«All'1% di figli con fenotipo dominante» è sbagliata: il fenotipo dominante non c'entra con la ricombinazione."
+    },
+    "difficulty": 1,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "14",
+    "estimed_time": "90",
+    "metadata": {
+      "university": "Università degli Studi di Catania",
+      "argoment": "Associazione e mappe genetiche",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Si incrocia AAbb × aaBB; il figlio AaBb viene reincrociato con aabb. Figli: Ab 380, aB 370, AB 125, ab 125. Qual è la distanza tra i geni?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "25 cM"
+      },
+      {
+        "id": "b",
+        "text": "12,5 cM"
+      },
+      {
+        "id": "c",
+        "text": "37,5 cM"
+      },
+      {
+        "id": "d",
+        "text": "75 cM"
+      }
+    ],
+    "id_correct": "a",
+    "formal_explanation": "Dai genitori AAbb e aaBB il diibrido riceve i cromosomi Ab e aB: è in fase di repulsione (trans). Le classi parentali sono Ab e aB, le ricombinanti AB e ab: (125 + 125)/1000 = 25% = 25 cM.",
+    "informal_explanation": "Attenzione all'incrocio di partenza: qui i parentali sono Ab e aB, quindi i ricombinanti sono AB e ab.",
+    "question_response_explanation": {
+      "a": "La risposta corretta è «25 cM». Il diibrido è Ab/aB (trans): ricombinanti AB + ab = 250 su 1000, cioè 25%.",
+      "b": "«12,5 cM» è sbagliata: si è contata una sola classe ricombinante.",
+      "c": "«37,5 cM» è sbagliata: si sono confuse le classi.",
+      "d": "«75 cM» è sbagliata: è la percentuale dei parentali (Ab + aB)."
+    },
+    "difficulty": 3,
+    "is_hidden": false,
+    "is_active": true
+  },
+  {
+    "id_question": "15",
+    "estimed_time": "60",
+    "metadata": {
+      "university": "Università degli Studi di Catania",
+      "argoment": "Associazione e mappe genetiche",
+      "teacher": [],
+      "year_of_validity": "attuale"
+    },
+    "text": "Un individuo AB/ab ha i due geni a 10 cM. Con che frequenza produce gameti aB?",
+    "attachments": [],
+    "option": [
+      {
+        "id": "a",
+        "text": "45%"
+      },
+      {
+        "id": "b",
+        "text": "5%"
+      },
+      {
+        "id": "c",
+        "text": "25%"
+      },
+      {
+        "id": "d",
+        "text": "10%"
+      }
+    ],
+    "id_correct": "b",
+    "formal_explanation": "Con 10 cM i gameti ricombinanti sono il 10%, ripartiti in due classi reciproche (Ab e aB) al 5% ciascuna; i parentali AB e ab sono al 45% ciascuno.",
+    "informal_explanation": "Ricombinanti 10% in tutto, metà aB e metà Ab: 5%.",
+    "question_response_explanation": {
+      "a": "«45%» è sbagliata: è la frequenza di ciascun gamete parentale (AB o ab).",
+      "b": "La risposta corretta è «5%». Il 10% di gameti ricombinanti si divide in parti uguali tra Ab e aB.",
+      "c": "«25%» è sbagliata: è la frequenza attesa con geni indipendenti.",
+      "d": "«10%» è sbagliata: è il totale dei ricombinanti, non di una sola classe."
+    },
+    "difficulty": 2,
+    "is_hidden": false,
+    "is_active": true
+  }
+]

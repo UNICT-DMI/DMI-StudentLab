@@ -1,0 +1,353 @@
+{
+ "schema": "studentlab.dictionary/1",
+ "metadata": {
+  "university": "StudentLab",
+  "department": "Cultura generale",
+  "department_code": "CULTURA",
+  "course": "Scuole superiori",
+  "course_code": "SUPERIORI",
+  "subject": "Geografia",
+  "academic_year": "2025",
+  "teachers": [],
+  "source": "cultura/superiori/question/geografia.json",
+  "generated_from": "glossario del libro «Cultura generale»"
+ },
+ "topics": [
+  {
+   "id": "libro-geografia-1",
+   "title": "La Terra: forma e movimenti"
+  },
+  {
+   "id": "libro-geografia-2",
+   "title": "Orientarsi: latitudine, longitudine e fusi orari"
+  },
+  {
+   "id": "libro-geografia-3",
+   "title": "Le carte geografiche"
+  },
+  {
+   "id": "libro-geografia-4",
+   "title": "Continenti e oceani"
+  },
+  {
+   "id": "libro-geografia-5",
+   "title": "Montagne, fiumi, laghi e deserti"
+  },
+  {
+   "id": "libro-geografia-6",
+   "title": "Climi e ambienti"
+  },
+  {
+   "id": "libro-geografia-7",
+   "title": "La popolazione"
+  },
+  {
+   "id": "libro-geografia-8",
+   "title": "L'Italia"
+  },
+  {
+   "id": "libro-geografia-9",
+   "title": "L'Europa e l'Unione europea"
+  },
+  {
+   "id": "libro-geografia-10",
+   "title": "Capitali e primati"
+  },
+  {
+   "id": "libro-geografia-11",
+   "title": "Paradossi della geografia"
+  }
+ ],
+ "entries": [
+  {
+   "id": "Geoide",
+   "term": "Geoide",
+   "aliases": [],
+   "topic": "libro-geografia-1",
+   "formal_definition": "Forma reale della Terra, leggermente schiacciata ai poli.",
+   "informal_definition": "La Terra non è una palla perfetta: è un po' schiacciata ai poli.",
+   "quiz_question_ids": [
+    "201",
+    "202",
+    "203",
+    "204"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 1 La Terra: forma e movimenti"
+   }
+  },
+  {
+   "id": "Rotazione terrestre",
+   "term": "Rotazione terrestre",
+   "aliases": [
+    "rotazione"
+   ],
+   "topic": "libro-geografia-1",
+   "formal_definition": "Movimento della Terra su sé stessa, in circa 24 ore: produce il giorno e la notte.",
+   "informal_definition": "La Terra gira su sé stessa: per questo c'è il giorno e la notte.",
+   "quiz_question_ids": [
+    "201",
+    "202",
+    "203",
+    "204"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 1 La Terra: forma e movimenti"
+   }
+  },
+  {
+   "id": "Rivoluzione terrestre",
+   "term": "Rivoluzione terrestre",
+   "aliases": [
+    "rivoluzione"
+   ],
+   "topic": "libro-geografia-1",
+   "formal_definition": "Movimento della Terra intorno al Sole, in circa 365 giorni e 6 ore.",
+   "informal_definition": "Il giro della Terra intorno al Sole: dura un anno.",
+   "quiz_question_ids": [
+    "201",
+    "202",
+    "203",
+    "204"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 1 La Terra: forma e movimenti"
+   }
+  },
+  {
+   "id": "Solstizio",
+   "term": "Solstizio",
+   "aliases": [],
+   "topic": "libro-geografia-1",
+   "formal_definition": "Momento dell'anno con il giorno più lungo (giugno) o più corto (dicembre).",
+   "informal_definition": "Il giorno più lungo (in giugno) o più corto (in dicembre) dell'anno.",
+   "quiz_question_ids": [
+    "201",
+    "202",
+    "203",
+    "204"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 1 La Terra: forma e movimenti"
+   }
+  },
+  {
+   "id": "Equinozio",
+   "term": "Equinozio",
+   "aliases": [],
+   "topic": "libro-geografia-1",
+   "formal_definition": "Momento dell'anno in cui giorno e notte durano uguale (marzo e settembre).",
+   "informal_definition": "Il giorno in cui luce e buio durano uguale: succede in marzo e settembre.",
+   "quiz_question_ids": [
+    "201",
+    "202",
+    "203",
+    "204"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 1 La Terra: forma e movimenti"
+   }
+  },
+  {
+   "id": "Latitudine",
+   "term": "Latitudine",
+   "aliases": [],
+   "topic": "libro-geografia-2",
+   "formal_definition": "Distanza angolare di un punto dall'equatore, da 0° a 90° nord o sud.",
+   "informal_definition": "Quanto sei a nord o a sud dell'equatore.",
+   "quiz_question_ids": [
+    "205",
+    "206",
+    "207"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 2 Orientarsi: latitudine, longitudine e fusi orari"
+   }
+  },
+  {
+   "id": "Longitudine",
+   "term": "Longitudine",
+   "aliases": [],
+   "topic": "libro-geografia-2",
+   "formal_definition": "Distanza angolare di un punto dal meridiano di Greenwich, da 0° a 180° est o ovest.",
+   "informal_definition": "Quanto sei a est o a ovest del meridiano di Greenwich.",
+   "quiz_question_ids": [
+    "205",
+    "206",
+    "207"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 2 Orientarsi: latitudine, longitudine e fusi orari"
+   }
+  },
+  {
+   "id": "Fuso orario",
+   "term": "Fuso orario",
+   "aliases": [
+    "fusi orari"
+   ],
+   "topic": "libro-geografia-2",
+   "formal_definition": "Ciascuna delle 24 zone larghe 15° in cui si divide la Terra per l'ora.",
+   "informal_definition": "Le «fette» della Terra che hanno la stessa ora; passando da una all'altra sposti l'orologio.",
+   "quiz_question_ids": [
+    "205",
+    "206",
+    "207"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 2 Orientarsi: latitudine, longitudine e fusi orari"
+   }
+  },
+  {
+   "id": "Scala cartografica",
+   "term": "Scala cartografica",
+   "aliases": [
+    "scala"
+   ],
+   "topic": "libro-geografia-3",
+   "formal_definition": "Rapporto tra le distanze sulla carta e quelle reali (es. 1:25.000).",
+   "informal_definition": "Quanto è rimpicciolita la carta: 1:25.000 vuol dire che 1 cm sulla carta sono 250 metri veri.",
+   "quiz_question_ids": [
+    "208",
+    "209",
+    "210"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 3 Le carte geografiche"
+   }
+  },
+  {
+   "id": "Proiezione di Mercatore",
+   "term": "Proiezione di Mercatore",
+   "aliases": [
+    "Mercatore"
+   ],
+   "topic": "libro-geografia-3",
+   "formal_definition": "Proiezione del 1569 che conserva gli angoli e ingrandisce le terre vicine ai poli.",
+   "informal_definition": "La carta classica: gli angoli sono giusti, ma la Groenlandia sembra grande come l'Africa.",
+   "quiz_question_ids": [
+    "208",
+    "209",
+    "210"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 3 Le carte geografiche"
+   }
+  },
+  {
+   "id": "Clima",
+   "term": "Clima",
+   "aliases": [],
+   "topic": "libro-geografia-6",
+   "formal_definition": "Insieme delle condizioni medie dell'atmosfera di una zona, osservate per almeno 30 anni.",
+   "informal_definition": "Il tempo «medio» di un posto, guardato su molti anni, non quello di un giorno.",
+   "quiz_question_ids": [
+    "217",
+    "218"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 6 Climi e ambienti"
+   }
+  },
+  {
+   "id": "Effetto serra",
+   "term": "Effetto serra",
+   "aliases": [],
+   "topic": "libro-geografia-6",
+   "formal_definition": "Trattenimento del calore da parte di alcuni gas dell'atmosfera; naturale, ma rafforzato dalle attività umane.",
+   "informal_definition": "Alcuni gas trattengono il calore come il vetro di una serra; troppi gas, troppo caldo.",
+   "quiz_question_ids": [
+    "217",
+    "218"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 6 Climi e ambienti"
+   }
+  },
+  {
+   "id": "Densità di popolazione",
+   "term": "Densità di popolazione",
+   "aliases": [
+    "densità"
+   ],
+   "topic": "libro-geografia-7",
+   "formal_definition": "Numero di abitanti per chilometro quadrato.",
+   "informal_definition": "Quante persone vivono, in media, in ogni chilometro quadrato.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Cultura generale», § 7 La popolazione"
+   }
+  },
+  {
+   "id": "Regione a statuto speciale",
+   "term": "Regione a statuto speciale",
+   "aliases": [
+    "statuto speciale"
+   ],
+   "topic": "libro-geografia-8",
+   "formal_definition": "Regione italiana con più autonomia: Sicilia, Sardegna, Valle d'Aosta, Trentino-Alto Adige, Friuli-Venezia Giulia.",
+   "informal_definition": "Le cinque regioni italiane che hanno più libertà di decidere da sole.",
+   "quiz_question_ids": [
+    "219",
+    "220",
+    "221"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 8 L'Italia"
+   }
+  },
+  {
+   "id": "Unione europea",
+   "term": "Unione europea",
+   "aliases": [
+    "UE"
+   ],
+   "topic": "libro-geografia-9",
+   "formal_definition": "Unione di 27 Stati europei, fondata con il Trattato di Maastricht (1992).",
+   "informal_definition": "Il gruppo di 27 Paesi europei che condividono regole, mercato e in gran parte la moneta.",
+   "quiz_question_ids": [
+    "222",
+    "223"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 9 L'Europa e l'Unione europea"
+   }
+  },
+  {
+   "id": "Frattale",
+   "term": "Frattale",
+   "aliases": [],
+   "topic": "libro-geografia-11",
+   "formal_definition": "Figura che ripete la sua forma a scale sempre più piccole, come una costa.",
+   "informal_definition": "Una forma che, ingrandita, ripete sé stessa: come un broccolo romanesco o una costa frastagliata.",
+   "quiz_question_ids": [
+    "226",
+    "227",
+    "228",
+    "229"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 11 Paradossi della geografia"
+   }
+  },
+  {
+   "id": "Paradosso dell'abbondanza",
+   "term": "Paradosso dell'abbondanza",
+   "aliases": [
+    "maledizione delle risorse"
+   ],
+   "topic": "libro-geografia-11",
+   "formal_definition": "Paesi ricchi di risorse naturali che crescono meno degli altri.",
+   "informal_definition": "Avere tante risorse naturali, come il petrolio, non rende sempre un Paese più ricco.",
+   "quiz_question_ids": [
+    "226",
+    "227",
+    "228",
+    "229"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 11 Paradossi della geografia"
+   }
+  }
+ ]
+}

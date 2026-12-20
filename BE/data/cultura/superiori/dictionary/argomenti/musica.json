@@ -1,0 +1,266 @@
+{
+  "schema": "studentlab.dictionary/1",
+  "metadata": {
+    "university": "StudentLab",
+    "department": "Cultura generale",
+    "department_code": "CULTURA",
+    "course": "Scuole superiori",
+    "course_code": "SUPERIORI",
+    "academic_year": "2025",
+    "subject": "Musica",
+    "source": "cultura/superiori/question/musica.json",
+    "generated_from": "spiegazioni delle domande (scripts/crea_voci_argomenti.py)"
+  },
+  "topics": [
+    {
+      "id": "le-basi-della-musica",
+      "title": "Le basi della musica",
+      "order": 1
+    },
+    {
+      "id": "gli-strumenti-e-l-orchestra",
+      "title": "Gli strumenti e l'orchestra",
+      "order": 2
+    },
+    {
+      "id": "medioevo-e-rinascimento",
+      "title": "Medioevo e Rinascimento",
+      "order": 3
+    },
+    {
+      "id": "il-barocco",
+      "title": "Il Barocco",
+      "order": 4
+    },
+    {
+      "id": "il-classicismo",
+      "title": "Il Classicismo",
+      "order": 5
+    },
+    {
+      "id": "il-romanticismo",
+      "title": "Il Romanticismo",
+      "order": 6
+    },
+    {
+      "id": "l-opera-italiana",
+      "title": "L'opera italiana",
+      "order": 7
+    },
+    {
+      "id": "il-novecento",
+      "title": "Il Novecento",
+      "order": 8
+    },
+    {
+      "id": "jazz-rock-e-musica-pop",
+      "title": "Jazz, rock e musica pop",
+      "order": 9
+    },
+    {
+      "id": "la-musica-in-italia-oggi",
+      "title": "La musica in Italia oggi",
+      "order": 10
+    },
+    {
+      "id": "paradossi-della-musica",
+      "title": "Paradossi della musica",
+      "order": 11
+    }
+  ],
+  "entries": [
+    {
+      "id": "argomento-le-basi-della-musica",
+      "term": "Le basi della musica",
+      "aliases": [],
+      "topic": "le-basi-della-musica",
+      "formal_definition": "Il pentagramma è il sistema di cinque linee orizzontali e quattro spazi su cui si scrivono le note; per le note più acute o più gravi si aggiungono tagli addizionali.\n\nNel sistema temperato l'ottava è divisa in 12 semitoni uguali: sono i tasti bianchi e neri compresi tra un do e il do successivo.\n\nGuido d'Arezzo (XI secolo) chiamò le note con le sillabe iniziali dei versi dell'inno a san Giovanni Ut queant laxis: ut, re, mi, fa, sol, la; l'ut divenne poi do.\n\nIn un tempo di 4/4 la semibreve vale 4 movimenti, la minima 2, la semiminima 1: ogni figura vale la metà della precedente.",
+      "informal_definition": "«Penta» vuol dire cinque: cinque linee.\n\nConta i tasti di un pianoforte da un do al do successivo, bianchi e neri: sono 12.\n\nUn monaco prese le prime sillabe di un inno per dare un nome alle note.\n\nLa minima è metà semibreve: 2 battiti.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "901",
+        "902",
+        "903",
+        "904"
+      ]
+    },
+    {
+      "id": "argomento-gli-strumenti-e-l-orchestra",
+      "term": "Gli strumenti e l'orchestra",
+      "aliases": [],
+      "topic": "gli-strumenti-e-l-orchestra",
+      "formal_definition": "Il violoncello appartiene agli archi, strumenti a corde suonati con l'arco: violino, viola, violoncello e contrabbasso.\n\nIl clarinetto è un legno: produce il suono con un'ancia che vibra contro il bocchino. La famiglia è definita dal modo di produrre il suono, non dal materiale.\n\nBartolomeo Cristofori, a Firenze, costruì intorno al 1700 il «gravicembalo col piano e forte», il primo pianoforte, con martelletti che permettono di suonare piano o forte.\n\nAntonio Stradivari (1644 circa–1737) lavorò a Cremona, capitale della liuteria insieme agli Amati e ai Guarneri; i suoi violini sono tra gli strumenti più preziosi al mondo.",
+      "informal_definition": "Ha corde e si suona con l'archetto: è un arco.\n\nSi suona soffiando e facendo vibrare un'ancia: è un legno.\n\nIl pianoforte si chiama così perché suona sia piano sia forte: l'idea è di Cristofori.\n\nCremona è la città dei violini: lì lavorava Stradivari.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "905",
+        "906",
+        "907",
+        "908"
+      ]
+    },
+    {
+      "id": "argomento-medioevo-e-rinascimento",
+      "term": "Medioevo e Rinascimento",
+      "aliases": [],
+      "topic": "medioevo-e-rinascimento",
+      "formal_definition": "Il canto gregoriano è il canto liturgico della Chiesa latina: monodico (una sola linea melodica), in latino, senza accompagnamento strumentale.\n\nGiovanni Pierluigi da Palestrina (XVI secolo) è il modello della polifonia sacra della Controriforma, celebre per la Missa Papae Marcelli.",
+      "informal_definition": "Tante voci che cantano la stessa melodia, insieme, in chiesa: è il gregoriano.\n\nLa polifonia sacra perfetta, chiara nelle parole, è quella di Palestrina.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "909",
+        "910"
+      ]
+    },
+    {
+      "id": "argomento-il-barocco",
+      "term": "Il Barocco",
+      "aliases": [],
+      "topic": "il-barocco",
+      "formal_definition": "L'Orfeo di Claudio Monteverdi, rappresentato a Mantova nel 1607, è considerato il primo capolavoro del melodramma.\n\nLe quattro stagioni sono quattro concerti per violino di Antonio Vivaldi, pubblicati nel 1725, che descrivono in musica le stagioni.\n\nI sei Concerti brandeburghesi (1721) di Johann Sebastian Bach, dedicati al margravio di Brandeburgo, sono capolavori del concerto barocco.",
+      "informal_definition": "Una delle prime opere della storia, a Mantova, è di Monteverdi.\n\nIl «prete rosso» veneziano scrisse le Quattro stagioni.\n\nBrandeburgo, Germania: i concerti sono di Bach.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "911",
+        "912",
+        "913"
+      ]
+    },
+    {
+      "id": "argomento-il-classicismo",
+      "term": "Il Classicismo",
+      "aliases": [],
+      "topic": "il-classicismo",
+      "formal_definition": "Wolfgang Amadeus Mozart nacque a Salisburgo il 27 gennaio 1756; visse poi a Vienna, dove morì nel 1791.\n\nL'ultimo movimento della Nona sinfonia di Beethoven (1824) mette in musica l'ode Alla gioia di Schiller; la melodia è l'inno ufficiale dell'Unione europea.\n\nFranz Joseph Haydn, con più di cento sinfonie, fissò la forma della sinfonia classica in quattro movimenti: per questo è detto «padre della sinfonia».",
+      "informal_definition": "Salisburgo, in Austria, è la città natale di Mozart.\n\nL'inno europeo è l'«Inno alla gioia» di Beethoven.\n\nHaydn ne scrisse più di cento: è il papà della sinfonia.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "914",
+        "915",
+        "916"
+      ]
+    },
+    {
+      "id": "argomento-il-romanticismo",
+      "term": "Il Romanticismo",
+      "aliases": [],
+      "topic": "il-romanticismo",
+      "formal_definition": "Pëtr Il'ič Čajkovskij compose i balletti Il lago dei cigni (1877), La bella addormentata e Lo schiaccianoci (1892).\n\nFryderyk Chopin dedicò quasi tutta la sua opera al pianoforte (notturni, polacche, mazurche, studi): per questo è detto «il poeta del pianoforte».",
+      "informal_definition": "I balletti classici più famosi sono di Čajkovskij.\n\nChopin scriveva quasi solo per pianoforte, con grande poesia.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "917",
+        "918"
+      ]
+    },
+    {
+      "id": "argomento-l-opera-italiana",
+      "term": "L'opera italiana",
+      "aliases": [],
+      "topic": "l-opera-italiana",
+      "formal_definition": "Il barbiere di Siviglia di Gioachino Rossini andò in scena a Roma nel 1816: è un capolavoro dell'opera buffa, con l'aria «Largo al factotum».\n\nLa traviata (1853) di Giuseppe Verdi racconta Violetta Valéry; fa parte della «trilogia popolare» con Rigoletto e Il trovatore.\n\nIl libretto è il testo letterario di un'opera lirica, scritto dal librettista; il nome viene dal piccolo libro che il pubblico seguiva in sala.\n\nLe voci maschili sono, dalla più acuta alla più grave: tenore, baritono, basso. Il contralto è una voce femminile grave.",
+      "informal_definition": "Figaro qua, Figaro là: il barbiere più famoso è di Rossini.\n\nVioletta, la Traviata, è un personaggio di Verdi.\n\nLa musica sta nello spartito, le parole nel libretto.\n\nIl tenore è l'eroe dell'opera, con la voce maschile più alta.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "919",
+        "920",
+        "921",
+        "922"
+      ]
+    },
+    {
+      "id": "argomento-il-novecento",
+      "term": "Il Novecento",
+      "aliases": [],
+      "topic": "il-novecento",
+      "formal_definition": "Arnold Schönberg ideò negli anni Venti la dodecafonia, metodo in cui le 12 note sono ordinate in una serie e nessuna prevale: viene superata la tonalità.",
+      "informal_definition": "Con Schönberg nessuna nota è più importante delle altre: tutte e dodici sono alla pari.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "923"
+      ]
+    },
+    {
+      "id": "argomento-jazz-rock-e-musica-pop",
+      "term": "Jazz, rock e musica pop",
+      "aliases": [],
+      "topic": "jazz-rock-e-musica-pop",
+      "formal_definition": "Il jazz nasce a New Orleans all'inizio del Novecento, dall'incontro tra blues, ragtime, canti afroamericani e bande; è caratterizzato da improvvisazione e swing.",
+      "informal_definition": "La città del jazz è New Orleans, sul delta del Mississippi.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "924"
+      ]
+    },
+    {
+      "id": "argomento-la-musica-in-italia-oggi",
+      "term": "La musica in Italia oggi",
+      "aliases": [],
+      "topic": "la-musica-in-italia-oggi",
+      "formal_definition": "Il Canto degli Italiani fu scritto da Goffredo Mameli e musicato da Michele Novaro nel 1847; è l'inno nazionale ufficiale dal 2017.",
+      "informal_definition": "Le parole sono di Mameli, la musica di Novaro: per questo si dice «inno di Mameli».",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "925"
+      ]
+    },
+    {
+      "id": "argomento-paradossi-della-musica",
+      "term": "Paradossi della musica",
+      "aliases": [],
+      "topic": "paradossi-della-musica",
+      "formal_definition": "La scala di Shepard (Roger Shepard, 1964) sovrappone toni a distanza di ottava con volumi calibrati: il suono sembra salire all'infinito senza diventare più acuto.\n\n4′33″ (1952) di John Cage indica all'esecutore di non suonare per tre movimenti: la musica diventa l'insieme dei rumori dell'ambiente e del pubblico.\n\nNel paradosso del tritono (Diana Deutsch, 1986) due toni separati da mezza ottava vengono percepiti da alcuni come ascendenti e da altri come discendenti, anche in base alla lingua e alla regione d'origine.",
+      "informal_definition": "È un'illusione sonora: le note sembrano salire sempre, ma tornano al punto di partenza.\n\nCage fa sentire che il silenzio assoluto non esiste: c'è sempre qualche suono.\n\nLo stesso suono sembra salire a te e scendere al tuo amico: la percezione è personale.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "926",
+        "927",
+        "928"
+      ]
+    }
+  ]
+}

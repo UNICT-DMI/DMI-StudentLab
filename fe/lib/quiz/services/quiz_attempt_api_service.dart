@@ -2,6 +2,7 @@ import 'dart:convert';
 import 'package:http/http.dart' as http;
 
 import '../../services/auth_session.dart';
+import 'free_quiz_api_service.dart';
 
 class QuizAttemptApiService {
   static const String _baseUrl = 'https://dmi-student-lab.vercel.app';
@@ -111,5 +112,39 @@ class QuizAttemptApiService {
     return Map<String, dynamic>.from(
       _decode(response, 'Non è stato possibile consegnare il quiz.') as Map,
     );
+  }
+
+  /// «Quiz»: verifica una risposta del tentativo; vale la prima data (resta bloccata sul server).
+  Future<FreeQuizAnswerValidation> answerQuestion({
+    required int attemptId,
+    required String questionId,
+    required String optionId,
+    required int responseSeconds,
+  }) async {
+    final response = await http.post(
+      _uri('/quiz-attempts/$attemptId/answer'),
+      headers: _headers,
+      body: jsonEncode({
+        'question_id': questionId,
+        'selected_option_id': optionId,
+        'response_time_seconds': responseSeconds < 0 ? 0 : responseSeconds,
+      }),
+    );
+    final dynamic decoded = _decode(response, 'Non è stato possibile verificare la risposta.');
+    if (decoded is! Map) throw Exception('Risposta di validazione non valida.');
+    return FreeQuizAnswerValidation.fromJson(Map<String, dynamic>.from(decoded));
+  }
+
+  /// Il libro del quiz: definizione formale e spiegazione informale. Aperto prima di rispondere, la domanda
+  /// vale 0 punti (lo decide il server).
+  Future<Map<String, dynamic>> questionExplanation({required int attemptId, required String questionId}) async {
+    final response = await http.post(
+      _uri('/quiz-attempts/$attemptId/explanation'),
+      headers: _headers,
+      body: jsonEncode({'question_id': questionId}),
+    );
+    final dynamic decoded = _decode(response, 'Spiegazione non disponibile.');
+    if (decoded is! Map) throw Exception('Spiegazione non disponibile.');
+    return Map<String, dynamic>.from(decoded);
   }
 }

@@ -170,7 +170,9 @@ async def copy_public_material(material):
         return material.drive_file_id
     if material.status not in {'published', 'hidden'} or material.size <= 0:
         raise HTTPException(400, 'Puoi copiare soltanto materiale pubblico approvato.')
-    if not settings.blob_read_write_token:
+    from services.drive_uploads import copy_to, find_row
+    uploaded = find_row(material.stored_name)   # proposta caricata su Drive invece che su Blob
+    if uploaded is None and not settings.blob_read_write_token:
         raise HTTPException(503, 'Storage Blob temporaneamente non disponibile.')
     # Verify account, folder and permissions before touching the source Blob.
     state = await drive_status()
@@ -199,6 +201,11 @@ async def copy_public_material(material):
             if any(item.get('name', '').casefold() == material.original_name.casefold()
                    for item in [e async for e in _children(client, headers, folder_id)]):
                 raise HTTPException(409, 'Un altro file con lo stesso nome è arrivato nella cartella Drive.')
+            if uploaded is not None:
+                # Il file è già su Drive: copia lato Google, nessun byte passa da Vercel.
+                return await copy_to(uploaded, folder_id=folder_id, name=material.original_name,
+                                     app_properties={'studentlab_public_id': str(material.id),
+                                                     'sha256': material.file_hash})
             metadata = {'name': material.original_name,
                 'parents': [folder_id],
                 'appProperties': {'studentlab_public_id': str(material.id),

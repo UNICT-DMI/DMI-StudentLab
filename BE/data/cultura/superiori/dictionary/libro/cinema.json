@@ -1,0 +1,324 @@
+{
+ "schema": "studentlab.dictionary/1",
+ "metadata": {
+  "university": "StudentLab",
+  "department": "Cultura generale",
+  "department_code": "CULTURA",
+  "course": "Scuole superiori",
+  "course_code": "SUPERIORI",
+  "subject": "Cinema",
+  "academic_year": "2025",
+  "teachers": [],
+  "source": "cultura/superiori/question/cinema.json",
+  "generated_from": "glossario del libro «Cultura generale»"
+ },
+ "topics": [
+  {
+   "id": "libro-cinema-1",
+   "title": "Le origini"
+  },
+  {
+   "id": "libro-cinema-2",
+   "title": "Il cinema muto"
+  },
+  {
+   "id": "libro-cinema-3",
+   "title": "Il sonoro e Hollywood"
+  },
+  {
+   "id": "libro-cinema-4",
+   "title": "Il neorealismo"
+  },
+  {
+   "id": "libro-cinema-5",
+   "title": "Il grande cinema italiano"
+  },
+  {
+   "id": "libro-cinema-6",
+   "title": "Maestri del mondo"
+  },
+  {
+   "id": "libro-cinema-7",
+   "title": "Blockbuster e animazione"
+  },
+  {
+   "id": "libro-cinema-8",
+   "title": "Oscar italiani e festival"
+  },
+  {
+   "id": "libro-cinema-9",
+   "title": "Il linguaggio del cinema"
+  },
+  {
+   "id": "libro-cinema-10",
+   "title": "I mestieri del cinema"
+  },
+  {
+   "id": "libro-cinema-11",
+   "title": "Paradossi e dilemmi al cinema"
+  }
+ ],
+ "entries": [
+  {
+   "id": "Cinematografo",
+   "term": "Cinematografo",
+   "aliases": [],
+   "topic": "libro-cinema-1",
+   "formal_definition": "Apparecchio dei fratelli Lumière per riprendere e proiettare immagini in movimento.",
+   "informal_definition": "La macchina dei fratelli Lumière che riprendeva e proiettava le prime immagini in movimento.",
+   "quiz_question_ids": [
+    "701",
+    "702"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 1 Le origini"
+   }
+  },
+  {
+   "id": "Didascalia",
+   "term": "Didascalia",
+   "aliases": [],
+   "topic": "libro-cinema-2",
+   "formal_definition": "Nel cinema muto, il cartello con le parole tra un'inquadratura e l'altra.",
+   "informal_definition": "Nei film muti, il cartello scritto che diceva cosa stavano dicendo i personaggi.",
+   "quiz_question_ids": [
+    "703",
+    "704",
+    "705"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 2 Il cinema muto"
+   }
+  },
+  {
+   "id": "Montaggio",
+   "term": "Montaggio",
+   "aliases": [],
+   "topic": "libro-cinema-2",
+   "formal_definition": "Scelta e unione delle inquadrature che dà ritmo e significato al film.",
+   "informal_definition": "Il taglia e cuci delle scene: decide l'ordine e il ritmo del film.",
+   "quiz_question_ids": [
+    "703",
+    "704",
+    "705"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 2 Il cinema muto"
+   }
+  },
+  {
+   "id": "Neorealismo",
+   "term": "Neorealismo",
+   "aliases": [],
+   "topic": "libro-cinema-4",
+   "formal_definition": "Movimento italiano del dopoguerra: storie di gente comune, riprese per strada.",
+   "informal_definition": "Il cinema italiano del dopoguerra: gente comune, strade vere, storie di tutti i giorni.",
+   "quiz_question_ids": [
+    "709",
+    "710",
+    "711"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 4 Il neorealismo"
+   }
+  },
+  {
+   "id": "Commedia all'italiana",
+   "term": "Commedia all'italiana",
+   "aliases": [],
+   "topic": "libro-cinema-5",
+   "formal_definition": "Genere che ride dei difetti della società italiana; Monicelli, Sordi.",
+   "informal_definition": "Film che fanno ridere dei difetti degli italiani, ma lasciano un retrogusto amaro.",
+   "quiz_question_ids": [
+    "712",
+    "713",
+    "714"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 5 Il grande cinema italiano"
+   }
+  },
+  {
+   "id": "Nouvelle Vague",
+   "term": "Nouvelle Vague",
+   "aliases": [],
+   "topic": "libro-cinema-6",
+   "formal_definition": "Movimento francese di fine anni Cinquanta: Truffaut, Godard.",
+   "informal_definition": "I giovani registi francesi degli anni Cinquanta che girano in modo libero e nuovo.",
+   "quiz_question_ids": [
+    "715",
+    "716",
+    "717",
+    "718"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 6 Maestri del mondo"
+   }
+  },
+  {
+   "id": "Blockbuster",
+   "term": "Blockbuster",
+   "aliases": [],
+   "topic": "libro-cinema-7",
+   "formal_definition": "Film di grande successo commerciale e di grande budget.",
+   "informal_definition": "Il filmone costosissimo che incassa moltissimo al botteghino.",
+   "quiz_question_ids": [
+    "719",
+    "720",
+    "721"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 7 Blockbuster e animazione"
+   }
+  },
+  {
+   "id": "Leone d'oro",
+   "term": "Leone d'oro",
+   "aliases": [],
+   "topic": "libro-cinema-8",
+   "formal_definition": "Premio principale della Mostra del cinema di Venezia.",
+   "informal_definition": "Il premio più importante del festival del cinema di Venezia.",
+   "quiz_question_ids": [
+    "722",
+    "723"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 8 Oscar italiani e festival"
+   }
+  },
+  {
+   "id": "Inquadratura",
+   "term": "Inquadratura",
+   "aliases": [],
+   "topic": "libro-cinema-9",
+   "formal_definition": "Ciò che la cinepresa riprende senza interruzioni.",
+   "informal_definition": "Quello che la cinepresa riprende finché non c'è un taglio.",
+   "quiz_question_ids": [
+    "724",
+    "725"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 9 Il linguaggio del cinema"
+   }
+  },
+  {
+   "id": "Primo piano",
+   "term": "Primo piano",
+   "aliases": [],
+   "topic": "libro-cinema-9",
+   "formal_definition": "Inquadratura del volto di una persona.",
+   "informal_definition": "La cinepresa si avvicina e vedi solo la faccia del personaggio.",
+   "quiz_question_ids": [
+    "724",
+    "725"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 9 Il linguaggio del cinema"
+   }
+  },
+  {
+   "id": "Piano sequenza",
+   "term": "Piano sequenza",
+   "aliases": [],
+   "topic": "libro-cinema-9",
+   "formal_definition": "Scena girata in un'unica inquadratura, senza tagli.",
+   "informal_definition": "Una lunga scena girata tutta di fila, senza mai staccare.",
+   "quiz_question_ids": [
+    "724",
+    "725"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 9 Il linguaggio del cinema"
+   }
+  },
+  {
+   "id": "Fotogramma",
+   "term": "Fotogramma",
+   "aliases": [],
+   "topic": "libro-cinema-9",
+   "formal_definition": "Ciascuna immagine fissa della pellicola; di solito 24 al secondo.",
+   "informal_definition": "Ogni singola foto della pellicola: scorrendone 24 al secondo, sembrano muoversi.",
+   "quiz_question_ids": [
+    "724",
+    "725"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 9 Il linguaggio del cinema"
+   }
+  },
+  {
+   "id": "Sceneggiatura",
+   "term": "Sceneggiatura",
+   "aliases": [],
+   "topic": "libro-cinema-10",
+   "formal_definition": "Il testo del film: scene, azioni e dialoghi.",
+   "informal_definition": "Il «copione» del film, con scene, azioni e battute.",
+   "quiz_question_ids": [
+    "710"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 10 I mestieri del cinema"
+   }
+  },
+  {
+   "id": "Doppiaggio",
+   "term": "Doppiaggio",
+   "aliases": [],
+   "topic": "libro-cinema-10",
+   "formal_definition": "Sostituzione delle voci originali con voci in un'altra lingua.",
+   "informal_definition": "Gli attori parlano con la voce di un altro, nella tua lingua.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Cultura generale», § 10 I mestieri del cinema"
+   }
+  },
+  {
+   "id": "Colonna sonora",
+   "term": "Colonna sonora",
+   "aliases": [],
+   "topic": "libro-cinema-10",
+   "formal_definition": "Musiche e suoni di un film.",
+   "informal_definition": "Tutta la musica e i suoni che accompagnano il film.",
+   "quiz_question_ids": [
+    "723"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 10 I mestieri del cinema"
+   }
+  },
+  {
+   "id": "Paradosso di predestinazione",
+   "term": "Paradosso di predestinazione",
+   "aliases": [],
+   "topic": "libro-cinema-11",
+   "formal_definition": "Viaggio nel tempo in cui chi vuole cambiare il passato ne causa gli eventi.",
+   "informal_definition": "Torni indietro nel tempo per cambiare qualcosa e finisci proprio per causarla.",
+   "quiz_question_ids": [
+    "726",
+    "727",
+    "728",
+    "729"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 11 Paradossi e dilemmi al cinema"
+   }
+  },
+  {
+   "id": "Dilemma del prigioniero",
+   "term": "Dilemma del prigioniero",
+   "aliases": [],
+   "topic": "libro-cinema-11",
+   "formal_definition": "Situazione in cui due persone, scegliendo ciascuna il proprio interesse, ottengono un risultato peggiore per entrambe.",
+   "informal_definition": "Se ognuno pensa solo a sé, alla fine stanno peggio tutti e due.",
+   "quiz_question_ids": [
+    "726",
+    "727",
+    "728",
+    "729"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 11 Paradossi e dilemmi al cinema"
+   }
+  }
+ ]
+}

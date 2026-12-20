@@ -33,6 +33,8 @@ class PublicNews(Base):
     moderated_by_user_id = Column(Integer, ForeignKey("users.id", ondelete="SET NULL"), nullable=True)
     moderated_at = Column(DateTime(timezone=True), nullable=True)
     moderation_reason = Column(Text, nullable=True)
+    # «In evidenza»: data in cui un amministratore l'ha fissato in alto (vuoto = normale).
+    pinned_at = Column(DateTime(timezone=True), nullable=True, index=True)
     created_at = Column(DateTime(timezone=True), nullable=False, default=utc_now, index=True)
     updated_at = Column(DateTime(timezone=True), nullable=False, default=utc_now, onupdate=utc_now)
 

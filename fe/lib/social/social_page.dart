@@ -21,7 +21,8 @@ import 'auth/registration_intro_page.dart';
 import 'admin/admin_panel_page.dart';
 import 'teacher/teacher_area_page.dart';
 
-import 'news/private_news_page.dart';
+import 'news/requests_page.dart';
+import '../quiz/game/nav_class_emblem.dart';
 import 'news/institutional_news_page.dart';
 
 import 'groups/models/study_group.dart';
@@ -421,6 +422,8 @@ class _SocialPageState extends State<SocialPage> {
             const SizedBox(width: 6),
           ],
 
+          if (!_session.isGuest)
+            const Padding(padding: EdgeInsets.only(left: 2, right: 4), child: NavClassEmblem()),
           Padding(
             padding: const EdgeInsets.only(right: 10, left: 2),
             child: StudentLabNavAccount(
@@ -1857,6 +1860,7 @@ class _SocialProfilePageState extends State<_SocialProfilePage> {
 class _SocialUsersPage extends StatefulWidget {
   final bool tutorOnly;
 
+  // ignore: unused_element_parameter
   const _SocialUsersPage({this.tutorOnly = false});
 
   @override
@@ -2044,11 +2048,11 @@ class _SocialUsersPageState extends State<_SocialUsersPage> {
           ),
 
           IconButton(
-            tooltip: 'Comunicazioni private',
+            tooltip: 'Richieste',
 
             onPressed: () {
               Navigator.of(context).push(
-                MaterialPageRoute(builder: (_) => const PrivateNewsPage()),
+                MaterialPageRoute(builder: (_) => const RequestsPage()),
               );
             },
 
@@ -2373,11 +2377,11 @@ class _SocialGroupsPageState extends State<_SocialGroupsPage> {
           ),
 
           IconButton(
-            tooltip: 'Comunicazioni private',
+            tooltip: 'Richieste',
 
             onPressed: () {
               Navigator.of(context).push(
-                MaterialPageRoute(builder: (_) => const PrivateNewsPage()),
+                MaterialPageRoute(builder: (_) => const RequestsPage()),
               );
             },
 

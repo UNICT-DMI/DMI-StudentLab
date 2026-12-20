@@ -1,0 +1,337 @@
+{
+ "schema": "studentlab.dictionary/1",
+ "metadata": {
+  "university": "StudentLab",
+  "department": "Cultura generale",
+  "department_code": "CULTURA",
+  "course": "Scuole superiori",
+  "course_code": "SUPERIORI",
+  "subject": "Musica",
+  "academic_year": "2025",
+  "teachers": [],
+  "source": "cultura/superiori/question/musica.json",
+  "generated_from": "glossario del libro «Cultura generale»"
+ },
+ "topics": [
+  {
+   "id": "libro-musica-1",
+   "title": "Le basi della musica"
+  },
+  {
+   "id": "libro-musica-2",
+   "title": "Gli strumenti e l'orchestra"
+  },
+  {
+   "id": "libro-musica-3",
+   "title": "Medioevo e Rinascimento"
+  },
+  {
+   "id": "libro-musica-4",
+   "title": "Il Barocco"
+  },
+  {
+   "id": "libro-musica-5",
+   "title": "Il Classicismo"
+  },
+  {
+   "id": "libro-musica-6",
+   "title": "Il Romanticismo"
+  },
+  {
+   "id": "libro-musica-7",
+   "title": "L'opera italiana"
+  },
+  {
+   "id": "libro-musica-8",
+   "title": "Il Novecento"
+  },
+  {
+   "id": "libro-musica-9",
+   "title": "Jazz, rock e musica pop"
+  },
+  {
+   "id": "libro-musica-10",
+   "title": "La musica in Italia oggi"
+  },
+  {
+   "id": "libro-musica-11",
+   "title": "Paradossi della musica"
+  }
+ ],
+ "entries": [
+  {
+   "id": "Pentagramma",
+   "term": "Pentagramma",
+   "aliases": [],
+   "topic": "libro-musica-1",
+   "formal_definition": "Le cinque linee su cui si scrivono le note.",
+   "informal_definition": "Le cinque righe dove si scrivono le note.",
+   "quiz_question_ids": [
+    "901",
+    "902",
+    "903",
+    "904"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 1 Le basi della musica"
+   }
+  },
+  {
+   "id": "Ottava",
+   "term": "Ottava",
+   "aliases": [],
+   "topic": "libro-musica-1",
+   "formal_definition": "Distanza tra una nota e la stessa nota più acuta; 12 semitoni.",
+   "informal_definition": "Da un do al do successivo: la stessa nota, ma più acuta.",
+   "quiz_question_ids": [
+    "901",
+    "902",
+    "903",
+    "904"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 1 Le basi della musica"
+   }
+  },
+  {
+   "id": "Armonia",
+   "term": "Armonia",
+   "aliases": [],
+   "topic": "libro-musica-1",
+   "formal_definition": "Suoni diversi suonati insieme, cioè accordi.",
+   "informal_definition": "Più note suonate insieme che formano un accordo.",
+   "quiz_question_ids": [
+    "901",
+    "902",
+    "903",
+    "904"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 1 Le basi della musica"
+   }
+  },
+  {
+   "id": "Orchestra",
+   "term": "Orchestra",
+   "aliases": [],
+   "topic": "libro-musica-2",
+   "formal_definition": "Insieme di strumenti di archi, legni, ottoni e percussioni.",
+   "informal_definition": "Il grande gruppo di strumenti: archi, legni, ottoni e percussioni.",
+   "quiz_question_ids": [
+    "905",
+    "906",
+    "907",
+    "908"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 2 Gli strumenti e l'orchestra"
+   }
+  },
+  {
+   "id": "Liutaio",
+   "term": "Liutaio",
+   "aliases": [],
+   "topic": "libro-musica-2",
+   "formal_definition": "Artigiano che costruisce strumenti ad arco.",
+   "informal_definition": "L'artigiano che costruisce violini e altri strumenti ad arco, come Stradivari.",
+   "quiz_question_ids": [
+    "905",
+    "906",
+    "907",
+    "908"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 2 Gli strumenti e l'orchestra"
+   }
+  },
+  {
+   "id": "Monodia",
+   "term": "Monodia",
+   "aliases": [],
+   "topic": "libro-musica-3",
+   "formal_definition": "Musica con una sola linea melodica.",
+   "informal_definition": "Una sola melodia, senza altre voci intorno.",
+   "quiz_question_ids": [
+    "909",
+    "910"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 3 Medioevo e Rinascimento"
+   }
+  },
+  {
+   "id": "Polifonia",
+   "term": "Polifonia",
+   "aliases": [],
+   "topic": "libro-musica-3",
+   "formal_definition": "Musica con più voci indipendenti insieme.",
+   "informal_definition": "Più melodie diverse cantate o suonate insieme.",
+   "quiz_question_ids": [
+    "909",
+    "910"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 3 Medioevo e Rinascimento"
+   }
+  },
+  {
+   "id": "Melodramma",
+   "term": "Melodramma",
+   "aliases": [
+    "opera lirica"
+   ],
+   "topic": "libro-musica-4",
+   "formal_definition": "Opera teatrale cantata con orchestra.",
+   "informal_definition": "L'opera lirica: una storia raccontata cantando, con l'orchestra.",
+   "quiz_question_ids": [
+    "911",
+    "912",
+    "913"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 4 Il Barocco"
+   }
+  },
+  {
+   "id": "Sinfonia",
+   "term": "Sinfonia",
+   "aliases": [],
+   "topic": "libro-musica-5",
+   "formal_definition": "Composizione per orchestra in più movimenti.",
+   "informal_definition": "Un grande brano per orchestra diviso in più parti, dette movimenti.",
+   "quiz_question_ids": [
+    "914",
+    "915",
+    "916"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 5 Il Classicismo"
+   }
+  },
+  {
+   "id": "Lied",
+   "term": "Lied",
+   "aliases": [
+    "Lieder"
+   ],
+   "topic": "libro-musica-6",
+   "formal_definition": "Canzone tedesca per voce e pianoforte.",
+   "informal_definition": "Una canzone tedesca per voce e pianoforte, spesso su una poesia.",
+   "quiz_question_ids": [
+    "917",
+    "918"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 6 Il Romanticismo"
+   }
+  },
+  {
+   "id": "Libretto",
+   "term": "Libretto",
+   "aliases": [],
+   "topic": "libro-musica-7",
+   "formal_definition": "Il testo di un'opera lirica.",
+   "informal_definition": "Il testo di un'opera lirica, cioè le parole che si cantano.",
+   "quiz_question_ids": [
+    "919",
+    "920",
+    "921",
+    "922"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 7 L'opera italiana"
+   }
+  },
+  {
+   "id": "Aria",
+   "term": "Aria",
+   "aliases": [],
+   "topic": "libro-musica-7",
+   "formal_definition": "Brano dell'opera cantato da un solo personaggio.",
+   "informal_definition": "Il momento dell'opera in cui un personaggio canta da solo.",
+   "quiz_question_ids": [
+    "919",
+    "920",
+    "921",
+    "922"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 7 L'opera italiana"
+   }
+  },
+  {
+   "id": "Dodecafonia",
+   "term": "Dodecafonia",
+   "aliases": [],
+   "topic": "libro-musica-8",
+   "formal_definition": "Metodo di Schönberg in cui le 12 note hanno uguale importanza.",
+   "informal_definition": "Le 12 note sono tutte importanti uguali: non c'è più una nota «principale».",
+   "quiz_question_ids": [
+    "923"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 8 Il Novecento"
+   }
+  },
+  {
+   "id": "Improvvisazione",
+   "term": "Improvvisazione",
+   "aliases": [],
+   "topic": "libro-musica-9",
+   "formal_definition": "Inventare la musica mentre la si suona; tipica del jazz.",
+   "informal_definition": "Inventare la musica nel momento in cui la suoni, come nel jazz.",
+   "quiz_question_ids": [
+    "924"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 9 Jazz, rock e musica pop"
+   }
+  },
+  {
+   "id": "Cantautore",
+   "term": "Cantautore",
+   "aliases": [],
+   "topic": "libro-musica-10",
+   "formal_definition": "Chi scrive e canta le proprie canzoni.",
+   "informal_definition": "Chi scrive le sue canzoni e poi le canta.",
+   "quiz_question_ids": [
+    "925"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 10 La musica in Italia oggi"
+   }
+  },
+  {
+   "id": "Scala di Shepard",
+   "term": "Scala di Shepard",
+   "aliases": [],
+   "topic": "libro-musica-11",
+   "formal_definition": "Illusione sonora di una scala che sale all'infinito.",
+   "informal_definition": "Un suono che sembra salire per sempre senza mai arrivare in cima.",
+   "quiz_question_ids": [
+    "926",
+    "927",
+    "928"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 11 Paradossi della musica"
+   }
+  },
+  {
+   "id": "Illusione uditiva",
+   "term": "Illusione uditiva",
+   "aliases": [],
+   "topic": "libro-musica-11",
+   "formal_definition": "Suono percepito in modo diverso da com'è davvero.",
+   "informal_definition": "Quando l'orecchio sente qualcosa di diverso da quello che il suono è davvero.",
+   "quiz_question_ids": [
+    "926",
+    "927",
+    "928"
+   ],
+   "_review": {
+    "where": "Libro «Cultura generale», § 11 Paradossi della musica"
+   }
+  }
+ ]
+}

@@ -147,7 +147,14 @@ def cleanup(db: Session=Depends(get_db)):
 def cleaned(job_id: str, db: Session=Depends(get_db)):
     j=db.query(Job).filter(Job.id==job_id).first()
     if not j or j.state not in ('completed','expired','cancelled'): raise HTTPException(409,'Pulizia non autorizzata.')
-    j.cleaned=True; db.commit(); return {'ok':True}
+    j.cleaned=True; db.commit()
+    try:
+        # Il file d'appoggio ora sta su Drive (cartella Trasferimenti): il runner l'ha tolto, lo segniamo.
+        from services.drive_uploads import mark_deleted
+        mark_deleted(j.blob_path)
+    except Exception:
+        pass
+    return {'ok':True}
 
 
 # ---------------------------------------------------------------------------

@@ -7,7 +7,7 @@ from pathlib import Path
 from typing import Any
 
 from pydantic import ValidationError
-from services.question_json_storage import read_question_json, write_question_json
+from services.question_json_storage import fill_from_local, read_question_json, write_question_json
 
 from schemas.question import (
     QuestionCreate,
@@ -141,7 +141,7 @@ def _read_questions(
 
     archived = read_question_json(path)
     if archived is not None:
-        return archived
+        return fill_from_local(archived, path)
 
     if not path.exists():
         return []

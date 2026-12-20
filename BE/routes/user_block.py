@@ -64,10 +64,14 @@ def api_create_user_block(
     ),
 ):
     try:
-        return create_user_block(
+        return _save_reason(
             db,
-            current_user.id,
-            request.blocked_user_id,
+            create_user_block(
+                db,
+                current_user.id,
+                request.blocked_user_id,
+            ),
+            request.reason,
         )
 
     except ValueError as exception:
@@ -298,3 +302,13 @@ def api_get_user_block_status(
                 "Impossibile verificare lo stato del blocco."
             ),
         )
+
+
+def _save_reason(db, block, reason):
+    """Motivo facoltativo del blocco, su una riga e al massimo 300 caratteri."""
+    text = ' '.join((reason or '').split())[:300]
+    if text:
+        block.reason = text
+        db.commit()
+        db.refresh(block)
+    return block

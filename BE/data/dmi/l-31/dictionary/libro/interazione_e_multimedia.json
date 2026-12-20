@@ -1,0 +1,2005 @@
+{
+ "schema": "studentlab.dictionary/1",
+ "metadata": {
+  "university": "UNICT",
+  "department": "Dipartimento di Matematica e Informatica",
+  "department_code": "DMI",
+  "course": "L-31 Informatica",
+  "course_code": "L-31",
+  "academic_year": "2025/2026",
+  "subject": "Interazione e Multimedia",
+  "teachers": [
+   "Filippo Stanco - Dario Allegra"
+  ],
+  "source": "dmi/l-31/question/interazione_e_multimedia.json",
+  "generated_from": "glossario del libro «Interazione e Multimedia»"
+ },
+ "topics": [
+  {
+   "id": "libro-im-1",
+   "title": "1. Immagini digitali e percezione visiva"
+  },
+  {
+   "id": "libro-im-2",
+   "title": "2. L'occhio e la formazione dell'immagine"
+  },
+  {
+   "id": "libro-im-3",
+   "title": "3. Acquisizione: sensori e Bayer pattern"
+  },
+  {
+   "id": "libro-im-4",
+   "title": "4. Campionamento, quantizzazione e risoluzione"
+  },
+  {
+   "id": "libro-im-5",
+   "title": "5. Operazioni geometriche, interpolazione e PSNR"
+  },
+  {
+   "id": "libro-im-6",
+   "title": "6. Il colore"
+  },
+  {
+   "id": "libro-im-7",
+   "title": "7. Istogramma e operazioni puntuali"
+  },
+  {
+   "id": "libro-im-8",
+   "title": "8. Operatori locali e convoluzione"
+  },
+  {
+   "id": "libro-im-9",
+   "title": "9. Piani di bit e codice Gray"
+  },
+  {
+   "id": "libro-im-10",
+   "title": "10. Trasformata di Fourier e filtraggio in frequenza"
+  },
+  {
+   "id": "libro-im-11",
+   "title": "11. Compressione delle immagini"
+  },
+  {
+   "id": "libro-im-12",
+   "title": "12. Disegnare con Processing"
+  },
+  {
+   "id": "libro-im-13",
+   "title": "13. Interazione e animazione"
+  },
+  {
+   "id": "libro-im-14",
+   "title": "14. Testo, trasformazioni e classi"
+  },
+  {
+   "id": "libro-im-15",
+   "title": "15. Elaborare immagini con PImage"
+  }
+ ],
+ "entries": [
+  {
+   "id": "Pixel",
+   "term": "Pixel",
+   "aliases": [],
+   "topic": "libro-im-1",
+   "formal_definition": "Elemento della matrice dell'immagine (picture element).",
+   "informal_definition": "Il quadratino più piccolo di un'immagine digitale: ognuno ha un solo colore.",
+   "quiz_question_ids": [
+    "4",
+    "6",
+    "7",
+    "9",
+    "11",
+    "14",
+    "15",
+    "16",
+    "17",
+    "19"
+   ],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 1 Immagini digitali e percezione visiva"
+   }
+  },
+  {
+   "id": "Dominio spaziale",
+   "term": "Dominio spaziale",
+   "aliases": [],
+   "topic": "libro-im-1",
+   "formal_definition": "Il piano delle coordinate dell'immagine.",
+   "informal_definition": "Lavorare direttamente sui pixel, cioè sulle posizioni (x, y) dell'immagine.",
+   "quiz_question_ids": [
+    "17",
+    "24",
+    "70",
+    "85",
+    "114",
+    "115",
+    "116",
+    "131",
+    "139",
+    "150"
+   ],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 1 Immagini digitali e percezione visiva"
+   }
+  },
+  {
+   "id": "Riflettanza",
+   "term": "Riflettanza",
+   "aliases": [],
+   "topic": "libro-im-1",
+   "formal_definition": "Frazione della luce incidente riflessa da un oggetto.",
+   "informal_definition": "Quanta luce un oggetto rimanda indietro: la neve molta, il velluto nero quasi niente.",
+   "quiz_question_ids": [
+    "38",
+    "58"
+   ],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 1 Immagini digitali e percezione visiva"
+   }
+  },
+  {
+   "id": "Range dinamico",
+   "term": "Range dinamico",
+   "aliases": [],
+   "topic": "libro-im-1",
+   "formal_definition": "Intervallo di intensità che un sistema riesce a gestire.",
+   "informal_definition": "Quanta differenza tra buio e luce un occhio o una fotocamera riesce a vedere insieme.",
+   "quiz_question_ids": [
+    "53",
+    "62"
+   ],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 1 Immagini digitali e percezione visiva"
+   }
+  },
+  {
+   "id": "Bande di Mach",
+   "term": "Bande di Mach",
+   "aliases": [],
+   "topic": "libro-im-1",
+   "formal_definition": "Illusione che esalta i bordi tra strisce di intensità costante.",
+   "informal_definition": "Vicino al confine tra due grigi, l'occhio «inventa» una striscia più chiara e una più scura.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 1 Immagini digitali e percezione visiva"
+   }
+  },
+  {
+   "id": "Contrasto simultaneo",
+   "term": "Contrasto simultaneo",
+   "aliases": [],
+   "topic": "libro-im-1",
+   "formal_definition": "La luminosità percepita dipende dallo sfondo.",
+   "informal_definition": "Lo stesso grigio sembra più chiaro su sfondo nero e più scuro su sfondo bianco.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 1 Immagini digitali e percezione visiva"
+   }
+  },
+  {
+   "id": "Raster",
+   "term": "Raster",
+   "aliases": [],
+   "topic": "libro-im-1",
+   "formal_definition": "Immagine descritta da una griglia di pixel.",
+   "informal_definition": "Un'immagine fatta a quadretti (pixel), come una foto: ingrandendola si vedono i quadretti.",
+   "quiz_question_ids": [
+    "4",
+    "11",
+    "19",
+    "31",
+    "77",
+    "81",
+    "82",
+    "87",
+    "88",
+    "90"
+   ],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 1 Immagini digitali e percezione visiva"
+   }
+  },
+  {
+   "id": "Vettoriale",
+   "term": "Vettoriale",
+   "aliases": [],
+   "topic": "libro-im-1",
+   "formal_definition": "Immagine descritta da forme geometriche.",
+   "informal_definition": "Un'immagine fatta di forme descritte con la matematica: la ingrandisci quanto vuoi e resta nitida.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 1 Immagini digitali e percezione visiva"
+   }
+  },
+  {
+   "id": "Canale",
+   "term": "Canale",
+   "aliases": [],
+   "topic": "libro-im-1",
+   "formal_definition": "Una delle matrici (R, G, B) di un'immagine a colori.",
+   "informal_definition": "Una foto a colori è fatta di tre immagini in scala di grigi sovrapposte: rosso, verde e blu.",
+   "quiz_question_ids": [
+    "68",
+    "89",
+    "117",
+    "176"
+   ],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 1 Immagini digitali e percezione visiva"
+   }
+  },
+  {
+   "id": "Halftoning",
+   "term": "Halftoning",
+   "aliases": [],
+   "topic": "libro-im-1",
+   "formal_definition": "Stampa a mezzitoni con pochi livelli di grigio.",
+   "informal_definition": "Simulare i grigi con puntini più o meno fitti, come nei giornali.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 1 Immagini digitali e percezione visiva"
+   }
+  },
+  {
+   "id": "Inpainting",
+   "term": "Inpainting",
+   "aliases": [],
+   "topic": "libro-im-1",
+   "formal_definition": "Ricostruzione di parti mancanti di un'immagine.",
+   "informal_definition": "Ricostruire la parte di un'immagine che manca o è rovinata, riempiendola in modo credibile.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 1 Immagini digitali e percezione visiva"
+   }
+  },
+  {
+   "id": "Retina",
+   "term": "Retina",
+   "aliases": [],
+   "topic": "libro-im-2",
+   "formal_definition": "Membrana con i fotorecettori sul fondo dell'occhio.",
+   "informal_definition": "Lo «schermo» in fondo all'occhio dove si forma l'immagine.",
+   "quiz_question_ids": [
+    "18",
+    "42",
+    "49",
+    "69",
+    "91",
+    "107",
+    "108",
+    "165",
+    "166",
+    "167"
+   ],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 2 L'occhio e la formazione dell'immagine"
+   }
+  },
+  {
+   "id": "Fovea",
+   "term": "Fovea",
+   "aliases": [],
+   "topic": "libro-im-2",
+   "formal_definition": "Zona centrale della retina, ricca di coni.",
+   "informal_definition": "Il centro della retina: è lì che vediamo più nitido e meglio i colori.",
+   "quiz_question_ids": [
+    "107"
+   ],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 2 L'occhio e la formazione dell'immagine"
+   }
+  },
+  {
+   "id": "Visione fotopica",
+   "term": "Visione fotopica",
+   "aliases": [],
+   "topic": "libro-im-2",
+   "formal_definition": "Visione diurna a colori, dovuta ai coni.",
+   "informal_definition": "Come vediamo di giorno: con i coni, a colori.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 2 L'occhio e la formazione dell'immagine"
+   }
+  },
+  {
+   "id": "Visione scotopica",
+   "term": "Visione scotopica",
+   "aliases": [],
+   "topic": "libro-im-2",
+   "formal_definition": "Visione notturna monocroma, dovuta ai bastoncelli.",
+   "informal_definition": "Come vediamo al buio: con i bastoncelli, quasi in bianco e nero.",
+   "quiz_question_ids": [
+    "18",
+    "42",
+    "49",
+    "69",
+    "91",
+    "107",
+    "108",
+    "165",
+    "166",
+    "167"
+   ],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 2 L'occhio e la formazione dell'immagine"
+   }
+  },
+  {
+   "id": "Pinhole",
+   "term": "Pinhole",
+   "aliases": [],
+   "topic": "libro-im-2",
+   "formal_definition": "Modello di camera con un foro di spillo.",
+   "informal_definition": "La macchina fotografica più semplice: una scatola con un forellino.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 2 L'occhio e la formazione dell'immagine"
+   }
+  },
+  {
+   "id": "PSF",
+   "term": "PSF",
+   "aliases": [],
+   "topic": "libro-im-2",
+   "formal_definition": "Immagine prodotta da un punto luminoso (risposta all'impulso).",
+   "informal_definition": "Come appare un singolo puntino luminoso dopo essere passato dall'obiettivo: mai perfettamente un punto.",
+   "quiz_question_ids": [
+    "168",
+    "169"
+   ],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 2 L'occhio e la formazione dell'immagine"
+   }
+  },
+  {
+   "id": "Fuoco",
+   "term": "Fuoco",
+   "aliases": [],
+   "topic": "libro-im-2",
+   "formal_definition": "Punto in cui la lente concentra i raggi paralleli all'asse.",
+   "informal_definition": "Il punto dove la lente fa convergere i raggi: lì l'immagine è nitida.",
+   "quiz_question_ids": [
+    "8",
+    "32",
+    "40",
+    "47",
+    "84",
+    "109",
+    "110",
+    "111",
+    "170"
+   ],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 2 L'occhio e la formazione dell'immagine"
+   }
+  },
+  {
+   "id": "Diottria",
+   "term": "Diottria",
+   "aliases": [],
+   "topic": "libro-im-2",
+   "formal_definition": "Inverso della distanza focale in metri.",
+   "informal_definition": "Quanto «converge» una lente: più diottrie, più è potente.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 2 L'occhio e la formazione dell'immagine"
+   }
+  },
+  {
+   "id": "Profondità di campo",
+   "term": "Profondità di campo",
+   "aliases": [],
+   "topic": "libro-im-2",
+   "formal_definition": "Intervallo di distanze messe a fuoco insieme.",
+   "informal_definition": "Quanto spazio, davanti e dietro al soggetto, resta a fuoco nella foto.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 2 L'occhio e la formazione dell'immagine"
+   }
+  },
+  {
+   "id": "Magnificazione",
+   "term": "Magnificazione",
+   "aliases": [],
+   "topic": "libro-im-2",
+   "formal_definition": "Rapporto tra dimensione dell'immagine e dell'oggetto.",
+   "informal_definition": "Quante volte l'immagine è più grande o più piccola dell'oggetto vero.",
+   "quiz_question_ids": [
+    "8",
+    "32",
+    "40",
+    "47",
+    "84",
+    "109",
+    "110",
+    "111",
+    "170"
+   ],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 2 L'occhio e la formazione dell'immagine"
+   }
+  },
+  {
+   "id": "Sensore",
+   "term": "Sensore",
+   "aliases": [],
+   "topic": "libro-im-3",
+   "formal_definition": "Dispositivo che trasforma la luce in segnale elettrico.",
+   "informal_definition": "Il «chip» della fotocamera che trasforma la luce in numeri.",
+   "quiz_question_ids": [
+    "8",
+    "9",
+    "22",
+    "30",
+    "35",
+    "56",
+    "59",
+    "97",
+    "98",
+    "99"
+   ],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 3 Acquisizione: sensori e Bayer pattern"
+   }
+  },
+  {
+   "id": "CCD",
+   "term": "CCD",
+   "aliases": [],
+   "topic": "libro-im-3",
+   "formal_definition": "Matrice di celle che accumulano carica quando colpite dalla luce.",
+   "informal_definition": "Un tipo di sensore: ogni cella raccoglie luce e la trasforma in carica elettrica.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 3 Acquisizione: sensori e Bayer pattern"
+   }
+  },
+  {
+   "id": "Megapixel",
+   "term": "Megapixel",
+   "aliases": [],
+   "topic": "libro-im-3",
+   "formal_definition": "Milioni di celle del sensore.",
+   "informal_definition": "Milioni di pixel: dice quante celle ha il sensore.",
+   "quiz_question_ids": [
+    "102",
+    "164"
+   ],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 3 Acquisizione: sensori e Bayer pattern"
+   }
+  },
+  {
+   "id": "CFA",
+   "term": "CFA",
+   "aliases": [],
+   "topic": "libro-im-3",
+   "formal_definition": "Mosaico di filtri colorati davanti al sensore.",
+   "informal_definition": "Una griglia di filtri colorati sopra il sensore: ogni cella vede un solo colore.",
+   "quiz_question_ids": [
+    "22",
+    "97",
+    "100",
+    "159",
+    "160"
+   ],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 3 Acquisizione: sensori e Bayer pattern"
+   }
+  },
+  {
+   "id": "Bayer pattern",
+   "term": "Bayer pattern",
+   "aliases": [],
+   "topic": "libro-im-3",
+   "formal_definition": "CFA con rapporto R:G:B = 1:2:1.",
+   "informal_definition": "La griglia di filtri più usata: metà celle verdi, un quarto rosse e un quarto blu.",
+   "quiz_question_ids": [
+    "30",
+    "56",
+    "98"
+   ],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 3 Acquisizione: sensori e Bayer pattern"
+   }
+  },
+  {
+   "id": "Raw",
+   "term": "Raw",
+   "aliases": [],
+   "topic": "libro-im-3",
+   "formal_definition": "Dati del sensore prima della color interpolation.",
+   "informal_definition": "La foto «grezza» come esce dal sensore, prima di ogni elaborazione.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 3 Acquisizione: sensori e Bayer pattern"
+   }
+  },
+  {
+   "id": "Demosaicking",
+   "term": "Demosaicking",
+   "aliases": [],
+   "topic": "libro-im-3",
+   "formal_definition": "Ricostruzione delle componenti di colore mancanti.",
+   "informal_definition": "Ricostruire i colori mancanti in ogni pixel guardando i vicini.",
+   "quiz_question_ids": [
+    "9",
+    "35",
+    "159",
+    "160"
+   ],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 3 Acquisizione: sensori e Bayer pattern"
+   }
+  },
+  {
+   "id": "Campione",
+   "term": "Campione",
+   "aliases": [],
+   "topic": "libro-im-4",
+   "formal_definition": "Valore del segnale in un punto scelto.",
+   "informal_definition": "Il valore misurato in un punto preciso.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 4 Campionamento, quantizzazione e risoluzione"
+   }
+  },
+  {
+   "id": "Nyquist rate",
+   "term": "Nyquist rate",
+   "aliases": [],
+   "topic": "libro-im-4",
+   "formal_definition": "Doppio della frequenza massima del segnale.",
+   "informal_definition": "Per non perdere informazioni devi campionare almeno al doppio della frequenza più alta.",
+   "quiz_question_ids": [
+    "112",
+    "113",
+    "152"
+   ],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 4 Campionamento, quantizzazione e risoluzione"
+   }
+  },
+  {
+   "id": "Aliasing",
+   "term": "Aliasing",
+   "aliases": [],
+   "topic": "libro-im-4",
+   "formal_definition": "Comparsa di frequenze false per sottocampionamento.",
+   "informal_definition": "Se campioni troppo poco compaiono dettagli falsi, come le ruote che sembrano girare all'indietro.",
+   "quiz_question_ids": [
+    "13",
+    "67",
+    "171",
+    "172"
+   ],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 4 Campionamento, quantizzazione e risoluzione"
+   }
+  },
+  {
+   "id": "Moiré",
+   "term": "Moiré",
+   "aliases": [],
+   "topic": "libro-im-4",
+   "formal_definition": "Aliasing visibile come trame ondulate.",
+   "informal_definition": "Le strane onde che compaiono fotografando una trama fitta, come una camicia a righe.",
+   "quiz_question_ids": [
+    "171",
+    "172"
+   ],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 4 Campionamento, quantizzazione e risoluzione"
+   }
+  },
+  {
+   "id": "Anti-aliasing",
+   "term": "Anti-aliasing",
+   "aliases": [],
+   "topic": "libro-im-4",
+   "formal_definition": "Smussamento prima del campionamento.",
+   "informal_definition": "Sfocare un pochino prima di ridurre l'immagine per evitare i dettagli falsi.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 4 Campionamento, quantizzazione e risoluzione"
+   }
+  },
+  {
+   "id": "Quantizzazione",
+   "term": "Quantizzazione",
+   "aliases": [],
+   "topic": "libro-im-4",
+   "formal_definition": "Approssimazione dei valori su un numero finito di livelli.",
+   "informal_definition": "Arrotondare i valori a un numero limitato di livelli, per esempio 256 grigi.",
+   "quiz_question_ids": [
+    "2",
+    "28",
+    "65",
+    "78",
+    "114",
+    "115",
+    "116",
+    "145",
+    "146",
+    "150"
+   ],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 4 Campionamento, quantizzazione e risoluzione"
+   }
+  },
+  {
+   "id": "Dark current",
+   "term": "Dark current",
+   "aliases": [],
+   "topic": "libro-im-4",
+   "formal_definition": "Corrente parassita nel sensore anche al buio.",
+   "informal_definition": "Il sensore produce un po' di segnale anche al buio: è rumore.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 4 Campionamento, quantizzazione e risoluzione"
+   }
+  },
+  {
+   "id": "dpi",
+   "term": "dpi",
+   "aliases": [],
+   "topic": "libro-im-4",
+   "formal_definition": "Punti per pollice.",
+   "informal_definition": "Quanti punti per pollice: più sono, più la stampa è fine.",
+   "quiz_question_ids": [
+    "103"
+   ],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 4 Campionamento, quantizzazione e risoluzione"
+   }
+  },
+  {
+   "id": "Falsi contorni",
+   "term": "Falsi contorni",
+   "aliases": [],
+   "topic": "libro-im-4",
+   "formal_definition": "Bordi artificiali dovuti a pochi livelli.",
+   "informal_definition": "Con pochi livelli di grigio le sfumature diventano «a gradini».",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 4 Campionamento, quantizzazione e risoluzione"
+   }
+  },
+  {
+   "id": "Trasformazione affine",
+   "term": "Trasformazione affine",
+   "aliases": [],
+   "topic": "libro-im-5",
+   "formal_definition": "Cambia la posizione dei pixel preservando rette e parallelismo.",
+   "informal_definition": "Spostare, ruotare, scalare o inclinare un'immagine: le linee dritte restano dritte.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 5 Operazioni geometriche, interpolazione e PSNR"
+   }
+  },
+  {
+   "id": "Coordinate omogenee",
+   "term": "Coordinate omogenee",
+   "aliases": [],
+   "topic": "libro-im-5",
+   "formal_definition": "Aggiunta di un 1 per esprimere la traslazione come prodotto.",
+   "informal_definition": "Un trucco: si aggiunge un 1 alle coordinate così anche lo spostamento diventa una moltiplicazione per matrice.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 5 Operazioni geometriche, interpolazione e PSNR"
+   }
+  },
+  {
+   "id": "Shear",
+   "term": "Shear",
+   "aliases": [],
+   "topic": "libro-im-5",
+   "formal_definition": "Inclinazione lungo un asse.",
+   "informal_definition": "Inclinare l'immagine come un mazzo di carte spinto di lato.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 5 Operazioni geometriche, interpolazione e PSNR"
+   }
+  },
+  {
+   "id": "Forward mapping",
+   "term": "Forward mapping",
+   "aliases": [],
+   "topic": "libro-im-5",
+   "formal_definition": "Calcolo della posizione di arrivo di ogni pixel di input.",
+   "informal_definition": "Per ogni pixel di partenza calcoli dove va a finire; rischi di lasciare buchi.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 5 Operazioni geometriche, interpolazione e PSNR"
+   }
+  },
+  {
+   "id": "Inverse mapping",
+   "term": "Inverse mapping",
+   "aliases": [],
+   "topic": "libro-im-5",
+   "formal_definition": "Calcolo della provenienza di ogni pixel di output.",
+   "informal_definition": "Per ogni pixel di arrivo calcoli da dove viene: niente buchi.",
+   "quiz_question_ids": [
+    "155"
+   ],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 5 Operazioni geometriche, interpolazione e PSNR"
+   }
+  },
+  {
+   "id": "Interpolazione",
+   "term": "Interpolazione",
+   "aliases": [],
+   "topic": "libro-im-5",
+   "formal_definition": "Stima di valori sconosciuti dai noti.",
+   "informal_definition": "Indovinare in modo ragionevole i valori tra un pixel e l'altro.",
+   "quiz_question_ids": [
+    "19",
+    "81",
+    "153",
+    "154"
+   ],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 5 Operazioni geometriche, interpolazione e PSNR"
+   }
+  },
+  {
+   "id": "Decimazione",
+   "term": "Decimazione",
+   "aliases": [],
+   "topic": "libro-im-5",
+   "formal_definition": "Riduzione del numero di pixel.",
+   "informal_definition": "Rimpicciolire l'immagine togliendo pixel.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 5 Operazioni geometriche, interpolazione e PSNR"
+   }
+  },
+  {
+   "id": "MSE",
+   "term": "MSE",
+   "aliases": [],
+   "topic": "libro-im-5",
+   "formal_definition": "Errore quadratico medio.",
+   "informal_definition": "La media degli errori al quadrato tra due immagini: 0 vuol dire identiche.",
+   "quiz_question_ids": [
+    "44",
+    "54",
+    "64",
+    "95",
+    "96",
+    "156",
+    "157",
+    "158"
+   ],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 5 Operazioni geometriche, interpolazione e PSNR"
+   }
+  },
+  {
+   "id": "PSNR",
+   "term": "PSNR",
+   "aliases": [],
+   "topic": "libro-im-5",
+   "formal_definition": "Rapporto segnale/rumore di picco in decibel.",
+   "informal_definition": "Quanto un'immagine è simile all'originale, in decibel: più è alto, meglio è.",
+   "quiz_question_ids": [
+    "44",
+    "54",
+    "64",
+    "95",
+    "96",
+    "156",
+    "157",
+    "158"
+   ],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 5 Operazioni geometriche, interpolazione e PSNR"
+   }
+  },
+  {
+   "id": "Tristimolo",
+   "term": "Tristimolo",
+   "aliases": [],
+   "topic": "libro-im-6",
+   "formal_definition": "Tre valori che descrivono un colore.",
+   "informal_definition": "Ogni colore si può descrivere con tre numeri, perché abbiamo tre tipi di coni.",
+   "quiz_question_ids": [
+    "12",
+    "72",
+    "80",
+    "119",
+    "177",
+    "178",
+    "179"
+   ],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 6 Il colore"
+   }
+  },
+  {
+   "id": "Cromaticità",
+   "term": "Cromaticità",
+   "aliases": [],
+   "topic": "libro-im-6",
+   "formal_definition": "Coordinate x, y del diagramma CIE.",
+   "informal_definition": "Il colore «senza la luminosità»: dove sta sul diagramma a ferro di cavallo della CIE.",
+   "quiz_question_ids": [
+    "12",
+    "72",
+    "119",
+    "179"
+   ],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 6 Il colore"
+   }
+  },
+  {
+   "id": "Gamut",
+   "term": "Gamut",
+   "aliases": [],
+   "topic": "libro-im-6",
+   "formal_definition": "Insieme dei colori riproducibili da un dispositivo.",
+   "informal_definition": "Tutti i colori che uno schermo o una stampante riesce davvero a riprodurre.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 6 Il colore"
+   }
+  },
+  {
+   "id": "Illuminante",
+   "term": "Illuminante",
+   "aliases": [],
+   "topic": "libro-im-6",
+   "formal_definition": "Sorgente di luce standard (es. D65).",
+   "informal_definition": "Una luce di riferimento standard, come la luce del giorno D65, per confrontare i colori.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 6 Il colore"
+   }
+  },
+  {
+   "id": "ΔE",
+   "term": "ΔE",
+   "aliases": [],
+   "topic": "libro-im-6",
+   "formal_definition": "Differenza di colore in CIELAB.",
+   "informal_definition": "Un numero che dice quanto due colori ci sembrano diversi.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 6 Il colore"
+   }
+  },
+  {
+   "id": "Metameri",
+   "term": "Metameri",
+   "aliases": [],
+   "topic": "libro-im-6",
+   "formal_definition": "Spettri diversi che danno lo stesso colore.",
+   "informal_definition": "Due luci fatte in modo diverso che all'occhio sembrano lo stesso identico colore.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 6 Il colore"
+   }
+  },
+  {
+   "id": "Tinta",
+   "term": "Tinta",
+   "aliases": [],
+   "topic": "libro-im-6",
+   "formal_definition": "Il colore percepito (hue).",
+   "informal_definition": "Il colore vero e proprio: rosso, verde, blu…",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 6 Il colore"
+   }
+  },
+  {
+   "id": "Saturazione",
+   "term": "Saturazione",
+   "aliases": [],
+   "topic": "libro-im-6",
+   "formal_definition": "Purezza del colore.",
+   "informal_definition": "Quanto un colore è vivo: poco saturo tende al grigio.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 6 Il colore"
+   }
+  },
+  {
+   "id": "Luminanza",
+   "term": "Luminanza",
+   "aliases": [],
+   "topic": "libro-im-6",
+   "formal_definition": "Componente di luminosità di un colore.",
+   "informal_definition": "Quanto un colore è chiaro o scuro.",
+   "quiz_question_ids": [
+    "2",
+    "33",
+    "48",
+    "54",
+    "174",
+    "175"
+   ],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 6 Il colore"
+   }
+  },
+  {
+   "id": "Crominanza",
+   "term": "Crominanza",
+   "aliases": [],
+   "topic": "libro-im-6",
+   "formal_definition": "Componenti di colore (U, V o Cb, Cr).",
+   "informal_definition": "L'informazione sul colore, separata da quella sulla luminosità.",
+   "quiz_question_ids": [
+    "2",
+    "33",
+    "48"
+   ],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 6 Il colore"
+   }
+  },
+  {
+   "id": "Palette",
+   "term": "Palette",
+   "aliases": [],
+   "topic": "libro-im-6",
+   "formal_definition": "Tabella che associa indici e colori.",
+   "informal_definition": "Un elenco di colori numerati: ogni pixel salva solo il numero del colore.",
+   "quiz_question_ids": [
+    "15"
+   ],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 6 Il colore"
+   }
+  },
+  {
+   "id": "Reindexing",
+   "term": "Reindexing",
+   "aliases": [],
+   "topic": "libro-im-6",
+   "formal_definition": "Riordino della palette per ridurre l'entropia.",
+   "informal_definition": "Rimettere in ordine i colori della palette per comprimere meglio l'immagine.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 6 Il colore"
+   }
+  },
+  {
+   "id": "Istogramma",
+   "term": "Istogramma",
+   "aliases": [],
+   "topic": "libro-im-7",
+   "formal_definition": "Numero di pixel per ogni livello di grigio.",
+   "informal_definition": "Un grafico che conta quanti pixel ci sono per ogni livello di grigio.",
+   "quiz_question_ids": [
+    "6",
+    "73",
+    "122",
+    "123",
+    "124",
+    "126",
+    "180",
+    "181",
+    "182"
+   ],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 7 Istogramma e operazioni puntuali"
+   }
+  },
+  {
+   "id": "Istogramma cumulativo",
+   "term": "Istogramma cumulativo",
+   "aliases": [],
+   "topic": "libro-im-7",
+   "formal_definition": "Somma dell'istogramma fino a ogni livello.",
+   "informal_definition": "Per ogni livello conta quanti pixel stanno a quel livello o sotto.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 7 Istogramma e operazioni puntuali"
+   }
+  },
+  {
+   "id": "Contrast stretching",
+   "term": "Contrast stretching",
+   "aliases": [],
+   "topic": "libro-im-7",
+   "formal_definition": "Espansione lineare dei valori su tutto il range.",
+   "informal_definition": "Allargare i grigi usati fino a occupare tutta la scala, dal nero al bianco.",
+   "quiz_question_ids": [
+    "126"
+   ],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 7 Istogramma e operazioni puntuali"
+   }
+  },
+  {
+   "id": "Equalizzazione",
+   "term": "Equalizzazione",
+   "aliases": [],
+   "topic": "libro-im-7",
+   "formal_definition": "Trasformazione che rende l'istogramma circa uniforme.",
+   "informal_definition": "Ridistribuire i grigi in modo che siano usati tutti più o meno allo stesso modo.",
+   "quiz_question_ids": [
+    "126"
+   ],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 7 Istogramma e operazioni puntuali"
+   }
+  },
+  {
+   "id": "Clipping",
+   "term": "Clipping",
+   "aliases": [],
+   "topic": "libro-im-7",
+   "formal_definition": "Saturazione dei valori fuori range.",
+   "informal_definition": "I valori che escono dalla scala vengono tagliati al minimo o al massimo.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 7 Istogramma e operazioni puntuali"
+   }
+  },
+  {
+   "id": "Operatore puntuale",
+   "term": "Operatore puntuale",
+   "aliases": [],
+   "topic": "libro-im-7",
+   "formal_definition": "Il valore d'uscita dipende solo dal pixel d'ingresso.",
+   "informal_definition": "Ogni pixel cambia guardando solo sé stesso, non i vicini.",
+   "quiz_question_ids": [
+    "125"
+   ],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 7 Istogramma e operazioni puntuali"
+   }
+  },
+  {
+   "id": "LUT",
+   "term": "LUT",
+   "aliases": [],
+   "topic": "libro-im-7",
+   "formal_definition": "Tabella che associa a ogni valore d'ingresso uno d'uscita.",
+   "informal_definition": "Una tabella già pronta: «se il pixel vale x, diventa y».",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 7 Istogramma e operazioni puntuali"
+   }
+  },
+  {
+   "id": "Gamma",
+   "term": "Gamma",
+   "aliases": [],
+   "topic": "libro-im-7",
+   "formal_definition": "Esponente della trasformazione di potenza.",
+   "informal_definition": "L'esponente della correzione gamma: schiarisce o scurisce soprattutto i toni medi.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 7 Istogramma e operazioni puntuali"
+   }
+  },
+  {
+   "id": "Solarizzazione",
+   "term": "Solarizzazione",
+   "aliases": [],
+   "topic": "libro-im-7",
+   "formal_definition": "Trasformazione non monotona che inverte i toni chiari.",
+   "informal_definition": "Un effetto che inverte i toni chiari e lascia gli scuri, come una foto sovraesposta.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 7 Istogramma e operazioni puntuali"
+   }
+  },
+  {
+   "id": "Operatore locale",
+   "term": "Operatore locale",
+   "aliases": [],
+   "topic": "libro-im-8",
+   "formal_definition": "L'uscita dipende da un intorno del pixel.",
+   "informal_definition": "Il nuovo valore di un pixel dipende anche dai pixel vicini.",
+   "quiz_question_ids": [
+    "7",
+    "16",
+    "29",
+    "37",
+    "41",
+    "55",
+    "57",
+    "59",
+    "61",
+    "76"
+   ],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 8 Operatori locali e convoluzione"
+   }
+  },
+  {
+   "id": "Shift invariant",
+   "term": "Shift invariant",
+   "aliases": [],
+   "topic": "libro-im-8",
+   "formal_definition": "Stessa risposta all'impulso in ogni posizione.",
+   "informal_definition": "Il filtro si comporta allo stesso modo in ogni punto dell'immagine.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 8 Operatori locali e convoluzione"
+   }
+  },
+  {
+   "id": "Kernel",
+   "term": "Kernel",
+   "aliases": [],
+   "topic": "libro-im-8",
+   "formal_definition": "Matrice dei pesi di un filtro convolutivo.",
+   "informal_definition": "La piccola griglia di pesi che fai scorrere sull'immagine per filtrarla.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 8 Operatori locali e convoluzione"
+   }
+  },
+  {
+   "id": "Convoluzione",
+   "term": "Convoluzione",
+   "aliases": [],
+   "topic": "libro-im-8",
+   "formal_definition": "Somma pesata dell'intorno con i pesi del kernel.",
+   "informal_definition": "Fai scorrere il kernel su ogni pixel e sommi i vicini moltiplicati per i pesi.",
+   "quiz_question_ids": [
+    "24",
+    "139",
+    "186",
+    "187",
+    "194"
+   ],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 8 Operatori locali e convoluzione"
+   }
+  },
+  {
+   "id": "Zero padding",
+   "term": "Zero padding",
+   "aliases": [],
+   "topic": "libro-im-8",
+   "formal_definition": "Bordo aggiunto riempito di zeri.",
+   "informal_definition": "Per filtrare anche i bordi, si aggiunge intorno all'immagine una cornice di zeri.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 8 Operatori locali e convoluzione"
+   }
+  },
+  {
+   "id": "Mediano",
+   "term": "Mediano",
+   "aliases": [],
+   "topic": "libro-im-8",
+   "formal_definition": "Valore centrale dell'intorno ordinato.",
+   "informal_definition": "Prendi i vicini, li metti in ordine e tieni quello in mezzo: ottimo contro il rumore sale e pepe.",
+   "quiz_question_ids": [
+    "57",
+    "127",
+    "185"
+   ],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 8 Operatori locali e convoluzione"
+   }
+  },
+  {
+   "id": "N-box",
+   "term": "N-box",
+   "aliases": [],
+   "topic": "libro-im-8",
+   "formal_definition": "Filtro di media N × N.",
+   "informal_definition": "Sostituisce ogni pixel con la media di un quadrato N × N di vicini: sfoca.",
+   "quiz_question_ids": [
+    "128"
+   ],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 8 Operatori locali e convoluzione"
+   }
+  },
+  {
+   "id": "N-binomiale",
+   "term": "N-binomiale",
+   "aliases": [],
+   "topic": "libro-im-8",
+   "formal_definition": "Filtro di smoothing con pesi binomiali (gaussiano).",
+   "informal_definition": "Come la media, ma i vicini più vicini contano di più: sfoca in modo più naturale.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 8 Operatori locali e convoluzione"
+   }
+  },
+  {
+   "id": "Sale e pepe",
+   "term": "Sale e pepe",
+   "aliases": [],
+   "topic": "libro-im-8",
+   "formal_definition": "Rumore impulsivo con pixel a 0 o 255.",
+   "informal_definition": "Rumore a puntini bianchi e neri sparsi nell'immagine.",
+   "quiz_question_ids": [
+    "129"
+   ],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 8 Operatori locali e convoluzione"
+   }
+  },
+  {
+   "id": "Edge detector",
+   "term": "Edge detector",
+   "aliases": [],
+   "topic": "libro-im-8",
+   "formal_definition": "Operatore che evidenzia i contorni.",
+   "informal_definition": "Un filtro che fa risaltare i contorni degli oggetti.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 8 Operatori locali e convoluzione"
+   }
+  },
+  {
+   "id": "Magnitudo",
+   "term": "Magnitudo",
+   "aliases": [],
+   "topic": "libro-im-8",
+   "formal_definition": "Intensità del gradiente.",
+   "informal_definition": "Quanto è forte un contorno, cioè quanto cambia l'intensità in quel punto.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 8 Operatori locali e convoluzione"
+   }
+  },
+  {
+   "id": "Zero-crossing",
+   "term": "Zero-crossing",
+   "aliases": [],
+   "topic": "libro-im-8",
+   "formal_definition": "Cambio di segno della derivata seconda.",
+   "informal_definition": "Il punto in cui la derivata seconda passa da positiva a negativa: lì c'è un contorno.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 8 Operatori locali e convoluzione"
+   }
+  },
+  {
+   "id": "Sharpening",
+   "term": "Sharpening",
+   "aliases": [],
+   "topic": "libro-im-8",
+   "formal_definition": "Aumento del contrasto locale.",
+   "informal_definition": "Rendere l'immagine più nitida esaltando i dettagli e i bordi.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 8 Operatori locali e convoluzione"
+   }
+  },
+  {
+   "id": "Piano di bit",
+   "term": "Piano di bit",
+   "aliases": [],
+   "topic": "libro-im-9",
+   "formal_definition": "Immagine binaria con un bit di ogni pixel.",
+   "informal_definition": "Un'immagine in bianco e nero fatta prendendo da ogni pixel un solo bit.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 9 Piani di bit e codice Gray"
+   }
+  },
+  {
+   "id": "MSB",
+   "term": "MSB",
+   "aliases": [],
+   "topic": "libro-im-9",
+   "formal_definition": "Bit più significativo.",
+   "informal_definition": "Il bit più «pesante»: il suo piano contiene la forma generale dell'immagine.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 9 Piani di bit e codice Gray"
+   }
+  },
+  {
+   "id": "LSB",
+   "term": "LSB",
+   "aliases": [],
+   "topic": "libro-im-9",
+   "formal_definition": "Bit meno significativo.",
+   "informal_definition": "Il bit meno «pesante»: il suo piano sembra quasi rumore.",
+   "quiz_question_ids": [
+    "133"
+   ],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 9 Piani di bit e codice Gray"
+   }
+  },
+  {
+   "id": "Codice Gray",
+   "term": "Codice Gray",
+   "aliases": [],
+   "topic": "libro-im-9",
+   "formal_definition": "Codifica in cui valori consecutivi differiscono per un bit.",
+   "informal_definition": "Una numerazione in cui passando da un numero al successivo cambia un solo bit.",
+   "quiz_question_ids": [
+    "132",
+    "133",
+    "134",
+    "135",
+    "136",
+    "189",
+    "190",
+    "191"
+   ],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 9 Piani di bit e codice Gray"
+   }
+  },
+  {
+   "id": "Distanza di Hamming",
+   "term": "Distanza di Hamming",
+   "aliases": [],
+   "topic": "libro-im-9",
+   "formal_definition": "Numero di bit diversi tra due parole.",
+   "informal_definition": "In quante posizioni due sequenze di bit sono diverse.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 9 Piani di bit e codice Gray"
+   }
+  },
+  {
+   "id": "XOR",
+   "term": "XOR",
+   "aliases": [],
+   "topic": "libro-im-9",
+   "formal_definition": "OR esclusivo: 1 se i bit sono diversi.",
+   "informal_definition": "Dà 1 quando i due bit sono diversi, 0 quando sono uguali.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 9 Piani di bit e codice Gray"
+   }
+  },
+  {
+   "id": "Complessità descrittiva",
+   "term": "Complessità descrittiva",
+   "aliases": [],
+   "topic": "libro-im-9",
+   "formal_definition": "Numero di transizioni bianco–nero in un piano.",
+   "informal_definition": "Quante volte si passa da bianco a nero in un piano di bit: più è alta, più sembra rumore.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 9 Piani di bit e codice Gray"
+   }
+  },
+  {
+   "id": "DFT",
+   "term": "DFT",
+   "aliases": [],
+   "topic": "libro-im-10",
+   "formal_definition": "Trasformata di Fourier discreta.",
+   "informal_definition": "Scompone l'immagine in tante onde con frequenze diverse.",
+   "quiz_question_ids": [
+    "83",
+    "140"
+   ],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 10 Trasformata di Fourier e filtraggio in frequenza"
+   }
+  },
+  {
+   "id": "FFT",
+   "term": "FFT",
+   "aliases": [],
+   "topic": "libro-im-10",
+   "formal_definition": "Algoritmo veloce per la DFT.",
+   "informal_definition": "Il modo veloce per calcolare la DFT.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 10 Trasformata di Fourier e filtraggio in frequenza"
+   }
+  },
+  {
+   "id": "Spettro",
+   "term": "Spettro",
+   "aliases": [],
+   "topic": "libro-im-10",
+   "formal_definition": "Modulo della trasformata.",
+   "informal_definition": "Quanto conta ogni frequenza nell'immagine.",
+   "quiz_question_ids": [
+    "45",
+    "51",
+    "60",
+    "66",
+    "71",
+    "74",
+    "79",
+    "86",
+    "118",
+    "141"
+   ],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 10 Trasformata di Fourier e filtraggio in frequenza"
+   }
+  },
+  {
+   "id": "Fase",
+   "term": "Fase",
+   "aliases": [],
+   "topic": "libro-im-10",
+   "formal_definition": "Angolo dei coefficienti complessi.",
+   "informal_definition": "Dove si trovano le onde: contiene buona parte della struttura dell'immagine.",
+   "quiz_question_ids": [
+    "14",
+    "23",
+    "36",
+    "83",
+    "99",
+    "101",
+    "137",
+    "138",
+    "140",
+    "141"
+   ],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 10 Trasformata di Fourier e filtraggio in frequenza"
+   }
+  },
+  {
+   "id": "Componente DC",
+   "term": "Componente DC",
+   "aliases": [],
+   "topic": "libro-im-10",
+   "formal_definition": "F(0, 0), proporzionale alla media.",
+   "informal_definition": "La frequenza zero, cioè il valore medio dell'immagine.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 10 Trasformata di Fourier e filtraggio in frequenza"
+   }
+  },
+  {
+   "id": "Frequenza di taglio",
+   "term": "Frequenza di taglio",
+   "aliases": [],
+   "topic": "libro-im-10",
+   "formal_definition": "D0, limite tra frequenze passate e attenuate.",
+   "informal_definition": "Il confine tra le frequenze che il filtro lascia passare e quelle che blocca.",
+   "quiz_question_ids": [
+    "66"
+   ],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 10 Trasformata di Fourier e filtraggio in frequenza"
+   }
+  },
+  {
+   "id": "Ringing",
+   "term": "Ringing",
+   "aliases": [],
+   "topic": "libro-im-10",
+   "formal_definition": "Aloni ondulati prodotti dal filtro ideale.",
+   "informal_definition": "Gli aloni a onde vicino ai bordi causati da un filtro troppo «netto».",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 10 Trasformata di Fourier e filtraggio in frequenza"
+   }
+  },
+  {
+   "id": "Zero-phase-shift",
+   "term": "Zero-phase-shift",
+   "aliases": [],
+   "topic": "libro-im-10",
+   "formal_definition": "Filtro reale che non altera la fase.",
+   "informal_definition": "Un filtro che cambia le frequenze ma non le sposta.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 10 Trasformata di Fourier e filtraggio in frequenza"
+   }
+  },
+  {
+   "id": "Band-reject",
+   "term": "Band-reject",
+   "aliases": [],
+   "topic": "libro-im-10",
+   "formal_definition": "Filtro che elimina un anello di frequenze.",
+   "informal_definition": "Un filtro che elimina un anello di frequenze, utile contro un disturbo periodico.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 10 Trasformata di Fourier e filtraggio in frequenza"
+   }
+  },
+  {
+   "id": "Notch",
+   "term": "Notch",
+   "aliases": [],
+   "topic": "libro-im-10",
+   "formal_definition": "Filtro che elimina piccole zone attorno a punti precisi dello spettro.",
+   "informal_definition": "Un filtro che toglie solo pochi punti precisi dello spettro.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 10 Trasformata di Fourier e filtraggio in frequenza"
+   }
+  },
+  {
+   "id": "Codeword",
+   "term": "Codeword",
+   "aliases": [],
+   "topic": "libro-im-11",
+   "formal_definition": "Sequenza di simboli assegnata a un evento.",
+   "informal_definition": "Il codice (la sequenza di bit) assegnato a un simbolo.",
+   "quiz_question_ids": [
+    "39",
+    "143",
+    "197"
+   ],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 11 Compressione delle immagini"
+   }
+  },
+  {
+   "id": "Entropia",
+   "term": "Entropia",
+   "aliases": [],
+   "topic": "libro-im-11",
+   "formal_definition": "Informazione media per simbolo.",
+   "informal_definition": "Il numero minimo di bit per simbolo che serve, in media, per codificare.",
+   "quiz_question_ids": [
+    "3",
+    "10"
+   ],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 11 Compressione delle immagini"
+   }
+  },
+  {
+   "id": "Codice prefisso",
+   "term": "Codice prefisso",
+   "aliases": [],
+   "topic": "libro-im-11",
+   "formal_definition": "Nessun codice è l'inizio di un altro.",
+   "informal_definition": "Nessun codice è l'inizio di un altro, così si decodifica senza ambiguità.",
+   "quiz_question_ids": [
+    "34",
+    "63",
+    "143",
+    "195",
+    "196",
+    "197"
+   ],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 11 Compressione delle immagini"
+   }
+  },
+  {
+   "id": "Run",
+   "term": "Run",
+   "aliases": [],
+   "topic": "libro-im-11",
+   "formal_definition": "Sequenza di valori uguali consecutivi.",
+   "informal_definition": "Una fila di valori uguali uno dopo l'altro, come 0000000.",
+   "quiz_question_ids": [
+    "39",
+    "144"
+   ],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 11 Compressione delle immagini"
+   }
+  },
+  {
+   "id": "DCT",
+   "term": "DCT",
+   "aliases": [],
+   "topic": "libro-im-11",
+   "formal_definition": "Trasformata discreta del coseno.",
+   "informal_definition": "Scompone un blocco dell'immagine in onde coseno: è il cuore del JPEG.",
+   "quiz_question_ids": [
+    "2",
+    "28",
+    "65",
+    "78",
+    "145",
+    "146",
+    "198",
+    "199",
+    "200"
+   ],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 11 Compressione delle immagini"
+   }
+  },
+  {
+   "id": "Coefficiente DC",
+   "term": "Coefficiente DC",
+   "aliases": [],
+   "topic": "libro-im-11",
+   "formal_definition": "Primo coefficiente DCT, legato alla media del blocco.",
+   "informal_definition": "Il primo numero della DCT: rappresenta la media del blocco.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 11 Compressione delle immagini"
+   }
+  },
+  {
+   "id": "Coefficienti AC",
+   "term": "Coefficienti AC",
+   "aliases": [],
+   "topic": "libro-im-11",
+   "formal_definition": "Gli altri 63 coefficienti.",
+   "informal_definition": "Gli altri 63 numeri della DCT: rappresentano i dettagli del blocco.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 11 Compressione delle immagini"
+   }
+  },
+  {
+   "id": "Tabella di quantizzazione",
+   "term": "Tabella di quantizzazione",
+   "aliases": [],
+   "topic": "libro-im-11",
+   "formal_definition": "Fattori Q(i, j) per ogni coefficiente.",
+   "informal_definition": "Dice quanto arrotondare ogni coefficiente: i dettagli fini vengono arrotondati di più.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 11 Compressione delle immagini"
+   }
+  },
+  {
+   "id": "Fattore di qualità",
+   "term": "Fattore di qualità",
+   "aliases": [],
+   "topic": "libro-im-11",
+   "formal_definition": "Parametro da 1 a 100 che regola la quantizzazione.",
+   "informal_definition": "Il cursore della qualità JPEG: più basso, file più piccolo ma più difetti.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 11 Compressione delle immagini"
+   }
+  },
+  {
+   "id": "Zig-zag",
+   "term": "Zig-zag",
+   "aliases": [],
+   "topic": "libro-im-11",
+   "formal_definition": "Ordine di lettura dei coefficienti per raccogliere gli zeri.",
+   "informal_definition": "Leggere i coefficienti a zigzag mette in fondo gli zeri, così si comprimono meglio.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 11 Compressione delle immagini"
+   }
+  },
+  {
+   "id": "EOB",
+   "term": "EOB",
+   "aliases": [],
+   "topic": "libro-im-11",
+   "formal_definition": "Simbolo di fine blocco.",
+   "informal_definition": "Il segnale «da qui in poi sono tutti zeri» alla fine del blocco.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 11 Compressione delle immagini"
+   }
+  },
+  {
+   "id": "Wavelet",
+   "term": "Wavelet",
+   "aliases": [],
+   "topic": "libro-im-11",
+   "formal_definition": "Base usata da JPEG 2000.",
+   "informal_definition": "Onde piccole e localizzate usate da JPEG 2000 al posto della DCT.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 11 Compressione delle immagini"
+   }
+  },
+  {
+   "id": "Sketch",
+   "term": "Sketch",
+   "aliases": [],
+   "topic": "libro-im-12",
+   "formal_definition": "Programma Processing (cartella + file .pde).",
+   "informal_definition": "Un programma Processing: una cartella con dentro il file .pde.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 12 Disegnare con Processing"
+   }
+  },
+  {
+   "id": "Tela (canvas)",
+   "term": "Tela (canvas)",
+   "aliases": [],
+   "topic": "libro-im-12",
+   "formal_definition": "Finestra in cui si disegna.",
+   "informal_definition": "La finestra su cui Processing disegna.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 12 Disegnare con Processing"
+   }
+  },
+  {
+   "id": "Alpha",
+   "term": "Alpha",
+   "aliases": [],
+   "topic": "libro-im-12",
+   "formal_definition": "Opacità di un colore.",
+   "informal_definition": "Quanto un colore è trasparente: 0 invisibile, il massimo pieno.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 12 Disegnare con Processing"
+   }
+  },
+  {
+   "id": "colorMode",
+   "term": "colorMode",
+   "aliases": [],
+   "topic": "libro-im-12",
+   "formal_definition": "Spazio e intervallo dei valori di colore.",
+   "informal_definition": "Decide come scrivi i colori: RGB o HSB, e con quale scala di valori.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 12 Disegnare con Processing"
+   }
+  },
+  {
+   "id": "Scope",
+   "term": "Scope",
+   "aliases": [],
+   "topic": "libro-im-12",
+   "formal_definition": "Zona del programma in cui una variabile esiste.",
+   "informal_definition": "Dove una variabile «vive»: fuori da quella zona non esiste.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 12 Disegnare con Processing"
+   }
+  },
+  {
+   "id": "Console",
+   "term": "Console",
+   "aliases": [],
+   "topic": "libro-im-12",
+   "formal_definition": "Area dove compare l'output di print e println.",
+   "informal_definition": "La parte sotto l'editor dove compaiono i testi stampati con print e println.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 12 Disegnare con Processing"
+   }
+  },
+  {
+   "id": "Fotogramma",
+   "term": "Fotogramma",
+   "aliases": [],
+   "topic": "libro-im-13",
+   "formal_definition": "Una esecuzione di draw().",
+   "informal_definition": "Ogni volta che draw() viene eseguita si disegna un nuovo fotogramma.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 13 Interazione e animazione"
+   }
+  },
+  {
+   "id": "Funzione evento",
+   "term": "Funzione evento",
+   "aliases": [],
+   "topic": "libro-im-13",
+   "formal_definition": "Funzione chiamata da Processing quando avviene un'azione dell'utente.",
+   "informal_definition": "Una funzione che parte da sola quando l'utente fa qualcosa, come mousePressed().",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 13 Interazione e animazione"
+   }
+  },
+  {
+   "id": "Punto di ancoraggio",
+   "term": "Punto di ancoraggio",
+   "aliases": [],
+   "topic": "libro-im-13",
+   "formal_definition": "Estremo di una curva di Bézier.",
+   "informal_definition": "Dove la curva di Bézier comincia e finisce.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 13 Interazione e animazione"
+   }
+  },
+  {
+   "id": "Punto di controllo",
+   "term": "Punto di controllo",
+   "aliases": [],
+   "topic": "libro-im-13",
+   "formal_definition": "Punto che orienta la curva senza esserne toccato.",
+   "informal_definition": "Un punto che «tira» la curva verso di sé senza toccarla.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 13 Interazione e animazione"
+   }
+  },
+  {
+   "id": "CODED",
+   "term": "CODED",
+   "aliases": [],
+   "topic": "libro-im-13",
+   "formal_definition": "Valore di key per i tasti speciali.",
+   "informal_definition": "Il valore di key quando premi un tasto speciale, come le frecce.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 13 Interazione e animazione"
+   }
+  },
+  {
+   "id": "Easing",
+   "term": "Easing",
+   "aliases": [],
+   "topic": "libro-im-13",
+   "formal_definition": "Movimento che rallenta avvicinandosi al bersaglio.",
+   "informal_definition": "Un movimento che rallenta man mano che si avvicina alla meta.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 13 Interazione e animazione"
+   }
+  },
+  {
+   "id": "PFont",
+   "term": "PFont",
+   "aliases": [],
+   "topic": "libro-im-14",
+   "formal_definition": "Tipo di Processing per i font.",
+   "informal_definition": "Il tipo di dato di Processing per usare un font.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 14 Testo, trasformazioni e classi"
+   }
+  },
+  {
+   "id": ".vlw",
+   "term": ".vlw",
+   "aliases": [],
+   "topic": "libro-im-14",
+   "formal_definition": "Formato di font di Processing, a dimensione fissa.",
+   "informal_definition": "Il formato dei font di Processing: ogni file ha una sola dimensione.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 14 Testo, trasformazioni e classi"
+   }
+  },
+  {
+   "id": "Matrice di trasformazione",
+   "term": "Matrice di trasformazione",
+   "aliases": [],
+   "topic": "libro-im-14",
+   "formal_definition": "Stato corrente del sistema di riferimento.",
+   "informal_definition": "Ricorda gli spostamenti, le rotazioni e le scale applicati finora al disegno.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 14 Testo, trasformazioni e classi"
+   }
+  },
+  {
+   "id": "Classe",
+   "term": "Classe",
+   "aliases": [],
+   "topic": "libro-im-14",
+   "formal_definition": "Modello che descrive campi e metodi di un tipo di oggetto.",
+   "informal_definition": "Lo stampo che descrive com'è fatto un tipo di oggetto e cosa sa fare.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 14 Testo, trasformazioni e classi"
+   }
+  },
+  {
+   "id": "Oggetto",
+   "term": "Oggetto",
+   "aliases": [],
+   "topic": "libro-im-14",
+   "formal_definition": "Istanza di una classe.",
+   "informal_definition": "Una cosa concreta creata dallo stampo della classe.",
+   "quiz_question_ids": [
+    "8",
+    "32",
+    "38",
+    "40",
+    "47",
+    "58",
+    "84",
+    "109",
+    "110",
+    "111"
+   ],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 14 Testo, trasformazioni e classi"
+   }
+  },
+  {
+   "id": "Costruttore",
+   "term": "Costruttore",
+   "aliases": [],
+   "topic": "libro-im-14",
+   "formal_definition": "Metodo speciale che inizializza un oggetto.",
+   "informal_definition": "Il metodo che prepara un oggetto appena viene creato.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 14 Testo, trasformazioni e classi"
+   }
+  },
+  {
+   "id": "Overloading",
+   "term": "Overloading",
+   "aliases": [],
+   "topic": "libro-im-14",
+   "formal_definition": "Più metodi o costruttori con lo stesso nome e parametri diversi.",
+   "informal_definition": "Più metodi con lo stesso nome ma parametri diversi.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 14 Testo, trasformazioni e classi"
+   }
+  },
+  {
+   "id": "Override",
+   "term": "Override",
+   "aliases": [],
+   "topic": "libro-im-14",
+   "formal_definition": "Ridefinizione di un metodo ereditato.",
+   "informal_definition": "Una sottoclasse riscrive a modo suo un metodo che ha ereditato.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 14 Testo, trasformazioni e classi"
+   }
+  },
+  {
+   "id": "PImage",
+   "term": "PImage",
+   "aliases": [],
+   "topic": "libro-im-15",
+   "formal_definition": "Tipo di Processing per le immagini.",
+   "informal_definition": "Il tipo di dato di Processing per le immagini.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 15 Elaborare immagini con PImage"
+   }
+  },
+  {
+   "id": "pixels[]",
+   "term": "pixels[]",
+   "aliases": [],
+   "topic": "libro-im-15",
+   "formal_definition": "Array dei pixel, riga per riga.",
+   "informal_definition": "L'array con tutti i pixel dell'immagine, una riga dopo l'altra.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 15 Elaborare immagini con PImage"
+   }
+  },
+  {
+   "id": "loadPixels",
+   "term": "loadPixels",
+   "aliases": [],
+   "topic": "libro-im-15",
+   "formal_definition": "Prepara l'array per la lettura e scrittura.",
+   "informal_definition": "Va chiamata prima di leggere o scrivere pixels[].",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 15 Elaborare immagini con PImage"
+   }
+  },
+  {
+   "id": "updatePixels",
+   "term": "updatePixels",
+   "aliases": [],
+   "topic": "libro-im-15",
+   "formal_definition": "Rende effettive le modifiche all'array.",
+   "informal_definition": "Va chiamata dopo aver cambiato pixels[], per vedere le modifiche.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 15 Elaborare immagini con PImage"
+   }
+  },
+  {
+   "id": "data",
+   "term": "data",
+   "aliases": [],
+   "topic": "libro-im-15",
+   "formal_definition": "Cartella dello sketch con i file da caricare.",
+   "informal_definition": "La cartella dello sketch dove metti immagini e font da caricare.",
+   "quiz_question_ids": [
+    "8",
+    "63"
+   ],
+   "_review": {
+    "where": "Libro «Interazione e Multimedia», cap. 15 Elaborare immagini con PImage"
+   }
+  }
+ ]
+}

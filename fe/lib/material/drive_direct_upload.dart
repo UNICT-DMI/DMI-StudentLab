@@ -85,6 +85,31 @@ class DriveDirectUpload {
     return {'mode': 'transfer', 'job': job};
   }
 
+  /// Come [upload], ma con rotte scelte da chi chiama e senza ripiego su Blob.
+  /// [extra] va sia alla sessione sia alla conferma (es. materia e cartella).
+  Future<Map<String, dynamic>> uploadTo({
+    required String sessionPath,
+    required String completePath,
+    required Map<String, dynamic> extra,
+    required String filename,
+    required Uint8List bytes,
+    void Function(double progress)? onProgress,
+  }) async {
+    if (bytes.isEmpty) throw const UserFacingError('Il file è vuoto.');
+    final mime = TransferUploadApi.mimeFor(filename);
+    final digest = sha256.convert(bytes).toString();
+    final session = await _post(sessionPath, {
+      ...extra, 'filename': filename, 'mime_type': mime, 'size': bytes.length, 'sha256': digest,
+    }, 'Caricamento su Drive non preparato');
+    final fileId = await _sendChunks(Uri.parse('${session['upload_url']}'), bytes, mime, onProgress);
+    if (fileId == null) {
+      throw const UserFacingError('Google Drive non è raggiungibile da questa rete. Riprova da un\'altra connessione.');
+    }
+    return _post(completePath, {
+      ...extra, 'file_id': fileId, 'size': bytes.length, 'sha256': digest, 'mime_type': mime,
+    }, 'Verifica del file su Drive non riuscita');
+  }
+
   /// Restituisce l'id del file su Drive, oppure null se il browser non riesce
   /// proprio a raggiungere Google (in quel caso si usa il ripiego).
   Future<String?> _sendChunks(Uri url, Uint8List bytes, String mime, void Function(double)? onProgress) async {

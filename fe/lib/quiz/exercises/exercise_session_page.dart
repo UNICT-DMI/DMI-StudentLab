@@ -725,6 +725,12 @@ class _ExerciseSessionPageState extends State<ExerciseSessionPage> {
             textAlign: TextAlign.center,
             style: SlText.muted(p).copyWith(fontSize: 12),
           ),
+          // Punti guadagnati (solo «Quiz», correzione alla consegna): li calcola il server.
+          if ((asMap(_serverSummary?['points'])['total'] as num? ?? 0) > 0) ...<Widget>[
+            const SizedBox(height: 10),
+            Text('+${asMap(_serverSummary?['points'])['total']} punti',
+                style: TextStyle(color: p.adminAmber, fontSize: 20, fontWeight: FontWeight.w800)),
+          ],
         ]),
       ),
       const SizedBox(height: 16),

@@ -2,6 +2,7 @@
 from datetime import datetime, timezone
 
 from sqlalchemy import Column, DateTime, ForeignKey, Integer, String, Text, UniqueConstraint
+from sqlalchemy.orm import deferred
 
 from core.database import Base
 
@@ -22,6 +23,9 @@ class AcademicCatalogCourse(Base):
     degree_type = Column(String(50))
     created_by = Column(Integer, ForeignKey('users.id', ondelete='SET NULL'))
     created_at = Column(DateTime(timezone=True), nullable=False, default=now)
+    # «Va bene così»: i passi facoltativi (news, calendario, materie) non vanno più proposti.
+    # deferred: le altre letture del catalogo non toccano questa colonna.
+    setup_done_at = deferred(Column(DateTime(timezone=True)))
 
     __table_args__ = (UniqueConstraint('university_code', 'department_code', 'course_code',
                                       name='uq_academic_catalog_course'),)

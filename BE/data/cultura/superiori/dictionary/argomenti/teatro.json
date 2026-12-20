@@ -1,0 +1,267 @@
+{
+  "schema": "studentlab.dictionary/1",
+  "metadata": {
+    "university": "StudentLab",
+    "department": "Cultura generale",
+    "department_code": "CULTURA",
+    "course": "Scuole superiori",
+    "course_code": "SUPERIORI",
+    "academic_year": "2025",
+    "subject": "Teatro",
+    "source": "cultura/superiori/question/teatro.json",
+    "generated_from": "spiegazioni delle domande (scripts/crea_voci_argomenti.py)"
+  },
+  "topics": [
+    {
+      "id": "il-teatro-greco",
+      "title": "Il teatro greco",
+      "order": 1
+    },
+    {
+      "id": "roma-e-il-medioevo",
+      "title": "Roma e il Medioevo",
+      "order": 2
+    },
+    {
+      "id": "la-commedia-dell-arte",
+      "title": "La commedia dell'arte",
+      "order": 3
+    },
+    {
+      "id": "shakespeare",
+      "title": "Shakespeare",
+      "order": 4
+    },
+    {
+      "id": "il-seicento-in-spagna-e-francia",
+      "title": "Il Seicento in Spagna e Francia",
+      "order": 5
+    },
+    {
+      "id": "goldoni-e-il-settecento",
+      "title": "Goldoni e il Settecento",
+      "order": 6
+    },
+    {
+      "id": "il-teatro-moderno",
+      "title": "Il teatro moderno",
+      "order": 7
+    },
+    {
+      "id": "pirandello-e-il-novecento",
+      "title": "Pirandello e il Novecento",
+      "order": 8
+    },
+    {
+      "id": "il-teatro-italiano-del-novecento",
+      "title": "Il teatro italiano del Novecento",
+      "order": 9
+    },
+    {
+      "id": "le-parole-del-teatro",
+      "title": "Le parole del teatro",
+      "order": 10
+    },
+    {
+      "id": "paradossi-e-dilemmi-del-teatro",
+      "title": "Paradossi e dilemmi del teatro",
+      "order": 11
+    }
+  ],
+  "entries": [
+    {
+      "id": "argomento-il-teatro-greco",
+      "term": "Il teatro greco",
+      "aliases": [],
+      "topic": "il-teatro-greco",
+      "formal_definition": "Il teatro greco nasce ad Atene nel V secolo a.C. all'interno delle Grandi Dionisie, feste in onore di Dioniso, dio del vino e dell'ebbrezza, con gare tra tragediografi e commediografi.\n\nEdipo re di Sofocle (verso il 429 a.C.) racconta Edipo che scopre di aver ucciso il padre e sposato la madre: è il modello di tragedia per Aristotele.\n\nAristofane (V–IV sec. a.C.) è il principale autore della commedia antica: Le rane, Le nuvole, Lisistrata, con satira politica e personale.\n\nL'Orestea di Eschilo (458 a.C.), formata da Agamennone, Coefore ed Eumenidi, è l'unica trilogia greca giunta completa.",
+      "informal_definition": "Il teatro era una festa religiosa per Dioniso: si andava a vedere le tragedie come a un rito.\n\nEdipo e Antigone sono personaggi di Sofocle.\n\nIl comico di Atene che prendeva in giro politici e filosofi è Aristofane.\n\nLa storia di Oreste e della famiglia di Agamennone in tre tragedie è di Eschilo.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "801",
+        "802",
+        "803",
+        "804"
+      ]
+    },
+    {
+      "id": "argomento-roma-e-il-medioevo",
+      "term": "Roma e il Medioevo",
+      "aliases": [],
+      "topic": "roma-e-il-medioevo",
+      "formal_definition": "Plauto (III–II sec. a.C.) e Terenzio sono i grandi commediografi latini, che rielaborarono la commedia nuova greca.\n\nLe sacre rappresentazioni sono spettacoli religiosi medievali (in Italia soprattutto dal Quattrocento) che mettono in scena episodi della Bibbia e vite di santi.",
+      "informal_definition": "La commedia a Roma ha due nomi: Plauto e Terenzio.\n\nNel Medioevo il teatro serve a raccontare le storie sacre a chi non sapeva leggere.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "805",
+        "806"
+      ]
+    },
+    {
+      "id": "argomento-la-commedia-dell-arte",
+      "term": "La commedia dell'arte",
+      "aliases": [],
+      "topic": "la-commedia-dell-arte",
+      "formal_definition": "Nella commedia dell'arte gli attori improvvisavano sulla base di un canovaccio, una traccia della trama con entrate e uscite, senza un testo scritto delle battute.\n\nPulcinella, maschera napoletana vestita di bianco con la mezza maschera nera, è un servo furbo e pigro della commedia dell'arte.\n\nPantalone è la maschera veneziana del vecchio mercante avaro, spesso innamorato di ragazze giovani e ingannato dai servi.",
+      "informal_definition": "Avevano solo uno schema della storia: le battute le inventavano sul momento.\n\nPulcinella è il simbolo di Napoli.\n\nIl vecchio ricco e tirchio di Venezia è Pantalone.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "807",
+        "808",
+        "809"
+      ]
+    },
+    {
+      "id": "argomento-shakespeare",
+      "term": "Shakespeare",
+      "aliases": [],
+      "topic": "shakespeare",
+      "formal_definition": "Il Globe Theatre, costruito nel 1599 sulla riva sud del Tamigi dalla compagnia di Shakespeare, era un teatro rotondo in legno a cielo aperto; una ricostruzione è stata aperta nel 1997.\n\nRomeo e Giulietta di Shakespeare è ambientata a Verona, con le famiglie rivali dei Montecchi e dei Capuleti.\n\nMacbeth (verso il 1606) è una delle grandi tragedie di Shakespeare, con Amleto, Otello e Re Lear: l'ambizione porta un generale scozzese all'omicidio e alla rovina.",
+      "informal_definition": "Il «Globo» era il teatro rotondo dove si vedevano le prime di Shakespeare.\n\nAncora oggi a Verona si visita la «casa di Giulietta».\n\nMacbeth uccide il re per ambizione: è una tragedia di Shakespeare.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "810",
+        "811",
+        "812"
+      ]
+    },
+    {
+      "id": "argomento-il-seicento-in-spagna-e-francia",
+      "term": "Il Seicento in Spagna e Francia",
+      "aliases": [],
+      "topic": "il-seicento-in-spagna-e-francia",
+      "formal_definition": "Il malato immaginario (1673) è l'ultima commedia di Molière, che satireggia l'ipocondria e i medici; Molière morì dopo la quarta replica.\n\nLa vita è sogno (1635) di Pedro Calderón de la Barca, del Siglo de Oro spagnolo, riflette su libero arbitrio e destino attraverso il principe Sigismondo.\n\nLe unità aristoteliche, codificate nel Cinquecento e seguite dalla tragedia classica francese, chiedono un'azione unica, svolta in un solo luogo e in un tempo non superiore a un giorno.",
+      "informal_definition": "L'ipocondriaco Argante è un personaggio di Molière.\n\nLa vita è sogno è il capolavoro di Calderón.\n\nUna storia, un posto, un giorno: questa è la regola delle tre unità.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "813",
+        "814",
+        "815"
+      ]
+    },
+    {
+      "id": "argomento-goldoni-e-il-settecento",
+      "term": "Goldoni e il Settecento",
+      "aliases": [],
+      "topic": "goldoni-e-il-settecento",
+      "formal_definition": "La riforma di Carlo Goldoni sostituisce il canovaccio improvvisato con testi scritti per intero e le maschere fisse con caratteri realistici presi dalla società del tempo.\n\nMirandolina, padrona di una locanda a Firenze, è la protagonista della Locandiera (1753): seduce tutti, incluso il misogino Cavaliere, e poi sposa il cameriere Fabrizio.",
+      "informal_definition": "Goldoni toglie le maschere e scrive le battute: personaggi veri, come le persone che vedeva a Venezia.\n\nLa locandiera furba che fa innamorare tutti è Mirandolina.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "816",
+        "817"
+      ]
+    },
+    {
+      "id": "argomento-il-teatro-moderno",
+      "term": "Il teatro moderno",
+      "aliases": [],
+      "topic": "il-teatro-moderno",
+      "formal_definition": "Casa di bambola (1879) del norvegese Henrik Ibsen racconta Nora, che lascia marito e figli per ritrovare sé stessa: fece scandalo e anticipò i temi dell'emancipazione femminile.\n\nIl giardino dei ciliegi (1904) è l'ultima opera di Anton Čechov: una famiglia aristocratica perde la sua tenuta, simbolo della fine di un mondo.",
+      "informal_definition": "Nora che sbatte la porta alla fine è un personaggio di Ibsen.\n\nIl giardino venduto e i ciliegi abbattuti sono di Čechov.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "818",
+        "819"
+      ]
+    },
+    {
+      "id": "argomento-pirandello-e-il-novecento",
+      "term": "Pirandello e il Novecento",
+      "aliases": [],
+      "topic": "pirandello-e-il-novecento",
+      "formal_definition": "Sei personaggi in cerca d'autore (1921) di Luigi Pirandello porta in scena personaggi rifiutati dal loro autore che interrompono una prova teatrale: è il «teatro nel teatro».\n\nBertolt Brecht teorizza il teatro epico e l'effetto di straniamento (Verfremdungseffekt): lo spettatore deve restare distaccato e ragionare criticamente, non immedesimarsi.\n\nAspettando Godot (1953) di Samuel Beckett mostra Vladimiro ed Estragone che aspettano un Godot che non arriva mai: è il simbolo del teatro dell'assurdo.",
+      "informal_definition": "Personaggi che chiedono di vivere la loro storia sul palco: è Pirandello.\n\nBrecht non vuole farti piangere ma farti pensare: per questo ti ricorda che sei a teatro.\n\nDue personaggi aspettano qualcuno che non arriverà: è Beckett.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "820",
+        "821",
+        "822"
+      ]
+    },
+    {
+      "id": "argomento-il-teatro-italiano-del-novecento",
+      "term": "Il teatro italiano del Novecento",
+      "aliases": [],
+      "topic": "il-teatro-italiano-del-novecento",
+      "formal_definition": "Natale in casa Cupiello (1931) di Eduardo De Filippo racconta Luca Cupiello e il suo presepe, mentre la famiglia va in pezzi.\n\nDario Fo ricevette il Nobel per la letteratura nel 1997, motivato dalla sua satira del potere nella tradizione dei giullari; Mistero buffo è la sua opera più nota.",
+      "informal_definition": "«Te piace 'o presepio?»: è la celebre commedia di Eduardo.\n\nIl giullare moderno che vinse il Nobel è Dario Fo.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "823",
+        "824"
+      ]
+    },
+    {
+      "id": "argomento-le-parole-del-teatro",
+      "term": "Le parole del teatro",
+      "aliases": [],
+      "topic": "le-parole-del-teatro",
+      "formal_definition": "Il loggione è la galleria più alta dei teatri all'italiana, con i posti più economici; il suo pubblico, i «loggionisti», è noto per essere molto esigente.",
+      "informal_definition": "Lassù in cima, dove i biglietti costano meno, c'è il loggione.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "825"
+      ]
+    },
+    {
+      "id": "argomento-paradossi-e-dilemmi-del-teatro",
+      "term": "Paradossi e dilemmi del teatro",
+      "aliases": [],
+      "topic": "paradossi-e-dilemmi-del-teatro",
+      "formal_definition": "Nella tragedia di Sofocle, Antigone seppellisce il fratello Polinice contro l'editto di Creonte, obbedendo alle leggi non scritte degli dèi: conflitto tra legge dello Stato e coscienza.\n\nIl paradosso dell'attore di Denis Diderot, scritto nel Settecento e pubblicato nel 1830, sostiene che il grande attore recita con lucidità e controllo, senza provare le emozioni del personaggio.\n\nPer Diderot l'attore che si abbandona all'emozione recita in modo diseguale; quello che studia e controlla i segni esteriori delle emozioni le riproduce uguali ogni sera.\n\nAmleto, principe di Danimarca, esita a lungo prima di vendicare il padre: il monologo dell'«essere o non essere» è il simbolo del dubbio.",
+      "informal_definition": "Antigone deve scegliere se obbedire al re o a ciò che sente giusto.\n\nIl filosofo dell'Enciclopedia, Diderot, scrisse questo saggio sull'arte dell'attore.\n\nIl grande attore fa piangere il pubblico restando lui lucido.\n\nAmleto pensa, dubita e rimanda: è il personaggio del dubbio.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "826",
+        "827",
+        "828",
+        "829"
+      ]
+    }
+  ]
+}

@@ -10,6 +10,8 @@ concurrency:
   cancel-in-progress: false
 jobs:
   transfer:
+    # Solo sul repository di StudentLab, che ha i secret: nelle copie (es. il DMI) il job viene saltato.
+    if: github.repository == 'FranzAmoroso/DMI-StudentLab'
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:

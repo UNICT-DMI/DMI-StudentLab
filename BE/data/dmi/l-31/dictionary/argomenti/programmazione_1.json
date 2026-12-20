@@ -1,0 +1,313 @@
+{
+  "schema": "studentlab.dictionary/1",
+  "metadata": {
+    "university": "unict",
+    "department": "DMI",
+    "department_code": "DMI",
+    "course": "L-31",
+    "course_code": "L-31",
+    "academic_year": "2025",
+    "subject": "Programmazione I e laboratorio",
+    "teachers": [
+      "Giovanni Maria Farinella"
+    ],
+    "source": "dmi/l-31/question/programmazione_1.json",
+    "generated_from": "spiegazioni delle domande (scripts/crea_voci_argomenti.py)"
+  },
+  "topics": [
+    {
+      "id": "cicli",
+      "title": "Cicli",
+      "order": 3
+    },
+    {
+      "id": "dichiarazioni",
+      "title": "Dichiarazioni",
+      "order": 4
+    },
+    {
+      "id": "operatori",
+      "title": "Operatori",
+      "order": 5
+    },
+    {
+      "id": "input",
+      "title": "Input",
+      "order": 7
+    },
+    {
+      "id": "operatori-e-confronto",
+      "title": "Operatori e confronto",
+      "order": 8
+    },
+    {
+      "id": "array",
+      "title": "Array",
+      "order": 9
+    },
+    {
+      "id": "memoria",
+      "title": "Memoria",
+      "order": 10
+    },
+    {
+      "id": "puntatori",
+      "title": "Puntatori",
+      "order": 11
+    },
+    {
+      "id": "memoria-dinamica",
+      "title": "Memoria dinamica",
+      "order": 12
+    },
+    {
+      "id": "stringhe",
+      "title": "Stringhe",
+      "order": 13
+    },
+    {
+      "id": "funzioni",
+      "title": "Funzioni",
+      "order": 14
+    },
+    {
+      "id": "file",
+      "title": "File",
+      "order": 15
+    },
+    {
+      "id": "strutture",
+      "title": "Strutture",
+      "order": 16
+    }
+  ],
+  "entries": [
+    {
+      "id": "argomento-cicli",
+      "term": "Cicli",
+      "aliases": [],
+      "topic": "cicli",
+      "formal_definition": "L'istruzione break è un comando di salto non condizionato utilizzato all'interno delle strutture di controllo iterative (for, while, do-while) o di selezione multipla (switch) nel linguaggio C. Quando il flusso del runtime incontra questa istruzione, il controllo del programma viene trasferito in modo immediato e incondizionato alla prima istruzione utile posizionata al di fuori e subito dopo il blocco del ciclo più interno che racchiude il comando, forzando l'uscita anticipata dalla struttura iterativa indipendentemente dallo stato della condizione logica di controllo.\n\nL'istruzione continue è una struttura di controllo di salto nel linguaggio C operante esclusivamente all'interno dei costrutti iterativi (for, while, do-while). A differenza di altri comandi di interruzione, l'esecuzione di continue non provoca l'uscita dalla struttura di ciclo complessiva; essa si limita a interrompere istantaneamente l'esecuzione del blocco di istruzioni rimanenti all'interno del ciclo per l'iterazione corrente, trasferendo immediatamente il controllo del flusso al test della condizione logica di controllo (nei cicli while e do-while) o al passo di aggiornamento e incremento della variabile contatore (nel ciclo for).\n\nIl while verifica la condizione prima di eseguire il blocco.\n\nIl do-while esegue il blocco almeno una volta prima di verificare la condizione.",
+      "informal_definition": "I cicli servono a ripetere un blocco di istruzioni finché una determinata condizione rimane vera. A volte, però, si verifica un evento imprevisto o viene raggiunto un obiettivo specifico all'interno delle ripetizioni (come trovare l'elemento cercato in un array) che rende inutile continuare il ciclo. Per evitare di sprecare risorse computazionali, il linguaggio C fornisce un'istruzione che agisce come una via d'uscita di emergenza immediata: interrompe all'istante le ripetizioni correnti e fa saltare il programma subito dopo la fine del blocco del ciclo.\n\nDurante l'esecuzione di un ciclo ripetitivo, può capitare di incontrare un dato particolare che non ha bisogno di essere elaborato dal nostro algoritmo (ad esempio, se stiamo analizzando una lista di numeri e vogliamo ignorare lo zero). Invece di racchiudere tutto il codice dentro lunghe catene di costrutti if, il linguaggio C permette di usare un'istruzione di salto specifica: quando il computer la incontra, abbandona immediatamente il giro attuale, ignora le righe rimanenti scritte sotto di essa e vola direttamente all'inizio del ciclo per verificare se si può procedere con l'iterazione successiva.\n\nControlla prima e poi decide se entrare nel ciclo.\n\nPrima esegue, poi controlla.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "3",
+        "4",
+        "12",
+        "13"
+      ]
+    },
+    {
+      "id": "argomento-dichiarazioni",
+      "term": "Dichiarazioni",
+      "aliases": [],
+      "topic": "dichiarazioni",
+      "formal_definition": "La grammatica e la sintassi formale del linguaggio C impongono regole precise per la dichiarazione e l'allocazione delle variabili in memoria. Per allocare più variabili aventi lo stesso tipo di dato fondamentale o derivato all'interno della medesima istruzione, lo standard prevede di indicare inizialmente il descrittore del tipo (es. int, float, char), seguito da un elenco ordinato di identificatori univoci separati esplicitamente dall'operatore virgola (,), terminando tassativamente l'intera riga logica con il carattere punto e virgola (;).",
+      "informal_definition": "Quando scriviamo un programma in C e abbiamo bisogno di creare molte variabili che contengono lo stesso genere di informazioni (ad esempio tre numeri interi separati), non siamo obbligati a scrivere una riga di codice distinta per ciascuna di esse. Per risparmiare spazio e rendere il codice più leggibile, la sintassi del linguaggio ci permette di dichiararle tutte insieme in un'unica istruzione: scriviamo il tipo di dato una sola volta all'inizio della riga e poi elenchiamo i nomi che vogliamo assegnare alle variabili separandoli semplicemente con una virgola.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "5"
+      ]
+    },
+    {
+      "id": "argomento-operatori",
+      "term": "Operatori",
+      "aliases": [],
+      "topic": "operatori",
+      "formal_definition": "Il linguaggio C classifica gli operatori aritmetici in base al tipo di trasformazione numerica eseguita sulle variabili. L'operatore percentuale (%) definisce l'operatore di modulo nel dominio dei numeri interi. Dal punto di vista algebrico, dati due operandi interi (dividendo e divisore), l'istruzione esegue la divisione aritmetica intera e restituisce come risultato esclusivo il valore del resto della divisione stessa. Per vincolo di specifica del linguaggio, questo operatore non può essere applicato a operandi in virgola mobile (come float o double), i quali richiederebbero invece funzioni matematiche dedicate della libreria standard.\n\nIl sistema sintattico del C opera una distinzione netta tra gli operatori di assegnazione e gli operatori relazionali o di confronto. Gli operatori relazionali analizzano la relazione intercorrente tra due espressioni e restituiscono un valore booleano discreto (rappresentato interamente come 1 se la relazione è verificata o 0 se è falsa). Il controllo di equivalenza logica tra due entità numeriche o indirizzi di memoria richiede l'uso del token a doppio carattere di uguaglianza, il quale indica al compilatore l'esecuzione di un test di confronto simmetrico senza alterare lo stato o i valori memorizzati nelle variabili esaminate.",
+      "informal_definition": "Nelle espressioni matematiche scritte in C, oltre ai classici simboli per sommare, sottrarre, moltiplicare e dividere, esiste un operatore aritmetico speciale rappresentato dal simbolo della percentuale (%). Questo operatore serve quando lavoriamo con i numeri interi e vogliamo calcolare la divisione tenendo conto del resto: l'algoritmo esegue la divisione tra i due numeri ma, invece di darci il quoziente o calcolare i decimali, ci restituisce come risultato unicamente la quantità numerica che avanza (il resto).\n\nUno degli errori più comuni quando si impara a programmare in C è confondere l'azione di assegnare un valore a una variabile con l'azione di confrontare due valori tra loro. Se scriviamo un solo simbolo di uguale, stiamo dicendo al computer di prendere il dato a destra e scriverlo (assegnarlo) dentro la variabile a sinistra, modificandola. Se invece vogliamo porre una domanda logica all'interno di un controllo (ad esempio per verificare se il valore di un contatore è uguale a dieci), dobbiamo usare una combinazione specifica a due simboli che si limita a leggere i dati e verificare se coincidono.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "6",
+        "7"
+      ]
+    },
+    {
+      "id": "argomento-input",
+      "term": "Input",
+      "aliases": [],
+      "topic": "input",
+      "formal_definition": "fgets() permette di leggere stringhe specificando la dimensione del buffer, evitando overflow.",
+      "informal_definition": "È il modo più sicuro per leggere una stringa senza rischiare di rompere la memoria.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "10"
+      ]
+    },
+    {
+      "id": "argomento-operatori-e-confronto",
+      "term": "Operatori e confronto",
+      "aliases": [],
+      "topic": "operatori-e-confronto",
+      "formal_definition": "L’operatore != verifica che due valori siano diversi.",
+      "informal_definition": "È il modo per dire: “non sono uguali”.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "11"
+      ]
+    },
+    {
+      "id": "argomento-array",
+      "term": "Array",
+      "aliases": [],
+      "topic": "array",
+      "formal_definition": "Gli array in C iniziano sempre dall’indice 0.\n\nLa dimensione si ottiene dividendo la dimensione totale per quella di un elemento.\n\nUn array in C è una struttura omogenea.\n\nGli elementi non inizializzati vengono posti automaticamente a zero.",
+      "informal_definition": "Il primo elemento parte da zero, non da uno.\n\nConti quanti elementi ci stanno dentro l’array.\n\nÈ come una fila di scatole tutte uguali.\n\nSe non li riempi tutti, il resto diventa zero.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "14",
+        "15",
+        "19",
+        "20"
+      ]
+    },
+    {
+      "id": "argomento-memoria",
+      "term": "Memoria",
+      "aliases": [],
+      "topic": "memoria",
+      "formal_definition": "L’accesso fuori dai limiti produce comportamento indefinito.",
+      "informal_definition": "Il programma può fare qualsiasi cosa, anche crashare.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "16"
+      ]
+    },
+    {
+      "id": "argomento-puntatori",
+      "term": "Puntatori",
+      "aliases": [],
+      "topic": "puntatori",
+      "formal_definition": "Il nome di un array decae in un puntatore al primo elemento.\n\n*(array + i) dereferenzia il puntatore ottenendo l’elemento i-esimo.\n\nUn puntatore contiene l'indirizzo di memoria di una variabile.\n\nL’operatore & restituisce l’indirizzo di memoria di una variabile.\n\nL’operatore * dereferenzia il puntatore.",
+      "informal_definition": "Non passa tutto l’array, ma solo l’indirizzo del primo elemento.\n\nÈ un modo alternativo per dire array[i].\n\nÈ come un biglietto che ti dice dove si trova un valore.\n\nTi dice dove si trova una variabile.\n\nTi dà il valore contenuto in quella posizione di memoria.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "17",
+        "18",
+        "21",
+        "22",
+        "23"
+      ]
+    },
+    {
+      "id": "argomento-memoria-dinamica",
+      "term": "Memoria dinamica",
+      "aliases": [],
+      "topic": "memoria-dinamica",
+      "formal_definition": "malloc() alloca memoria dinamicamente nell’heap.\n\nLa memoria non liberata causa perdita di memoria (leak).",
+      "informal_definition": "È il modo per chiedere memoria al sistema.\n\nIl programma continua a “consumare memoria” inutilmente.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "24",
+        "25"
+      ]
+    },
+    {
+      "id": "argomento-stringhe",
+      "term": "Stringhe",
+      "aliases": [],
+      "topic": "stringhe",
+      "formal_definition": "Le stringhe in C terminano con il carattere null '\\0'.\n\nstrcpy copia il contenuto di una stringa in un’altra.",
+      "informal_definition": "È il segnale che la stringa è finita.\n\nÈ come duplicare una stringa.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "26",
+        "27"
+      ]
+    },
+    {
+      "id": "argomento-funzioni",
+      "term": "Funzioni",
+      "aliases": [],
+      "topic": "funzioni",
+      "formal_definition": "return termina l’esecuzione della funzione e restituisce un valore.\n\nI parametri formali sono quelli dichiarati nella funzione.\n\nI parametri attuali sono i valori effettivi passati alla funzione.",
+      "informal_definition": "È il punto in cui la funzione “risponde”.\n\nSono i “segnaposto” della funzione.\n\nSono i dati reali che dai alla funzione.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "28",
+        "29",
+        "30"
+      ]
+    },
+    {
+      "id": "argomento-file",
+      "term": "File",
+      "aliases": [],
+      "topic": "file",
+      "formal_definition": "fopen() permette di aprire un file specificando modalità e nome.\n\nLa modalità \"w\" apre un file in scrittura sovrascrivendo il contenuto.\n\nfread() permette la lettura di dati da un file binario.\n\nfclose() chiude il file e libera le risorse.",
+      "informal_definition": "È la funzione per dire al programma di aprire un file.\n\nServe per scrivere da zero su un file.\n\nServe per leggere dati da un file.\n\nServe per chiudere un file aperto.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "31",
+        "32",
+        "33",
+        "34"
+      ]
+    },
+    {
+      "id": "argomento-strutture",
+      "term": "Strutture",
+      "aliases": [],
+      "topic": "strutture",
+      "formal_definition": "L’operatore '.' si usa per accedere ai membri di una struttura.\n\nL’operatore '->' si usa con i puntatori a struct.",
+      "informal_definition": "Serve per entrare nei campi della struct.\n\nServe quando hai un puntatore a una struttura.",
+      "examples": [],
+      "exercises": [],
+      "exam_questions": [],
+      "related": [],
+      "resources": [],
+      "quiz_question_ids": [
+        "35",
+        "36"
+      ]
+    }
+  ]
+}

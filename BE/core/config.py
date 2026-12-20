@@ -44,6 +44,9 @@ class Settings:
         self.drive_client_secret = self._env("StudentLab_DRIVE_CLIENT_SECRET")
         self.drive_refresh_token = self._env("StudentLab_DRIVE_REFRESH_TOKEN")
         self.drive_cron_secret = self._env("CRON_SECRET") or self._env("StudentLab_DRIVE_CRON_SECRET")
+        # Cartella Drive che sostituisce Vercel Blob per i file caricati dagli utenti (gruppi, personale,
+        # condivisioni, docenti, proposte, allegati). Stesso account OAuth del catalogo.
+        self.drive_uploads_folder_id = self._env("StudentLab_UPLOADS_FOLDER_ID") or "1Szo0-XoPRAA-Ct5BR_9VXNkogBPlz8ln"
 
         self.secret_key = (
             self._env("StudentLab_SECRET_KEY")

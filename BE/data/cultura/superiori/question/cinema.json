@@ -1,0 +1,1104 @@
+[
+ {
+  "id_question": "701",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Cinema",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Le origini",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 7.1"
+  },
+  "text": "Chi organizzò la prima proiezione pubblica a pagamento, nel 1895?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Thomas Edison"
+   },
+   {
+    "id": "b",
+    "text": "Georges Méliès"
+   },
+   {
+    "id": "c",
+    "text": "I fratelli Lumière"
+   },
+   {
+    "id": "d",
+    "text": "Charlie Chaplin"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Il 28 dicembre 1895, al Grand Café di Parigi, Auguste e Louis Lumière proiettano a pagamento i loro brevi film con il cinematografo, apparecchio che riprende e proietta: è la nascita convenzionale del cinema come spettacolo pubblico.",
+  "informal_explanation": "Il cinema nasce quando per la prima volta si paga un biglietto per vedere un film su uno schermo: lo fanno i Lumière a Parigi.",
+  "question_response_explanation": "La risposta corretta è «I fratelli Lumière». Il 28 dicembre 1895, al Grand Café di Parigi. «Thomas Edison» è sbagliata: Edison inventò il kinetoscopio, ma si guardava da soli in una cassetta, non in proiezione. «Georges Méliès» è sbagliata: Méliès era tra il pubblico e iniziò a fare film dopo. «Charlie Chaplin» è sbagliata: Chaplin nacque nel 1889: nel 1895 era un bambino."
+ },
+ {
+  "id_question": "702",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Cinema",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Le origini",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 7.1"
+  },
+  "text": "Chi diresse Viaggio nella Luna (1902)?",
+  "option": [
+   {
+    "id": "a",
+    "text": "D. W. Griffith"
+   },
+   {
+    "id": "b",
+    "text": "Fritz Lang"
+   },
+   {
+    "id": "c",
+    "text": "Georges Méliès"
+   },
+   {
+    "id": "d",
+    "text": "Louis Lumière"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Viaggio nella Luna (1902) di Georges Méliès è uno dei primi film di fantascienza, celebre per l'immagine del razzo conficcato nell'occhio della Luna e per i trucchi di montaggio.",
+  "informal_explanation": "Méliès era un mago: usò il cinema per creare illusioni, come un viaggio sulla Luna.",
+  "question_response_explanation": "La risposta corretta è «Georges Méliès». Méliès, illusionista e inventore dei primi effetti speciali. «D. W. Griffith» è sbagliata: Griffith è il regista americano di Nascita di una nazione (1915). «Fritz Lang» è sbagliata: Fritz Lang lavorò negli anni Venti (Metropolis). «Louis Lumière» è sbagliata: i Lumière filmavano scene reali, non storie fantastiche."
+ },
+ {
+  "id_question": "703",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Cinema",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il cinema muto",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 7.2"
+  },
+  "text": "Come si chiama il personaggio del vagabondo di Charlie Chaplin?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Fantozzi"
+   },
+   {
+    "id": "b",
+    "text": "Stanlio"
+   },
+   {
+    "id": "c",
+    "text": "Charlot"
+   },
+   {
+    "id": "d",
+    "text": "Ridolini"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Charlot (in inglese The Tramp) è il vagabondo con bombetta, bastone e baffetti creato da Charlie Chaplin nel 1914 e protagonista di film come Il monello e Tempi moderni.",
+  "informal_explanation": "Il personaggio con bombetta e bastoncino si chiama in Italia Charlot.",
+  "question_response_explanation": "La risposta corretta è «Charlot». Charlot, protagonista anche di Tempi moderni. «Fantozzi» è sbagliata: Fantozzi è il personaggio di Paolo Villaggio, molto più tardo. «Stanlio» è sbagliata: Stanlio è Stan Laurel, della coppia Stanlio e Ollio. «Ridolini» è sbagliata: Ridolini è il nome italiano del comico Larry Semon."
+ },
+ {
+  "id_question": "704",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Cinema",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il cinema muto",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 7.2"
+  },
+  "text": "Quale regista sovietico diresse La corazzata Potëmkin (1925)?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Ejzenštejn"
+   },
+   {
+    "id": "b",
+    "text": "Tarkovskij"
+   },
+   {
+    "id": "c",
+    "text": "Vertov"
+   },
+   {
+    "id": "d",
+    "text": "Kubrick"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "La corazzata Potëmkin (1925) di Sergej Ejzenštejn usa il montaggio per creare significato ed emozione; la sequenza della scalinata di Odessa è tra le più studiate della storia del cinema.",
+  "informal_explanation": "Ejzenštejn monta le inquadrature come colpi di martello: la scalinata di Odessa ne è l'esempio.",
+  "question_response_explanation": "La risposta corretta è «Ejzenštejn». Sergej Ejzenštejn, maestro del montaggio. «Tarkovskij» è sbagliata: Tarkovskij è un regista sovietico degli anni Sessanta-Ottanta. «Vertov» è sbagliata: Vertov è un altro maestro sovietico, autore dell'Uomo con la macchina da presa. «Kubrick» è sbagliata: Kubrick è americano e lavorò decenni dopo."
+ },
+ {
+  "id_question": "705",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Cinema",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il cinema muto",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 7.2"
+  },
+  "text": "Chi diresse Metropolis (1927)?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Pastrone"
+   },
+   {
+    "id": "b",
+    "text": "Chaplin"
+   },
+   {
+    "id": "c",
+    "text": "Fritz Lang"
+   },
+   {
+    "id": "d",
+    "text": "Murnau"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Metropolis (1927) di Fritz Lang è un film di fantascienza espressionista che immagina una città futura divisa tra ricchi e operai.",
+  "informal_explanation": "La città del futuro con il robot-donna è di Fritz Lang.",
+  "question_response_explanation": "La risposta corretta è «Fritz Lang». Fritz Lang; Nosferatu è di Murnau. «Pastrone» è sbagliata: Pastrone diresse Cabiria (1914). «Chaplin» è sbagliata: Chaplin non diresse film espressionisti tedeschi. «Murnau» è sbagliata: Murnau diresse Nosferatu (1922)."
+ },
+ {
+  "id_question": "706",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Cinema",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il sonoro e Hollywood",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 7.3"
+  },
+  "text": "Qual è considerato il primo lungometraggio sonoro, del 1927?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Il mago di Oz"
+   },
+   {
+    "id": "b",
+    "text": "Via col vento"
+   },
+   {
+    "id": "c",
+    "text": "Il cantante di jazz"
+   },
+   {
+    "id": "d",
+    "text": "Quarto potere"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Il cantante di jazz (1927), con Al Jolson, è il primo lungometraggio con dialoghi e canzoni sincronizzati: in pochi anni il cinema muto viene abbandonato.",
+  "informal_explanation": "Per la prima volta il pubblico sente parlare e cantare l'attore: il sonoro arriva nel 1927.",
+  "question_response_explanation": "La risposta corretta è «Il cantante di jazz». Il cantante di jazz, con dialoghi e canzoni sincronizzati. «Il mago di Oz» è sbagliata: Il mago di Oz è del 1939. «Via col vento» è sbagliata: Via col vento è del 1939, già in pieno sonoro. «Quarto potere» è sbagliata: Quarto potere è del 1941."
+ },
+ {
+  "id_question": "707",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Cinema",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il sonoro e Hollywood",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 7.3"
+  },
+  "text": "Chi diresse e interpretò Quarto potere (1941)?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Orson Welles"
+   },
+   {
+    "id": "b",
+    "text": "John Ford"
+   },
+   {
+    "id": "c",
+    "text": "Alfred Hitchcock"
+   },
+   {
+    "id": "d",
+    "text": "Charlie Chaplin"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "Quarto potere (Citizen Kane, 1941) fu diretto, co-sceneggiato e interpretato da Orson Welles, a 25 anni; è celebre per profondità di campo e racconto a flashback.",
+  "informal_explanation": "Welles fece tutto da solo al suo primo film, e fece un capolavoro.",
+  "question_response_explanation": "La risposta corretta è «Orson Welles». Orson Welles. «John Ford» è sbagliata: John Ford è il grande regista dei western. «Alfred Hitchcock» è sbagliata: Hitchcock è il regista dei thriller. «Charlie Chaplin» è sbagliata: Chaplin diresse e interpretò i suoi film, ma non questo."
+ },
+ {
+  "id_question": "708",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Cinema",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il sonoro e Hollywood",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 7.3"
+  },
+  "text": "In che anno si consegnarono i primi premi Oscar?",
+  "option": [
+   {
+    "id": "a",
+    "text": "1929"
+   },
+   {
+    "id": "b",
+    "text": "1946"
+   },
+   {
+    "id": "c",
+    "text": "1909"
+   },
+   {
+    "id": "d",
+    "text": "1960"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "La prima cerimonia degli Academy Awards si tenne il 16 maggio 1929 a Hollywood, per i film del 1927–1928.",
+  "informal_explanation": "Gli Oscar nascono insieme al sonoro, alla fine degli anni Venti.",
+  "question_response_explanation": "La risposta corretta è «1929». La prima cerimonia è del 1929. «1946» è sbagliata: nel 1946 gli Oscar erano già alla diciottesima edizione. «1909» è sbagliata: nel 1909 non esisteva ancora l'Academy. «1960» è sbagliata: nel 1960 gli Oscar erano una tradizione da trent'anni."
+ },
+ {
+  "id_question": "709",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Cinema",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il neorealismo",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 7.4"
+  },
+  "text": "Chi diresse Roma città aperta (1945)?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Luchino Visconti"
+   },
+   {
+    "id": "b",
+    "text": "Vittorio De Sica"
+   },
+   {
+    "id": "c",
+    "text": "Roberto Rossellini"
+   },
+   {
+    "id": "d",
+    "text": "Federico Fellini"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Roma città aperta (1945) di Roberto Rossellini, girato tra le macerie di Roma, racconta la Resistenza e apre il neorealismo.",
+  "informal_explanation": "Il film che inaugura il neorealismo è di Rossellini, girato subito dopo la guerra.",
+  "question_response_explanation": "La risposta corretta è «Roberto Rossellini». Rossellini; il film apre la stagione del neorealismo. «Luchino Visconti» è sbagliata: Visconti diresse La terra trema. «Vittorio De Sica» è sbagliata: De Sica diresse Sciuscià e Ladri di biciclette. «Federico Fellini» è sbagliata: Fellini collaborò alla sceneggiatura, ma non lo diresse."
+ },
+ {
+  "id_question": "710",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Cinema",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il neorealismo",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 7.4"
+  },
+  "text": "Chi diresse Ladri di biciclette (1948)?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Michelangelo Antonioni"
+   },
+   {
+    "id": "b",
+    "text": "Pier Paolo Pasolini"
+   },
+   {
+    "id": "c",
+    "text": "Vittorio De Sica"
+   },
+   {
+    "id": "d",
+    "text": "Roberto Rossellini"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Ladri di biciclette (1948) di Vittorio De Sica, su sceneggiatura di Zavattini, racconta un padre che cerca la bicicletta rubata da cui dipende il suo lavoro.",
+  "informal_explanation": "De Sica, il regista di Sciuscià, firma anche Ladri di biciclette.",
+  "question_response_explanation": "La risposta corretta è «Vittorio De Sica». De Sica, anche regista di Sciuscià. «Michelangelo Antonioni» è sbagliata: Antonioni è il regista dell'incomunicabilità, anni Sessanta. «Pier Paolo Pasolini» è sbagliata: Pasolini esordì nel 1961 con Accattone. «Roberto Rossellini» è sbagliata: Rossellini diresse Roma città aperta."
+ },
+ {
+  "id_question": "711",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Cinema",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il neorealismo",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 7.4"
+  },
+  "text": "Quale caratteristica è tipica del neorealismo?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Ambientazioni fantascientifiche"
+   },
+   {
+    "id": "b",
+    "text": "Attori spesso non professionisti e riprese per strada"
+   },
+   {
+    "id": "c",
+    "text": "Effetti speciali spettacolari"
+   },
+   {
+    "id": "d",
+    "text": "Grandi studi di posa a Hollywood"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "Il neorealismo racconta l'Italia del dopoguerra con riprese in esterni, attori spesso non professionisti e storie quotidiane di persone comuni.",
+  "informal_explanation": "Niente studi e divi: la strada vera e la gente vera.",
+  "question_response_explanation": "La risposta corretta è «Attori spesso non professionisti e riprese per strada». Storie di gente comune nel Paese del dopoguerra. «Ambientazioni fantascientifiche» è sbagliata: la fantascienza non c'entra: si raccontava la realtà. «Effetti speciali spettacolari» è sbagliata: gli effetti speciali spettacolari sono l'opposto del neorealismo. «Grandi studi di posa a Hollywood» è sbagliata: gli studi di Hollywood sono il modello da cui il neorealismo si allontana."
+ },
+ {
+  "id_question": "712",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Cinema",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il grande cinema italiano",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 7.5"
+  },
+  "text": "Quale film di Fellini vinse la Palma d'oro nel 1960?",
+  "option": [
+   {
+    "id": "a",
+    "text": "8½"
+   },
+   {
+    "id": "b",
+    "text": "Amarcord"
+   },
+   {
+    "id": "c",
+    "text": "La strada"
+   },
+   {
+    "id": "d",
+    "text": "La dolce vita"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "La dolce vita (1960) di Federico Fellini, con Marcello Mastroianni e Anita Ekberg, vinse la Palma d'oro al Festival di Cannes.",
+  "informal_explanation": "Il bagno nella Fontana di Trevi è del film che vinse Cannes nel 1960.",
+  "question_response_explanation": "La risposta corretta è «La dolce vita». La dolce vita. «8½» è sbagliata: 8½ (1963) vinse l'Oscar. «Amarcord» è sbagliata: Amarcord (1973) vinse l'Oscar. «La strada» è sbagliata: La strada (1954) vinse l'Oscar, non la Palma d'oro."
+ },
+ {
+  "id_question": "713",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Cinema",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il grande cinema italiano",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 7.5"
+  },
+  "text": "Chi compose le musiche dei western di Sergio Leone?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Ennio Morricone"
+   },
+   {
+    "id": "b",
+    "text": "Nino Rota"
+   },
+   {
+    "id": "c",
+    "text": "Nicola Piovani"
+   },
+   {
+    "id": "d",
+    "text": "Riz Ortolani"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "Ennio Morricone compose le colonne sonore della «trilogia del dollaro» e di C'era una volta il West di Sergio Leone; nel 2016 vinse l'Oscar per The Hateful Eight.",
+  "informal_explanation": "Il fischio e la chitarra dei western di Leone sono di Morricone.",
+  "question_response_explanation": "La risposta corretta è «Ennio Morricone». Ennio Morricone. «Nino Rota» è sbagliata: Nino Rota è il compositore dei film di Fellini e del Padrino. «Nicola Piovani» è sbagliata: Nicola Piovani vinse l'Oscar per La vita è bella. «Riz Ortolani» è sbagliata: Riz Ortolani lavorò ad altri film, non alla trilogia di Leone."
+ },
+ {
+  "id_question": "714",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Cinema",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il grande cinema italiano",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 7.5"
+  },
+  "text": "Chi diresse Il Gattopardo (1963)?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Sergio Leone"
+   },
+   {
+    "id": "b",
+    "text": "Federico Fellini"
+   },
+   {
+    "id": "c",
+    "text": "Luchino Visconti"
+   },
+   {
+    "id": "d",
+    "text": "Mario Monicelli"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Il Gattopardo (1963), dal romanzo di Tomasi di Lampedusa, fu diretto da Luchino Visconti con Burt Lancaster, Alain Delon e Claudia Cardinale; vinse la Palma d'oro.",
+  "informal_explanation": "Il gran ballo nella Sicilia del Risorgimento è di Visconti.",
+  "question_response_explanation": "La risposta corretta è «Luchino Visconti». Visconti, Palma d'oro a Cannes. «Sergio Leone» è sbagliata: Leone esordì nel western l'anno dopo. «Federico Fellini» è sbagliata: Fellini in quell'anno girò 8½. «Mario Monicelli» è sbagliata: Monicelli è il maestro della commedia all'italiana."
+ },
+ {
+  "id_question": "715",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Cinema",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Maestri del mondo",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 7.6"
+  },
+  "text": "Chi diresse Psyco (1960)?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Alfred Hitchcock"
+   },
+   {
+    "id": "b",
+    "text": "Orson Welles"
+   },
+   {
+    "id": "c",
+    "text": "Stanley Kubrick"
+   },
+   {
+    "id": "d",
+    "text": "Martin Scorsese"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "Psyco (1960) di Alfred Hitchcock è un classico del thriller, celebre per la scena della doccia.",
+  "informal_explanation": "Il maestro della suspense, Hitchcock, firma Psyco.",
+  "question_response_explanation": "La risposta corretta è «Alfred Hitchcock». Hitchcock, il maestro del brivido. «Orson Welles» è sbagliata: Welles è il regista di Quarto potere. «Stanley Kubrick» è sbagliata: Kubrick diresse Shining, altro horror, ma non Psyco. «Martin Scorsese» è sbagliata: Scorsese è un regista successivo (Taxi Driver)."
+ },
+ {
+  "id_question": "716",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Cinema",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Maestri del mondo",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 7.6"
+  },
+  "text": "Chi diresse 2001: Odissea nello spazio (1968)?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Steven Spielberg"
+   },
+   {
+    "id": "b",
+    "text": "George Lucas"
+   },
+   {
+    "id": "c",
+    "text": "Stanley Kubrick"
+   },
+   {
+    "id": "d",
+    "text": "Ridley Scott"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "2001: Odissea nello spazio (1968) di Stanley Kubrick, scritto con Arthur C. Clarke, è un capolavoro della fantascienza, con il computer HAL 9000.",
+  "informal_explanation": "Il computer che si ribella agli astronauti è nel film di Kubrick.",
+  "question_response_explanation": "La risposta corretta è «Stanley Kubrick». Stanley Kubrick. «Steven Spielberg» è sbagliata: Spielberg diresse Incontri ravvicinati (1977). «George Lucas» è sbagliata: Lucas diresse Guerre stellari (1977). «Ridley Scott» è sbagliata: Ridley Scott diresse Alien (1979)."
+ },
+ {
+  "id_question": "717",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Cinema",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Maestri del mondo",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 7.6"
+  },
+  "text": "Quale regista giapponese diresse I sette samurai (1954)?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Yasujirō Ozu"
+   },
+   {
+    "id": "b",
+    "text": "Akira Kurosawa"
+   },
+   {
+    "id": "c",
+    "text": "Takeshi Kitano"
+   },
+   {
+    "id": "d",
+    "text": "Hayao Miyazaki"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "I sette samurai (1954) di Akira Kurosawa racconta sette guerrieri ingaggiati da un villaggio per difendersi dai banditi; ispirò il western I magnifici sette.",
+  "informal_explanation": "Il grande regista dei samurai è Kurosawa.",
+  "question_response_explanation": "La risposta corretta è «Akira Kurosawa». Kurosawa, autore anche di Rashomon. «Yasujirō Ozu» è sbagliata: Ozu è il regista dei drammi familiari, come Viaggio a Tokyo. «Takeshi Kitano» è sbagliata: Kitano è un regista e attore più recente. «Hayao Miyazaki» è sbagliata: Miyazaki è il maestro dell'animazione dello Studio Ghibli."
+ },
+ {
+  "id_question": "718",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Cinema",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Maestri del mondo",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 7.6"
+  },
+  "text": "A quale movimento appartengono Truffaut e Godard?",
+  "option": [
+   {
+    "id": "a",
+    "text": "New Hollywood"
+   },
+   {
+    "id": "b",
+    "text": "Espressionismo"
+   },
+   {
+    "id": "c",
+    "text": "Neorealismo"
+   },
+   {
+    "id": "d",
+    "text": "Nouvelle Vague"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "Truffaut e Godard sono tra i fondatori della Nouvelle Vague (fine anni Cinquanta): film girati con pochi mezzi, in esterni, liberi nelle regole del racconto.",
+  "informal_explanation": "«Nuova onda»: giovani critici francesi che si mettono a fare film in modo nuovo.",
+  "question_response_explanation": "La risposta corretta è «Nouvelle Vague». La Nouvelle Vague francese, fine anni Cinquanta. «New Hollywood» è sbagliata: la New Hollywood è americana, anni Settanta. «Espressionismo» è sbagliata: l'espressionismo è tedesco, anni Venti. «Neorealismo» è sbagliata: il neorealismo è italiano."
+ },
+ {
+  "id_question": "719",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Cinema",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Blockbuster e animazione",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 7.7"
+  },
+  "text": "Quanti Oscar vinse Titanic (1997)?",
+  "option": [
+   {
+    "id": "a",
+    "text": "14"
+   },
+   {
+    "id": "b",
+    "text": "9"
+   },
+   {
+    "id": "c",
+    "text": "7"
+   },
+   {
+    "id": "d",
+    "text": "11"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "Titanic (1997) di James Cameron vinse 11 Oscar, record condiviso con Ben-Hur (1959) e Il Signore degli Anelli: Il ritorno del re (2003).",
+  "informal_explanation": "Titanic è tra i tre film più premiati di sempre: 11 statuette.",
+  "question_response_explanation": "La risposta corretta è «11». 11, record condiviso con Ben-Hur e Il ritorno del re. «14» è sbagliata: 14 sono le candidature di Titanic, non le vittorie. «9» è sbagliata: 9 non corrisponde a Titanic. «7» è sbagliata: 7 è il numero di Oscar di altri film, come Schindler's List."
+ },
+ {
+  "id_question": "720",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Cinema",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Blockbuster e animazione",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 7.7"
+  },
+  "text": "Qual è il primo lungometraggio realizzato interamente in computer grafica?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Il re leone"
+   },
+   {
+    "id": "b",
+    "text": "Shrek"
+   },
+   {
+    "id": "c",
+    "text": "Biancaneve e i sette nani"
+   },
+   {
+    "id": "d",
+    "text": "Toy Story"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "Toy Story (1995) della Pixar, diretto da John Lasseter, è il primo lungometraggio interamente realizzato in computer grafica.",
+  "informal_explanation": "Woody e Buzz sono i primi personaggi di un film tutto fatto al computer.",
+  "question_response_explanation": "La risposta corretta è «Toy Story». Toy Story della Pixar, 1995. «Il re leone» è sbagliata: Il re leone (1994) è animato a mano. «Shrek» è sbagliata: Shrek è del 2001. «Biancaneve e i sette nani» è sbagliata: Biancaneve (1937) è il primo lungometraggio animato Disney, disegnato a mano."
+ },
+ {
+  "id_question": "721",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Cinema",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Blockbuster e animazione",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 7.7"
+  },
+  "text": "Chi diresse Lo squalo (1975)?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Francis Ford Coppola"
+   },
+   {
+    "id": "b",
+    "text": "Steven Spielberg"
+   },
+   {
+    "id": "c",
+    "text": "James Cameron"
+   },
+   {
+    "id": "d",
+    "text": "George Lucas"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "Lo squalo (Jaws, 1975) di Steven Spielberg, uscito in centinaia di sale insieme, è considerato il primo «blockbuster» estivo.",
+  "informal_explanation": "Lo squalo inventa il film-evento dell'estate: è di Spielberg.",
+  "question_response_explanation": "La risposta corretta è «Steven Spielberg». Spielberg; è considerato il primo blockbuster estivo. «Francis Ford Coppola» è sbagliata: Coppola diresse Il Padrino. «James Cameron» è sbagliata: Cameron diresse Titanic e Avatar. «George Lucas» è sbagliata: Lucas diresse Guerre stellari."
+ },
+ {
+  "id_question": "722",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Cinema",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Oscar italiani e festival",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 7.8"
+  },
+  "text": "Quale premio si assegna alla Mostra del cinema di Venezia?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Leone d'oro"
+   },
+   {
+    "id": "b",
+    "text": "Orso d'oro"
+   },
+   {
+    "id": "c",
+    "text": "David di Donatello"
+   },
+   {
+    "id": "d",
+    "text": "Palma d'oro"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "La Mostra del cinema di Venezia, nata nel 1932, è il festival cinematografico più antico; il premio principale è il Leone d'oro, dal leone di San Marco.",
+  "informal_explanation": "Venezia ha il leone di San Marco come simbolo: il premio è il Leone d'oro.",
+  "question_response_explanation": "La risposta corretta è «Leone d'oro». Il Leone d'oro; Venezia è il festival più antico, dal 1932. «Orso d'oro» è sbagliata: l'Orso d'oro è di Berlino. «David di Donatello» è sbagliata: il David di Donatello è il premio nazionale italiano, non della Mostra. «Palma d'oro» è sbagliata: la Palma d'oro è di Cannes."
+ },
+ {
+  "id_question": "723",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Cinema",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Oscar italiani e festival",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 7.8"
+  },
+  "text": "Quale film di Roberto Benigni vinse l'Oscar come miglior film straniero?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Il mostro"
+   },
+   {
+    "id": "b",
+    "text": "Johnny Stecchino"
+   },
+   {
+    "id": "c",
+    "text": "La vita è bella"
+   },
+   {
+    "id": "d",
+    "text": "Pinocchio"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "La vita è bella (1997) di Roberto Benigni vinse tre Oscar nel 1999: miglior film straniero, miglior attore protagonista (Benigni) e miglior colonna sonora (Piovani).",
+  "informal_explanation": "Il padre che trasforma il lager in un gioco per il figlio: La vita è bella.",
+  "question_response_explanation": "La risposta corretta è «La vita è bella». La vita è bella, 1999, con l'Oscar a Benigni come attore. «Il mostro» è sbagliata: Il mostro (1994) non vinse l'Oscar. «Johnny Stecchino» è sbagliata: Johnny Stecchino (1991) fu un successo di pubblico, non da Oscar. «Pinocchio» è sbagliata: Pinocchio (2002) non vinse l'Oscar."
+ },
+ {
+  "id_question": "724",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Cinema",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il linguaggio del cinema",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 7.9"
+  },
+  "text": "Che cosa mostra un «primo piano»?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Un oggetto piccolissimo"
+   },
+   {
+    "id": "b",
+    "text": "Il volto di una persona"
+   },
+   {
+    "id": "c",
+    "text": "Una persona dalle ginocchia in su"
+   },
+   {
+    "id": "d",
+    "text": "Un ambiente ampio"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "Il primo piano è l'inquadratura che riprende il volto di una persona, dalle spalle in su; serve a mostrare emozioni.",
+  "informal_explanation": "La cinepresa si avvicina e vedi solo la faccia: è un primo piano.",
+  "question_response_explanation": "La risposta corretta è «Il volto di una persona». Il primo piano inquadra il volto. «Un oggetto piccolissimo» è sbagliata: un oggetto piccolissimo inquadrato da vicino è un dettaglio. «Una persona dalle ginocchia in su» è sbagliata: dalle ginocchia in su è il piano americano. «Un ambiente ampio» è sbagliata: l'ambiente ampio è il campo lungo."
+ },
+ {
+  "id_question": "725",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Cinema",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il linguaggio del cinema",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 7.9"
+  },
+  "text": "Che cos'è un piano sequenza?",
+  "option": [
+   {
+    "id": "a",
+    "text": "La musica dei titoli di coda"
+   },
+   {
+    "id": "b",
+    "text": "Il riassunto del film"
+   },
+   {
+    "id": "c",
+    "text": "Una scena girata senza tagli"
+   },
+   {
+    "id": "d",
+    "text": "Una sequenza di fotografie"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Il piano sequenza è una scena girata in un'unica inquadratura continua, senza stacchi di montaggio.",
+  "informal_explanation": "La cinepresa non si ferma mai: tutta la scena in un solo «respiro».",
+  "question_response_explanation": "La risposta corretta è «Una scena girata senza tagli». Un'unica inquadratura lunga, senza montaggio interno. «La musica dei titoli di coda» è sbagliata: la musica dei titoli è parte della colonna sonora. «Il riassunto del film» è sbagliata: il riassunto del film è la sinossi. «Una sequenza di fotografie» è sbagliata: una serie di fotografie non è un piano sequenza."
+ },
+ {
+  "id_question": "726",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Cinema",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Paradossi e dilemmi al cinema",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 7.11"
+  },
+  "text": "Quale film gioca con il paradosso del nonno, con un ragazzo tornato nel 1955?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Matrix"
+   },
+   {
+    "id": "b",
+    "text": "Interstellar"
+   },
+   {
+    "id": "c",
+    "text": "Ritorno al futuro"
+   },
+   {
+    "id": "d",
+    "text": "Terminator"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "In Ritorno al futuro (1985) Marty McFly, tornato nel 1955, interferisce con l'incontro dei genitori e rischia di cancellare la propria esistenza: è il paradosso del nonno.",
+  "informal_explanation": "Se i tuoi genitori non si innamorano, tu non nasci: Marty deve rimediare.",
+  "question_response_explanation": "La risposta corretta è «Ritorno al futuro». Ritorno al futuro (1985) di Robert Zemeckis. «Matrix» è sbagliata: Matrix parla di realtà simulata, non di viaggi nel tempo. «Interstellar» è sbagliata: Interstellar parla della dilatazione del tempo, non del nonno. «Terminator» è sbagliata: Terminator usa il paradosso di predestinazione."
+ },
+ {
+  "id_question": "727",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Cinema",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Paradossi e dilemmi al cinema",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 7.11"
+  },
+  "text": "Quale film di Christopher Nolan mostra la dilatazione del tempo vicino a un buco nero?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Dunkirk"
+   },
+   {
+    "id": "b",
+    "text": "Inception"
+   },
+   {
+    "id": "c",
+    "text": "Memento"
+   },
+   {
+    "id": "d",
+    "text": "Interstellar"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "In Interstellar (2014) di Christopher Nolan, sul pianeta vicino al buco nero Gargantua un'ora corrisponde a sette anni sulla Terra: è la dilatazione gravitazionale del tempo.",
+  "informal_explanation": "Vicino a un buco nero il tempo rallenta: un'ora lì sono anni sulla Terra.",
+  "question_response_explanation": "La risposta corretta è «Interstellar». Interstellar, 2014. «Dunkirk» è sbagliata: Dunkirk racconta l'evacuazione del 1940. «Inception» è sbagliata: Inception parla dei sogni a più livelli. «Memento» è sbagliata: Memento è un thriller sulla memoria."
+ },
+ {
+  "id_question": "728",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Cinema",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Paradossi e dilemmi al cinema",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 7.11"
+  },
+  "text": "Che cos'è il paradosso di predestinazione, come in Terminator?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Chi vuole cambiare il passato finisce per causare gli eventi"
+   },
+   {
+    "id": "b",
+    "text": "Un film senza finale"
+   },
+   {
+    "id": "c",
+    "text": "Due personaggi uguali"
+   },
+   {
+    "id": "d",
+    "text": "Un viaggio senza ritorno"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "Il paradosso di predestinazione (o anello causale) si ha quando chi viaggia nel tempo per cambiare il passato ne diventa la causa: in Terminator il soldato mandato a proteggere Sarah Connor diventa padre di John.",
+  "informal_explanation": "Vai nel passato per evitare qualcosa e scopri di esserne tu la causa.",
+  "question_response_explanation": "La risposta corretta è «Chi vuole cambiare il passato finisce per causare gli eventi». Il viaggio nel tempo crea ciò che voleva impedire. «Un film senza finale» è sbagliata: un finale aperto non è un paradosso temporale. «Due personaggi uguali» è sbagliata: due personaggi uguali non sono il tema. «Un viaggio senza ritorno» è sbagliata: un viaggio senza ritorno non è un paradosso."
+ },
+ {
+  "id_question": "729",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Cinema",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Paradossi e dilemmi al cinema",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 7.11"
+  },
+  "text": "Quale dilemma ricorda la scena dei due traghetti in Il cavaliere oscuro?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Il dilemma del prigioniero"
+   },
+   {
+    "id": "b",
+    "text": "La scommessa di Pascal"
+   },
+   {
+    "id": "c",
+    "text": "Il dilemma del carrello"
+   },
+   {
+    "id": "d",
+    "text": "L'asino di Buridano"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "Nel Cavaliere oscuro (2008) il Joker dà ai passeggeri di due traghetti il detonatore della bomba sull'altro: ognuno può salvarsi distruggendo l'altro, come nel dilemma del prigioniero.",
+  "informal_explanation": "Due gruppi, ognuno con il potere di salvarsi a spese dell'altro: è il dilemma del prigioniero.",
+  "question_response_explanation": "La risposta corretta è «Il dilemma del prigioniero». Ognuno può salvarsi a spese dell'altro. «La scommessa di Pascal» è sbagliata: la scommessa di Pascal riguarda la fede. «Il dilemma del carrello» è sbagliata: il carrello riguarda sacrificare uno per salvarne cinque. «L'asino di Buridano» è sbagliata: l'asino di Buridano riguarda due scelte uguali."
+ }
+]

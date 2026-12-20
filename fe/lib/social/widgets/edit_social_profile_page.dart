@@ -6,6 +6,7 @@ import '../../services/api_service.dart';
 import '../../services/auth_session.dart';
 
 import '../social_models.dart';
+import 'studentlab_user_avatar.dart';
 
 import 'manage_profile_subjects_page.dart';
 import '../teacher/teacher_promotion_page.dart';
@@ -696,24 +697,9 @@ class _EditSocialProfilePageState extends State<EditSocialProfilePage> {
 
       child: Row(
         children: [
-          CircleAvatar(
+          StudentLabUserAvatar(
+            type: isTeacher ? SocialUserType.teacher : SocialUserType.student,
             radius: 26,
-
-            backgroundColor: isTeacher
-                ? AppColors.teacherIndigo
-                : AppColors.studentBlue,
-
-            child: Text(
-              name.isNotEmpty ? name[0].toUpperCase() : '?',
-
-              style: TextStyle(
-                color: AppColors.pureWhite,
-
-                fontSize: 18,
-
-                fontWeight: FontWeight.bold,
-              ),
-            ),
           ),
 
           const SizedBox(width: 12),

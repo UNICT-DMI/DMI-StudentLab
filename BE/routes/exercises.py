@@ -8,6 +8,7 @@ importa, nascondi, elimina) e anteprima.
 """
 from __future__ import annotations
 
+from services.admin_permissions import staff_can
 import json
 import random
 import threading
@@ -180,7 +181,7 @@ def _area(db: Session, department: str, course: str, subject: str | None = None)
 
 
 def _require_admin(user: User) -> None:
-    if (user.role or '').strip().lower() not in {'admin', 'creator'}:
+    if not staff_can(user, 'domande'):
         raise HTTPException(403, 'Solo l’admin può cambiare le aree degli esercizi.')
 
 
@@ -191,7 +192,7 @@ def _require_manager(db: Session, user: User, department: str, course: str, subj
     if record is None:
         raise HTTPException(404, 'Materia non trovata.')
     role = (user.role or '').strip().lower()
-    if role in {'admin', 'creator'}:
+    if staff_can(user, 'domande'):
         return record
     if role != 'teacher':
         raise HTTPException(403, 'Non puoi gestire gli esercizi.')
@@ -607,7 +608,7 @@ def manageable_subjects(q: str | None = Query(default=None, max_length=100), db:
     """Materie in cui l'utente può gestire e assegnare esercizi (admin: tutte)."""
     role = (user.role or '').strip().lower()
     query = db.query(Subject).filter(Subject.is_active.is_(True))
-    if role not in {'admin', 'creator'}:
+    if not staff_can(user, 'domande'):
         if role != 'teacher' or (user.teacher_verification_status or '').strip().lower() != 'verified':
             return []
         query = (query.join(TeacherAssignment, TeacherAssignment.subject_id == Subject.id)

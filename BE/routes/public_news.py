@@ -52,6 +52,7 @@ def _build_feed_item(db: Session, news: PublicNews, viewer: User | None):
         status=news.status,
         created_at=news.created_at,
         updated_at=news.updated_at,
+        pinned_at=news.pinned_at,
         author=news.author,
         can_delete=viewer is not None and can_delete_public_news(news, viewer),
         can_moderate=viewer is not None and can_moderate_public_news(news, viewer),

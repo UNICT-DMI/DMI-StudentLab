@@ -1,0 +1,1142 @@
+[
+ {
+  "id_question": "1201",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Fisica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Grandezze e misure",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 12.1"
+  },
+  "text": "Qual è l'unità di misura della massa nel Sistema internazionale?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Joule"
+   },
+   {
+    "id": "b",
+    "text": "Grammo"
+   },
+   {
+    "id": "c",
+    "text": "Newton"
+   },
+   {
+    "id": "d",
+    "text": "Kilogrammo"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "Nel SI la massa è una grandezza fondamentale con unità il kilogrammo (kg); il newton (N = kg·m/s²) è un'unità derivata per le forze, quindi anche per il peso.",
+  "informal_explanation": "La massa è quanta materia c'è e si misura in kg; il peso è una forza e si misura in newton.",
+  "question_response_explanation": "La risposta corretta è «Kilogrammo». Il kilogrammo; il newton misura le forze, quindi il peso. «Joule» è sbagliata: il joule misura l'energia. «Grammo» è sbagliata: il grammo è un sottomultiplo, non l'unità di base del SI. «Newton» è sbagliata: il newton misura le forze, non la massa."
+ },
+ {
+  "id_question": "1202",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Fisica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Grandezze e misure",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 12.1"
+  },
+  "text": "Quale di queste grandezze è un vettore?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Tempo"
+   },
+   {
+    "id": "b",
+    "text": "Temperatura"
+   },
+   {
+    "id": "c",
+    "text": "Massa"
+   },
+   {
+    "id": "d",
+    "text": "Velocità"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "Una grandezza vettoriale è definita da intensità, direzione e verso; la velocità lo è, mentre massa, temperatura e tempo sono scalari, definiti da un solo numero.",
+  "informal_explanation": "Dire «60 km/h» non basta: serve sapere anche verso dove. Per questo la velocità è un vettore.",
+  "question_response_explanation": "La risposta corretta è «Velocità». La velocità ha direzione e verso. «Tempo» è sbagliata: il tempo è uno scalare. «Temperatura» è sbagliata: la temperatura è uno scalare. «Massa» è sbagliata: la massa è uno scalare."
+ },
+ {
+  "id_question": "1203",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Fisica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Grandezze e misure",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 12.1"
+  },
+  "text": "Sulla Luna il tuo peso è circa…",
+  "option": [
+   {
+    "id": "a",
+    "text": "Un sesto"
+   },
+   {
+    "id": "b",
+    "text": "Il doppio"
+   },
+   {
+    "id": "c",
+    "text": "Uguale"
+   },
+   {
+    "id": "d",
+    "text": "Zero"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "Il peso è P = m·g; sulla Luna g ≈ 1,62 m/s², circa un sesto del valore terrestre (9,81 m/s²), quindi il peso è circa un sesto, mentre la massa non cambia.",
+  "informal_explanation": "Sulla Luna salti sei volte più in alto perché pesi un sesto.",
+  "question_response_explanation": "La risposta corretta è «Un sesto». La gravità lunare è circa un sesto; la massa non cambia. «Il doppio» è sbagliata: la gravità lunare è minore, quindi il peso diminuisce, non aumenta. «Uguale» è sbagliata: il peso dipende dalla gravità, che sulla Luna è minore. «Zero» è sbagliata: la Luna ha gravità: il peso non si annulla."
+ },
+ {
+  "id_question": "1204",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Fisica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il moto",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 12.2"
+  },
+  "text": "Quanto vale circa l'accelerazione di gravità sulla Terra?",
+  "option": [
+   {
+    "id": "a",
+    "text": "300 000 km/s"
+   },
+   {
+    "id": "b",
+    "text": "1 m/s²"
+   },
+   {
+    "id": "c",
+    "text": "98 m/s²"
+   },
+   {
+    "id": "d",
+    "text": "9,81 m/s²"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "L'accelerazione di gravità alla superficie terrestre vale in media g ≈ 9,81 m/s²: un corpo in caduta libera aumenta la sua velocità di circa 9,81 m/s ogni secondo.",
+  "informal_explanation": "Ogni secondo di caduta, la velocità cresce di quasi 10 metri al secondo.",
+  "question_response_explanation": "La risposta corretta è «9,81 m/s²». g ≈ 9,81 m/s². «300 000 km/s» è sbagliata: 300 000 km/s è la velocità della luce, non un'accelerazione. «1 m/s²» è sbagliata: 1 m/s² è circa dieci volte meno. «98 m/s²» è sbagliata: 98 m/s² è dieci volte troppo."
+ },
+ {
+  "id_question": "1205",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Fisica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Il moto",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 12.2"
+  },
+  "text": "Senza aria, un martello e una piuma lasciati cadere insieme…",
+  "option": [
+   {
+    "id": "a",
+    "text": "Arriva prima il martello"
+   },
+   {
+    "id": "b",
+    "text": "Arriva prima la piuma"
+   },
+   {
+    "id": "c",
+    "text": "La piuma resta sospesa"
+   },
+   {
+    "id": "d",
+    "text": "Arrivano insieme"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "In assenza di resistenza dell'aria tutti i corpi cadono con la stessa accelerazione, indipendentemente dalla massa (Galileo); David Scott lo mostrò sulla Luna con l'Apollo 15 nel 1971.",
+  "informal_explanation": "Sulla Terra la piuma rallenta per l'aria; senza aria martello e piuma arrivano insieme.",
+  "question_response_explanation": "La risposta corretta è «Arrivano insieme». Lo verificò David Scott sulla Luna nel 1971. «Arriva prima il martello» è sbagliata: il martello arriva prima solo dove c'è l'aria. «Arriva prima la piuma» è sbagliata: la piuma non può arrivare prima: senza aria hanno la stessa accelerazione. «La piuma resta sospesa» è sbagliata: senza aria niente sostiene la piuma."
+ },
+ {
+  "id_question": "1206",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Fisica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Le leggi di Newton",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 12.3"
+  },
+  "text": "Che cosa dice la seconda legge di Newton?",
+  "option": [
+   {
+    "id": "a",
+    "text": "P = m · g"
+   },
+   {
+    "id": "b",
+    "text": "E = mc²"
+   },
+   {
+    "id": "c",
+    "text": "F = m · a"
+   },
+   {
+    "id": "d",
+    "text": "V = R · I"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Il secondo principio della dinamica: la forza risultante è uguale alla massa per l'accelerazione, F = m·a.",
+  "informal_explanation": "Più spingi forte, più acceleri; più il corpo è pesante, meno accelera.",
+  "question_response_explanation": "La risposta corretta è «F = m · a». Forza uguale a massa per accelerazione. «P = m · g» è sbagliata: P = m·g dà il peso, un caso particolare. «E = mc²» è sbagliata: E = mc² è la relatività di Einstein. «V = R · I» è sbagliata: V = R·I è la legge di Ohm."
+ },
+ {
+  "id_question": "1207",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Fisica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Le leggi di Newton",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 12.3"
+  },
+  "text": "In che anno Newton pubblicò i Principia?",
+  "option": [
+   {
+    "id": "a",
+    "text": "1543"
+   },
+   {
+    "id": "b",
+    "text": "1687"
+   },
+   {
+    "id": "c",
+    "text": "1610"
+   },
+   {
+    "id": "d",
+    "text": "1905"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "I Philosophiae Naturalis Principia Mathematica di Newton furono pubblicati nel 1687, con le tre leggi della dinamica e la gravitazione universale.",
+  "informal_explanation": "I Principia, il libro che fonda la fisica classica, escono nel 1687.",
+  "question_response_explanation": "La risposta corretta è «1687». 1687. «1543» è sbagliata: il 1543 è il De revolutionibus di Copernico. «1610» è sbagliata: il 1610 è il Sidereus Nuncius di Galileo. «1905» è sbagliata: il 1905 è l'anno della relatività ristretta di Einstein."
+ },
+ {
+  "id_question": "1208",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Fisica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Le leggi di Newton",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 12.3"
+  },
+  "text": "Quale principio spiega il rinculo di un fucile?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Inerzia"
+   },
+   {
+    "id": "b",
+    "text": "Conservazione della massa"
+   },
+   {
+    "id": "c",
+    "text": "Azione e reazione"
+   },
+   {
+    "id": "d",
+    "text": "Indeterminazione"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Il terzo principio (azione e reazione): il fucile spinge il proiettile in avanti e il proiettile spinge il fucile indietro con una forza uguale e contraria.",
+  "informal_explanation": "Se spingi qualcosa, quella cosa spinge te: il proiettile va avanti e il fucile indietro.",
+  "question_response_explanation": "La risposta corretta è «Azione e reazione». La terza legge di Newton. «Inerzia» è sbagliata: l'inerzia spiega perché un corpo mantiene il suo moto, non il rinculo. «Conservazione della massa» è sbagliata: la conservazione della massa riguarda la chimica. «Indeterminazione» è sbagliata: l'indeterminazione riguarda il mondo quantistico."
+ },
+ {
+  "id_question": "1209",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Fisica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "La gravitazione",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 12.4"
+  },
+  "text": "Chi scoprì che le orbite dei pianeti sono ellittiche?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Tolomeo"
+   },
+   {
+    "id": "b",
+    "text": "Copernico"
+   },
+   {
+    "id": "c",
+    "text": "Galileo"
+   },
+   {
+    "id": "d",
+    "text": "Keplero"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "Giovanni Keplero, con le sue tre leggi (1609–1619), stabilì che i pianeti percorrono orbite ellittiche con il Sole in un fuoco.",
+  "informal_explanation": "Copernico mise il Sole al centro con orbite circolari; Keplero capì che erano ellissi.",
+  "question_response_explanation": "La risposta corretta è «Keplero». Giovanni Keplero. «Tolomeo» è sbagliata: Tolomeo metteva la Terra al centro. «Copernico» è sbagliata: Copernico pensava a orbite circolari. «Galileo» è sbagliata: Galileo sostenne l'eliocentrismo, ma non scoprì le ellissi."
+ },
+ {
+  "id_question": "1210",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Fisica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Lavoro ed energia",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 12.5"
+  },
+  "text": "In quale unità si misura l'energia?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Volt"
+   },
+   {
+    "id": "b",
+    "text": "Joule"
+   },
+   {
+    "id": "c",
+    "text": "Newton"
+   },
+   {
+    "id": "d",
+    "text": "Watt"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "Nel SI l'energia si misura in joule (J = N·m); il watt (J/s) misura la potenza.",
+  "informal_explanation": "Joule: quanta energia. Watt: quanta energia al secondo.",
+  "question_response_explanation": "La risposta corretta è «Joule». Il joule; il watt misura la potenza. «Volt» è sbagliata: il volt misura la tensione. «Newton» è sbagliata: il newton misura la forza. «Watt» è sbagliata: il watt misura la potenza."
+ },
+ {
+  "id_question": "1211",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Fisica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Lavoro ed energia",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 12.5"
+  },
+  "text": "Qual è la formula dell'energia cinetica?",
+  "option": [
+   {
+    "id": "a",
+    "text": "½ m v²"
+   },
+   {
+    "id": "b",
+    "text": "m g h"
+   },
+   {
+    "id": "c",
+    "text": "m · a"
+   },
+   {
+    "id": "d",
+    "text": "F · s"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "L'energia cinetica di un corpo di massa m e velocità v è Eₖ = ½ m v².",
+  "informal_explanation": "Raddoppiare la velocità quadruplica l'energia: per questo gli incidenti veloci sono così gravi.",
+  "question_response_explanation": "La risposta corretta è «½ m v²». ½ m v². «m g h» è sbagliata: m g h è l'energia potenziale gravitazionale. «m · a» è sbagliata: m · a è una forza. «F · s» è sbagliata: F · s è il lavoro."
+ },
+ {
+  "id_question": "1212",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Fisica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Calore e termodinamica",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 12.6"
+  },
+  "text": "A quanti gradi Celsius corrisponde lo zero assoluto?",
+  "option": [
+   {
+    "id": "a",
+    "text": "0 °C"
+   },
+   {
+    "id": "b",
+    "text": "−273,15 °C"
+   },
+   {
+    "id": "c",
+    "text": "−100 °C"
+   },
+   {
+    "id": "d",
+    "text": "−459 °C"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "Lo zero assoluto, 0 K, corrisponde a −273,15 °C: è la temperatura minima, in cui l'energia di agitazione termica è minima.",
+  "informal_explanation": "Più freddo di così non si può: −273,15 gradi.",
+  "question_response_explanation": "La risposta corretta è «−273,15 °C». 0 K = −273,15 °C. «0 °C» è sbagliata: 0 °C è il punto di congelamento dell'acqua. «−100 °C» è sbagliata: −100 °C è freddo, ma molto lontano dal limite. «−459 °C» è sbagliata: −459 è circa lo zero assoluto in gradi Fahrenheit, non Celsius."
+ },
+ {
+  "id_question": "1213",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Fisica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Calore e termodinamica",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 12.6"
+  },
+  "text": "Che cosa afferma il secondo principio della termodinamica?",
+  "option": [
+   {
+    "id": "a",
+    "text": "L'energia si crea dal nulla"
+   },
+   {
+    "id": "b",
+    "text": "La temperatura non cambia mai"
+   },
+   {
+    "id": "c",
+    "text": "Il calore passa spontaneamente dal caldo al freddo"
+   },
+   {
+    "id": "d",
+    "text": "Il freddo passa al caldo"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Il secondo principio della termodinamica: il calore fluisce spontaneamente dal corpo più caldo al più freddo; in un sistema isolato l'entropia non diminuisce.",
+  "informal_explanation": "Un caffè caldo si raffredda nella stanza, mai il contrario da solo.",
+  "question_response_explanation": "La risposta corretta è «Il calore passa spontaneamente dal caldo al freddo». E l'entropia di un sistema isolato non diminuisce. «L'energia si crea dal nulla» è sbagliata: l'energia non si crea dal nulla: lo vieta il primo principio. «La temperatura non cambia mai» è sbagliata: la temperatura cambia di continuo con gli scambi di calore. «Il freddo passa al caldo» è sbagliata: il freddo non «passa»: è il calore che va dal caldo al freddo."
+ },
+ {
+  "id_question": "1214",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Fisica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Onde, suono e luce",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 12.7"
+  },
+  "text": "Perché si vede il lampo prima di sentire il tuono?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Gli occhi sono più vicini"
+   },
+   {
+    "id": "b",
+    "text": "La luce è molto più veloce del suono"
+   },
+   {
+    "id": "c",
+    "text": "Il tuono nasce dopo"
+   },
+   {
+    "id": "d",
+    "text": "Il suono si ferma nelle nuvole"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "La luce viaggia a circa 300 000 km/s, il suono nell'aria a circa 343 m/s: il lampo arriva quasi subito, il tuono circa 3 secondi per ogni chilometro.",
+  "informal_explanation": "Conta i secondi tra lampo e tuono e dividi per 3: sai a quanti km è il temporale.",
+  "question_response_explanation": "La risposta corretta è «La luce è molto più veloce del suono». Circa 300 000 km/s contro 343 m/s. «Gli occhi sono più vicini» è sbagliata: gli occhi non sono più vicini delle orecchie. «Il tuono nasce dopo» è sbagliata: lampo e tuono nascono nello stesso istante. «Il suono si ferma nelle nuvole» è sbagliata: il suono non si ferma nelle nuvole."
+ },
+ {
+  "id_question": "1215",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Fisica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Onde, suono e luce",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 12.7"
+  },
+  "text": "Come si chiama il fenomeno per cui la sirena sembra più acuta quando si avvicina?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Effetto Joule"
+   },
+   {
+    "id": "b",
+    "text": "Effetto fotoelettrico"
+   },
+   {
+    "id": "c",
+    "text": "Effetto serra"
+   },
+   {
+    "id": "d",
+    "text": "Effetto Doppler"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "L'effetto Doppler è la variazione della frequenza percepita quando sorgente e ascoltatore si muovono l'una rispetto all'altro: in avvicinamento la frequenza aumenta.",
+  "informal_explanation": "La sirena fa «iiii» mentre arriva e «uuuu» mentre si allontana.",
+  "question_response_explanation": "La risposta corretta è «Effetto Doppler». L'effetto Doppler. «Effetto Joule» è sbagliata: l'effetto Joule è il riscaldamento dei conduttori percorsi da corrente. «Effetto fotoelettrico» è sbagliata: l'effetto fotoelettrico riguarda luce ed elettroni. «Effetto serra» è sbagliata: l'effetto serra riguarda il clima."
+ },
+ {
+  "id_question": "1216",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Fisica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Onde, suono e luce",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 12.7"
+  },
+  "text": "Il suono si propaga nel vuoto?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Sì, più veloce"
+   },
+   {
+    "id": "b",
+    "text": "Solo di notte"
+   },
+   {
+    "id": "c",
+    "text": "No"
+   },
+   {
+    "id": "d",
+    "text": "Sì, più lento"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Il suono è un'onda meccanica: ha bisogno di un mezzo materiale le cui particelle vibrino; nel vuoto non si propaga.",
+  "informal_explanation": "Nello spazio un'esplosione non si sentirebbe.",
+  "question_response_explanation": "La risposta corretta è «No». Serve un mezzo come l'aria. «Sì, più veloce» è sbagliata: nel vuoto il suono non viaggia affatto. «Solo di notte» è sbagliata: il giorno e la notte non c'entrano. «Sì, più lento» è sbagliata: non è questione di velocità: senza mezzo non c'è propagazione."
+ },
+ {
+  "id_question": "1217",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Fisica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Elettricità e magnetismo",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 12.8"
+  },
+  "text": "Chi scoprì l'induzione elettromagnetica nel 1831?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Faraday"
+   },
+   {
+    "id": "b",
+    "text": "Marconi"
+   },
+   {
+    "id": "c",
+    "text": "Ohm"
+   },
+   {
+    "id": "d",
+    "text": "Volta"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "Michael Faraday scoprì nel 1831 l'induzione elettromagnetica: un campo magnetico variabile genera una corrente elettrica; è il principio di dinamo e alternatori.",
+  "informal_explanation": "Muovi un magnete dentro una bobina e nasce corrente: lo scoprì Faraday.",
+  "question_response_explanation": "La risposta corretta è «Faraday». Michael Faraday. «Marconi» è sbagliata: Marconi sviluppò la radio. «Ohm» è sbagliata: Ohm scoprì la legge tra tensione, corrente e resistenza. «Volta» è sbagliata: Volta inventò la pila."
+ },
+ {
+  "id_question": "1218",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Fisica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Elettricità e magnetismo",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 12.8"
+  },
+  "text": "Che cosa dice la legge di Ohm?",
+  "option": [
+   {
+    "id": "a",
+    "text": "V = R · I"
+   },
+   {
+    "id": "b",
+    "text": "E = mc²"
+   },
+   {
+    "id": "c",
+    "text": "F = m · a"
+   },
+   {
+    "id": "d",
+    "text": "P = V / I"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "La legge di Ohm: V = R · I, la tensione ai capi di un conduttore è proporzionale alla corrente, con costante la resistenza.",
+  "informal_explanation": "Più resistenza, meno corrente passa con la stessa tensione.",
+  "question_response_explanation": "La risposta corretta è «V = R · I». Tensione = resistenza × corrente. «E = mc²» è sbagliata: E = mc² è la relatività. «F = m · a» è sbagliata: F = m·a è la dinamica di Newton. «P = V / I» è sbagliata: P = V / I non è una legge: la potenza è P = V · I."
+ },
+ {
+  "id_question": "1219",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Fisica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Elettricità e magnetismo",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 12.8"
+  },
+  "text": "Chi ricevette il Nobel per la fisica nel 1909 per la radio?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Enrico Fermi"
+   },
+   {
+    "id": "b",
+    "text": "Antonio Meucci"
+   },
+   {
+    "id": "c",
+    "text": "Alessandro Volta"
+   },
+   {
+    "id": "d",
+    "text": "Guglielmo Marconi"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "Guglielmo Marconi ricevette il Nobel per la fisica nel 1909, con Karl Ferdinand Braun, per lo sviluppo della telegrafia senza fili.",
+  "informal_explanation": "Marconi trasmise segnali radio attraverso l'Atlantico: Nobel nel 1909.",
+  "question_response_explanation": "La risposta corretta è «Guglielmo Marconi». Guglielmo Marconi. «Enrico Fermi» è sbagliata: Fermi ricevette il Nobel nel 1938. «Antonio Meucci» è sbagliata: Meucci è legato al telefono e non ricevette il Nobel. «Alessandro Volta» è sbagliata: Volta morì nel 1827, prima dei Nobel."
+ },
+ {
+  "id_question": "1220",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Fisica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "La relatività",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 12.9"
+  },
+  "text": "In che anno Einstein pubblicò la relatività ristretta?",
+  "option": [
+   {
+    "id": "a",
+    "text": "1915"
+   },
+   {
+    "id": "b",
+    "text": "1887"
+   },
+   {
+    "id": "c",
+    "text": "1905"
+   },
+   {
+    "id": "d",
+    "text": "1921"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Nel 1905, l'«anno mirabile», Einstein pubblicò la relatività ristretta, l'effetto fotoelettrico e il moto browniano; la relatività generale è del 1915.",
+  "informal_explanation": "Prima la ristretta (1905), poi la generale (1915).",
+  "question_response_explanation": "La risposta corretta è «1905». 1905; la relatività generale è del 1915. «1915» è sbagliata: il 1915 è la relatività generale. «1887» è sbagliata: il 1887 è l'esperimento di Michelson e Morley. «1921» è sbagliata: il 1921 è l'anno del Nobel."
+ },
+ {
+  "id_question": "1221",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Fisica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "La relatività",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 12.9"
+  },
+  "text": "Per che cosa ricevette Einstein il premio Nobel?",
+  "option": [
+   {
+    "id": "a",
+    "text": "La relatività ristretta"
+   },
+   {
+    "id": "b",
+    "text": "La bomba atomica"
+   },
+   {
+    "id": "c",
+    "text": "L'effetto fotoelettrico"
+   },
+   {
+    "id": "d",
+    "text": "La relatività generale"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Il Nobel per la fisica del 1921 fu assegnato a Einstein «per la scoperta della legge dell'effetto fotoelettrico», non per la relatività, allora ancora discussa.",
+  "informal_explanation": "Il Nobel non premiò la teoria più famosa, ma la spiegazione della luce che strappa elettroni ai metalli.",
+  "question_response_explanation": "La risposta corretta è «L'effetto fotoelettrico». Nel 1921, per l'effetto fotoelettrico. «La relatività ristretta» è sbagliata: la relatività ristretta non fu citata nella motivazione. «La bomba atomica» è sbagliata: Einstein non costruì la bomba atomica. «La relatività generale» è sbagliata: nemmeno la relatività generale."
+ },
+ {
+  "id_question": "1222",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Fisica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Quanti e particelle",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 12.10"
+  },
+  "text": "Chi introdusse l'idea dei quanti di energia nel 1900?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Werner Heisenberg"
+   },
+   {
+    "id": "b",
+    "text": "Niels Bohr"
+   },
+   {
+    "id": "c",
+    "text": "Max Planck"
+   },
+   {
+    "id": "d",
+    "text": "Albert Einstein"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Max Planck, nel 1900, per spiegare la radiazione del corpo nero ipotizzò che l'energia fosse scambiata in quanti E = h·ν: è l'inizio della fisica quantistica.",
+  "informal_explanation": "Planck capì che l'energia arriva a «pacchetti», non in modo continuo.",
+  "question_response_explanation": "La risposta corretta è «Max Planck». Max Planck. «Werner Heisenberg» è sbagliata: Heisenberg formulò l'indeterminazione nel 1927. «Niels Bohr» è sbagliata: Bohr applicò i quanti all'atomo nel 1913. «Albert Einstein» è sbagliata: Einstein usò i quanti per la luce nel 1905."
+ },
+ {
+  "id_question": "1223",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Fisica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Quanti e particelle",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 12.10"
+  },
+  "text": "Chi formulò il principio di indeterminazione?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Schrödinger"
+   },
+   {
+    "id": "b",
+    "text": "Fermi"
+   },
+   {
+    "id": "c",
+    "text": "Bohr"
+   },
+   {
+    "id": "d",
+    "text": "Heisenberg"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "Il principio di indeterminazione di Heisenberg (1927): Δx · Δp ≥ ħ/2, non si possono conoscere con precisione arbitraria posizione e quantità di moto di una particella.",
+  "informal_explanation": "Più sai dove si trova una particella, meno sai quanto va veloce, e viceversa.",
+  "question_response_explanation": "La risposta corretta è «Heisenberg». Werner Heisenberg, 1927. «Schrödinger» è sbagliata: Schrödinger è noto per l'equazione d'onda e il gatto. «Fermi» è sbagliata: Fermi è noto per il reattore nucleare. «Bohr» è sbagliata: Bohr è noto per il modello atomico."
+ },
+ {
+  "id_question": "1224",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Fisica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Quanti e particelle",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 12.10"
+  },
+  "text": "Dove fu osservato il bosone di Higgs nel 2012?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Al Gran Sasso"
+   },
+   {
+    "id": "b",
+    "text": "A Los Alamos"
+   },
+   {
+    "id": "c",
+    "text": "Al CERN di Ginevra"
+   },
+   {
+    "id": "d",
+    "text": "A Chicago"
+   }
+  ],
+  "id_correct": "c",
+  "formal_explanation": "Il bosone di Higgs fu osservato al CERN di Ginevra nel 2012 dagli esperimenti ATLAS e CMS dell'LHC; Higgs ed Englert ricevettero il Nobel nel 2013.",
+  "informal_explanation": "L'acceleratore più grande del mondo, al CERN, trovò la particella prevista cinquant'anni prima.",
+  "question_response_explanation": "La risposta corretta è «Al CERN di Ginevra». Al CERN, con l'acceleratore LHC. «Al Gran Sasso» è sbagliata: al Gran Sasso ci sono laboratori sotterranei per neutrini e materia oscura. «A Los Alamos» è sbagliata: a Los Alamos fu sviluppata la bomba atomica. «A Chicago» è sbagliata: a Chicago Fermi costruì il primo reattore nel 1942."
+ },
+ {
+  "id_question": "1225",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Fisica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Paradossi della fisica",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 12.11"
+  },
+  "text": "Nel paradosso dei gemelli, perché il viaggiatore torna più giovane?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Per la dilatazione del tempo ad alta velocità"
+   },
+   {
+    "id": "b",
+    "text": "Per la mancanza di gravità"
+   },
+   {
+    "id": "c",
+    "text": "Perché nello spazio non si invecchia"
+   },
+   {
+    "id": "d",
+    "text": "Per un errore degli orologi"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "Per la relatività ristretta il tempo proprio di chi viaggia ad alta velocità scorre più lentamente (dilatazione del tempo); la situazione non è simmetrica perché solo il viaggiatore accelera e inverte la rotta.",
+  "informal_explanation": "Per chi corre quasi alla velocità della luce gli orologi vanno più piano: torna più giovane.",
+  "question_response_explanation": "La risposta corretta è «Per la dilatazione del tempo ad alta velocità». La relatività ristretta; solo lui accelera e inverte la rotta. «Per la mancanza di gravità» è sbagliata: la mancanza di gravità non spiega l'effetto (anzi, la gravità rallenta il tempo). «Perché nello spazio non si invecchia» è sbagliata: nello spazio si invecchia: è la velocità a cambiare il ritmo del tempo. «Per un errore degli orologi» è sbagliata: non è un errore: l'effetto è stato misurato con orologi atomici."
+ },
+ {
+  "id_question": "1226",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Fisica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Paradossi della fisica",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 12.11"
+  },
+  "text": "Che cosa voleva mostrare Schrödinger con il suo gatto?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Che il tempo si ferma"
+   },
+   {
+    "id": "b",
+    "text": "Che la luce è un'onda"
+   },
+   {
+    "id": "c",
+    "text": "Che i gatti vedono al buio"
+   },
+   {
+    "id": "d",
+    "text": "Quanto è strano applicare la meccanica quantistica agli oggetti quotidiani"
+   }
+  ],
+  "id_correct": "d",
+  "formal_explanation": "Schrödinger (1935) immaginò il gatto in una sovrapposizione «vivo e morto» per criticare l'applicazione dell'interpretazione di Copenaghen agli oggetti macroscopici.",
+  "informal_explanation": "Schrödinger voleva dire: guardate che assurdità viene fuori se applico le regole degli atomi a un gatto.",
+  "question_response_explanation": "La risposta corretta è «Quanto è strano applicare la meccanica quantistica agli oggetti quotidiani». Il gatto sarebbe in una sovrapposizione finché nessuno osserva. «Che il tempo si ferma» è sbagliata: il tempo non si ferma nell'esperimento. «Che la luce è un'onda» è sbagliata: la natura ondulatoria della luce è un altro tema. «Che i gatti vedono al buio» è sbagliata: la vista dei gatti non c'entra."
+ },
+ {
+  "id_question": "1227",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Fisica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Paradossi della fisica",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 12.11"
+  },
+  "text": "Perché il cielo notturno è buio, secondo la soluzione del paradosso di Olbers?",
+  "option": [
+   {
+    "id": "a",
+    "text": "L'universo ha un'età finita e si espande"
+   },
+   {
+    "id": "b",
+    "text": "La Luna copre le stelle"
+   },
+   {
+    "id": "c",
+    "text": "Le stelle sono poche"
+   },
+   {
+    "id": "d",
+    "text": "L'atmosfera blocca la luce"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "Il cielo notturno è buio perché l'universo ha un'età finita (la luce delle stelle più lontane non ci ha ancora raggiunti) e perché l'espansione sposta la luce verso il rosso, indebolendola.",
+  "informal_explanation": "Le stelle non sono infinite e non sono lì da sempre: per questo il buio vince.",
+  "question_response_explanation": "La risposta corretta è «L'universo ha un'età finita e si espande». La luce delle stelle più lontane non ci ha ancora raggiunti, e l'espansione la indebolisce. «La Luna copre le stelle» è sbagliata: la Luna copre una parte minima del cielo. «Le stelle sono poche» è sbagliata: le stelle sono moltissime: il paradosso nasce proprio da questo. «L'atmosfera blocca la luce» è sbagliata: il cielo è buio anche visto dallo spazio, senza atmosfera."
+ },
+ {
+  "id_question": "1228",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Fisica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Paradossi della fisica",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 12.11"
+  },
+  "text": "Quale principio sembrerebbe violare il demone di Maxwell?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Il secondo principio della termodinamica"
+   },
+   {
+    "id": "b",
+    "text": "La legge di Ohm"
+   },
+   {
+    "id": "c",
+    "text": "La conservazione della carica"
+   },
+   {
+    "id": "d",
+    "text": "La prima legge di Newton"
+   }
+  ],
+  "id_correct": "a",
+  "formal_explanation": "Il demone di Maxwell (1867) ridurrebbe l'entropia separando molecole veloci e lente senza lavoro, violando il secondo principio; la soluzione è che acquisire e cancellare informazione costa energia (principio di Landauer).",
+  "informal_explanation": "Il demone sembra creare ordine gratis, ma anche lui deve spendere energia per sapere quali molecole far passare.",
+  "question_response_explanation": "La risposta corretta è «Il secondo principio della termodinamica». Separerebbe molecole calde e fredde senza lavoro. «La legge di Ohm» è sbagliata: la legge di Ohm riguarda i circuiti. «La conservazione della carica» è sbagliata: la conservazione della carica non è in gioco. «La prima legge di Newton» è sbagliata: la prima legge di Newton riguarda l'inerzia."
+ },
+ {
+  "id_question": "1229",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Fisica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Paradossi della fisica",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 12.11"
+  },
+  "text": "Che cosa mostra il paradosso del nonno?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Che i gemelli invecchiano allo stesso modo"
+   },
+   {
+    "id": "b",
+    "text": "Le contraddizioni dei viaggi nel passato"
+   },
+   {
+    "id": "c",
+    "text": "Che la luce invecchia"
+   },
+   {
+    "id": "d",
+    "text": "Che la gravità dipende dall'età"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "Il paradosso del nonno: impedendo la nascita di un proprio antenato si renderebbe impossibile la propria esistenza, e quindi il viaggio stesso; mostra le contraddizioni dei viaggi nel passato.",
+  "informal_explanation": "Se tu impedisci la tua nascita, chi è partito per il passato?",
+  "question_response_explanation": "La risposta corretta è «Le contraddizioni dei viaggi nel passato». Impedire la propria nascita renderebbe impossibile il viaggio. «Che i gemelli invecchiano allo stesso modo» è sbagliata: è il paradosso dei gemelli che parla di invecchiamento diverso. «Che la luce invecchia» è sbagliata: la luce non invecchia. «Che la gravità dipende dall'età» è sbagliata: la gravità non dipende dall'età."
+ },
+ {
+  "id_question": "1230",
+  "estimed_time": "20",
+  "metadata": {
+   "city": "studentlab",
+   "department": "CULTURA",
+   "course": "SUPERIORI",
+   "sub": "Fisica",
+   "teacher": "StudentLab",
+   "year_of_validity": "attuale",
+   "argoment": "Calore e termodinamica",
+   "estimed_time": "20",
+   "source": "Libro «Cultura generale», § 12.6"
+  },
+  "text": "Qual è l'unità di misura della temperatura nel Sistema internazionale?",
+  "option": [
+   {
+    "id": "a",
+    "text": "Grado Fahrenheit"
+   },
+   {
+    "id": "b",
+    "text": "Kelvin"
+   },
+   {
+    "id": "c",
+    "text": "Grado Celsius"
+   },
+   {
+    "id": "d",
+    "text": "Joule"
+   }
+  ],
+  "id_correct": "b",
+  "formal_explanation": "Nel SI l'unità della temperatura termodinamica è il kelvin (K); il grado Celsius è un'unità derivata con lo stesso passo, spostata di 273,15.",
+  "informal_explanation": "In fisica la temperatura «ufficiale» parte dallo zero assoluto: il kelvin.",
+  "question_response_explanation": "La risposta corretta è «Kelvin». Il kelvin. «Grado Fahrenheit» è sbagliata: il Fahrenheit si usa negli Stati Uniti, fuori dal SI. «Grado Celsius» è sbagliata: il grado Celsius è d'uso comune, ma non è l'unità di base del SI. «Joule» è sbagliata: il joule misura l'energia."
+ }
+]

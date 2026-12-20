@@ -1,0 +1,1386 @@
+{
+ "schema": "studentlab.dictionary/1",
+ "metadata": {
+  "university": "Università di Catania",
+  "department": "Dipartimento di Matematica e Informatica",
+  "department_code": "DMI",
+  "course": "L-31 - Scienze e tecnologie informatiche",
+  "course_code": "L-31",
+  "academic_year": "attuale",
+  "subject": "Architettura degli Elaboratori",
+  "teachers": [
+   "Massimo Orazio Spata"
+  ],
+  "source": "dmi/l-31/question/architettura_degli_elaboratori.json",
+  "generated_from": "glossario del libro «Architettura degli elaboratori»"
+ },
+ "topics": [
+  {
+   "id": "libro-ae-1",
+   "title": "1. Sistemi di numerazione e rappresentazione dei dati"
+  },
+  {
+   "id": "libro-ae-2",
+   "title": "2. Algebra booleana e circuiti logici"
+  },
+  {
+   "id": "libro-ae-3",
+   "title": "3. Circuiti aritmetici"
+  },
+  {
+   "id": "libro-ae-4",
+   "title": "4. Tecnologia dei circuiti integrati e reti sequenziali"
+  },
+  {
+   "id": "libro-ae-5",
+   "title": "5. Modelli di calcolo e architettura del calcolatore"
+  },
+  {
+   "id": "libro-ae-6",
+   "title": "6. Il processore: struttura, controllo e pipeline"
+  },
+  {
+   "id": "libro-ae-7",
+   "title": "7. Istruzioni macchina e linguaggio assembly"
+  },
+  {
+   "id": "libro-ae-8",
+   "title": "8. Il livello software"
+  }
+ ],
+ "entries": [
+  {
+   "id": "Base",
+   "term": "Base",
+   "aliases": [],
+   "topic": "libro-ae-1",
+   "formal_definition": "Numero di simboli di un sistema posizionale e fattore per cui si moltiplica il peso a ogni posizione.",
+   "informal_definition": "Quanti simboli usa un sistema di numerazione: 10 per i decimali, 2 per il binario.",
+   "quiz_question_ids": [
+    "20",
+    "25",
+    "51",
+    "55",
+    "68",
+    "69"
+   ],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 1 Sistemi di numerazione e rappresentazione dei dati"
+   }
+  },
+  {
+   "id": "Bit",
+   "term": "Bit",
+   "aliases": [],
+   "topic": "libro-ae-1",
+   "formal_definition": "Cifra binaria, 0 o 1.",
+   "informal_definition": "La cifra più piccola del computer: vale 0 oppure 1.",
+   "quiz_question_ids": [
+    "4",
+    "5",
+    "18",
+    "29",
+    "31",
+    "33",
+    "35",
+    "41",
+    "50",
+    "57"
+   ],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 1 Sistemi di numerazione e rappresentazione dei dati"
+   }
+  },
+  {
+   "id": "Bit di segno",
+   "term": "Bit di segno",
+   "aliases": [],
+   "topic": "libro-ae-1",
+   "formal_definition": "Bit più a sinistra di un intero relativo: 0 positivo o nullo, 1 negativo o nullo.",
+   "informal_definition": "Il primo bit a sinistra dice se il numero è positivo (0) o negativo (1).",
+   "quiz_question_ids": [
+    "31"
+   ],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 1 Sistemi di numerazione e rappresentazione dei dati"
+   }
+  },
+  {
+   "id": "Complemento a uno",
+   "term": "Complemento a uno",
+   "aliases": [],
+   "topic": "libro-ae-1",
+   "formal_definition": "Rappresentazione dei negativi che inverte tutti i bit del positivo.",
+   "informal_definition": "Per fare il negativo di un numero inverti tutti i bit: gli 0 diventano 1 e viceversa.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 1 Sistemi di numerazione e rappresentazione dei dati"
+   }
+  },
+  {
+   "id": "Complemento a due",
+   "term": "Complemento a due",
+   "aliases": [],
+   "topic": "libro-ae-1",
+   "formal_definition": "Complemento a uno più 1. È la rappresentazione degli interi usata dai calcolatori.",
+   "informal_definition": "Inverti tutti i bit e aggiungi 1: è il modo in cui i computer scrivono i numeri negativi.",
+   "quiz_question_ids": [
+    "8",
+    "14",
+    "29"
+   ],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 1 Sistemi di numerazione e rappresentazione dei dati"
+   }
+  },
+  {
+   "id": "Eccesso (bias)",
+   "term": "Eccesso (bias)",
+   "aliases": [],
+   "topic": "libro-ae-1",
+   "formal_definition": "Costante sommata all'esponente nel formato IEEE 754: 127 a 32 bit, 1023 a 64 bit.",
+   "informal_definition": "Un numero fisso aggiunto all'esponente, così non serve un segno per gli esponenti negativi.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 1 Sistemi di numerazione e rappresentazione dei dati"
+   }
+  },
+  {
+   "id": "Esponente",
+   "term": "Esponente",
+   "aliases": [],
+   "topic": "libro-ae-1",
+   "formal_definition": "Potenza di 2 per cui si moltiplica la mantissa in virgola mobile.",
+   "informal_definition": "Dice di quante posizioni spostare la virgola, in base 2.",
+   "quiz_question_ids": [
+    "31",
+    "36"
+   ],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 1 Sistemi di numerazione e rappresentazione dei dati"
+   }
+  },
+  {
+   "id": "Mantissa",
+   "term": "Mantissa",
+   "aliases": [],
+   "topic": "libro-ae-1",
+   "formal_definition": "Bit significativi del numero in virgola mobile, escluso l'1 implicito.",
+   "informal_definition": "Le cifre significative del numero in virgola mobile.",
+   "quiz_question_ids": [
+    "36"
+   ],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 1 Sistemi di numerazione e rappresentazione dei dati"
+   }
+  },
+  {
+   "id": "Riporto",
+   "term": "Riporto",
+   "aliases": [],
+   "topic": "libro-ae-1",
+   "formal_definition": "Bit che passa da una colonna alla successiva nell'addizione.",
+   "informal_definition": "Il «riporto di 1» delle somme in colonna, ma in binario.",
+   "quiz_question_ids": [
+    "5",
+    "18",
+    "35",
+    "50"
+   ],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 1 Sistemi di numerazione e rappresentazione dei dati"
+   }
+  },
+  {
+   "id": "Trabocco (overflow)",
+   "term": "Trabocco (overflow)",
+   "aliases": [],
+   "topic": "libro-ae-1",
+   "formal_definition": "Risultato che non sta nell'intervallo rappresentabile con n bit.",
+   "informal_definition": "Il risultato è troppo grande (o troppo piccolo) per stare nei bit a disposizione.",
+   "quiz_question_ids": [
+    "8",
+    "57"
+   ],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 1 Sistemi di numerazione e rappresentazione dei dati"
+   }
+  },
+  {
+   "id": "ASCII, Unicode, UTF-8",
+   "term": "ASCII, Unicode, UTF-8",
+   "aliases": [],
+   "topic": "libro-ae-1",
+   "formal_definition": "Codifiche che associano un numero a ogni carattere.",
+   "informal_definition": "Tabelle che danno un numero a ogni carattere, così il computer può salvare il testo.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 1 Sistemi di numerazione e rappresentazione dei dati"
+   }
+  },
+  {
+   "id": "Variabile booleana",
+   "term": "Variabile booleana",
+   "aliases": [],
+   "topic": "libro-ae-2",
+   "formal_definition": "Variabile che vale solo 0 o 1.",
+   "informal_definition": "Una variabile che può valere solo 0 o 1, cioè falso o vero.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 2 Algebra booleana e circuiti logici"
+   }
+  },
+  {
+   "id": "Funzione logica",
+   "term": "Funzione logica",
+   "aliases": [],
+   "topic": "libro-ae-2",
+   "formal_definition": "Funzione da variabili binarie a un valore binario.",
+   "informal_definition": "Una regola che, dati alcuni bit in ingresso, dà come risultato 0 o 1.",
+   "quiz_question_ids": [
+    "7",
+    "10"
+   ],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 2 Algebra booleana e circuiti logici"
+   }
+  },
+  {
+   "id": "Tabella di verità",
+   "term": "Tabella di verità",
+   "aliases": [],
+   "topic": "libro-ae-2",
+   "formal_definition": "Elenco dei valori della funzione per tutte le combinazioni degli ingressi.",
+   "informal_definition": "La tabella che elenca l'uscita per ogni possibile combinazione degli ingressi.",
+   "quiz_question_ids": [
+    "7"
+   ],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 2 Algebra booleana e circuiti logici"
+   }
+  },
+  {
+   "id": "Espressione logica",
+   "term": "Espressione logica",
+   "aliases": [],
+   "topic": "libro-ae-2",
+   "formal_definition": "Combinazione di operatori che realizza una funzione.",
+   "informal_definition": "La «formula» con AND, OR e NOT che descrive una funzione.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 2 Algebra booleana e circuiti logici"
+   }
+  },
+  {
+   "id": "Mintermine",
+   "term": "Mintermine",
+   "aliases": [],
+   "topic": "libro-ae-2",
+   "formal_definition": "Prodotto di tutte le variabili che vale 1 in una sola riga.",
+   "informal_definition": "Un AND di tutte le variabili che vale 1 in una sola riga della tabella.",
+   "quiz_question_ids": [
+    "7"
+   ],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 2 Algebra booleana e circuiti logici"
+   }
+  },
+  {
+   "id": "Maxtermine",
+   "term": "Maxtermine",
+   "aliases": [],
+   "topic": "libro-ae-2",
+   "formal_definition": "Somma di tutte le variabili che vale 0 in una sola riga.",
+   "informal_definition": "Un OR di tutte le variabili che vale 0 in una sola riga della tabella.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 2 Algebra booleana e circuiti logici"
+   }
+  },
+  {
+   "id": "Forma canonica",
+   "term": "Forma canonica",
+   "aliases": [],
+   "topic": "libro-ae-2",
+   "formal_definition": "Espressione standard e unica: SOP (somma di mintermini) o POS (prodotto di maxtermini).",
+   "informal_definition": "Il modo standard di scrivere la funzione: somma di mintermini (SOP) o prodotto di maxtermini (POS).",
+   "quiz_question_ids": [
+    "7"
+   ],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 2 Algebra booleana e circuiti logici"
+   }
+  },
+  {
+   "id": "Forma minima",
+   "term": "Forma minima",
+   "aliases": [],
+   "topic": "libro-ae-2",
+   "formal_definition": "Espressione equivalente di costo più basso.",
+   "informal_definition": "La versione più corta della formula, che usa meno porte.",
+   "quiz_question_ids": [
+    "41"
+   ],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 2 Algebra booleana e circuiti logici"
+   }
+  },
+  {
+   "id": "Mappa di Karnaugh",
+   "term": "Mappa di Karnaugh",
+   "aliases": [],
+   "topic": "libro-ae-2",
+   "formal_definition": "Tabella di verità a griglia in cui caselle vicine differiscono per una variabile.",
+   "informal_definition": "Una tabella disegnata a griglia per raggruppare gli 1 e semplificare la formula a occhio.",
+   "quiz_question_ids": [
+    "58"
+   ],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 2 Algebra booleana e circuiti logici"
+   }
+  },
+  {
+   "id": "Don't care",
+   "term": "Don't care",
+   "aliases": [],
+   "topic": "libro-ae-2",
+   "formal_definition": "Combinazione d'ingresso per cui l'uscita non interessa.",
+   "informal_definition": "Una combinazione che non capita mai: puoi trattarla come 0 o 1, come ti conviene.",
+   "quiz_question_ids": [
+    "10"
+   ],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 2 Algebra booleana e circuiti logici"
+   }
+  },
+  {
+   "id": "Porta logica",
+   "term": "Porta logica",
+   "aliases": [],
+   "topic": "libro-ae-2",
+   "formal_definition": "Circuito che realizza un operatore logico.",
+   "informal_definition": "Il piccolo circuito che fa AND, OR, NOT e simili.",
+   "quiz_question_ids": [
+    "61"
+   ],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 2 Algebra booleana e circuiti logici"
+   }
+  },
+  {
+   "id": "Rete combinatoria",
+   "term": "Rete combinatoria",
+   "aliases": [],
+   "topic": "libro-ae-2",
+   "formal_definition": "Rete di porte con n ingressi e m uscite.",
+   "informal_definition": "Un circuito di porte senza memoria: l'uscita dipende solo dagli ingressi del momento.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 2 Algebra booleana e circuiti logici"
+   }
+  },
+  {
+   "id": "Porta universale",
+   "term": "Porta universale",
+   "aliases": [],
+   "topic": "libro-ae-2",
+   "formal_definition": "Porta con cui si può realizzare qualunque funzione (NAND, NOR).",
+   "informal_definition": "Con sole NAND (o sole NOR) puoi costruire qualunque circuito.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 2 Algebra booleana e circuiti logici"
+   }
+  },
+  {
+   "id": "Full adder",
+   "term": "Full adder",
+   "aliases": [],
+   "topic": "libro-ae-3",
+   "formal_definition": "Circuito che somma due bit e un riporto in ingresso.",
+   "informal_definition": "Il circuito che somma due bit più il riporto e dà somma e nuovo riporto.",
+   "quiz_question_ids": [
+    "5",
+    "18",
+    "35"
+   ],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 3 Circuiti aritmetici"
+   }
+  },
+  {
+   "id": "Ripple carry adder",
+   "term": "Ripple carry adder",
+   "aliases": [],
+   "topic": "libro-ae-3",
+   "formal_definition": "Catena di full adder in cui il riporto passa da uno stadio al successivo.",
+   "informal_definition": "Tanti full adder in fila: il riporto passa da uno all'altro come un'onda, per questo è lento.",
+   "quiz_question_ids": [
+    "18",
+    "35"
+   ],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 3 Circuiti aritmetici"
+   }
+  },
+  {
+   "id": "Ritardo di porta",
+   "term": "Ritardo di porta",
+   "aliases": [],
+   "topic": "libro-ae-3",
+   "formal_definition": "Tempo impiegato da una porta semplice a produrre l'uscita.",
+   "informal_definition": "Il piccolo tempo che una porta impiega a dare il risultato.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 3 Circuiti aritmetici"
+   }
+  },
+  {
+   "id": "Generazione (G)",
+   "term": "Generazione (G)",
+   "aliases": [],
+   "topic": "libro-ae-3",
+   "formal_definition": "Lo stadio produce un riporto da solo.",
+   "informal_definition": "Lo stadio crea un riporto da solo, perché entrambi i bit valgono 1.",
+   "quiz_question_ids": [
+    "50"
+   ],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 3 Circuiti aritmetici"
+   }
+  },
+  {
+   "id": "Propagazione (P)",
+   "term": "Propagazione (P)",
+   "aliases": [],
+   "topic": "libro-ae-3",
+   "formal_definition": "Lo stadio lascia passare il riporto in ingresso.",
+   "informal_definition": "Lo stadio passa avanti il riporto che riceve.",
+   "quiz_question_ids": [
+    "50"
+   ],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 3 Circuiti aritmetici"
+   }
+  },
+  {
+   "id": "Carry lookahead",
+   "term": "Carry lookahead",
+   "aliases": [],
+   "topic": "libro-ae-3",
+   "formal_definition": "Logica che calcola i riporti in parallelo da G, P e c0.",
+   "informal_definition": "Calcola tutti i riporti insieme in anticipo, invece di aspettarli uno a uno: è più veloce.",
+   "quiz_question_ids": [
+    "50"
+   ],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 3 Circuiti aritmetici"
+   }
+  },
+  {
+   "id": "Fan-in",
+   "term": "Fan-in",
+   "aliases": [],
+   "topic": "libro-ae-3",
+   "formal_definition": "Numero di ingressi di una porta.",
+   "informal_definition": "Quanti ingressi ha una porta.",
+   "quiz_question_ids": [
+    "61"
+   ],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 3 Circuiti aritmetici"
+   }
+  },
+  {
+   "id": "Registro a scorrimento",
+   "term": "Registro a scorrimento",
+   "aliases": [],
+   "topic": "libro-ae-3",
+   "formal_definition": "Registro che sposta i suoi bit di una posizione a ogni passo.",
+   "informal_definition": "Un registro che sposta tutti i suoi bit di un posto a ogni colpo di clock.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 3 Circuiti aritmetici"
+   }
+  },
+  {
+   "id": "Algoritmo di Booth",
+   "term": "Algoritmo di Booth",
+   "aliases": [],
+   "topic": "libro-ae-3",
+   "formal_definition": "Ricodifica del moltiplicatore con cifre −1, 0, +1.",
+   "informal_definition": "Un trucco per moltiplicare più in fretta saltando le lunghe file di 1.",
+   "quiz_question_ids": [
+    "2",
+    "21"
+   ],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 3 Circuiti aritmetici"
+   }
+  },
+  {
+   "id": "Bit-pair",
+   "term": "Bit-pair",
+   "aliases": [],
+   "topic": "libro-ae-3",
+   "formal_definition": "Ricodifica a coppie con cifre da −2 a +2.",
+   "informal_definition": "Come Booth, ma guarda i bit a coppie: dimezza i passi della moltiplicazione.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 3 Circuiti aritmetici"
+   }
+  },
+  {
+   "id": "Ripristino",
+   "term": "Ripristino",
+   "aliases": [],
+   "topic": "libro-ae-3",
+   "formal_definition": "Somma di M per annullare una sottrazione riuscita negativa.",
+   "informal_definition": "Nella divisione, se la sottrazione va sotto zero, si rimette a posto risommando.",
+   "quiz_question_ids": [
+    "74"
+   ],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 3 Circuiti aritmetici"
+   }
+  },
+  {
+   "id": "Soglia",
+   "term": "Soglia",
+   "aliases": [],
+   "topic": "libro-ae-4",
+   "formal_definition": "Tensione che separa i valori 0 e 1.",
+   "informal_definition": "La tensione che fa da confine: sopra è 1, sotto è 0.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 4 Tecnologia dei circuiti integrati e reti sequenziali"
+   }
+  },
+  {
+   "id": "Banda vietata",
+   "term": "Banda vietata",
+   "aliases": [],
+   "topic": "libro-ae-4",
+   "formal_definition": "Intervallo attorno alla soglia che non si usa.",
+   "informal_definition": "Una zona di tensioni vicino alla soglia che si evita, per non confondere 0 e 1.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 4 Tecnologia dei circuiti integrati e reti sequenziali"
+   }
+  },
+  {
+   "id": "Transistore MOS",
+   "term": "Transistore MOS",
+   "aliases": [],
+   "topic": "libro-ae-4",
+   "formal_definition": "Interruttore elettronico a metallo-ossido-semiconduttore.",
+   "informal_definition": "Un interruttore elettronico minuscolo comandato da una tensione.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 4 Tecnologia dei circuiti integrati e reti sequenziali"
+   }
+  },
+  {
+   "id": "Conduzione / interdizione",
+   "term": "Conduzione / interdizione",
+   "aliases": [],
+   "topic": "libro-ae-4",
+   "formal_definition": "Interruttore chiuso / aperto.",
+   "informal_definition": "Il transistore lascia passare la corrente (chiuso) oppure no (aperto).",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 4 Tecnologia dei circuiti integrati e reti sequenziali"
+   }
+  },
+  {
+   "id": "CMOS",
+   "term": "CMOS",
+   "aliases": [],
+   "topic": "libro-ae-4",
+   "formal_definition": "Tecnologia con rami NMOS e PMOS complementari.",
+   "informal_definition": "La tecnologia dei chip moderni: transistori a coppie che consumano poco.",
+   "quiz_question_ids": [
+    "34",
+    "49"
+   ],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 4 Tecnologia dei circuiti integrati e reti sequenziali"
+   }
+  },
+  {
+   "id": "Ritardo di propagazione",
+   "term": "Ritardo di propagazione",
+   "aliases": [],
+   "topic": "libro-ae-4",
+   "formal_definition": "Tempo perché l'uscita si adatti ai nuovi ingressi.",
+   "informal_definition": "Quanto tempo ci vuole perché l'uscita cambi dopo un cambio degli ingressi.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 4 Tecnologia dei circuiti integrati e reti sequenziali"
+   }
+  },
+  {
+   "id": "Percorso critico",
+   "term": "Percorso critico",
+   "aliases": [],
+   "topic": "libro-ae-4",
+   "formal_definition": "Percorso più lento tra ingresso e uscita.",
+   "informal_definition": "La strada più lenta nel circuito: decide quanto può andare veloce tutto il resto.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 4 Tecnologia dei circuiti integrati e reti sequenziali"
+   }
+  },
+  {
+   "id": "Fan-in / fan-out",
+   "term": "Fan-in / fan-out",
+   "aliases": [],
+   "topic": "libro-ae-4",
+   "formal_definition": "Numero di ingressi di una porta / di ingressi collegati alla sua uscita.",
+   "informal_definition": "Quanti ingressi ha una porta / a quante altre porte arriva la sua uscita.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 4 Tecnologia dei circuiti integrati e reti sequenziali"
+   }
+  },
+  {
+   "id": "Alta impedenza (Z)",
+   "term": "Alta impedenza (Z)",
+   "aliases": [],
+   "topic": "libro-ae-4",
+   "formal_definition": "Uscita elettricamente scollegata.",
+   "informal_definition": "L'uscita è come staccata: non dà né 0 né 1, così altri possono usare lo stesso filo.",
+   "quiz_question_ids": [
+    "12"
+   ],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 4 Tecnologia dei circuiti integrati e reti sequenziali"
+   }
+  },
+  {
+   "id": "Decodificatore",
+   "term": "Decodificatore",
+   "aliases": [],
+   "topic": "libro-ae-4",
+   "formal_definition": "Attiva una delle 2ⁿ uscite secondo il codice in ingresso.",
+   "informal_definition": "Riceve un numero in binario e accende solo l'uscita corrispondente.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 4 Tecnologia dei circuiti integrati e reti sequenziali"
+   }
+  },
+  {
+   "id": "Multiplatore",
+   "term": "Multiplatore",
+   "aliases": [],
+   "topic": "libro-ae-4",
+   "formal_definition": "Sceglie quale ingresso di dato portare in uscita.",
+   "informal_definition": "Un deviatore: sceglie quale ingresso far arrivare all'uscita.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 4 Tecnologia dei circuiti integrati e reti sequenziali"
+   }
+  },
+  {
+   "id": "Rete sequenziale",
+   "term": "Rete sequenziale",
+   "aliases": [],
+   "topic": "libro-ae-4",
+   "formal_definition": "Rete con retroazione, le cui uscite dipendono anche dallo stato.",
+   "informal_definition": "Un circuito con memoria: l'uscita dipende anche da quello che è successo prima.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 4 Tecnologia dei circuiti integrati e reti sequenziali"
+   }
+  },
+  {
+   "id": "Bistabile",
+   "term": "Bistabile",
+   "aliases": [],
+   "topic": "libro-ae-4",
+   "formal_definition": "Rete sequenziale che memorizza un bit.",
+   "informal_definition": "Il circuito più piccolo che ricorda un bit.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 4 Tecnologia dei circuiti integrati e reti sequenziali"
+   }
+  },
+  {
+   "id": "Clock",
+   "term": "Clock",
+   "aliases": [],
+   "topic": "libro-ae-4",
+   "formal_definition": "Segnale periodico che scandisce i cicli.",
+   "informal_definition": "Il «battito» regolare che dà il tempo a tutto il circuito.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 4 Tecnologia dei circuiti integrati e reti sequenziali"
+   }
+  },
+  {
+   "id": "Algoritmo",
+   "term": "Algoritmo",
+   "aliases": [],
+   "topic": "libro-ae-5",
+   "formal_definition": "Sequenza di istruzioni che descrive come svolgere un lavoro.",
+   "informal_definition": "La ricetta passo per passo per risolvere un problema.",
+   "quiz_question_ids": [
+    "2",
+    "21",
+    "36",
+    "38",
+    "39"
+   ],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 5 Modelli di calcolo e architettura del calcolatore"
+   }
+  },
+  {
+   "id": "Instruction set",
+   "term": "Instruction set",
+   "aliases": [],
+   "topic": "libro-ae-5",
+   "formal_definition": "Insieme delle istruzioni eseguibili da una macchina.",
+   "informal_definition": "L'elenco di tutti i comandi che il processore sa eseguire.",
+   "quiz_question_ids": [
+    "27"
+   ],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 5 Modelli di calcolo e architettura del calcolatore"
+   }
+  },
+  {
+   "id": "Contatore di programma",
+   "term": "Contatore di programma",
+   "aliases": [],
+   "topic": "libro-ae-5",
+   "formal_definition": "Registro con l'indirizzo della prossima istruzione.",
+   "informal_definition": "Il registro che dice al processore qual è la prossima istruzione da eseguire.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 5 Modelli di calcolo e architettura del calcolatore"
+   }
+  },
+  {
+   "id": "Fetch",
+   "term": "Fetch",
+   "aliases": [],
+   "topic": "libro-ae-5",
+   "formal_definition": "Prelievo dell'istruzione dalla memoria.",
+   "informal_definition": "Il processore va a prendere in memoria la prossima istruzione.",
+   "quiz_question_ids": [
+    "15",
+    "52",
+    "68"
+   ],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 5 Modelli di calcolo e architettura del calcolatore"
+   }
+  },
+  {
+   "id": "Quintupla",
+   "term": "Quintupla",
+   "aliases": [],
+   "topic": "libro-ae-5",
+   "formal_definition": "Regola di una macchina di Turing.",
+   "informal_definition": "Una regola della macchina di Turing: stato, simbolo letto, cosa scrivere, dove spostarsi, nuovo stato.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 5 Modelli di calcolo e architettura del calcolatore"
+   }
+  },
+  {
+   "id": "Funzione parziale",
+   "term": "Funzione parziale",
+   "aliases": [],
+   "topic": "libro-ae-5",
+   "formal_definition": "Funzione non definita per tutti gli input.",
+   "informal_definition": "Una funzione che per alcuni input non dà nessun risultato.",
+   "quiz_question_ids": [
+    "76"
+   ],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 5 Modelli di calcolo e architettura del calcolatore"
+   }
+  },
+  {
+   "id": "Spazio di indirizzamento",
+   "term": "Spazio di indirizzamento",
+   "aliases": [],
+   "topic": "libro-ae-5",
+   "formal_definition": "Insieme degli indirizzi raggiungibili.",
+   "informal_definition": "Tutti gli indirizzi di memoria che il processore può raggiungere.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 5 Modelli di calcolo e architettura del calcolatore"
+   }
+  },
+  {
+   "id": "Refresh",
+   "term": "Refresh",
+   "aliases": [],
+   "topic": "libro-ae-5",
+   "formal_definition": "Rinfresco periodico delle celle DRAM.",
+   "informal_definition": "La DRAM «dimentica» piano piano: bisogna ricaricarla di continuo.",
+   "quiz_question_ids": [
+    "64"
+   ],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 5 Modelli di calcolo e architettura del calcolatore"
+   }
+  },
+  {
+   "id": "Cache",
+   "term": "Cache",
+   "aliases": [],
+   "topic": "libro-ae-5",
+   "formal_definition": "Memoria veloce di transito tra processore e memoria.",
+   "informal_definition": "Una piccola memoria velocissima che tiene a portata di mano i dati usati più spesso.",
+   "quiz_question_ids": [
+    "19",
+    "44"
+   ],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 5 Modelli di calcolo e architettura del calcolatore"
+   }
+  },
+  {
+   "id": "BIOS",
+   "term": "BIOS",
+   "aliases": [],
+   "topic": "libro-ae-5",
+   "formal_definition": "Firmware di avvio in memoria non volatile.",
+   "informal_definition": "Il programmino che parte per primo all'accensione e avvia il computer.",
+   "quiz_question_ids": [
+    "56"
+   ],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 5 Modelli di calcolo e architettura del calcolatore"
+   }
+  },
+  {
+   "id": "Master / slave",
+   "term": "Master / slave",
+   "aliases": [],
+   "topic": "libro-ae-5",
+   "formal_definition": "Chi avvia il trasferimento / chi lo subisce.",
+   "informal_definition": "Chi comanda il trasferimento sul bus e chi esegue.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 5 Modelli di calcolo e architettura del calcolatore"
+   }
+  },
+  {
+   "id": "Chipset",
+   "term": "Chipset",
+   "aliases": [],
+   "topic": "libro-ae-5",
+   "formal_definition": "Circuiti della scheda madre che realizzano il bus di sistema.",
+   "informal_definition": "I chip della scheda madre che collegano processore, memoria e periferiche.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 5 Modelli di calcolo e architettura del calcolatore"
+   }
+  },
+  {
+   "id": "Interrupt",
+   "term": "Interrupt",
+   "aliases": [],
+   "topic": "libro-ae-5",
+   "formal_definition": "Richiesta di una periferica di sospendere il programma.",
+   "informal_definition": "Una periferica «alza la mano» e il processore interrompe quello che fa per servirla.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 5 Modelli di calcolo e architettura del calcolatore"
+   }
+  },
+  {
+   "id": "DMA",
+   "term": "DMA",
+   "aliases": [],
+   "topic": "libro-ae-5",
+   "formal_definition": "Trasferimento diretto tra periferica e memoria.",
+   "informal_definition": "La periferica scrive direttamente in memoria senza far lavorare il processore.",
+   "quiz_question_ids": [
+    "43"
+   ],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 5 Modelli di calcolo e architettura del calcolatore"
+   }
+  },
+  {
+   "id": "Op code",
+   "term": "Op code",
+   "aliases": [],
+   "topic": "libro-ae-6",
+   "formal_definition": "Numero che identifica un'istruzione.",
+   "informal_definition": "Il numero che dice al processore quale istruzione eseguire.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 6 Il processore: struttura, controllo e pipeline"
+   }
+  },
+  {
+   "id": "Data path",
+   "term": "Data path",
+   "aliases": [],
+   "topic": "libro-ae-6",
+   "formal_definition": "Percorso dei dati attraverso registri e ALU.",
+   "informal_definition": "La strada che fanno i dati dentro il processore, tra registri e ALU.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 6 Il processore: struttura, controllo e pipeline"
+   }
+  },
+  {
+   "id": "Registro interstadio",
+   "term": "Registro interstadio",
+   "aliases": [],
+   "topic": "libro-ae-6",
+   "formal_definition": "Registro che conserva i risultati tra due stadi.",
+   "informal_definition": "Il registro che passa i risultati da uno stadio della pipeline al successivo.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 6 Il processore: struttura, controllo e pipeline"
+   }
+  },
+  {
+   "id": "LR",
+   "term": "LR",
+   "aliases": [],
+   "topic": "libro-ae-6",
+   "formal_definition": "Registro di collegamento con l'indirizzo di ritorno.",
+   "informal_definition": "Il registro che ricorda dove tornare quando finisce un sottoprogramma.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 6 Il processore: struttura, controllo e pipeline"
+   }
+  },
+  {
+   "id": "MFC",
+   "term": "MFC",
+   "aliases": [],
+   "topic": "libro-ae-6",
+   "formal_definition": "Segnale di operazione di memoria completata.",
+   "informal_definition": "Il segnale con cui la memoria dice «fatto, ho finito».",
+   "quiz_question_ids": [
+    "23"
+   ],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 6 Il processore: struttura, controllo e pipeline"
+   }
+  },
+  {
+   "id": "Microistruzione",
+   "term": "Microistruzione",
+   "aliases": [],
+   "topic": "libro-ae-6",
+   "formal_definition": "Parola con i segnali di controllo di un passo.",
+   "informal_definition": "Una riga di segnali di controllo che comanda un singolo passo del processore.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 6 Il processore: struttura, controllo e pipeline"
+   }
+  },
+  {
+   "id": "Stallo / bolla",
+   "term": "Stallo / bolla",
+   "aliases": [],
+   "topic": "libro-ae-6",
+   "formal_definition": "Ciclo in cui una istruzione non avanza.",
+   "informal_definition": "La pipeline si ferma un ciclo perché un'istruzione deve aspettare.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 6 Il processore: struttura, controllo e pipeline"
+   }
+  },
+  {
+   "id": "Forwarding",
+   "term": "Forwarding",
+   "aliases": [],
+   "topic": "libro-ae-6",
+   "formal_definition": "Inoltro di un risultato a uno stadio precedente.",
+   "informal_definition": "Un risultato appena calcolato viene passato subito a chi ne ha bisogno, senza aspettare che sia scritto nel registro.",
+   "quiz_question_ids": [
+    "42",
+    "72"
+   ],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 6 Il processore: struttura, controllo e pipeline"
+   }
+  },
+  {
+   "id": "Penalità di salto",
+   "term": "Penalità di salto",
+   "aliases": [],
+   "topic": "libro-ae-6",
+   "formal_definition": "Cicli persi per le istruzioni scartate dopo un salto.",
+   "informal_definition": "I cicli persi quando un salto costringe a buttare le istruzioni già iniziate.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 6 Il processore: struttura, controllo e pipeline"
+   }
+  },
+  {
+   "id": "Throughput",
+   "term": "Throughput",
+   "aliases": [],
+   "topic": "libro-ae-6",
+   "formal_definition": "Istruzioni completate per unità di tempo.",
+   "informal_definition": "Quante istruzioni vengono completate in un certo tempo.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 6 Il processore: struttura, controllo e pipeline"
+   }
+  },
+  {
+   "id": "Linea di cache",
+   "term": "Linea di cache",
+   "aliases": [],
+   "topic": "libro-ae-6",
+   "formal_definition": "Blocco di locazioni vicine caricato insieme.",
+   "informal_definition": "Il blocco di dati vicini che la cache carica tutto insieme.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 6 Il processore: struttura, controllo e pipeline"
+   }
+  },
+  {
+   "id": "Superscalare",
+   "term": "Superscalare",
+   "aliases": [],
+   "topic": "libro-ae-6",
+   "formal_definition": "Processore che emette più istruzioni per ciclo.",
+   "informal_definition": "Un processore che esegue più istruzioni nello stesso ciclo.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 6 Il processore: struttura, controllo e pipeline"
+   }
+  },
+  {
+   "id": "Register renaming",
+   "term": "Register renaming",
+   "aliases": [],
+   "topic": "libro-ae-6",
+   "formal_definition": "Uso di registri temporanei al posto di quelli permanenti.",
+   "informal_definition": "Usare registri «di scorta» per evitare conflitti tra istruzioni che usano lo stesso nome.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 6 Il processore: struttura, controllo e pipeline"
+   }
+  },
+  {
+   "id": "Buffer di riordino",
+   "term": "Buffer di riordino",
+   "aliases": [],
+   "topic": "libro-ae-6",
+   "formal_definition": "Coda che rende definitivi i risultati in ordine.",
+   "informal_definition": "Una coda che rimette in ordine i risultati prima di renderli definitivi.",
+   "quiz_question_ids": [
+    "6"
+   ],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 6 Il processore: struttura, controllo e pipeline"
+   }
+  },
+  {
+   "id": "Parola",
+   "term": "Parola",
+   "aliases": [],
+   "topic": "libro-ae-7",
+   "formal_definition": "Gruppo di bit trattato come unità dal processore.",
+   "informal_definition": "Il gruppo di bit che il processore tratta in un colpo solo, per esempio 32.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 7 Istruzioni macchina e linguaggio assembly"
+   }
+  },
+  {
+   "id": "Big/little-endian",
+   "term": "Big/little-endian",
+   "aliases": [],
+   "topic": "libro-ae-7",
+   "formal_definition": "Ordine dei byte in una parola.",
+   "informal_definition": "In che ordine si salvano i byte di un numero: prima il più grande o prima il più piccolo.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 7 Istruzioni macchina e linguaggio assembly"
+   }
+  },
+  {
+   "id": "Assemblatore",
+   "term": "Assemblatore",
+   "aliases": [],
+   "topic": "libro-ae-7",
+   "formal_definition": "Traduce l'assembly in linguaggio macchina.",
+   "informal_definition": "Il programma che trasforma l'assembly in codice macchina.",
+   "quiz_question_ids": [
+    "37"
+   ],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 7 Istruzioni macchina e linguaggio assembly"
+   }
+  },
+  {
+   "id": "Modo di indirizzamento",
+   "term": "Modo di indirizzamento",
+   "aliases": [],
+   "topic": "libro-ae-7",
+   "formal_definition": "Modo di indicare dove sta un operando.",
+   "informal_definition": "Il modo in cui un'istruzione dice dove trovare il dato su cui lavorare.",
+   "quiz_question_ids": [
+    "26",
+    "51"
+   ],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 7 Istruzioni macchina e linguaggio assembly"
+   }
+  },
+  {
+   "id": "Indirizzo effettivo",
+   "term": "Indirizzo effettivo",
+   "aliases": [],
+   "topic": "libro-ae-7",
+   "formal_definition": "Indirizzo realmente usato per l'accesso.",
+   "informal_definition": "L'indirizzo vero a cui si va in memoria, dopo i calcoli.",
+   "quiz_question_ids": [
+    "51",
+    "68"
+   ],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 7 Istruzioni macchina e linguaggio assembly"
+   }
+  },
+  {
+   "id": "Direttiva",
+   "term": "Direttiva",
+   "aliases": [],
+   "topic": "libro-ae-7",
+   "formal_definition": "Comando per l'assemblatore, non tradotto.",
+   "informal_definition": "Un'istruzione per l'assemblatore, non per il processore: non diventa codice macchina.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 7 Istruzioni macchina e linguaggio assembly"
+   }
+  },
+  {
+   "id": "Etichetta",
+   "term": "Etichetta",
+   "aliases": [],
+   "topic": "libro-ae-7",
+   "formal_definition": "Nome simbolico di un indirizzo.",
+   "informal_definition": "Un nome dato a un punto del programma, così non devi ricordare l'indirizzo.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 7 Istruzioni macchina e linguaggio assembly"
+   }
+  },
+  {
+   "id": "Registro di stato",
+   "term": "Registro di stato",
+   "aliases": [],
+   "topic": "libro-ae-7",
+   "formal_definition": "Registro con i bit di esito.",
+   "informal_definition": "Il registro che ricorda com'è andata l'ultima operazione: zero, negativo, riporto, overflow.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 7 Istruzioni macchina e linguaggio assembly"
+   }
+  },
+  {
+   "id": "Stack pointer",
+   "term": "Stack pointer",
+   "aliases": [],
+   "topic": "libro-ae-7",
+   "formal_definition": "Registro che punta alla cima della pila.",
+   "informal_definition": "Il registro che indica la cima della pila.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 7 Istruzioni macchina e linguaggio assembly"
+   }
+  },
+  {
+   "id": "Link register",
+   "term": "Link register",
+   "aliases": [],
+   "topic": "libro-ae-7",
+   "formal_definition": "Registro con l'indirizzo di ritorno.",
+   "informal_definition": "Il registro che ricorda dove tornare quando finisce un sottoprogramma.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 7 Istruzioni macchina e linguaggio assembly"
+   }
+  },
+  {
+   "id": "Stack frame",
+   "term": "Stack frame",
+   "aliases": [],
+   "topic": "libro-ae-7",
+   "formal_definition": "Area di pila di una routine.",
+   "informal_definition": "Lo spazio sulla pila riservato a una funzione: parametri, variabili locali, indirizzo di ritorno.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 7 Istruzioni macchina e linguaggio assembly"
+   }
+  },
+  {
+   "id": "Maschera",
+   "term": "Maschera",
+   "aliases": [],
+   "topic": "libro-ae-7",
+   "formal_definition": "Valore usato in AND/OR per selezionare bit.",
+   "informal_definition": "Un valore usato con AND o OR per prendere, accendere o spegnere solo certi bit.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 7 Istruzioni macchina e linguaggio assembly"
+   }
+  },
+  {
+   "id": "File oggetto",
+   "term": "File oggetto",
+   "aliases": [],
+   "topic": "libro-ae-8",
+   "formal_definition": "Codice macchina prodotto dall'assemblatore.",
+   "informal_definition": "Il codice macchina di un pezzo di programma, non ancora collegato al resto.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 8 Il livello software"
+   }
+  },
+  {
+   "id": "Header",
+   "term": "Header",
+   "aliases": [],
+   "topic": "libro-ae-8",
+   "formal_definition": "Intestazione del file oggetto con informazioni di caricamento.",
+   "informal_definition": "L'intestazione del file oggetto con le informazioni per caricarlo.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 8 Il livello software"
+   }
+  },
+  {
+   "id": "Tabella dei simboli",
+   "term": "Tabella dei simboli",
+   "aliases": [],
+   "topic": "libro-ae-8",
+   "formal_definition": "Associazione tra nomi e valori.",
+   "informal_definition": "L'elenco dei nomi usati nel programma con il loro valore o indirizzo.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 8 Il livello software"
+   }
+  },
+  {
+   "id": "Nome esterno",
+   "term": "Nome esterno",
+   "aliases": [],
+   "topic": "libro-ae-8",
+   "formal_definition": "Simbolo definito in un altro file.",
+   "informal_definition": "Un nome usato qui ma definito in un altro file.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 8 Il livello software"
+   }
+  },
+  {
+   "id": "Linker",
+   "term": "Linker",
+   "aliases": [],
+   "topic": "libro-ae-8",
+   "formal_definition": "Collega file oggetto e librerie.",
+   "informal_definition": "Mette insieme i pezzi di programma e le librerie in un unico eseguibile.",
+   "quiz_question_ids": [
+    "37"
+   ],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 8 Il livello software"
+   }
+  },
+  {
+   "id": "Loader",
+   "term": "Loader",
+   "aliases": [],
+   "topic": "libro-ae-8",
+   "formal_definition": "Carica il programma in memoria.",
+   "informal_definition": "Mette il programma in memoria per farlo partire.",
+   "quiz_question_ids": [
+    "71"
+   ],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 8 Il livello software"
+   }
+  },
+  {
+   "id": "Archiver",
+   "term": "Archiver",
+   "aliases": [],
+   "topic": "libro-ae-8",
+   "formal_definition": "Crea i file di libreria.",
+   "informal_definition": "Raccoglie più file oggetto in una libreria.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 8 Il livello software"
+   }
+  },
+  {
+   "id": "Compilatore ottimizzante",
+   "term": "Compilatore ottimizzante",
+   "aliases": [],
+   "topic": "libro-ae-8",
+   "formal_definition": "Riordina il codice per renderlo più efficiente.",
+   "informal_definition": "Un compilatore che riordina il codice per farlo andare più veloce.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 8 Il livello software"
+   }
+  },
+  {
+   "id": "Polling",
+   "term": "Polling",
+   "aliases": [],
+   "topic": "libro-ae-8",
+   "formal_definition": "Controllo ripetuto dello stato di un dispositivo.",
+   "informal_definition": "Il processore chiede in continuazione alla periferica «sei pronta?».",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 8 Il livello software"
+   }
+  },
+  {
+   "id": "Trap",
+   "term": "Trap",
+   "aliases": [],
+   "topic": "libro-ae-8",
+   "formal_definition": "Interruzione software usata dal debugger.",
+   "informal_definition": "Un'interruzione provocata dal programma stesso, usata per esempio dal debugger.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 8 Il livello software"
+   }
+  },
+  {
+   "id": "Scheduler",
+   "term": "Scheduler",
+   "aliases": [],
+   "topic": "libro-ae-8",
+   "formal_definition": "Routine che sceglie il prossimo programma.",
+   "informal_definition": "La parte del sistema operativo che decide quale programma va avanti.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 8 Il livello software"
+   }
+  },
+  {
+   "id": "Time slicing",
+   "term": "Time slicing",
+   "aliases": [],
+   "topic": "libro-ae-8",
+   "formal_definition": "Divisione del tempo di processore in quanti.",
+   "informal_definition": "Il processore dà a turno un pezzettino di tempo a ogni programma.",
+   "quiz_question_ids": [],
+   "_review": {
+    "where": "Libro «Architettura degli elaboratori», cap. 8 Il livello software"
+   }
+  }
+ ]
+}

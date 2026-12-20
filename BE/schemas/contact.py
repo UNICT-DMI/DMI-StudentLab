@@ -101,3 +101,4 @@ class ContactUserResponse(
 ):
     success: bool
     message: str
+    thread_id: int | None = None

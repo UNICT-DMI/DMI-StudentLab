@@ -44,6 +44,9 @@ subject_offering_teachers = Table(
 class Subject(Base):
     __tablename__ = "subjects"
 
+    # Crediti della materia: il peso nel punteggio delle Esercitazioni è CFU ÷ 6 (vuoto = ×1).
+    cfu = Column(Integer, nullable=True)
+
     id = Column(
         Integer,
         primary_key=True,

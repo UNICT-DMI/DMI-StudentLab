@@ -29,3 +29,5 @@ class DmiExternalNotice(Base):
     created_at = Column(DateTime(timezone=True), nullable=False, default=utc_now)
     updated_at = Column(DateTime(timezone=True), nullable=False, default=utc_now, onupdate=utc_now)
     last_seen_at = Column(DateTime(timezone=True), nullable=False, default=utc_now)
+    # «In evidenza» (la sincronizzazione non la tocca).
+    pinned_at = Column(DateTime(timezone=True), nullable=True, index=True)

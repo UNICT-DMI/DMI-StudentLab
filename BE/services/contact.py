@@ -4,6 +4,7 @@ from datetime import datetime, timedelta, timezone
 
 from sqlalchemy.orm import Session
 
+from models.contact_thread import ContactMessage, ContactThread
 from models.notification import Notification
 from models.subject import UserSubject
 from models.user import User
@@ -11,6 +12,9 @@ from schemas.contact import ContactUserRequest, ContactUserResponse
 from services.mail_service import send_transactional_email
 from services.notification import create_notification
 from services.user_block import is_block_relationship_present
+
+
+MAX_REQUESTS_PER_DAY = 10
 
 
 def send_contact_request(db: Session, *, sender: User, recipient_user_id: int,
@@ -32,6 +36,12 @@ def send_contact_request(db: Session, *, sender: User, recipient_user_id: int,
     ).first())
     if recent is not None:
         raise PermissionError('Attendi cinque minuti prima di ricontattare questo utente.')
+    today = (db.query(ContactThread.id).filter(
+        ContactThread.sender_id == sender.id,
+        ContactThread.created_at >= datetime.now(timezone.utc) - timedelta(days=1),
+    ).count())
+    if today >= MAX_REQUESTS_PER_DAY:
+        raise PermissionError('Hai inviato molte richieste oggi: riprova domani.')
 
     allowed = {'general': recipient.available, 'help': recipient.available_for_help,
                'private_lesson': recipient.available_for_private_lessons,
@@ -48,10 +58,18 @@ def send_contact_request(db: Session, *, sender: User, recipient_user_id: int,
     sender_name = f'{sender.first_name} {sender.last_name}'.strip()
     subject = data.subject.strip()
     body = (f'{sender_name} ti ha contattato tramite StudentLab.\n'
-            f'Motivo: {subject}\n\n{data.message.strip()}')
+            f'Motivo: {subject}\n\n{data.message.strip()}\n\n'
+            f'Per rispondere apri StudentLab → Richieste.')
     send_transactional_email(to_email=recipient.email,
                              subject=f'StudentLab · {subject}', text=body)
     try:
+        now = datetime.now(timezone.utc)
+        thread = ContactThread(sender_id=sender.id, recipient_id=recipient.id, request_type=data.request_type,
+                               subject_id=data.subject_id, subject=subject[:200], status='open',
+                               sender_unread=False, recipient_unread=True, created_at=now, last_message_at=now)
+        db.add(thread)
+        db.flush()
+        db.add(ContactMessage(thread_id=thread.id, author_id=sender.id, body=data.message.strip(), created_at=now))
         create_notification(db, user_id=recipient.id, notification_type='system',
                             title=f'{sender_name} ti ha contattato', message=f'{subject}\n{data.message.strip()}',
                             actor_user_id=sender.id, resource_type='user', resource_id=sender.id,
@@ -59,4 +77,4 @@ def send_contact_request(db: Session, *, sender: User, recipient_user_id: int,
     except Exception:
         db.rollback()
         raise
-    return ContactUserResponse(success=True, message='Richiesta inviata.')
+    return ContactUserResponse(success=True, message='Richiesta inviata.', thread_id=thread.id)
